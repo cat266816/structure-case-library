@@ -8,7 +8,7 @@
       "width": 900,
       "height": 200,
       "color": "6",
-      "text": "# 结构设计案例地图\n共 466 个案例 · 按一级分类分组 · 卡片可直接打开笔记\n\n[[首页]] · [[收集计划]] · [[收集日志]]"
+      "text": "# 结构设计案例地图\n共 486 个案例 · 按一级分类分组 · 卡片可直接打开笔记\n\n[[首页]] · [[收集计划]] · [[收集日志]]"
     },
     {
       "id": "group-0",
@@ -7585,8 +7585,8 @@
       "x": 0,
       "y": 58000,
       "width": 2040,
-      "height": 3640,
-      "label": "06-拆解与可维修（24）",
+      "height": 6440,
+      "label": "06-拆解与可维修（44）",
       "color": "6"
     },
     {
@@ -8055,10 +8055,390 @@
       "color": "6"
     },
     {
+      "id": "t23-img-1000",
+      "type": "file",
+      "file": "附件/airpods-max-earpad-lift-off.jpg",
+      "x": 1640,
+      "y": 60940,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1001",
+      "type": "file",
+      "file": "06-拆解与可维修/AirPods Max 磁吸耳垫：垂直取下与对准吸合的用户可更换模块.md",
+      "x": 1640,
+      "y": 61200,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1002",
+      "type": "file",
+      "file": "附件/apple-watch-x206-side-cutout.png",
+      "x": 40,
+      "y": 61640,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1003",
+      "type": "file",
+      "file": "06-拆解与可维修/Apple Watch 滑入式表带与背面释放按钮：X206 弹簧齿弹入锁槽.md",
+      "x": 40,
+      "y": 61900,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1004",
+      "type": "file",
+      "file": "附件/e3d-revo-nozzle-heatbreak-section.jpg",
+      "x": 440,
+      "y": 61640,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1005",
+      "type": "file",
+      "file": "06-拆解与可维修/E3D Revo 快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换.md",
+      "x": 440,
+      "y": 61900,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1006",
+      "type": "file",
+      "file": "附件/framework-13-mainboard-lift-off.jpg",
+      "x": 840,
+      "y": 61640,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1007",
+      "type": "file",
+      "file": "06-拆解与可维修/Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块.md",
+      "x": 840,
+      "y": 61900,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1008",
+      "type": "file",
+      "file": "附件/framework16-input-modules-set.jpg",
+      "x": 1240,
+      "y": 61640,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1009",
+      "type": "file",
+      "file": "06-拆解与可维修/Framework Laptop 16 输入模块：底排滑出锁定，上排磁吸斜插入中板导槽.md",
+      "x": 1240,
+      "y": 61900,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1010",
+      "type": "file",
+      "file": "附件/kitchenaid-hub-pin-notch-diagram.jpg",
+      "x": 1640,
+      "y": 61640,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1011",
+      "type": "file",
+      "file": "06-拆解与可维修/KitchenAid 厨师机附件轮毂：方轴入方孔、销入轮缘凹口后旋紧附件旋钮.md",
+      "x": 1640,
+      "y": 61900,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1012",
+      "type": "file",
+      "file": "附件/meta-quest-3-standard-facial-interface.jpg",
+      "x": 40,
+      "y": 62340,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1013",
+      "type": "file",
+      "file": "06-拆解与可维修/Meta Quest 3 可更换面部界面与头带：衬垫卡入，挂臂扭转后卡入侧臂.md",
+      "x": 40,
+      "y": 62600,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1014",
+      "type": "file",
+      "file": "附件/sfp-sink-type-latch-locked.jpg",
+      "x": 440,
+      "y": 62340,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1015",
+      "type": "file",
+      "file": "06-拆解与可维修/SFP 光模块拉环热插拔：三角形锁台与笼子弹片锁止，掀拉环后轴向拔出.md",
+      "x": 440,
+      "y": 62600,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1016",
+      "type": "file",
+      "file": "附件/steam-deck-ssd-pop-up.jpg",
+      "x": 840,
+      "y": 62340,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1017",
+      "type": "file",
+      "file": "06-拆解与可维修/Steam Deck 用户可更换 2230 SSD：单面规格、屏蔽罩转移与固定螺钉.md",
+      "x": 840,
+      "y": 62600,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1018",
+      "type": "file",
+      "file": "附件/vmount-battery-plate-assembly.jpg",
+      "x": 1240,
+      "y": 62340,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1019",
+      "type": "file",
+      "file": "06-拆解与可维修/V口摄像电池锁板：V形卡舌滑入后弹簧卡扣落入凹槽，按压按钮经斜面解锁.md",
+      "x": 1240,
+      "y": 62600,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1020",
+      "type": "file",
+      "file": "附件/samsung-the-frame-magnetic-art-bezels.jpg",
+      "x": 1640,
+      "y": 62340,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1021",
+      "type": "file",
+      "file": "06-拆解与可维修/三星画壁艺术电视磁吸边框与智能集线器：边框可换，输入外置到一根近于透明光缆之后.md",
+      "x": 1640,
+      "y": 62600,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1022",
+      "type": "file",
+      "file": "附件/braun-s9-cassette-release-buttons.png",
+      "x": 40,
+      "y": 63040,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1023",
+      "type": "file",
+      "file": "06-拆解与可维修/博朗 Series 9 网膜刀头组 94M：按下两侧松解按钮后整匣垂直取下.md",
+      "x": 40,
+      "y": 63300,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1024",
+      "type": "file",
+      "file": "附件/mavic-mini-battery-clamp-engage.png",
+      "x": 440,
+      "y": 63040,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1025",
+      "type": "file",
+      "file": "06-拆解与可维修/大疆 Mavic Mini 智能飞行电池按压卡扣：听咔哒锁定后才能抽出.md",
+      "x": 440,
+      "y": 63300,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1026",
+      "type": "file",
+      "file": "附件/sewing-snap-on-presser-foot-release.jpg",
+      "x": 840,
+      "y": 63040,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1027",
+      "type": "file",
+      "file": "06-拆解与可维修/家用缝纫机按入式压脚快换：压脚栓杆卡入支架卡口，按下后方按钮后脱落.md",
+      "x": 840,
+      "y": 63300,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1028",
+      "type": "file",
+      "file": "附件/dyson-tp02-press-buttons-lift-loop.jpg",
+      "x": 1240,
+      "y": 63040,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1029",
+      "type": "file",
+      "file": "06-拆解与可维修/戴森 TP02 筒状滤网：同时按下两侧按钮提离环路放大器后更换.md",
+      "x": 1240,
+      "y": 63300,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1030",
+      "type": "file",
+      "file": "附件/fp-fridge-filter-remove.png",
+      "x": 1640,
+      "y": 63040,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1031",
+      "type": "file",
+      "file": "06-拆解与可维修/斐雪派克冰箱净水滤芯：对准插入后顺时针旋转 90° 锁紧.md",
+      "x": 1640,
+      "y": 63300,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1032",
+      "type": "file",
+      "file": "附件/raspberry-pi-cm5-mechanical.jpg",
+      "x": 40,
+      "y": 63740,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1033",
+      "type": "file",
+      "file": "06-拆解与可维修/树莓派 Compute Module 5 板对板模块：两组各 100 针连接器坐在载板上，四颗 M2.5 孔固定.md",
+      "x": 40,
+      "y": 64000,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1034",
+      "type": "file",
+      "file": "附件/roborock-t6-dustbin-remove.png",
+      "x": 440,
+      "y": 63740,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1035",
+      "type": "file",
+      "file": "06-拆解与可维修/石头扫地机器人 T6 尘盒：掀上盖按卡扣向上取出，盒盖与滤网可再拆.md",
+      "x": 440,
+      "y": 64000,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1036",
+      "type": "file",
+      "file": "附件/midea-pressure-cooker-seal-clips.jpg",
+      "x": 840,
+      "y": 63740,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1037",
+      "type": "file",
+      "file": "06-拆解与可维修/美的电压力锅可更换密封圈：四个卡扣对准锅盖四个缺口嵌装.md",
+      "x": 840,
+      "y": 64000,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "t23-img-1038",
+      "type": "file",
+      "file": "附件/festool-plug-it-cable-module.jpg",
+      "x": 1240,
+      "y": 63740,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "t23-case-1039",
+      "type": "file",
+      "file": "06-拆解与可维修/费斯托 Plug-it 可拆电源线：键槽对位后旋转黑色锁环，把整条电源线做成可更换模块.md",
+      "x": 1240,
+      "y": 64000,
+      "width": 360,
+      "height": 400,
+      "color": "6"
+    },
+    {
       "id": "group-6",
       "type": "group",
       "x": 0,
-      "y": 61760,
+      "y": 64560,
       "width": 2040,
       "height": 6440,
       "label": "07-材料与工艺（42）",
@@ -8069,7 +8449,7 @@
       "type": "file",
       "file": "07-材料与工艺/07-材料与工艺 索引.md",
       "x": 40,
-      "y": 61800,
+      "y": 64600,
       "width": 360,
       "height": 60
     },
@@ -8078,7 +8458,7 @@
       "type": "file",
       "file": "附件/pip-hinge-concept-drvax.jpg",
       "x": 40,
-      "y": 61900,
+      "y": 64700,
       "width": 360,
       "height": 240
     },
@@ -8087,7 +8467,7 @@
       "type": "file",
       "file": "07-材料与工艺/FDM 一体打印活动件（Print-in-Place）：XY 每边 0.3 mm、Z 两整层的间隙规则.md",
       "x": 40,
-      "y": 62160,
+      "y": 64960,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8097,7 +8477,7 @@
       "type": "file",
       "file": "附件/spray-free-weldline-mechanism.jpg",
       "x": 440,
-      "y": 61900,
+      "y": 64700,
       "width": 360,
       "height": 240
     },
@@ -8106,7 +8486,7 @@
       "type": "file",
       "file": "07-材料与工艺/免喷涂材料 vs 喷涂：成本、良率与三条硬边界.md",
       "x": 440,
-      "y": 62160,
+      "y": 64960,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8116,7 +8496,7 @@
       "type": "file",
       "file": "附件/two-shot-molding-process.jpg",
       "x": 840,
-      "y": 61900,
+      "y": 64700,
       "width": 360,
       "height": 240
     },
@@ -8125,7 +8505,7 @@
       "type": "file",
       "file": "07-材料与工艺/双色注塑：硬胶先射、软胶后射的结构拆件规则.md",
       "x": 840,
-      "y": 62160,
+      "y": 64960,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8135,7 +8515,7 @@
       "type": "file",
       "file": "附件/foam-mucell-process-sequence.jpg",
       "x": 1240,
-      "y": 61900,
+      "y": 64700,
       "width": 360,
       "height": 240
     },
@@ -8144,7 +8524,7 @@
       "type": "file",
       "file": "07-材料与工艺/发泡件缩水：模温、排气与保压和实心件相反.md",
       "x": 1240,
-      "y": 62160,
+      "y": 64960,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8154,7 +8534,7 @@
       "type": "file",
       "file": "附件/shrink-mismatch-assembly-gap.jpg",
       "x": 1640,
-      "y": 61900,
+      "y": 64700,
       "width": 360,
       "height": 240
     },
@@ -8163,7 +8543,7 @@
       "type": "file",
       "file": "07-材料与工艺/换料收缩率：同一张图换料就裂，图纸必须按新缩水放缩.md",
       "x": 1640,
-      "y": 62160,
+      "y": 64960,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8173,7 +8553,7 @@
       "type": "file",
       "file": "附件/gaim-four-process-stages.jpg",
       "x": 40,
-      "y": 62600,
+      "y": 65400,
       "width": 360,
       "height": 240
     },
@@ -8182,7 +8562,7 @@
       "type": "file",
       "file": "07-材料与工艺/气体辅助注塑（GAIM）：用气道掏空厚筋消缩痕.md",
       "x": 40,
-      "y": 62860,
+      "y": 65660,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8192,7 +8572,7 @@
       "type": "text",
       "text": "来源无结构配图",
       "x": 440,
-      "y": 62600,
+      "y": 65400,
       "width": 360,
       "height": 240
     },
@@ -8201,7 +8581,7 @@
       "type": "file",
       "file": "07-材料与工艺/注塑倒扣脱模：强脱、斜顶还是滑块.md",
       "x": 440,
-      "y": 62860,
+      "y": 65660,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8211,7 +8591,7 @@
       "type": "file",
       "file": "附件/giga-casting-tesla-frame.jpg",
       "x": 840,
-      "y": 62600,
+      "y": 65400,
       "width": 360,
       "height": 240
     },
@@ -8220,7 +8600,7 @@
       "type": "file",
       "file": "07-材料与工艺/特斯拉 Giga Press 一体化压铸车身件.md",
       "x": 840,
-      "y": 62860,
+      "y": 65660,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8230,7 +8610,7 @@
       "type": "file",
       "file": "附件/honor-3dp-hinge-base-swingarm.png",
       "x": 1240,
-      "y": 62600,
+      "y": 65400,
       "width": 360,
       "height": 240
     },
@@ -8239,7 +8619,7 @@
       "type": "file",
       "file": "07-材料与工艺/荣耀金属 3D 打印免组装转轴专利：连接余料与垂直打印方向的切割面.md",
       "x": 1240,
-      "y": 62860,
+      "y": 65660,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8249,7 +8629,7 @@
       "type": "file",
       "file": "附件/mimplus-sintering-support.png",
       "x": 1640,
-      "y": 62600,
+      "y": 65400,
       "width": 360,
       "height": 240
     },
@@ -8258,7 +8638,7 @@
       "type": "file",
       "file": "07-材料与工艺/金属注射成型（MIM）：均匀壁厚、烧结支撑面与 5000 件成本拐点.md",
       "x": 1640,
-      "y": 62860,
+      "y": 65660,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8268,7 +8648,7 @@
       "type": "file",
       "file": "附件/sheet-metal-min-bend-radius.png",
       "x": 40,
-      "y": 63300,
+      "y": 66100,
       "width": 360,
       "height": 240
     },
@@ -8277,7 +8657,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金折弯件设计规则：最小弯曲半径与预留切口.md",
       "x": 40,
-      "y": 63560,
+      "y": 66360,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8287,7 +8667,7 @@
       "type": "file",
       "file": "附件/anodize-size-growth.png",
       "x": 440,
-      "y": 63300,
+      "y": 66100,
       "width": 360,
       "height": 240
     },
@@ -8296,7 +8676,7 @@
       "type": "file",
       "file": "07-材料与工艺/铝件阳极氧化的尺寸链：膜厚一半向外、遮蔽螺纹与挂点.md",
       "x": 440,
-      "y": 63560,
+      "y": 66360,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8306,7 +8686,7 @@
       "type": "file",
       "file": "附件/jhmim-diecast-rib-draft.jpg",
       "x": 840,
-      "y": 63300,
+      "y": 66100,
       "width": 360,
       "height": 240
     },
@@ -8315,7 +8695,7 @@
       "type": "file",
       "file": "07-材料与工艺/压铸壳体：壁厚、拔模与加强筋设计规则.md",
       "x": 840,
-      "y": 63560,
+      "y": 66360,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8325,7 +8705,7 @@
       "type": "file",
       "file": "附件/cwthomas-draw-ratio.jpg",
       "x": 1240,
-      "y": 63300,
+      "y": 66100,
       "width": 360,
       "height": 240
     },
@@ -8334,7 +8714,7 @@
       "type": "file",
       "file": "07-材料与工艺/真空吸塑与压力成型外壳：拔模、圆角与拉伸减薄.md",
       "x": 1240,
-      "y": 63560,
+      "y": 66360,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8344,7 +8724,7 @@
       "type": "file",
       "file": "附件/trexel-rib-wall-ratio.jpg",
       "x": 1640,
-      "y": 63300,
+      "y": 66100,
       "width": 360,
       "height": 240
     },
@@ -8353,7 +8733,7 @@
       "type": "file",
       "file": "07-材料与工艺/MuCell微发泡：气泡生长代替保压，筋壁比可以做到1比1.md",
       "x": 1640,
-      "y": 63560,
+      "y": 66360,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8363,7 +8743,7 @@
       "type": "file",
       "file": "附件/diecast-jhmim-core-pull.png",
       "x": 40,
-      "y": 64000,
+      "y": 66800,
       "width": 360,
       "height": 240
     },
@@ -8372,7 +8752,7 @@
       "type": "file",
       "file": "07-材料与工艺/压铸侧抽芯：侧孔或倒扣不能沿主开模方向退出时才加滑块.md",
       "x": 40,
-      "y": 64260,
+      "y": 67060,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8382,7 +8762,7 @@
       "type": "file",
       "file": "附件/diecast-gating-dcm3626-01.jpg",
       "x": 440,
-      "y": 64000,
+      "y": 66800,
       "width": 360,
       "height": 240
     },
@@ -8391,7 +8771,7 @@
       "type": "file",
       "file": "07-材料与工艺/压铸内浇口与横浇道：先定位置和截面积，再保证横浇道向内浇口收缩.md",
       "x": 440,
-      "y": 64260,
+      "y": 67060,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8401,7 +8781,7 @@
       "type": "file",
       "file": "附件/diecast-insert-dcm2170-01.png",
       "x": 840,
-      "y": 64000,
+      "y": 66800,
       "width": 360,
       "height": 240
     },
@@ -8410,7 +8790,7 @@
       "type": "file",
       "file": "07-材料与工艺/压铸螺纹嵌件：先旋入镶套再以弹珠限位，防止铝液进牙（嵌中嵌）.md",
       "x": 840,
-      "y": 64260,
+      "y": 67060,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8420,7 +8800,7 @@
       "type": "file",
       "file": "附件/diecast-jhmim-hole-edge.png",
       "x": 1240,
-      "y": 64000,
+      "y": 66800,
       "width": 360,
       "height": 240
     },
@@ -8429,7 +8809,7 @@
       "type": "file",
       "file": "07-材料与工艺/压铸铸孔与自攻底孔：细针易断，小于2mm宜先导后再加工.md",
       "x": 1240,
-      "y": 64260,
+      "y": 67060,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8439,7 +8819,7 @@
       "type": "file",
       "file": "附件/diecast-jhmim-insert.png",
       "x": 1640,
-      "y": 64000,
+      "y": 66800,
       "width": 360,
       "height": 240
     },
@@ -8448,7 +8828,7 @@
       "type": "file",
       "file": "07-材料与工艺/压铸铸态螺纹：外螺纹用对开牙或螺纹环，内螺纹芯需带轴向斜度.md",
       "x": 1640,
-      "y": 64260,
+      "y": 67060,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8458,7 +8838,7 @@
       "type": "file",
       "file": "附件/diecast-vacuum-dcm10590-01.jpg",
       "x": 40,
-      "y": 64700,
+      "y": 67500,
       "width": 360,
       "height": 240
     },
@@ -8467,7 +8847,7 @@
       "type": "file",
       "file": "07-材料与工艺/真空压铸：合模后抽出型腔气体，再在负压下充型以减少卷气.md",
       "x": 40,
-      "y": 64960,
+      "y": 67760,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8477,7 +8857,7 @@
       "type": "file",
       "file": "附件/sheet-aam-hole-expansion-p12.png",
       "x": 440,
-      "y": 64700,
+      "y": 67500,
       "width": 360,
       "height": 240
     },
@@ -8486,7 +8866,7 @@
       "type": "file",
       "file": "07-材料与工艺/薄板抽孔翻边攻牙：预冲孔翻起后再攻内螺纹（对照压铆螺母）.md",
       "x": 440,
-      "y": 64960,
+      "y": 67760,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8496,7 +8876,7 @@
       "type": "file",
       "file": "附件/sheet-kfactor-knowsteel.png",
       "x": 840,
-      "y": 64700,
+      "y": 67500,
       "width": 360,
       "height": 240
     },
@@ -8505,7 +8885,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金K因子与展开长度：中性层位置决定下料尺寸.md",
       "x": 840,
-      "y": 64960,
+      "y": 67760,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8515,7 +8895,7 @@
       "type": "file",
       "file": "附件/sheet-louver-jeelix-punch.jpg",
       "x": 1240,
-      "y": 64700,
+      "y": 67500,
       "width": 360,
       "height": 240
     },
@@ -8524,7 +8904,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金冲压百叶窗：先切开再顶起仍连在板上的通风罩.md",
       "x": 1240,
-      "y": 64960,
+      "y": 67760,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8534,7 +8914,7 @@
       "type": "file",
       "file": "附件/sheet-hem-rapiddirect.jpg",
       "x": 1640,
-      "y": 64700,
+      "y": 67500,
       "width": 360,
       "height": 240
     },
@@ -8543,7 +8923,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金卷边（Hemming）：把板边折回自身，做成封闭、开口、泪滴或绳状包边.md",
       "x": 1640,
-      "y": 64960,
+      "y": 67760,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8553,7 +8933,7 @@
       "type": "file",
       "file": "附件/sheet-bead-mechtool.png",
       "x": 40,
-      "y": 65400,
+      "y": 68200,
       "width": 360,
       "height": 240
     },
@@ -8562,7 +8942,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金压筋（加强肋）：半圆筋与梯形筋用板料起伏补刚度.md",
       "x": 40,
-      "y": 65660,
+      "y": 68460,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8572,7 +8952,7 @@
       "type": "file",
       "file": "附件/sheet-springback-knowsteel.png",
       "x": 440,
-      "y": 65400,
+      "y": 68200,
       "width": 360,
       "height": 240
     },
@@ -8581,7 +8961,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金折弯回弹：先稳定工艺窗口再做角度补偿.md",
       "x": 440,
-      "y": 65660,
+      "y": 68460,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8591,7 +8971,7 @@
       "type": "file",
       "file": "附件/sheet-deepdraw-balford.png",
       "x": 840,
-      "y": 65400,
+      "y": 68200,
       "width": 360,
       "height": 240
     },
@@ -8600,7 +8980,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金拉深：拉深比、压边力与起皱拉裂.md",
       "x": 840,
-      "y": 65660,
+      "y": 68460,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8610,7 +8990,7 @@
       "type": "file",
       "file": "附件/sheet-aam-stretch-flange-p10.png",
       "x": 1240,
-      "y": 65400,
+      "y": 68200,
       "width": 360,
       "height": 240
     },
@@ -8619,7 +8999,7 @@
       "type": "file",
       "file": "07-材料与工艺/钣金曲线翻边：伸展翻边拉裂与压缩翻边起皱.md",
       "x": 1240,
-      "y": 65660,
+      "y": 68460,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8629,7 +9009,7 @@
       "type": "file",
       "file": "附件/sheet-pittsburgh-tbf6-p1.png",
       "x": 1640,
-      "y": 65400,
+      "y": 68200,
       "width": 360,
       "height": 240
     },
@@ -8638,7 +9018,7 @@
       "type": "file",
       "file": "07-材料与工艺/风管 Pittsburgh 锁扣咬口：袋口钩住直角翻边后再把唇边压死（对照按扣咬口）.md",
       "x": 1640,
-      "y": 65660,
+      "y": 68460,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8648,7 +9028,7 @@
       "type": "file",
       "file": "附件/facfox-living-hinge-orientation.png",
       "x": 40,
-      "y": 66100,
+      "y": 68900,
       "width": 360,
       "height": 240
     },
@@ -8657,7 +9037,7 @@
       "type": "file",
       "file": "07-材料与工艺/FDM 与复合材料活铰链：侧向剖面平铺 XY，弯曲应力走层内（对照注塑活铰链）.md",
       "x": 40,
-      "y": 66360,
+      "y": 69160,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8667,7 +9047,7 @@
       "type": "file",
       "file": "附件/teardrop-holes-test-block.png",
       "x": 440,
-      "y": 66100,
+      "y": 68900,
       "width": 360,
       "height": 240
     },
@@ -8676,7 +9056,7 @@
       "type": "file",
       "file": "07-材料与工艺/FDM 水平孔的泪滴剖面：用不超过 45° 的尖顶代替圆孔顶部悬垂.md",
       "x": 440,
-      "y": 66360,
+      "y": 69160,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8686,7 +9066,7 @@
       "type": "file",
       "file": "附件/kapycad-compression-spring-anatomy.png",
       "x": 840,
-      "y": 66100,
+      "y": 68900,
       "width": 360,
       "height": 240
     },
@@ -8695,7 +9075,7 @@
       "type": "file",
       "file": "07-材料与工艺/FDM 螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用 PLA）.md",
       "x": 840,
-      "y": 66360,
+      "y": 69160,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8705,7 +9085,7 @@
       "type": "file",
       "file": "附件/cnc-kitchen-petg-anneal-hooks.png",
       "x": 1240,
-      "y": 66100,
+      "y": 68900,
       "width": 360,
       "height": 240
     },
@@ -8714,7 +9094,7 @@
       "type": "file",
       "file": "07-材料与工艺/PETG 石膏模退火：层间熔合使立打挂钩承载力大幅提高（对照 PLA 退火变脆）.md",
       "x": 1240,
-      "y": 66360,
+      "y": 69160,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8724,7 +9104,7 @@
       "type": "file",
       "file": "附件/xometry-sls-powder-escape.png",
       "x": 1640,
-      "y": 66100,
+      "y": 68900,
       "width": 360,
       "height": 240
     },
@@ -8733,7 +9113,7 @@
       "type": "file",
       "file": "07-材料与工艺/SLS 中空功能件的清粉孔：开口太小粉末会结块留在腔内.md",
       "x": 1640,
-      "y": 66360,
+      "y": 69160,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8743,7 +9123,7 @@
       "type": "file",
       "file": "附件/xometry-sls-wall-thickness.png",
       "x": 40,
-      "y": 66800,
+      "y": 69600,
       "width": 360,
       "height": 240
     },
@@ -8752,7 +9132,7 @@
       "type": "file",
       "file": "07-材料与工艺/SLS 壁厚：过薄会过烧结增厚，过厚则积热翘曲（对照各家最小壁厚）.md",
       "x": 40,
-      "y": 67060,
+      "y": 69860,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8762,7 +9142,7 @@
       "type": "file",
       "file": "附件/xometry-sls-teardrop-duct.png",
       "x": 440,
-      "y": 66800,
+      "y": 69600,
       "width": 360,
       "height": 240
     },
@@ -8771,7 +9151,7 @@
       "type": "file",
       "file": "07-材料与工艺/SLS 管道与挡板的泪滴剖面：为气流和烧结收缩服务，不是 FDM 悬垂补救.md",
       "x": 440,
-      "y": 67060,
+      "y": 69860,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8781,7 +9161,7 @@
       "type": "file",
       "file": "附件/xometry-sls-mating-gap.png",
       "x": 840,
-      "y": 66800,
+      "y": 69600,
       "width": 360,
       "height": 240
     },
@@ -8790,7 +9170,7 @@
       "type": "file",
       "file": "07-材料与工艺/SLS 轴与一体活动件的配合间隙：既要能转，又要留得出粉（对照 FDM 一体打印间隙）.md",
       "x": 840,
-      "y": 67060,
+      "y": 69860,
       "width": 360,
       "height": 400,
       "color": "1"
@@ -8800,7 +9180,7 @@
       "type": "file",
       "file": "附件/esc-avient-p3.jpg",
       "x": 1240,
-      "y": 66800,
+      "y": 69600,
       "width": 360,
       "height": 240
     },
@@ -8809,7 +9189,7 @@
       "type": "file",
       "file": "07-材料与工艺/塑料环境应力开裂（ESC）：介质与应力共同作用，不是单纯过载.md",
       "x": 1240,
-      "y": 67060,
+      "y": 69860,
       "width": 360,
       "height": 400,
       "color": "7"
@@ -8819,7 +9199,7 @@
       "type": "file",
       "file": "附件/scc-swagelok-three-factors.jpg",
       "x": 1640,
-      "y": 66800,
+      "y": 69600,
       "width": 360,
       "height": 240
     },
@@ -8828,7 +9208,7 @@
       "type": "file",
       "file": "07-材料与工艺/奥氏体不锈钢在氯化物环境中的应力腐蚀开裂（SCC）.md",
       "x": 1640,
-      "y": 67060,
+      "y": 69860,
       "width": 360,
       "height": 400,
       "color": "7"
@@ -8838,7 +9218,7 @@
       "type": "file",
       "file": "附件/uv-scu-photooxidation-mechanism.jpg",
       "x": 40,
-      "y": 67500,
+      "y": 70300,
       "width": 360,
       "height": 240
     },
@@ -8847,7 +9227,7 @@
       "type": "file",
       "file": "07-材料与工艺/户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始.md",
       "x": 40,
-      "y": 67760,
+      "y": 70560,
       "width": 360,
       "height": 400,
       "color": "7"
@@ -8857,7 +9237,7 @@
       "type": "file",
       "file": "附件/zinc-allied-intergranular.jpg",
       "x": 440,
-      "y": 67500,
+      "y": 70300,
       "width": 360,
       "height": 240
     },
@@ -8866,7 +9246,7 @@
       "type": "file",
       "file": "07-材料与工艺/锌合金压铸件晶间腐蚀：杂质铅镉锡加潮湿会沿晶界老化开裂.md",
       "x": 440,
-      "y": 67760,
+      "y": 70560,
       "width": 360,
       "height": 400,
       "color": "7"
