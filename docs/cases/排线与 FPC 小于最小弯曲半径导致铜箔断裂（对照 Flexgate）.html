@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>排线与 FPC 小于最小弯曲半径导致铜箔断裂（对照 Flexgate） · 结构设计案例库</title>
+  <meta name="description" content="柔性排线弯折时外侧铜箔受拉、内侧受压，最小弯曲半径按柔性区总厚度和静态/动态工况用倍数来定；半径过小会让铜箔或覆盖膜开裂，这是弯曲半径规则问题，不是 2016 年那条排线只短了 2 mm 的个案。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>排线与 FPC 小于最小弯曲半径导致铜箔断裂（对照 Flexgate）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>排线与 FPC 小于最小弯曲半径导致铜箔断裂（对照 Flexgate）</h1>
+      <p class="lede">柔性排线弯折时外侧铜箔受拉、内侧受压，最小弯曲半径按柔性区总厚度和静态/动态工况用倍数来定；半径过小会让铜箔或覆盖膜开裂，这是弯曲半径规则问题，不是 2016 年那条排线只短了 2 mm 的个案。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/fpc-multicb-ipc2223-radius.jpg" alt="fpc-multicb-ipc2223-radius.jpg"></figure>
+<p><em>图源：Multi-CB《Flex and Rigid-Flex boards》https://www.multi-circuit-boards.eu/en/pcb-design-aid/circuit-board-types/flex-and-rigid-flex-boards.html ；按 IPC-2223 把最小弯曲半径写成 r/h 比值，r 从弯折内侧表面起算。</em></p>
+<figure><img src="../images/fpc-multicb-bend-area.jpg" alt="fpc-multicb-bend-area.jpg"></figure>
+<p><em>图源：同上；弯折区应让走线垂直于弯折轴，并避免在弯折区内设置焊盘和金属化孔。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。未采用看起来像生成稿、带乱码标注的博客配图。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从弯折外侧覆盖膜，穿过铜箔和聚酰亚胺，到弯折内侧覆盖膜；半径从内侧表面量到曲率中心</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外侧）</td><td>覆盖膜</td><td>聚酰亚胺覆盖膜，常带胶</td><td>计入总厚度 h；具体微米值随叠构，来源举例见下</td><td>层压</td><td>JLCPCB 香港文：总厚度含覆盖膜、胶、铜和基材；Multi-CB 举例 1 层约 90 µm、2 层约 190 µm、4 层约 290 µm</td></tr><tr><td>L2</td><td>外侧铜箔</td><td>动态宜用 RA 铜，ED 铜只适于静态或半动态（Multi-CB）</td><td>计入 h</td><td>蚀刻走线，弯折区垂直于弯折轴</td><td>Multi-CB；JLCPCB：动态应用应采用 RA 铜</td></tr><tr><td>L3</td><td>聚酰亚胺基材（及多层时的中间层）</td><td>PI</td><td>计入 h</td><td>层压</td><td>两来源</td></tr><tr><td>L4（内侧）</td><td>内侧铜箔与覆盖膜</td><td>同上</td><td>半径 r 从内侧表面起算</td><td>层压</td><td>JLCPCB：量测以弯折内侧表面至曲率中心为准</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  O[&quot;外侧覆盖膜与铜箔：受拉&quot;] --&gt; PI[&quot;聚酰亚胺与中性层&quot;]
+  PI --&gt; I[&quot;内侧覆盖膜与铜箔：受压&quot;]
+  I --&gt;|&quot;r 过小则拉应力超限&quot;| X[&quot;铜箔裂纹或分层&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>柔性区叠构</td><td>1 段</td><td>在两个刚性区或连接器之间提供可弯折的电路</td><td>PI + 铜 + 覆盖膜</td><td>Multi-CB、JLCPCB</td></tr><tr><td>弯折区走线</td><td>多根</td><td>传信号或电源；应等宽、平行、垂直于弯折线</td><td>铜箔，动态用 RA</td><td>Multi-CB「Design of bending areas」</td></tr><tr><td>补强板（可选）</td><td>按接口</td><td>加硬插接区；须与弯折区保持间距</td><td>来源未给出本篇统一厚度</td><td>JLCPCB 文提到与补强板保持足够间距</td></tr><tr><td>刚性区或连接器</td><td>随产品</td><td>固定端</td><td>来源未给出</td><td>本篇只讨论柔性弯折区</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按静态（一次弯到安装位置后不再动）或动态（使用中反复弯折）选定 r/h，再按实际总厚度算出最小 r。</li><li>弯折区布线：走线垂直于弯折轴，宽线在弯折区内分成窄线，开放区可用哑线填充；避免焊盘和金属化孔（Multi-CB）。</li><li>动态场合用 RA 铜，并避免在弯折区铺实心铜皮；JLCPCB 建议改用网格铜，并给出一组典型参数：0.38 mm（15 mil）线宽与 0.63 mm（25 mil）间距。该网格尺寸只来自 JLCPCB 文，未在 Multi-CB 页看到相同数字，故单独列出。</li><li>装配时不要把软板折成小于所选最小半径，也不要把弯折顶点压在补强板边缘或壳体锐边上（后者为结构推断，已标明）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：弯折时外侧受拉、内侧受压。半径过小，外侧铜的应变超过材料承受能力，出现裂纹、断线或覆盖膜分层（JLCPCB）。</li><li><strong>运动关系</strong>：静态是一次弯折后保持；动态是反复弯折，例如折叠屏铰链或打印机头排线（JLCPCB）。动态所需半径远大于静态。</li><li><strong>失效风险</strong>：把动态排线按静态倍数设计，或在弯折区打过孔、铺实心铜，都会提前断线。本篇机制是「弯曲半径小于规则」，与 Flexgate「绕铰链的那一段排线偏短、2018 年加长 2 mm」不是同一件事。</li></ul>
+<h2>设计要点与参数</h2>
+<p>两家都声称依据 IPC-2223，但给出的静态倍数并不完全相同，分列如下，不折中。</p>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>Multi-CB（打开页上的 IPC-2223 表）</th><th>JLCPCB 香港文（自称按 IPC-2223）</th></tr></thead><tbody><tr><td>1 层静态（稳定弯折）</td><td>10:1</td><td>文首概括为固定弯折最小半径应在总厚度 6 倍以上；后文写单层固定弯折使用 6 倍</td></tr><tr><td>2 层静态</td><td>10:1</td><td>来源未在已摘录段落给出与 Multi-CB 逐项对齐的 2 层静态倍数</td></tr><tr><td>多层静态</td><td>20:1</td><td>来源未给出与 20:1 逐项对齐的表</td></tr><tr><td>1 层动态</td><td>100:1</td><td>动态应达 100 倍以上；单层动态使用 100 倍</td></tr><tr><td>2 层动态</td><td>150:1</td><td>多层动态使用 100～150 倍</td></tr><tr><td>多层动态</td><td>不建议，并注明动态只能可靠地用于单、双层软板</td><td>写了 100～150 倍，未写「不建议」</td></tr><tr><td>举例（仅 Multi-CB）</td><td>1 层以 90 µm 计：静态最小半径 0.9 mm，动态 9 mm；2 层以 190 µm 计：静态 1.9 mm，动态 29 mm；4 层以 290 µm 计：静态 5.8 mm，半动态 15 mm，动态不建议</td><td>未给出这组微米举例</td></tr><tr><td>半动态</td><td>1 层 20:1、2 层 20:1、4 层 50:1</td><td>来源未给出同名「半动态」表</td></tr></tbody></table></div>
+<p>其他要点：</p>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>半径定义</td><td>r 从弯折内侧表面量到曲率中心；倍数乘的是柔性区总厚度 h</td><td>Multi-CB 图示 ratio = r/h；JLCPCB 文字定义一致</td></tr><tr><td>铜箔</td><td>动态用 RA；ED 只适于静态或半动态</td><td>Multi-CB</td></tr><tr><td>弯折区设计</td><td>走线垂直于弯折轴，避免焊盘和金属化孔；宽线分成窄线</td><td>Multi-CB</td></tr><tr><td>网格铜（仅 JLCPCB）</td><td>典型 0.38 mm 线宽、0.63 mm 间距</td><td>JLCPCB；未与 Multi-CB 交叉，不写成 IPC 原文</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用 r/h 倍数可以把「能不能弯、能不能反复弯」写成可检查的几何条件</li><li>单层、动态、RA 铜和干净的弯折区，是来源一致推荐的高循环做法</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>动态半径往往是厚度的上百倍，机构里不一定放得下，需要改叠构或改运动</li><li>多层软板不宜做动态弯折（Multi-CB）</li><li>不同厂商对「IPC-2223 静态倍数」的摘录不一致，必须分列并回到所依据的版本，不能折中成 8:1 一类的假标准</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先写清这是静态还是动态，再选倍数，并用实际总厚度（含覆盖膜和胶）算 r</li><li>弯折区不要打过孔、不要铺实心铜，走线垂直于弯折轴</li><li>动态用 RA 铜；不要把静态 6:1 或 10:1 用到反复弯折的铰链排线上</li><li>与 Flexgate 对照：本篇是半径规则，不重写 2016/2018 加长 2 mm 的个案</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/苹果%20MacBook%20Pro%202016%20Flexgate（反面案例）：绕板的屏幕排线与%202018%20年加长%202%20mm.html">苹果 MacBook Pro 2016 Flexgate（反面案例）：绕板的屏幕排线与 2018 年加长 2 mm</a></th><th><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></th><th><a href="../cases/钣金折弯件设计规则：最小弯曲半径与预留切口.html">钣金折弯件设计规则：最小弯曲半径与预留切口</a></th></tr></thead><tbody><tr><td>对象</td><td>FPC 小于最小弯曲半径</td><td>绕铰链排线偏短</td><td>FPC 连接器锁扣</td><td>钣金最小弯曲半径</td></tr><tr><td>机制</td><td>外侧铜应变过大</td><td>长度不够</td><td>插接与锁紧</td><td>金属塑性折弯</td></tr><tr><td>关系</td><td>本篇</td><td>只对照，不重写加长 2 mm</td><td>对照连接器，不写弯折区</td><td>对照另一类弯曲半径，材料不同</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/苹果%20MacBook%20Pro%202016%20Flexgate（反面案例）：绕板的屏幕排线与%202018%20年加长%202%20mm.html">苹果 MacBook Pro 2016 Flexgate（反面案例）：绕板的屏幕排线与 2018 年加长 2 mm</a></li><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li><li><a href="../cases/电缆根部应变消除不足导致断芯：夹持点要固定护套长度，避免刚度突变（对照%20Flexgate）.html">电缆根部应变消除不足导致断芯：夹持点要固定护套长度，避免刚度突变（对照 Flexgate）</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://jlcpcb.com/hk/blog/flexible-pcb-bend-radius" target="_blank" rel="noopener noreferrer">JLCPCB《軟性 PCB 彎折半徑：設計指南與規則》</a>。2026-11-28 打开中文（繁体）页面，核对半径定义、静态/动态差别、文中的 6 倍与 100 倍概括，以及 RA 铜和网格铜建议。同站点英文博文与疲劳设计文一并打开，但发现部分配图有乱码标注、像生成稿，故配图改用 Multi-CB，不把这些图当作结构依据。</li><li>第二独立机构：<a href="https://www.multi-circuit-boards.eu/en/pcb-design-aid/circuit-board-types/flex-and-rigid-flex-boards.html" target="_blank" rel="noopener noreferrer">Multi-CB《Flex and Rigid-Flex boards》</a>（德国电路板厂）。2026-11-28 打开并下载 IPC-2223 半径图和弯折区图，核对 1L/2L/ML 的静态与动态倍数及厚度举例。IEEE / I-Connect007《The Printed Circuit Designer&#x27;s Guide to Flex and Rigid-Flex Circuits》PDF 已下载打开，本篇参数以可逐项核对的 Multi-CB 表和 JLCPCB 正文为主。IPC-2223 预览下载被拒，未假装打开过标准全文。</li><li>核实：2026-11-28 打开上述页面与 PDF。两家对动态 100:1 / 150:1 接近，对静态倍数不一致，已分列，不折中。对照 Flexgate 篇，只讨论弯曲半径规则。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>FPC</li><li>反面案例</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>柔性电路与软硬结合板</li><li>动态铰链或打印头一类的反复弯折排线</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>聚酰亚胺基材</li><li>压延退火（RA）或电解（ED）铜箔</li><li>覆盖膜与胶层</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>柔性板层压与外形</li><li>弯折区布线</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://jlcpcb.com/hk/blog/flexible-pcb-bend-radius" target="_blank" rel="noopener noreferrer">https://jlcpcb.com/hk/blog/flexible-pcb-bend-radius</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.multi-circuit-boards.eu/en/pcb-design-aid/circuit-board-types/flex-and-rigid-flex-boards.html" target="_blank" rel="noopener noreferrer">https://www.multi-circuit-boards.eu/en/pcb-design-aid/circuit-board-types/flex-and-rigid-flex-boards.html</a></li><li><a class="source-link" href="https://ieee.li/pdf/essay/flex_and_rigid-flex_fundamentals.pdf" target="_blank" rel="noopener noreferrer">https://ieee.li/pdf/essay/flex_and_rigid-flex_fundamentals.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">FPC</span><span class="chip">弯曲半径</span><span class="chip">铜箔断裂</span><span class="chip">IPC-2223</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/苹果%20MacBook%20Pro%202016%20Flexgate（反面案例）：绕板的屏幕排线与%202018%20年加长%202%20mm.html">苹果 MacBook Pro 2016 Flexgate（反面案例）：绕板的屏幕排线与 2018 年加长 2 mm</a></li><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li><li><a href="../cases/电缆根部应变消除不足导致断芯：夹持点要固定护套长度，避免刚度突变（对照%20Flexgate）.html">电缆根部应变消除不足导致断芯：夹持点要固定护套长度，避免刚度突变（对照 Flexgate）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消 · 结构设计案例库</title>
+  <meta name="description" content="十字轴万向节用两个互相垂直的叉夹住一个十字轴，可以在两轴有夹角时继续传扭；但单节在有夹角时从动轴角速度会在一个范围内周期性变化，汽车传动轴通常用两节夹角相等、中间叉共面的布置来抵消这种不等速。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</h1>
+      <p class="lede">十字轴万向节用两个互相垂直的叉夹住一个十字轴，可以在两轴有夹角时继续传扭；但单节在有夹角时从动轴角速度会在一个范围内周期性变化，汽车传动轴通常用两节夹角相等、中间叉共面的布置来抵消这种不等速。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/hooke-universal-joint.jpg" alt="hooke-universal-joint.jpg"></figure>
+<p><em>图源：Wikimedia Commons《Universal_joint.gif》首帧；英文维基 Universal joint 条目动画。</em></p>
+<figure><img src="../images/edijx-universal-joint-structure.png" alt="edijx-universal-joint-structure.png"></figure>
+<p><em>图源：上海乙谛《万向节的工作原理详解》https://www.edijx.com/ind-news/universal-coupling-working-principle.html 文内结构图。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。未转抄厂商页面上的电话。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从主动叉到从动叉，中间是十字轴</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>主动叉，与主动轴相连</td><td>来源未给出</td><td>来源未给出</td><td>与轴制成一体或法兰连接</td><td>乙谛；导文网</td></tr><tr><td>L2</td><td>滚针轴承与油封，套在十字轴轴颈上</td><td>来源未给出</td><td>导文网零件：轴承盖、油封、滚针、套筒、油嘴、安全阀</td><td>装入叉孔</td><td>导文网图 5-5</td></tr><tr><td>L3</td><td>十字轴：两对轴线互相垂直的轴颈</td><td>来源未给出</td><td>来源未给出</td><td>四端分别插入两叉的轴承孔</td><td>乙谛；维基；导文网</td></tr><tr><td>L4</td><td>从动叉</td><td>来源未给出</td><td>导文网：相邻两轴最大交角约 15°～20°</td><td>与从动轴相连</td><td>导文网</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;主动叉&quot;] --&gt; C[&quot;十字轴（两对轴颈垂直）&quot;]
+  C --&gt; B[&quot;从动叉&quot;]
+  A --&gt;|&quot;单节有夹角：从动角速度波动&quot;| B
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>万向节叉</td><td>2</td><td>连接两轴</td><td>来源未给出</td><td>导文网：件 2、6</td></tr><tr><td>十字轴</td><td>1</td><td>提供两个互相垂直的转动副</td><td>来源未给出</td><td>导文网件 4；乙谛；维基</td></tr><tr><td>滚针与套筒、轴承盖</td><td>4 组</td><td>支承轴颈、减小摩擦</td><td>来源未给出</td><td>导文网件 1、8、9</td></tr><tr><td>油封、油嘴、安全阀</td><td>按图</td><td>润滑与密封</td><td>来源未给出</td><td>导文网件 3、5、7</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>在十字轴四颈上装滚针、套筒和油封，再分别装入两叉的轴承孔并用轴承盖固定（按导文网零件表，拆解顺序反推）。</li><li>保证两对轴颈轴线垂直。</li><li>若用双节传动轴：两端夹角相等，且中间轴两端叉在同一平面，以抵消不等速（汽车教材/乙谛/维基均描述这一布置）。导文网还写到传动轴常用空心轴，并用滑动叉适应长度变化。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：扭矩由主动叉经轴承传到十字轴一对接颈，再经另一对接颈传到从动叉。</li><li><strong>运动关系</strong>：维基明确：万向节不是等速万向节。乙谛与教材指出，单节在有夹角 α 时，从动轴瞬时角速度在 cosα 与 1/cosα 之间周期性变化，夹角越大波动越明显。双节串联且夹角相等、中间叉共面时，输入与输出可恢复等速。</li><li><strong>失效风险</strong>：夹角过大、缺润滑导致滚针磨损；或双节布置不满足等角、共面，残余振动（导文网：交角约 15°–20° 为常用上限表述）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>基本结构</td><td>两叉 + 互相垂直的十字轴 + 滚针轴承</td><td>乙谛；导文网；维基</td></tr><tr><td>不等速</td><td>单节有夹角时从动角速度周期波动</td><td>乙谛；维基</td></tr><tr><td>常用交角</td><td>相邻两轴最大交角约 15°～20°</td><td>导文网</td></tr><tr><td>双节抵消</td><td>两端夹角相等，中间轴两端叉共面</td><td>乙谛；教材/维基所述布置</td></tr><tr><td>分类（导文网）</td><td>不等速（十字轴）、准等角速、等角速（球笼式、球叉式）</td><td>导文网</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>结构简单、能在夹角变化时持续传扭，广泛应用于传动轴</li><li>双节布置可以把单节的不等速抵消掉</li><li>滚针轴承使轴颈摩擦较小，并可注油维护</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>单节不是等速的，夹角一大振动就明显</li><li>夹角有常用上限，不能当成任意角度的接头</li><li>转向驱动轮那类大转角、等速要求，要改用球笼等等速万向节（见对照篇）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>只要两轴有夹角，就把「单节不等速」写进校核，不要只检查能不能转</li><li>用双节时检查两个夹角和叉的相位，缺一条就会剩下一阶速度波动</li><li>需要大转角等速时，不要把十字轴硬用到前轮半轴上</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上.html">球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上</a></th><th><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></th></tr></thead><tbody><tr><td>目的</td><td>有夹角的轴之间传扭</td><td>有夹角仍等速传扭</td><td>操纵杆的两轴分解，不传动力扭矩</td></tr><tr><td>等速？</td><td>单节不等速</td><td>等速（钢球在平分面）</td><td>不是传动轴</td></tr><tr><td>关系</td><td>本篇</td><td>专门解决本篇的不等速</td><td>名称有「万向」，结构不同</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上.html">球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上</a></li><li><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.edijx.com/ind-news/universal-coupling-working-principle.html" target="_blank" rel="noopener noreferrer">上海乙谛《万向节的工作原理详解：十字轴结构、等速传动与选型要点》</a>（2026-10-21）。2026-11-28 打开，核对两叉+十字轴+滚针的结构，以及单节不等速、双节抵消的说明。未转抄页面电话。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Universal_joint" target="_blank" rel="noopener noreferrer">Wikipedia *Universal joint*</a>。2026-11-28 打开，核对它不是等速万向节、十字轴（Hooke/Cardan）定义及动画配图。</li><li>补充来源：<a href="https://www.daowen.com/book/content/214677218/12671695.html" target="_blank" rel="noopener noreferrer">导文网《万向传动装置的结构》</a>（汽车底盘维修教材章节）。2026-11-28 打开，核对零件表、最大交角约 15°–20°，以及与球笼式等速节的分类。该章同时为下一篇球笼节的来源之一。</li><li>核实：2026-11-28 打开上述来源。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>凸轮与连杆</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>汽车传动轴</li><li>农业与工业万向传动</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>十字轴、叉和滚针轴承（导文网零件表）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.edijx.com/ind-news/universal-coupling-working-principle.html" target="_blank" rel="noopener noreferrer">https://www.edijx.com/ind-news/universal-coupling-working-principle.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Universal_joint" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Universal_joint</a></li><li><a class="source-link" href="https://www.daowen.com/book/content/214677218/12671695.html" target="_blank" rel="noopener noreferrer">https://www.daowen.com/book/content/214677218/12671695.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">万向节</span><span class="chip">十字轴</span><span class="chip">不等速</span><span class="chip">传动轴</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上.html">球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上</a></li><li><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

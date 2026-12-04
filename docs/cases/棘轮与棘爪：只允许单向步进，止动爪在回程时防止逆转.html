@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转 · 结构设计案例库</title>
+  <meta name="description" content="棘轮机构用带不对称齿的轮（或齿条）和弹簧压紧的棘爪配合：正行程时驱动爪插入齿槽推动棘轮转过一个角度，回程时驱动爪在齿背上滑过，同时止动爪挡住棘轮，从而把往复摆动变成单向间歇转动。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</h1>
+      <p class="lede">棘轮机构用带不对称齿的轮（或齿条）和弹簧压紧的棘爪配合：正行程时驱动爪插入齿槽推动棘轮转过一个角度，回程时驱动爪在齿背上滑过，同时止动爪挡住棘轮，从而把往复摆动变成单向间歇转动。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/ratchet-and-pawl-drawing.png" alt="ratchet-and-pawl-drawing.png"></figure>
+<p><em>图源：Wikimedia Commons《Ratchet_Drawing.svg》；轮①、棘爪②与底座③。中文维基「棘轮」条目亦使用此图。</em></p>
+<figure><img src="../images/ratchet-pawl-animation-frame.jpg" alt="ratchet-pawl-animation-frame.jpg"></figure>
+<p><em>图源：Wikimedia Commons《Ratchet_Gear_and_Pawl.gif》首帧；英文维基 Ratchet (device) 条目动画。红色箭头表示施加在齿轮上的力方向。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。未转抄工具商页面上的电话与邮箱。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从摆动的摇杆到单向转动的棘轮轴</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>摇杆（主动件），空套在棘轮轴上</td><td>来源未给出</td><td>来源未给出</td><td>空套</td><td>Ibrand 原理文</td></tr><tr><td>L2</td><td>驱动棘爪，装在摇杆上，由弹簧保持与齿接触</td><td>来源未给出</td><td>齿为不对称：一侧较缓、一侧较陡</td><td>铰接 + 弹簧</td><td>Ibrand；英文维基</td></tr><tr><td>L3</td><td>棘轮，用键固联在从动轴上</td><td>来源未给出；Ibrand 产品称 72 齿</td><td>72 齿时只需 5° 摆动空间（Ibrand 产品说明）</td><td>键联结</td><td>Ibrand</td></tr><tr><td>L4</td><td>止动棘爪，装在机架上</td><td>来源未给出</td><td>回程时阻止棘轮反向</td><td>铰接 + 弹簧</td><td>Ibrand</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;摇杆正向摆动&quot;] --&gt; B[&quot;驱动爪插入齿槽，推动棘轮&quot;]
+  C[&quot;摇杆反向摆动&quot;] --&gt; D[&quot;驱动爪滑过齿背，止动爪挡住棘轮&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>棘轮</td><td>1</td><td>单向步进的从动轮</td><td>来源未给出</td><td>两来源</td></tr><tr><td>驱动棘爪</td><td>1</td><td>正向推动</td><td>来源未给出</td><td>Ibrand</td></tr><tr><td>止动棘爪</td><td>1</td><td>回程防逆转</td><td>来源未给出</td><td>Ibrand</td></tr><tr><td>弹簧</td><td>至少 2（各压一爪）</td><td>保持爪与齿接触</td><td>来源未给出</td><td>Ibrand；维基</td></tr><tr><td>摇杆与从动轴</td><td>各 1</td><td>输入往复、输出单向转</td><td>来源未给出</td><td>Ibrand</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>棘轮用键固定在从动轴上，摇杆空套在同一轴上（Ibrand）。</li><li>驱动爪铰接在摇杆上，止动爪铰接在机架上，弹簧使两爪与齿保持接触。</li><li>确认齿的陡面朝向止动方向、缓面朝向滑过方向（维基：不对称齿形）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：正向时，驱动力经驱动爪的陡面传到齿槽，再传到轴；止动爪在齿背上滑动。反向时，止动爪卡住陡面，载荷由止动爪传到机架，驱动爪在齿背上滑过，棘轮静止（Ibrand）。</li><li><strong>运动关系</strong>：摇杆连续往复，棘轮作单向间歇运动。Ibrand 指出，摇杆的往复可由凸轮、曲柄摇杆、液压或电磁装置提供。英文维基还给出直线齿条形式的棘轮。中文维基指出工作时伴有噪声和振动，频率不能过高。</li><li><strong>失效风险</strong>：弹簧失效则爪不能及时落入齿槽；齿尖磨损后可能跳齿。Ibrand 72 齿、5° 的说法是其产品结构，不能当成所有棘轮的通值。</li></ul>
+<p>与库内已有案例的界限：头灯铰链的五档棘轮是「扳到凹槽里定位」；引擎盖锁的棘轮棘爪是锁止保持。本篇写的是把往复变成单向步进的传动棘轮，不重写那两篇。</p>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>双爪分工</td><td>驱动爪负责步进，止动爪负责回程锁住</td><td>Ibrand</td></tr><tr><td>齿形</td><td>不对称：缓坡供滑过，陡面供止动</td><td>英文维基</td></tr><tr><td>弹簧</td><td>迫使爪与齿保持接触，常伴随「喀哒」声</td><td>Ibrand；英文维基</td></tr><tr><td>产品例</td><td>窄小头部、72 齿，只需 5° 转动空间</td><td>Ibrand 产品说明，仅作该厂例子</td></tr><tr><td>应用</td><td>扳手、绞盘、时钟、千斤顶等</td><td>中文维基列举</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用很简单的零件把往复变成单向步进</li><li>回程可以很短（齿数多则每步角度小），适合狭窄空间的扳手</li><li>停歇时有止动爪机械挡住，不必靠摩擦自锁</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>有冲击和噪声，不适合很高频率（中文维基）</li><li>只能单向（除非做成可换向的双向棘轮，来源未在本篇展开其内部结构）</li><li>爪和齿尖是集中受力点，磨损后会跳步</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>画机构时把驱动爪和止动爪分开画，不要画成「一个爪既推又锁」就完事</li><li>齿数决定每步角度和所需摆角，狭窄空间先算齿数</li><li>与头灯分档棘轮、引擎盖锁棘爪对照：同样叫棘轮，传力链和用途不同，不要混篇</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/头灯倾斜铰链：底部双枢轴与五档棘轮定位.html">头灯倾斜铰链：底部双枢轴与五档棘轮定位</a></th><th><a href="../cases/汽车引擎盖双级锁：主锁棘轮棘爪与二次安全钩，必须两次操作才能全开.html">汽车引擎盖双级锁：主锁棘轮棘爪与二次安全钩，必须两次操作才能全开</a></th></tr></thead><tbody><tr><td>目的</td><td>往复→单向步进传动</td><td>灯头俯仰分档停住</td><td>锁住引擎盖</td></tr><tr><td>是否连续拨动</td><td>是</td><td>否，人工扳到凹槽</td><td>否，锁止保持</td></tr><tr><td>关系</td><td>本篇</td><td>已有定位棘轮，不重写</td><td>已有锁止棘爪，不重写</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/头灯倾斜铰链：底部双枢轴与五档棘轮定位.html">头灯倾斜铰链：底部双枢轴与五档棘轮定位</a></li><li><a href="../cases/汽车引擎盖双级锁：主锁棘轮棘爪与二次安全钩，必须两次操作才能全开.html">汽车引擎盖双级锁：主锁棘轮棘爪与二次安全钩，必须两次操作才能全开</a></li><li><a href="../cases/槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定.html">槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.ibrandtools.com.cn/baike/information_15.shtml" target="_blank" rel="noopener noreferrer">Ibrand / 掌名五金《棘轮扳手工作原理》</a>（2018-03-16）。2026-11-28 打开，核对摇杆空套、驱动爪与止动爪的分工、弹簧保持接触，以及 72 齿、5° 的产品说明。未转抄页面电话、传真与邮箱。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Ratchet_(device" target="_blank" rel="noopener noreferrer">Wikipedia *Ratchet (device)*</a>) 与 <a href="https://zh.wikipedia.org/wiki/%E6%A3%98%E8%BD%AE" target="_blank" rel="noopener noreferrer">中文维基「棘轮」</a>。2026-11-28 打开，核对不对称齿形、弹簧棘爪、直线齿条变体，以及噪声、振动和常见应用。配图来自 Wikimedia。</li><li>核实：2026-11-28 打开上述来源。明确不重写库内头灯棘轮定位和引擎盖锁。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>齿轮/蜗杆传动</li><li>凸轮与连杆</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>棘轮扳手</li><li>绞盘与间歇进给</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>Ibrand 产品页提到铬钒钢扳手，本篇机构本身材料来源未统一给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出机构工艺；Ibrand 称 72 齿棘轮</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.ibrandtools.com.cn/baike/information_15.shtml" target="_blank" rel="noopener noreferrer">https://www.ibrandtools.com.cn/baike/information_15.shtml</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Ratchet_(device)" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Ratchet_(device)</a></li><li><a class="source-link" href="https://zh.wikipedia.org/wiki/%E6%A3%98%E8%BD%AE" target="_blank" rel="noopener noreferrer">https://zh.wikipedia.org/wiki/%E6%A3%98%E8%BD%AE</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">棘轮</span><span class="chip">棘爪</span><span class="chip">单向间歇</span><span class="chip">扳手</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/头灯倾斜铰链：底部双枢轴与五档棘轮定位.html">头灯倾斜铰链：底部双枢轴与五档棘轮定位</a></li><li><a href="../cases/汽车引擎盖双级锁：主锁棘轮棘爪与二次安全钩，必须两次操作才能全开.html">汽车引擎盖双级锁：主锁棘轮棘爪与二次安全钩，必须两次操作才能全开</a></li><li><a href="../cases/槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定.html">槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定 · 结构设计案例库</title>
+  <meta name="description" content="槽轮机构（Geneva drive）用连续旋转的拨盘上的圆销进入槽轮的径向槽，把槽轮推过一个工位，再用拨盘上的锁止盘在停歇期卡住槽轮；单销外槽轮的动停比 τ = K(z−2)/(2z)，运动时间总短于一个整圈，槽数越少冲击越大。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定</h1>
+      <p class="lede">槽轮机构（Geneva drive）用连续旋转的拨盘上的圆销进入槽轮的径向槽，把槽轮推过一个工位，再用拨盘上的锁止盘在停歇期卡住槽轮；单销外槽轮的动停比 τ = K(z−2)/(2z)，运动时间总短于一个整圈，槽数越少冲击越大。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/geneva-drive-six-slot.jpg" alt="geneva-drive-six-slot.jpg"></figure>
+<p><em>图源：Wikimedia Commons《Geneva_mechanism_6spoke_animation.gif》首帧；英文维基 Geneva drive 条目使用的六槽外槽轮动画。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从主动拨盘到从动槽轮（共面）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（主动）</td><td>拨盘 + 圆销（销数 K）</td><td>来源未给出</td><td>圆销进入槽时速度方向须垂直于槽</td><td>主动轴连续转动</td><td>Tonyddg 笔记；维基</td></tr><tr><td>L2</td><td>锁止盘（凸起的圆弧挡盘）</td><td>来源未给出</td><td>在圆销离开后卡住槽轮</td><td>与拨盘一体或固连</td><td>维基：elevated circular blocking disc</td></tr><tr><td>L3（从动）</td><td>槽轮，均布 z 条径向槽</td><td>来源未给出</td><td>槽间夹角 2π/z；每步转过 2π/z</td><td>从动轴</td><td>两来源</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  P[&quot;拨盘连续转&quot;] --&gt; PIN[&quot;圆销进入径向槽&quot;]
+  PIN --&gt; S[&quot;槽轮转过 2π/z&quot;]
+  P --&gt; L[&quot;锁止盘在停歇期卡住槽轮&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>拨盘</td><td>1</td><td>主动件，连续旋转</td><td>来源未给出</td><td>两来源</td></tr><tr><td>圆销</td><td>K 个（可均布）</td><td>拨动槽轮</td><td>来源未给出</td><td>Tonyddg</td></tr><tr><td>锁止盘</td><td>1</td><td>停歇期锁定槽轮</td><td>来源未给出</td><td>维基</td></tr><tr><td>槽轮</td><td>1，槽数 z</td><td>间歇输出</td><td>来源未给出</td><td>两来源</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>槽轮与拨盘轴线平行安装，使圆销在进入和离开槽口时速度方向垂直于槽（Tonyddg：由此得到 2φ1+2φ2=π）。</li><li>锁止盘的圆弧与槽轮锁口在停歇期贴合，圆销进入前先让开锁口。</li><li>按所需工位数选择 z，按动停比选择 K，并满足 τ&lt;1。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：圆销在槽壁上施力，推动槽轮转位；停歇期由锁止盘承受外干扰力矩。</li><li><strong>运动关系</strong>：Tonyddg 给出，槽均布时 2φ1=π−(2π/z)，动停比 τ=t2/t1=K(z−2)/(2z)。单销时 τ=1/2−1/z，且 τ&lt;0.5，即运动时间短于停歇时间。若有 K 个均布圆销，须 τ&lt;1，故 K&lt;2z/(z−2)。维基：最常见的是四槽，每步 90°；因外形也称为马耳他十字机构。</li><li><strong>失效风险</strong>：z 过小（如 3）时冲击大；圆销进入瞬间有刚性冲击。来源作为机构学结论写出，本篇不编造许用转速。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>动停比</td><td>τ=K(z−2)/(2z)</td><td>Tonyddg 笔记（由 2φ1+2φ2=π 推出）</td></tr><tr><td>单销</td><td>τ=1/2−1/z &lt; 0.5</td><td>由上式 K=1 得到；与常见教材一致</td></tr><tr><td>圆销数限制</td><td>τ&lt;1 ⇒ K&lt;2z/(z−2)</td><td>Tonyddg</td></tr><tr><td>常见槽数</td><td>维基：常见四槽，每步 90°</td><td>Wikipedia</td></tr><tr><td>锁止</td><td>拨盘上的圆弧挡盘在两步之间锁住槽轮</td><td>Wikipedia</td></tr><tr><td>进入几何</td><td>圆销进入和离开时速度须垂直于槽</td><td>Tonyddg</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>零件少，连续转动就能得到明确工位</li><li>停歇期有机械锁止，不必靠摩擦保位</li><li>动停比可以用槽数和圆销数算出来</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>圆销进入槽口有冲击，不适合很高的转速</li><li>单销时运动时间永远短于停歇时间，要加长运动时间必须加销或改用凸轮分割器</li><li>工位数在开槽时就定了，不如凸轮分割器容易做任意运动规律</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先用 τ=K(z−2)/(2z) 判断节拍够不够，再决定是否改用凸轮分割器</li><li>装配时要保证圆销进入方向与槽垂直，否则会撞击槽壁</li><li>停歇精度靠锁止盘，不要只靠圆销停在槽底</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></th><th><a href="../cases/头灯倾斜铰链：底部双枢轴与五档棘轮定位.html">头灯倾斜铰链：底部双枢轴与五档棘轮定位</a></th></tr></thead><tbody><tr><td>间歇方式</td><td>圆销进槽 + 锁止盘</td><td>凸轮曲线 + 平衡区预压</td><td>棘轮分档定位，不是连续自动转位</td></tr><tr><td>运动规律</td><td>由槽数几何决定</td><td>凸轮可设计</td><td>人工扳动</td></tr><tr><td>关系</td><td>本篇</td><td>同为自动间歇，冲击和曲线能力不同</td><td>库内已有棘轮定位，不要写成同一种间歇机构</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></li><li><a href="../cases/头灯倾斜铰链：底部双枢轴与五档棘轮定位.html">头灯倾斜铰链：底部双枢轴与五档棘轮定位</a></li><li><a href="../cases/棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转.html">棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://tonyddg.github.io/noteverse/course/machine/machine_theory/others.html" target="_blank" rel="noopener noreferrer">Tonyddg《槽轮机构》笔记</a>。2026-11-28 打开，核对槽数 z、圆销数 K、2φ1+2φ2=π、动停比 τ=K(z−2)/(2z) 的推导。这是公开的课程笔记，不是厂商样本。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Geneva_drive" target="_blank" rel="noopener noreferrer">Wikipedia *Geneva drive*</a>。2026-11-28 打开，核对连续转动变间歇转动的定义、锁止盘、四槽常见、马耳他十字名称及六槽动画配图。</li><li>核实：2026-11-28 打开上述来源。西安建筑科技大学课程页未能成功打开，未引用。未把凸轮分割器的预压精度写进本篇。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>凸轮与连杆</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>间歇转位机构</li><li>电影放映机与自动机械</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://tonyddg.github.io/noteverse/course/machine/machine_theory/others.html" target="_blank" rel="noopener noreferrer">https://tonyddg.github.io/noteverse/course/machine/machine_theory/others.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Geneva_drive" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Geneva_drive</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">槽轮</span><span class="chip">Geneva</span><span class="chip">间歇运动</span><span class="chip">动停比</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></li><li><a href="../cases/头灯倾斜铰链：底部双枢轴与五档棘轮定位.html">头灯倾斜铰链：底部双枢轴与五档棘轮定位</a></li><li><a href="../cases/棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转.html">棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

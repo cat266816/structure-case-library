@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效 · 结构设计案例库</title>
+  <meta name="description" content="高压会把偏软的 O 形圈从配合间隙挤出去并被啃成缺口，这叫挤出或咬伤；装配时螺纹、毛刺或没有倒角的锐边则会把圈直接切开。两种损伤都造成泄漏，但发生时机和改正办法完全不同。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/05.html">密封与防护</a><span class="sep">/</span><span>O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效</h1>
+      <p class="lede">高压会把偏软的 O 形圈从配合间隙挤出去并被啃成缺口，这叫挤出或咬伤；装配时螺纹、毛刺或没有倒角的锐边则会把圈直接切开。两种损伤都造成泄漏，但发生时机和改正办法完全不同。</p>
+      <div class="meta-row"><span class="chip chip-05">密封与防护</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/o-ring-extrusion-parker.jpg" alt="o-ring-extrusion-parker.jpg"></figure>
+<p><em>图源：Parker《O-Ring Handbook》ORD 5700（2007 年版，爱荷华大学托管）https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf 第 253 页（印刷页 10-3）；Figure 10-2 与 Table 10-2 讨论挤出和 nibbling（咬伤）。</em></p>
+<figure><img src="../images/o-ring-installation-damage-parker.jpg" alt="o-ring-installation-damage-parker.jpg"></figure>
+<p><em>图源：同上，第 255 页（印刷页 10-5）；Figure 10-6 与 Table 10-6 为安装损伤。</em></p>
+<figure><img src="../images/o-ring-scw-chamfer.jpg" alt="o-ring-scw-chamfer.jpg"></figure>
+<p><em>图源：台湾尚承 / SCW《Ｏ型環設計相關資訊》https://scw-cw.com/wp-content/uploads/2023/03/Ｏ型環設計相關資訊.pdf 第 4 页；给出安装用倒角，并写明间隙过大时 O 形圈有被挤出的风险。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从高压侧经过 O 形圈截面，到低压侧的挤出间隙；安装路径则沿孔口、螺纹和倒角进入沟槽</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>沟槽与配合件</td><td>刚性零件</td><td>径向间隙（SCW 记为 S）随压力、截面和硬度变化</td><td>装配后形成间隙</td><td>SCW 第 4 页；Parker 挤出章</td></tr><tr><td>L2</td><td>O 形圈</td><td>弹性体</td><td>截面被压力推向低压侧</td><td>压缩于槽内</td><td>Parker；Valqua</td></tr><tr><td>L3（可选）</td><td>挡圈 / 背托环</td><td>常为 PTFE 等较硬材料</td><td>来源未给出本篇统一厚度</td><td>放在低压侧挡住挤出</td><td>Parker 提到 back-up rings；SCW 写使用挡圈时的槽侧表面要求</td></tr><tr><td>L4（安装路径）</td><td>孔口倒角、去毛刺的螺纹与锐边</td><td>与壳体相同</td><td>SCW 给出安装倒角部位的表面粗糙度例；Parker 专节讨论倒角与锐边</td><td>零件加工出来</td><td>Parker 10.1.2；SCW 第 4、7 页</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  subgraph 工作中
+    P[&quot;流体压力&quot;] --&gt; R[&quot;O 形圈被推向低压侧&quot;]
+    R --&gt; E[&quot;间隙过大或胶料偏软时挤出、被啃咬&quot;]
+  end
+  subgraph 安装时
+    I[&quot;穿过螺纹或锐边&quot;] --&gt; C[&quot;无倒角、有毛刺则被切开&quot;]
+  end
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>O 形圈</td><td>1</td><td>密封</td><td>弹性体</td><td>Parker</td></tr><tr><td>沟槽与配合件</td><td>1 对</td><td>形成压缩和间隙</td><td>刚性件</td><td>Parker；SCW</td></tr><tr><td>挡圈</td><td>按需，常 1 或 2</td><td>阻止高压下被挤入间隙</td><td>较硬塑料或指定材料</td><td>Parker；SCW</td></tr><tr><td>安装倒角</td><td>与孔口一体</td><td>引导 O 形圈，避免切开</td><td>与壳体相同</td><td>Parker 10.1.2.1；SCW</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>清理孔内毛刺，把锐边倒圆或倒角。SCW 的安装检查写：内孔去毛刺、锐边导圆、防止扭转、清除残渣、加相容润滑。Parker 10.1.2 同样把倒角、清洁、锐边列为装配要点。</li><li>从没有尖锐螺纹牙直接刮过圈的路径装入；必要时用导向套。Parker 允许装配时把 O 形圈内径拉伸，但写到可拉伸至内径的 50%（10.1.2.4），本篇只转述该上限，不另做换算。</li><li>高压工况在低压侧加挡圈（Parker：挡圈有助于防止挤出，也可有助于防止螺旋失效）。</li><li>失效后要先分清时机：装上尚未加压就漏，多半是安装切伤；工作压力上来之后低压侧出现缺口，才是挤出咬伤。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径（挤出）</strong>：流体压力作用在 O 形圈朝向高压侧的表面，把材料推向低压侧间隙。间隙过大、压力过高、胶料过软或槽边过锐时，材料先被挤出，再被配合面的相对运动或压力脉动啃成锯齿状缺口（Parker 称为 extrusion and nibbling）。SCW 明确：如果间隙太大，O 形圈会有被挤出的风险；允许的径向间隙取决于系统压力、截面和硬度。</li><li><strong>受力路径（安装切伤）</strong>：装配时圈被拉过孔口、螺纹或未倒角的台阶，局部受到剪切，形成切口、裂口或缺失块。这类损伤在加压之前就已经存在。</li><li><strong>运动关系</strong>：静密封时挤出主要靠压力和间隙；动密封或有脉动压力时更容易发展成 nibbling。安装过程则是一次性的轴向穿过。</li><li><strong>失效风险</strong>：两种失效都泄漏，但改法不同。只加硬胶或挡圈解决不了没倒角的装配切伤；只做倒角也挡不住高压大间隙挤出。本篇与压缩永久变形篇也必须分开：永久变形是截面变扁、失去回弹；挤出是材料被推出间隙。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>挤出识别</td><td>低压侧出现被啃出的缺口或局部缺失</td><td>Parker 10.1.1.2 / Figure 10-2</td></tr><tr><td>挤出对策方向</td><td>减小间隙、提高硬度、加挡圈、避免槽边过锐</td><td>Parker；SCW 强调间隙与压力、截面、硬度有关</td></tr><tr><td>安装损伤识别</td><td>局部切口、裂口，常对应孔口或螺纹位置</td><td>Parker 10.1.1.6 / Figure 10-6</td></tr><tr><td>安装对策</td><td>倒角、去毛刺、导圆、润滑、避免扭转和脏污</td><td>Parker 10.1.2；SCW 第 7 页检查清单</td></tr><tr><td>装配拉伸上限</td><td>Parker 写 O 形圈或挡圈装配时可拉伸内径的 50%</td><td>Parker 10.1.2.4。其他手册若有不同上限应分列；SCW 该页未给这一百分数</td></tr><tr><td>倒角与表面</td><td>SCW 图中列出安装用倒角部的表面粗糙度例（图内给出 3.2 / 12.5 等数值，分别对应不同评定参数），并对比「有引入倒角的正确安装」与「无引入倒角的错误安装」</td><td>SCW 第 4、7 页。具体数值以该页图注为准，不与未打开的其他手册折中</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>两种失效都有典型形貌，拆下来对照低压侧还是切口位置，就能判断该改间隙还是改倒角</li><li>挡圈和倒角都是结构上可落实的措施，不必先换密封原理</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>加挡圈要加长或改槽，结构和零件数增加</li><li>胶料过硬会提高装入力，安装损伤风险上升，需要和挤出阻力一起权衡</li><li>装配拉伸过大本身也会损伤（Parker 给出 50% 这一上限，作为不可再盲目拉长的提醒）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>评审高压接头时同时问两句：低压侧间隙和挡圈有没有；安装路径上的螺纹和孔口有没有倒角</li><li>不要把安装切口误判成挤出，也不要把挤出缺口当成压缩永久变形</li><li>库内密封槽设计篇已经给出挤出间隙等设计数，本篇只补充「间隙失效后长什么样、安装锐边会怎样切开」，不把那五个数再抄一遍</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></th><th><a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a></th></tr></thead><tbody><tr><td>对象</td><td>挤出啃咬 + 安装切伤</td><td>截面永久变扁</td><td>沟槽五个设计数</td></tr><tr><td>时机</td><td>加压后，或装配当时</td><td>长期受压后</td><td>设计阶段</td></tr><tr><td>形貌</td><td>低压侧缺口，或锐边切口</td><td>平底椭圆</td><td>无失效形貌</td></tr><tr><td>关系</td><td>本篇，两种机制必须分开写</td><td>对照，不混为一种「坏了」</td><td>对照，不重复五个数</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></li><li><a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a></li><li><a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a></li><li>分类索引：<a href="../categories/05.html">密封与防护</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://scw-cw.com/wp-content/uploads/2023/03/Ｏ型環設計相關資訊.pdf" target="_blank" rel="noopener noreferrer">SCW《Ｏ型環設計相關資訊》</a>。2026-11-28 打开第 4、7 页，核对间隙过大导致挤出、安装倒角对比图，以及去毛刺、导圆、防扭转、润滑等检查项。配图渲染自第 4 页。</li><li>第二独立机构：<a href="https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf" target="_blank" rel="noopener noreferrer">Parker《O-Ring Handbook》ORD 5700</a>（2007 年版）。2026-11-28 打开 10.1.1.2 挤出与咬伤、10.1.1.6 安装损伤，以及 10.1.2 倒角、清洁、拉伸 50%、锐边等装配提示。配图渲染自第 253、255 页。官方 ehandbook 挤出页本次 403/500，未能打开，故以已打开的手册 PDF 为准。</li><li>补充来源：COG《O 形圈 1×1》中文版第 15、23 页附近讨论锐边与挤出；Valqua 指南后部也涉及挤出与安装。均已打开作交叉。</li><li>线索中的 zh-cn.cnl.com.tw 安装损伤页本次 403，未能打开，已改用 SCW 与 Parker，不引用该站。</li><li>核实：2026-11-28 打开上述 PDF。本篇机制与第 4 篇压缩永久变形明确分开。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/05.html">05-密封与防护</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>O形圈</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>高压静密封与往复密封中的 O 形圈</li><li>带螺纹或锐边孔口的接头</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>弹性体 O 形圈</li><li>可选 PTFE 等挡圈</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>装入沟槽</li><li>高压工作</li><li>倒角与去毛刺</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://scw-cw.com/wp-content/uploads/2023/03/%EF%BC%AF%E5%9E%8B%E7%92%B0%E8%A8%AD%E8%A8%88%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A.pdf" target="_blank" rel="noopener noreferrer">https://scw-cw.com/wp-content/uploads/2023/03/%EF%BC%AF%E5%9E%8B%E7%92%B0%E8%A8%AD%E8%A8%88%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf" target="_blank" rel="noopener noreferrer">https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf</a></li><li><a class="source-link" href="https://www.cog.de/fileadmin/dokumente/Broschueren/COG_O-Ring_1x1_CN_2017.pdf" target="_blank" rel="noopener noreferrer">https://www.cog.de/fileadmin/dokumente/Broschueren/COG_O-Ring_1x1_CN_2017.pdf</a></li><li><a class="source-link" href="https://www.valqua.co.jp/wp-content/uploads/pdf/technical/37c/vtn037c-05.pdf" target="_blank" rel="noopener noreferrer">https://www.valqua.co.jp/wp-content/uploads/pdf/technical/37c/vtn037c-05.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">O形圈</span><span class="chip">挤出</span><span class="chip">安装损伤</span><span class="chip">锐边</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></li><li><a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a></li><li><a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

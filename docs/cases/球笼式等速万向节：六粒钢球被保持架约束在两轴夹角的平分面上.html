@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上 · 结构设计案例库</title>
+  <meta name="description" content="球笼式等速万向节用星形套、球形壳、六粒钢球和保持架（球笼）组成：钢球同时落在内外滚道里，并被保持架约束在同一平面；只要这个平面位于两轴夹角的平分面上，两边的传动比就保持等速，用来克服十字轴单节的角速度波动。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>球笼式等速万向节：六粒钢球被保持架约束在两轴夹角的平分面上</h1>
+      <p class="lede">球笼式等速万向节用星形套、球形壳、六粒钢球和保持架（球笼）组成：钢球同时落在内外滚道里，并被保持架约束在同一平面；只要这个平面位于两轴夹角的平分面上，两边的传动比就保持等速，用来克服十字轴单节的角速度波动。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/rzeppa-cv-joint.jpg" alt="rzeppa-cv-joint.jpg"></figure>
+<p><em>图源：Wikimedia Commons《Simple_CV_Joint_animated.gif》首帧；英文维基 Constant-velocity joint 条目中的 Rzeppa 型动画。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从主动轴上的星形套到球形壳（外滚道）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>主动轴与星形套（内滚道），花键连接；星形套外表面有 6 条弧形凹槽</td><td>来源未给出</td><td>6 条滚道</td><td>花键 + 卡环</td><td>导文网图 5-6</td></tr><tr><td>L2</td><td>六粒钢球，分别落在内外滚道中</td><td>钢</td><td>来源未给出球径</td><td>由保持架约束在同一平面</td><td>导文网；维基 Rzeppa</td></tr><tr><td>L3</td><td>保持架（球笼）</td><td>来源未给出</td><td>来源未给出</td><td>套在星形套与球形壳之间</td><td>导文网</td></tr><tr><td>L4</td><td>球形壳（外滚道）与外罩、钢带箍</td><td>来源未给出</td><td>内表面有对应的 6 条凹槽</td><td>外壳输出或接半轴</td><td>导文网零件 2、3、5、8、9</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  STAR[&quot;星形套（内滚道，接主动轴）&quot;] --&gt; BALL[&quot;六粒钢球&quot;]
+  BALL --&gt; CAGE[&quot;保持架把钢球留在同一平面&quot;]
+  BALL --&gt; CUP[&quot;球形壳（外滚道）&quot;]
+  CAGE --&gt; BISECT[&quot;钢球平面位于两轴夹角平分面 → 等速&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>主动轴</td><td>1</td><td>输入</td><td>来源未给出</td><td>导文网件 1</td></tr><tr><td>星形套</td><td>1</td><td>内滚道</td><td>来源未给出</td><td>导文网件 7</td></tr><tr><td>钢球</td><td>6</td><td>传力</td><td>钢</td><td>导文网；维基</td></tr><tr><td>保持架</td><td>1</td><td>约束钢球共面</td><td>来源未给出</td><td>导文网件 4</td></tr><tr><td>球形壳</td><td>1</td><td>外滚道，输出</td><td>来源未给出</td><td>导文网件 8</td></tr><tr><td>外罩与钢带箍、卡环</td><td>按图</td><td>防尘与轴向保持</td><td>来源未给出</td><td>导文网件 2、3、5、9</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>星形套与主动轴用花键固接并装卡环（导文网）。</li><li>将六粒钢球放入内外滚道，保持架定位，使钢球共面。</li><li>合上球形壳，装外罩与钢带箍。</li><li>按拆解顺序反推；来源未给出扭矩或游隙数值。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：扭矩由主动轴到星形套，经六粒钢球同时传到球形壳。导文网：六个钢球都参与传力，承载能力强、磨损相对较小。同章对照的球叉式在工作时只有两粒钢球传力，磨损快，应用已减少。</li><li><strong>运动关系</strong>：维基指出等速万向节在两轴有夹角时仍保持转速相同，从而避免十字轴单节的速度波动。球笼式通过把钢球保持在夹角平分面上来满足等速条件（教材与维基对 Rzeppa 型的共同描述）。早期带分度杆、后来常用偏心滚道代替分度杆的细分，若本篇未打开专门结构图，只在此提及分类，不写未核对的尺寸。</li><li><strong>失效风险</strong>：防尘罩破裂导致进水、滚道点蚀；夹角超过设计范围时钢球可能脱出滚道（来源未给本篇可用的最大角度数字，写「来源未给出」）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>四件套</td><td>星形套、球形壳、六粒钢球、保持架</td><td>导文网</td></tr><tr><td>传力</td><td>六粒钢球同时传力</td><td>导文网</td></tr><tr><td>等速条件</td><td>钢球所在平面为两轴夹角平分面</td><td>维基 CV joint / Rzeppa 说明；与教材一致</td></tr><tr><td>与十字轴差别</td><td>十字轴单节不等速；本结构用于转向驱动桥和独立悬架驱动桥</td><td>导文网</td></tr><tr><td>与球叉式差别</td><td>球叉式通常只有两球传力，应用减少</td><td>导文网</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>有夹角仍等速，适合前轮转向时还要传动力</li><li>六球同时传力，比球叉式更耐用</li><li>可在独立悬架的半轴两端使用（内、外节）</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>零件和滚道精度高于十字轴，成本更高</li><li>依赖防尘罩，防护失效会很快损坏</li><li>许用夹角仍有限制，来源未在本页给出通用角度上限</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>等速的关键不是「有钢球」，而是钢球被约束在夹角平分面上</li><li>前驱半轴不要用单节十字轴凑合</li><li>对照球叉式时要数清同时传力的钢球数，不能都叫等速节就当成同一结构</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></th><th><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></th></tr></thead><tbody><tr><td>等速</td><td>是</td><td>单节否，双节可抵消</td><td>不是传动件</td></tr><tr><td>传力件</td><td>六粒钢球</td><td>十字轴轴颈</td><td>无动力扭矩</td></tr><tr><td>关系</td><td>本篇</td><td>本篇要解决的问题</td><td>名称相近，结构不同</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.daowen.com/book/content/214677218/12671695.html" target="_blank" rel="noopener noreferrer">导文网《万向传动装置的结构》</a> 中「等角速万向节 / 球笼式」一节。2026-11-28 打开，核对星形套、球形壳、六球、保持架的零件表与「六球同时传力」、以及与球叉式的对照。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Constant-velocity_joint" target="_blank" rel="noopener noreferrer">Wikipedia *Constant-velocity joint*</a>。2026-11-28 打开，核对等速定义、相对十字轴的速度波动问题，以及 Rzeppa 型动画配图。</li><li>核实：2026-11-28 打开上述来源。中国数字科技馆页面未能打开，未引用。未编造最大工作角。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>凸轮与连杆</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>前驱半轴</li><li>转向驱动桥</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>钢球、星形套、球形壳与保持架（导文网）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.daowen.com/book/content/214677218/12671695.html" target="_blank" rel="noopener noreferrer">https://www.daowen.com/book/content/214677218/12671695.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Constant-velocity_joint" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Constant-velocity_joint</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">等速万向节</span><span class="chip">球笼</span><span class="chip">Rzeppa</span><span class="chip">半轴</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

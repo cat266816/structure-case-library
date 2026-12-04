@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>螺栓头下接触应力过大导致塑料被压陷（对照蠕变松弛） · 结构设计案例库</title>
+  <meta name="description" content="螺钉头直接压在塑料上时，若承压面积太小，接触应力会把塑料压出凹坑甚至压溃；这是接触面当时就撑不住，和塑料随时间蠕变导致预紧慢慢下降要分开处理。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>螺栓头下接触应力过大导致塑料被压陷（对照蠕变松弛）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>螺栓头下接触应力过大导致塑料被压陷（对照蠕变松弛）</h1>
+      <p class="lede">螺钉头直接压在塑料上时，若承压面积太小，接触应力会把塑料压出凹坑甚至压溃；这是接触面当时就撑不住，和塑料随时间蠕变导致预紧慢慢下降要分开处理。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/fastening-wuerth-surface-pressure.jpg" alt="fastening-wuerth-surface-pressure.jpg"></figure>
+<p><em>图源：Würth Industrie 防松与支承相关技术页 https://www.wurthindustry.ca/media/downloads/wic_pdfs/Securing_Elements.pdf 第 4 页；讨论支承面 / 表面压力与垫圈。配图注明出自该页。</em></p>
+<figure><img src="../images/fastening-wuerth09-bearing.jpg" alt="fastening-wuerth09-bearing.jpg"></figure>
+<p><em>图源：Würth Industrie Kapitel 09《Direct screwing into plastics and metal》https://www.wuerth-industrie.com/web/media/en/pictures/wuerthindustrie/technikportal/dinokapitel/Kapitel_09_DINO_techn_Teil.pdf 第 5 页；直接拧入塑料时的支承与头部相关图文。</em></p>
+<figure><img src="../images/fastening-stanley-bearing.jpg" alt="fastening-stanley-bearing.jpg"></figure>
+<p><em>图源：Stanley《Threaded Fasteners for Plastics》第 8 页；与承压、垫圈、夹紧相关的图文。手册地址见文末来源。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从螺钉头下表面到塑料承压面（接触法向）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>螺钉头（盘头、法兰头或沉头）</td><td>钢等，远比塑料硬</td><td>头部外径决定初始承压面积；沉头 90° 还会产生径向分力</td><td>拧紧后压在塑料或垫圈上</td><td>Bossard：避免用沉头夹紧塑料；Würth：加大头部或加垫圈</td></tr><tr><td>L2</td><td>垫圈（推荐）</td><td>硬垫圈</td><td>把载荷分散到更大面积，降低表面压力</td><td>垫在头下</td><td>Würth：硬垫圈降低表面压力并有助于防止松动</td></tr><tr><td>L3</td><td>塑料承压面</td><td>热塑性塑料</td><td>若压强超过材料当时能承受的接触应力，会被压陷</td><td>被夹紧</td><td>Stanley 讨论 bearing / washer；Bossard 讨论表面压力与松弛</td></tr><tr><td>L4</td><td>被连接件另一侧</td><td>塑料或金属</td><td>来源未给出统一厚度</td><td>形成夹紧路径</td><td>结构随产品而异</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  F[&quot;预紧力&quot;] --&gt; H[&quot;螺钉头或沉头斜面&quot;]
+  H --&gt;|&quot;面积过小&quot;| P[&quot;接触应力过大&quot;]
+  P --&gt; D[&quot;塑料被压出凹坑 / 压溃&quot;]
+  W[&quot;加大垫圈或法兰面&quot;] --&gt;|&quot;降低表面压力&quot;| P
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>螺钉</td><td>1</td><td>施加预紧，头下是高压区</td><td>钢等</td><td>Würth；Bossard</td></tr><tr><td>平垫圈或法兰头</td><td>按需</td><td>增大承压面积</td><td>硬金属</td><td>Würth</td></tr><tr><td>塑料承压件</td><td>1</td><td>被压表面，可能被压陷</td><td>热塑性塑料</td><td>Stanley；Bossard</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>选择头部形式：优先法兰头或盘头加平垫圈，不要用沉头直接压塑料。Bossard 写：避免使用沉头螺钉夹紧塑料件，90° 角会导致径向和轴向的松弛——径向分力会把孔口向外挤，正是头下压陷和孔口变形的来源之一。</li><li>确认垫圈内径不要太大、外径要足够覆盖承压面，使载荷真正被摊开（Würth 关于硬垫圈降低表面压力）。</li><li>按塑料件允许的预紧来拧，而不是按钢对钢的扭矩。来源未给出本篇可通用的「某牌号塑料许用表面压力」表，故不编造 MPa 上限。</li><li>拧完立即检查头下是否出现环形凹坑、发白或裂纹。若当时已经压出坑，这是接触应力问题，不要只当成以后会蠕变再复紧就能恢复。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：预紧力除以实际接触面积，得到头下表面压力。面积越小，压强越大。沉头的 90° 斜面还会分出径向力，把塑料孔口向外推（Bossard）。Würth 给出的结构对策就是：加大头部或加硬垫圈来降低表面压力。</li><li><strong>运动关系</strong>：拧紧过程中螺钉旋转，头下可能伴随轻微摩擦；压陷一旦发生，接触面形状改变，预紧路径也改变。之后即使不再转动，凹坑也留着。</li><li><strong>失效风险</strong>：与第 8 篇对照——蠕变 / 应力松弛是时间让预紧慢慢变小，当时表面看起来可能还完整；压陷是接触面当时就被压溃或陷入，面积不够或头部形式不对是主因。两者可以叠加：先压出坑，再在更高的局部应力下更快松弛。Bossard 把「小的表面压力降低松弛」写在一起，说明降压强同时有利于防止当时压溃和后来的松弛，但机制仍应分开记录。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>直接对策</td><td>增大头部直径或加硬垫圈，降低表面压力</td><td>Würth Kapitel 09 及防松/支承说明</td></tr><tr><td>禁止项</td><td>不要用沉头螺钉直接夹紧塑料；90° 角带来径向和轴向不利加载</td><td>Bossard F071–F085</td></tr><tr><td>降压强的连带好处</td><td>较小的表面压力也有助于降低随后的松弛</td><td>Bossard。对应第 8 篇，不在本篇展开时间曲线</td></tr><tr><td>许用接触应力的具体兆帕数</td><td>来源未给出可直接套用到所有塑料的统一值</td><td>各手册按材料体系讨论，本篇不编造</td></tr><tr><td>与 Boss 柱、嵌件篇的边界</td><td>柱壁厚、底孔公式、嵌件周围壁厚以库内既有篇为准，本篇只讨论头下承压面被压陷</td><td>任务范围</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>加一个合适的平垫圈或改用法兰头，往往就能把压强降下来，改动很小</li><li>避免沉头压塑料，同时减轻径向挤孔和轴向松弛（Bossard）</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>垫圈和外径更大的头部需要更多空间，薄壁或沉头外观面可能做不到</li><li>没有通用的许用压强表，必须按具体塑料和温度验证</li><li>只解决了头下面积，若螺纹侧是塑料柱，仍要按 Boss 柱或嵌件规则另校</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>看见头下有一圈压白、环形坑或裂纹，先查垫圈和头部形式，不要先当成「塑料蠕变了再拧紧一次」</li><li>塑料件默认：法兰头或平垫圈，不用沉头</li><li>和第 8 篇一起做检查表：一项看当时是否压溃，一项看使用一段时间后预紧还剩多少</li><li>不引用未核实域名的「接触应力」营销文中的独特数字</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/塑料件上的螺栓预紧因蠕变与应力松弛而下降.html">塑料件上的螺栓预紧因蠕变与应力松弛而下降</a></th><th><a href="../cases/注塑螺丝柱（Boss%20柱）：壁厚比%200.6%20分水岭与自攻底孔公式.html">注塑螺丝柱（Boss 柱）：壁厚比 0.6 分水岭与自攻底孔公式</a></th><th><a href="../cases/3D%20打印件热熔铜螺母：孔径与拉拔力实测.html">3D 打印件热熔铜螺母：孔径与拉拔力实测</a></th></tr></thead><tbody><tr><td>机制</td><td>头下接触应力过大，压溃 / 压陷</td><td>时间导致蠕变松弛</td><td>柱的壁厚和底孔</td><td>嵌件拉脱</td></tr><tr><td>主要部位</td><td>螺钉头与塑料的接触面</td><td>整个夹紧路径上的塑料</td><td>螺柱根部和内孔</td><td>热熔铜螺母周围</td></tr><tr><td>对策</td><td>加大面积、硬垫圈、避免沉头</td><td>降压强、嵌件、复紧</td><td>按该篇公式设计，不重写</td><td>改嵌件承力，不重写该实测</td></tr><tr><td>关系</td><td>本篇</td><td>对照区分</td><td>可搭配，不重复公式</td><td>对照「不要让塑料直接长期承压」</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/塑料件上的螺栓预紧因蠕变与应力松弛而下降.html">塑料件上的螺栓预紧因蠕变与应力松弛而下降</a></li><li><a href="../cases/注塑螺丝柱（Boss%20柱）：壁厚比%200.6%20分水岭与自攻底孔公式.html">注塑螺丝柱（Boss 柱）：壁厚比 0.6 分水岭与自攻底孔公式</a></li><li><a href="../cases/金属嵌件注塑：周围壁厚、滚花止转与开裂风险.html">金属嵌件注塑：周围壁厚、滚花止转与开裂风险</a></li><li><a href="../cases/3D%20打印件热熔铜螺母：孔径与拉拔力实测.html">3D 打印件热熔铜螺母：孔径与拉拔力实测</a></li><li><a href="../cases/EJOT%20Delta%20PT%20塑料用三角齿自攻螺丝：底孔%200.8·d1、20°%20牙侧角与应力释放沉孔.html">EJOT Delta PT 塑料用三角齿自攻螺丝：底孔 0.8·d1、20° 牙侧角与应力释放沉孔</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.wuerth-industrie.com/web/media/en/pictures/wuerthindustrie/technikportal/dinokapitel/Kapitel_09_DINO_techn_Teil.pdf" target="_blank" rel="noopener noreferrer">Würth Industrie Kapitel 09《Direct screwing into plastics and metal》</a>。2026-11-28 打开，核对直接拧入塑料时通过加大头部或硬垫圈降低表面压力的论述。配图渲染自该 PDF 第 5 页，以及 <a href="https://www.wurthindustry.ca/media/downloads/wic_pdfs/Securing_Elements.pdf" target="_blank" rel="noopener noreferrer">Securing Elements</a> 第 4 页。</li><li>第二独立机构：<a href="https://assets.eu.ctfassets.net/0vp0u5uh75zd/3DLqM7Z9oEMiNjXOeKeL6V/cc666bc273211e5c3e0d6ddfc95f8ff6/F071_F085_Fastening_CN_12_2024.pdf" target="_blank" rel="noopener noreferrer">Bossard 紧固技术中文 F071–F085</a>。2026-11-28 打开，核对「避免沉头螺钉夹紧塑料件」以及减小表面压力的原文。该文件在第 8 篇中也用于讨论松弛，本篇只取其与头下承压和沉头相关的部分。</li><li>补充来源：Stanley《Threaded Fasteners for Plastics》第 8 页等关于 bearing / washer 的图文，2026-11-28 打开。</li><li>线索中要求先核实域名再打开的接触应力文章，本篇未打开、未引用。</li><li>核实：2026-11-28 打开上述 PDF。与第 8 篇蠕变松弛对照，不重写 Boss 柱公式。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>塑料紧固</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>螺钉直接压在塑料壳体或凸台上的连接</li><li>沉头螺钉压塑料斜面</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>被压的热塑性塑料</li><li>钢制螺钉头或垫圈</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>拧紧</li><li>头下接触受压</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.wuerth-industrie.com/web/media/en/pictures/wuerthindustrie/technikportal/dinokapitel/Kapitel_09_DINO_techn_Teil.pdf" target="_blank" rel="noopener noreferrer">https://www.wuerth-industrie.com/web/media/en/pictures/wuerthindustrie/technikportal/dinokapitel/Kapitel_09_DINO_techn_Teil.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.wurthindustry.ca/media/downloads/wic_pdfs/Securing_Elements.pdf" target="_blank" rel="noopener noreferrer">https://www.wurthindustry.ca/media/downloads/wic_pdfs/Securing_Elements.pdf</a></li><li><a class="source-link" href="https://assets.eu.ctfassets.net/0vp0u5uh75zd/3DLqM7Z9oEMiNjXOeKeL6V/cc666bc273211e5c3e0d6ddfc95f8ff6/F071_F085_Fastening_CN_12_2024.pdf" target="_blank" rel="noopener noreferrer">https://assets.eu.ctfassets.net/0vp0u5uh75zd/3DLqM7Z9oEMiNjXOeKeL6V/cc666bc273211e5c3e0d6ddfc95f8ff6/F071_F085_Fastening_CN_12_2024.pdf</a></li><li><a class="source-link" href="https://res.cloudinary.com/syndigo-sbd-ps/image/upload/q_auto/Stanley%20Engineered%20Fastening%20%28SEF%29/Public/sef-resources/library/user-manuals-and-documentation/Threaded_Fasteners_for_Plastics.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/syndigo-sbd-ps/image/upload/q_auto/Stanley%20Engineered%20Fastening%20%28SEF%29/Public/sef-resources/library/user-manuals-and-documentation/Threaded_Fasteners_for_Plastics.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">接触应力</span><span class="chip">压陷</span><span class="chip">垫圈</span><span class="chip">塑料</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/塑料件上的螺栓预紧因蠕变与应力松弛而下降.html">塑料件上的螺栓预紧因蠕变与应力松弛而下降</a></li><li><a href="../cases/注塑螺丝柱（Boss%20柱）：壁厚比%200.6%20分水岭与自攻底孔公式.html">注塑螺丝柱（Boss 柱）：壁厚比 0.6 分水岭与自攻底孔公式</a></li><li><a href="../cases/金属嵌件注塑：周围壁厚、滚花止转与开裂风险.html">金属嵌件注塑：周围壁厚、滚花止转与开裂风险</a></li><li><a href="../cases/3D%20打印件热熔铜螺母：孔径与拉拔力实测.html">3D 打印件热熔铜螺母：孔径与拉拔力实测</a></li><li><a href="../cases/EJOT%20Delta%20PT%20塑料用三角齿自攻螺丝：底孔%200.8·d1、20°%20牙侧角与应力释放沉孔.html">EJOT Delta PT 塑料用三角齿自攻螺丝：底孔 0.8·d1、20° 牙侧角与应力释放沉孔</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

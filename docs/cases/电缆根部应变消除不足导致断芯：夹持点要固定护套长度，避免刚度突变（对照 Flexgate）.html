@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>电缆根部应变消除不足导致断芯：夹持点要固定护套长度，避免刚度突变（对照 Flexgate） · 结构设计案例库</title>
+  <meta name="description" content="电缆在出线口或拖链端部若没有可靠的应变消除，拉伸和弯曲会集中在夹持点或护套刚度突变处，导致芯线疲劳断芯；应把护套长度固定住，并把外力传到壳体或支架，而不是传到端子。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>电缆根部应变消除不足导致断芯：夹持点要固定护套长度，避免刚度突变（对照 Flexgate）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>电缆根部应变消除不足导致断芯：夹持点要固定护套长度，避免刚度突变（对照 Flexgate）</h1>
+      <p class="lede">电缆在出线口或拖链端部若没有可靠的应变消除，拉伸和弯曲会集中在夹持点或护套刚度突变处，导致芯线疲劳断芯；应把护套长度固定住，并把外力传到壳体或支架，而不是传到端子。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/cable-igus-chainfix-clamps.jpg" alt="cable-igus-chainfix-clamps.jpg"></figure>
+<p><em>图源：igus《Strain reliefs》https://www.igus.com/cable-carriers/resources/energy-chains-designing-strainrelief-com；Chainfix 夹具把多根电缆固定在安装支架的型材上。</em></p>
+<figure><img src="../images/cable-igus-install-p842.jpg" alt="cable-igus-install-p842.jpg"></figure>
+<p><em>图源：igus chainflex 设计指南目录第 842–843 页 https://toolbox.igus.com/wp-content/uploads/2023/08/chainflex-cables-designing-guide-catalog.pdf；敷设对错示意，以及「弯曲段末端到固定点预留间隙、chainflex 可直接在支架上做应变消除」。</em></p>
+<figure><img src="../images/cable-lapp-skintop-st-m.jpg" alt="cable-lapp-skintop-st-m.jpg"></figure>
+<p><em>图源：LAPP《SKINTOP ST-M / STR-M》数据页 DB53111000EN（2025-01-24）https://t3.lappcdn.com/fileadmin/documents/technische_doku/datenblaetter/skintop/DB53111000EN.pdf；面板出线用格兰头的零件与应变消除等级。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从运动段（拖链弯曲段或自由段）到固定夹持点，再到端子</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（运动段）</td><td>电缆在拖链内沿中性层敷设</td><td>随电缆系列而异</td><td>来源未给出单一外径；半径需满足该电缆的最小弯曲半径</td><td>可在隔板中自由侧移，不被拉紧</td><td>igus 安装指南第 5、7 条；设计指南第 842 页</td></tr><tr><td>L2</td><td>应变消除夹或扎带板 / 面板格兰头</td><td>igus：Chainfix 夹、扎带板；LAPP：聚酰胺本体与盖螺母，CR 密封圈</td><td>LAPP 螺纹 M12×1.5～M63×1.5，夹持范围按规格分档（如 M20 为 4–10 mm）</td><td>夹住护套，把长度固定</td><td>igus 应变消除页与安装指南；LAPP 数据页</td></tr><tr><td>L3（端子侧）</td><td>导体与端子或连接器</td><td>来源未给出</td><td>来源未给出</td><td>不应再承受护套传来的拉力（推断：应变消除的目的）</td><td>igus：应变消除使拖链内电缆长度始终固定</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  M[&quot;运动段 / 弯曲段&quot;] --&gt; C[&quot;夹持点（Chainfix 或格兰头）&quot;]
+  C --&gt; T[&quot;端子 / 连接器&quot;]
+  C --&gt;|&quot;护套被夹住，外力进入支架或箱体&quot;| F[&quot;安装支架或面板&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>高柔性或普通圆电缆</td><td>随系统</td><td>传电或传信号</td><td>护套材料随系列；不同护套可能互相粘连</td><td>igus 安装指南第 2 条</td></tr><tr><td>Chainfix 夹或扎带板</td><td>至少移动端一处，理想两端</td><td>把电缆长度固定在拖链端部</td><td>塑料夹与底部件；夹持直径范围 0.2～0.9 英寸（Chainfix Clip）</td><td>igus 应变消除页</td></tr><tr><td>SKINTOP ST-M / STR-M 格兰头</td><td>每处出线 1 件</td><td>面板处夹紧护套并密封</td><td>本体与盖螺母：聚酰胺 UL 94 V-2；密封圈 CR；M40～M63 另有 NBR O 形圈</td><td>LAPP 数据页</td></tr><tr><td>拖链隔板或搁板</td><td>按需要</td><td>防止不同直径电缆缠绕</td><td>来源未给出具体牌号</td><td>igus 安装指南第 6 条</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>从卷盘滚动放线，不要从盘侧抽出，以免扭绞（igus 安装指南第 1 条；设计指南第 842 页）。</li><li>按长度裁切，保证两端都留得出线和应变消除所需长度，直接放入拖链（安装指南第 3 条）。</li><li>电缆应能在半径方向自由运动，并尽量落在拖链中性层，弯曲时电缆上不应再出现拉力（第 4、5 条）。</li><li>在两端做应变消除；特殊情况下可只固定移动端（第 7 条）。对普通电缆，igus 设计指南建议在弯曲段末端与固定点之间留 10–30 倍电缆直径的间隙；chainflex 电缆则可直接固定在安装支架上（已经过测试）。</li><li>若改用面板格兰头：按夹持范围选规格，拧紧盖螺母，使密封圈与应变消除结构压住护套。LAPP 将该系列的应变消除定为 DIN EN 62444 的 A 类。</li></ol>
+<blockquote><p>上列为安装指南、设计指南与数据页能够核实的步骤，不是某一台机器的装配工艺卡。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：拖链往复或设备侧拉、振动时，力先进入护套。若夹持可靠，拉力由夹具或格兰头传到支架、面板，拖链内的电缆长度保持不变。若没有应变消除，或夹在导体而非护套上，拉力会传到端子或焊点。</li><li><strong>运动关系</strong>：电缆在拖链内应能左右和沿半径方向微动；夹持点则应相对支架固定。igus 指出，敷设不当会出现“corkscrewing”（护套被永久扭成螺旋状）。</li><li><strong>失效风险</strong>：夹持不足或夹持点紧挨弯曲段，相当于在护套上做了一个刚度突变的支点，反复弯曲时芯线在根部疲劳断芯（推断，并结合 igus 对「长度必须固定」和「弯曲段到固定点要留间隙」的要求）。这与 Flexgate 不同：Flexgate 是排线绕铰链偏短，本篇是夹持/刚度突变。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>两端应变消除</td><td>圆电缆原则上两端都要做应变消除；例外时可只固定移动端，需向 igus 咨询</td><td>igus 设计指南第 842 页；安装指南第 7 条；应变消除产品页</td></tr><tr><td>固定的作用</td><td>使拖链内电缆长度始终保持不变</td><td>igus 安装指南第 7 条</td></tr><tr><td>弯曲段到固定点的间隙</td><td>对大多数电缆，建议为电缆直径的 10–30 倍；chainflex 可直接固定在支架上（已测试）</td><td>igus 设计指南第 842 页</td></tr><tr><td>中性层</td><td>运行在最大弯曲半径时，电缆应落在拖链中性层，弯曲时电缆上不应有拉力</td><td>igus 安装指南第 5 条</td></tr><tr><td>格兰头应变消除等级</td><td>SKINTOP ST-M / STR-M：DIN EN 62444 的 A 类</td><td>LAPP 数据页</td></tr><tr><td>格兰头防护与温度</td><td>IP66、IP68（5 bar / 30 min）、IP69；动态 −20 ℃～+100 ℃，静态 −40 ℃～+100 ℃</td><td>LAPP 数据页</td></tr><tr><td>夹持范围示例</td><td>按螺纹分档，例如 M12 为 2–5 mm，M20 为 4–10 mm，M63 为 28–39 mm（数据页表，不在此全部照抄）</td><td>LAPP 数据页第 2 页</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>在拖链端部或面板出线处把护套夹住后，运动段的往复长度被定住，端子不再直接承担拉力</li><li>标准夹具和格兰头都可以模块化选用，后者还能同时提供密封和防振（LAPP 写明 Permanent vibration protection）</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>夹得太靠近弯曲段，或把电缆拉得过紧，会在根部形成新的应力集中</li><li>不同护套材料可能互相粘连、磨损，需要隔板或更换匹配的护套</li><li>只在一端做应变消除时属于例外，不能当成默认做法</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>检查出线口：拉力是否由护套和夹具（或格兰头）进到结构件，而不是进到焊点和端子</li><li>动态电缆按「两端固定 + 弯曲段到夹持点留 10–30d 间隙」检查；厂商已验证可直接夹在支架上的系列，再按该系列的说明做</li><li>不要把本篇的「夹持点刚度突变」和 Flexgate 的「绕铰链偏短」写成同一类失效</li><li>面板出线若用格兰头，除了看 IP 等级，还要核对应变消除类别（如 DIN EN 62444 A 类）和实际夹持范围</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/苹果%20MacBook%20Pro%202016%20Flexgate（反面案例）：绕板的屏幕排线与%202018%20年加长%202%20mm.html">苹果 MacBook Pro 2016 Flexgate（反面案例）：绕板的屏幕排线与 2018 年加长 2 mm</a></th><th><a href="../cases/电缆防水格兰头：PG%20螺纹、夹紧爪与密封圈.html">电缆防水格兰头：PG 螺纹、夹紧爪与密封圈</a></th></tr></thead><tbody><tr><td>对象</td><td>电缆根部应变消除不足导致断芯</td><td>屏幕排线绕铰链偏短</td><td>面板防水出线</td></tr><tr><td>机制</td><td>夹持不足或刚度突变，拉力/弯矩进入芯线</td><td>排线长度不够，反复绕铰链折弯</td><td>夹紧爪压护套并压缩密封圈</td></tr><tr><td>对策</td><td>两端夹护套、留 10–30d 间隙或按系列直接固定</td><td>2018 年加长 2 mm</td><td>选对螺纹与夹持范围</td></tr><tr><td>关系</td><td>本篇</td><td>只对照「不是偏短问题」，不重写 Flexgate</td><td>格兰头是本篇应变消除的一种结构</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/苹果%20MacBook%20Pro%202016%20Flexgate（反面案例）：绕板的屏幕排线与%202018%20年加长%202%20mm.html">苹果 MacBook Pro 2016 Flexgate（反面案例）：绕板的屏幕排线与 2018 年加长 2 mm</a></li><li><a href="../cases/电缆防水格兰头：PG%20螺纹、夹紧爪与密封圈.html">电缆防水格兰头：PG 螺纹、夹紧爪与密封圈</a></li><li><a href="../cases/排线与%20FPC%20小于最小弯曲半径导致铜箔断裂（对照%20Flexgate）.html">排线与 FPC 小于最小弯曲半径导致铜箔断裂（对照 Flexgate）</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.igus.com/contentData/wpck/pdf/US_en/7_guidelines_for_continuousflex_cables.pdf" target="_blank" rel="noopener noreferrer">igus《7 Guidelines for cable installation》</a>（2 页技术短文）。2026-11-28 打开 PDF，核对放线、中性层、隔板规则，以及第 7 条「两端应变消除、使拖链内长度始终固定，例外时可只固定移动端」。未把页上的电子邮箱和电话写入正文。</li><li>补充来源：<a href="https://toolbox.igus.com/wp-content/uploads/2023/08/chainflex-cables-designing-guide-catalog.pdf" target="_blank" rel="noopener noreferrer">igus chainflex 设计指南目录</a> 第 842 页「Installation and strain relief of round electrical cables」。2026-11-28 打开并渲染该页，核对 10–30 倍直径间隙、chainflex 可直接固定在支架上（已测试），以及 corkscrewing 示意。同日打开 <a href="https://www.igus.com/cable-carriers/resources/energy-chains-designing-strainrelief-com" target="_blank" rel="noopener noreferrer">igus Strain reliefs 产品页</a>，核对 Chainfix 与扎带板，以及 Chainfix Clip 直径范围 0.2～0.9 英寸。igus 中文应变消除页为前端壳页，未把未读到的中文正文当作来源。</li><li>第二独立机构：<a href="https://t3.lappcdn.com/fileadmin/documents/technische_doku/datenblaetter/skintop/DB53111000EN.pdf" target="_blank" rel="noopener noreferrer">LAPP《SKINTOP ST-M / STR-M》数据页 DB53111000EN</a>（有效日期 2025-01-24）。2026-11-28 打开，核对零件材料、DIN EN 62444 A 类应变消除、IP 与温度、螺纹与夹持范围表。另下载过繁体中文 SKINTOP 样本，正文以该数据页为准。未把 LAPP 与 igus 的安装尺寸折中。</li><li>核实：2026-11-28 打开上述 PDF 与页面。对照库内 Flexgate 篇，只讨论夹持/刚度突变与「排线绕铰链偏短」的差别，不重写 2016/2018 排线长度个案。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>线缆应变消除</li><li>反面案例</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>拖链与机器人电缆</li><li>机柜出线格兰头</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>电缆护套与导体（型号随系列而异）</li><li>聚酰胺格兰头（LAPP SKINTOP ST-M / STR-M）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>电缆敷设与夹持</li><li>格兰头拧紧安装</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.igus.com/contentData/wpck/pdf/US_en/7_guidelines_for_continuousflex_cables.pdf" target="_blank" rel="noopener noreferrer">https://www.igus.com/contentData/wpck/pdf/US_en/7_guidelines_for_continuousflex_cables.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://toolbox.igus.com/wp-content/uploads/2023/08/chainflex-cables-designing-guide-catalog.pdf" target="_blank" rel="noopener noreferrer">https://toolbox.igus.com/wp-content/uploads/2023/08/chainflex-cables-designing-guide-catalog.pdf</a></li><li><a class="source-link" href="https://t3.lappcdn.com/fileadmin/documents/technische_doku/datenblaetter/skintop/DB53111000EN.pdf" target="_blank" rel="noopener noreferrer">https://t3.lappcdn.com/fileadmin/documents/technische_doku/datenblaetter/skintop/DB53111000EN.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">应变消除</span><span class="chip">断芯</span><span class="chip">拖链电缆</span><span class="chip">格兰头</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/苹果%20MacBook%20Pro%202016%20Flexgate（反面案例）：绕板的屏幕排线与%202018%20年加长%202%20mm.html">苹果 MacBook Pro 2016 Flexgate（反面案例）：绕板的屏幕排线与 2018 年加长 2 mm</a></li><li><a href="../cases/电缆防水格兰头：PG%20螺纹、夹紧爪与密封圈.html">电缆防水格兰头：PG 螺纹、夹紧爪与密封圈</a></li><li><a href="../cases/排线与%20FPC%20小于最小弯曲半径导致铜箔断裂（对照%20Flexgate）.html">排线与 FPC 小于最小弯曲半径导致铜箔断裂（对照 Flexgate）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

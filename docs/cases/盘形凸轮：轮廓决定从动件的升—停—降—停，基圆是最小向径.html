@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径 · 结构设计案例库</title>
+  <meta name="description" content="盘形凸轮绕固定轴转动，从动件在垂直于转轴的平面内按轮廓升、停、降、停：以最小向径作出的圆是基圆，推程、远休止、回程、近休止对应四段凸轮转角；要从动件走出什么规律，就设计什么样的轮廓，而不是靠改变杆长。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</h1>
+      <p class="lede">盘形凸轮绕固定轴转动，从动件在垂直于转轴的平面内按轮廓升、停、降、停：以最小向径作出的圆是基圆，推程、远休止、回程、近休止对应四段凸轮转角；要从动件走出什么规律，就设计什么样的轮廓，而不是靠改变杆长。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/plate-cam-camshaft-animation-frame.jpg" alt="plate-cam-camshaft-animation-frame.jpg"></figure>
+<p><em>图源：Wikimedia Commons《Nockenwelle_ani.gif》首帧；英文维基 Cam (mechanism) 条目中凸轮轴推动从动件往复的动画。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从凸轮转轴到从动件导路（对心直动尖底为例）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>盘形凸轮（径向凸轮）</td><td>常由平板切出（维基）</td><td>最小向径为基圆半径 rb</td><td>固定在凸轮轴上转动</td><td>导文网图 4.6；维基 disc / plate / radial cam</td></tr><tr><td>L2</td><td>从动件（尖底、滚子或平底等）</td><td>来源未给出</td><td>行程 h：最低与最高位置之差</td><td>沿导路直动或绕轴摆动</td><td>导文网；维基 follower</td></tr><tr><td>L3</td><td>导路或复位弹簧（维持接触）</td><td>来源未给出</td><td>来源未给出</td><td>盘形凸轮通常靠力封闭；槽凸轮/端面槽则可形封闭</td><td>维基：圆柱凸轮或端面槽凸轮可不靠弹簧</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  BASE[&quot;基圆半径 rb（最小向径）&quot;] --&gt; RISE[&quot;推程角 φ0，行程 h&quot;]
+  RISE --&gt; HIGH[&quot;远休止角&quot;]
+  HIGH --&gt; RET[&quot;回程角&quot;]
+  RET --&gt; LOW[&quot;近休止角&quot;]
+  LOW --&gt; BASE
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>盘形凸轮</td><td>1</td><td>用轮廓给出从动件位移规律</td><td>来源未给出</td><td>两来源</td></tr><tr><td>从动件</td><td>1</td><td>输出直线或摆动</td><td>来源未给出</td><td>两来源</td></tr><tr><td>导路 / 摆动支点</td><td>1</td><td>约束从动件运动形式</td><td>来源未给出</td><td>导文网对心直动示例</td></tr><tr><td>凸轮轴</td><td>1</td><td>连续转动输入；汽车上常用于配气</td><td>来源未给出</td><td>维基 camshaft</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>凸轮与轴按键或一体加工定位，保证基圆中心与转轴重合。</li><li>从动件导路对心或偏置安装；对心直动尖底是教材的基本型（导文网）。</li><li>力封闭机构要有弹簧把从动件压向轮廓；来源未给出本篇可用的弹簧预紧数值。</li><li>多叶凸轮（如进排气）还要保证叶间夹角；维基称为 lobe separation angle（LSA），本篇未打开具体配气数据，不写角度。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>循环</strong>：导文网以对心直动尖底盘形凸轮为例：凸轮转一周，从动件重复「升—停—降—停」。推程是从动件远离凸轮轴心的行程，移动距离为行程 h，对应推程运动角；最远处停歇为远休止角；返回为回程运动角；最近处停歇为近休止角。基圆是以最小向径 rb 所作的圆。</li><li><strong>运动规律</strong>：所谓运动规律，是位移 s、速度 v、加速度 a 随凸轮转角 φ 的变化。导文网介绍三种常用规律：<ul><li>等速：位移与转角成正比，行程始末速度突变，加速度理论上出现无穷大，产生刚性冲击，只适于低速轻载。</li><li>等加速等减速：速度连续，无刚性冲击，但加速度在有限值处突变，为柔性冲击，一般用于中速轻载。</li><li>余弦加速度（简谐）：行程始末也有柔性冲击，一般用于中速中载；若在「升—降—升」循环里推程和回程都用它，加速度可全程连续，该文称此时可用于高速。</li></ul></li><li><strong>位移图</strong>：维基同样用位移图描述转角与径向位移的关系，并把 rise / dwell / return 与上述推程、停歇、回程对应。盘形凸轮的从动件在垂直于凸轮转轴的平面内运动。相关用语还有理论廓线（pitch curve）和与滚子半径有关的初始圆（prime circle）。</li><li><strong>受力</strong>：轮廓法向力的方向决定压力角（导文网后续节有压力角，本页未展开公式，不编造许用压力角）。等速规律的刚性冲击会在始末位置造成很大惯性力。</li><li><strong>和其他凸轮</strong>：维基还分类圆柱（桶形）凸轮和端面凸轮：槽形凸轮可对从动件形封闭，不必靠弹簧。本篇只写盘形，不把滚子齿轮凸轮分割器的预压肋写成同一结构。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>基圆</td><td>以凸轮轮廓最小向径为半径的圆</td><td>导文网；维基 the smallest circle that can be drawn to the cam profile</td></tr><tr><td>四段运动</td><td>推程、远休止、回程、近休止</td><td>导文网；维基 rise / dwell / return</td></tr><tr><td>行程 h</td><td>从动件最低与最高位置之差</td><td>导文网</td></tr><tr><td>等速规律</td><td>刚性冲击，仅适于低速轻载</td><td>导文网</td></tr><tr><td>等加速等减速</td><td>柔性冲击，一般中速轻载</td><td>导文网</td></tr><tr><td>余弦加速度</td><td>一般中速中载；特定循环下可无冲击、用于高速</td><td>导文网</td></tr><tr><td>盘形定义</td><td>从动件在垂直于转轴的平面内运动，常由平板切出</td><td>维基</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>只要改轮廓，就可以得到几乎任意的位移规律，包括停歇，不必改杆长</li><li>结构紧凑，一根凸轮轴可布置多个盘形叶</li><li>运动规律与冲击类型的关系清楚，便于按速度选规律</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>高副接触，比低副连杆更容易磨损</li><li>力封闭依赖弹簧，弹簧失效会跳开</li><li>高速时规律选择和压力角、基圆半径会互相牵扯，不能只放大行程</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先画基圆和位移图（推程/停歇/回程），再画轮廓，不要直接「挖一个蛋形」</li><li>低速才能随便用等速规律；中高速至少要避免刚性冲击</li><li>需要停歇时优先考虑凸轮，而不是把四杆机构做得非常复杂</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></th><th><a href="../cases/按动圆珠笔：旋转凸轮的按压伸缩机构.html">按动圆珠笔：旋转凸轮的按压伸缩机构</a></th></tr></thead><tbody><tr><td>轮廓</td><td>平面盘形，从动件径向升降</td><td>空间滚子沿锥度肋，带停歇且可预压</td><td>按动转位，不是连续转动的配气凸轮</td></tr><tr><td>关系</td><td>本篇是最基本的盘形凸轮</td><td>同是凸轮，但结构点和精度手段都不同</td><td>库内已有按动凸轮，不重复</td></tr></tbody></table></div>
+<p>也不改写花鼓快拆偏心凸轮、柜用凸轮转舌锁等已有条目。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></li><li><a href="../cases/曲柄滑块：曲柄整周回转，连杆推动滑块沿导路往复.html">曲柄滑块：曲柄整周回转，连杆推动滑块沿导路往复</a></li><li><a href="../cases/槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定.html">槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：导文网《机械设计基础》<a href="https://www.daowen.com/book/content/233767812/14310125.html" target="_blank" rel="noopener noreferrer">4.1.2 从动件常用运动规律</a>。2026-11-28 打开，核对基圆、推程/远休止/回程/近休止，以及等速、等加速等减速、余弦加速度三种规律的冲击性质与适用场合。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Cam_(mechanism" target="_blank" rel="noopener noreferrer">Wikipedia *Cam (mechanism)*</a>)。2026-11-28 打开，核对盘形凸轮定义、位移图用语、凸轮轴例子，以及圆柱凸轮、端面凸轮的对照。配图取自该条目动画首帧。</li><li>核实：2026-11-28 打开上述来源。未把导文网后续「图解法设计轮廓」「压力角」各节未在本页展开的公式写入。未重写库内已有的转舌、快拆和按动凸轮案例。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>凸轮与连杆</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>内燃机配气凸轮轴</li><li>自动机械中的盘形凸轮</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出单一材料；维基称盘形凸轮常由平板切出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>轮廓按位移规律设计后加工</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.daowen.com/book/content/233767812/14310125.html" target="_blank" rel="noopener noreferrer">https://www.daowen.com/book/content/233767812/14310125.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Cam_(mechanism)" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Cam_(mechanism)</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">盘形凸轮</span><span class="chip">基圆</span><span class="chip">推程</span><span class="chip">从动件</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></li><li><a href="../cases/曲柄滑块：曲柄整周回转，连杆推动滑块沿导路往复.html">曲柄滑块：曲柄整周回转，连杆推动滑块沿导路往复</a></li><li><a href="../cases/槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定.html">槽轮机构：拨盘圆销带动槽轮间歇转位，动停比由槽数和圆销数决定</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

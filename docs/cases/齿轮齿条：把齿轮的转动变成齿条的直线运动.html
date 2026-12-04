@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>齿轮齿条：把齿轮的转动变成齿条的直线运动 · 结构设计案例库</title>
+  <meta name="description" content="齿条相当于分度圆直径无限大的齿轮，用直齿或斜齿与小齿轮啮合，把转动变成直线运动；直齿条与直齿轮模数相同即可配对，斜齿条还要螺旋角和旋向匹配，长行程可以把齿条端面拼接。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>齿轮齿条：把齿轮的转动变成齿条的直线运动</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>齿轮齿条：把齿轮的转动变成齿条的直线运动</h1>
+      <p class="lede">齿条相当于分度圆直径无限大的齿轮，用直齿或斜齿与小齿轮啮合，把转动变成直线运动；直齿条与直齿轮模数相同即可配对，斜齿条还要螺旋角和旋向匹配，长行程可以把齿条端面拼接。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/rack-and-pinion-modulus.jpg" alt="rack-and-pinion-modulus.jpg"></figure>
+<p><em>图源：KHK《齿轮的齿形》页内齿条与齿轮模数关系图。</em></p>
+<figure><img src="../images/rack-tooth-profile.jpg" alt="rack-tooth-profile.jpg"></figure>
+<p><em>图源：KHK 用语页图 2.1 齿条齿形；齿距 p = π m。</em></p>
+<figure><img src="../images/khk-rack-catalog-page.png" alt="khk-rack-catalog-page.png"></figure>
+<p><em>图源：KHK 齿条技术样本 https://khkchilun.com/pdf/vol3/rack-tech.pdf。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>小齿轮（齿轮）与直线齿条的啮合</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>小齿轮（pinion）</td><td>按系列</td><td>模数 m，齿数 z，d=z m</td><td>轴</td><td>KHK；Wikipedia Rack and pinion</td></tr><tr><td>L2</td><td>啮合齿面</td><td>—</td><td>齿距 p=π m</td><td>滚动加滑动</td><td>KHK 用语页</td></tr><tr><td>L3</td><td>齿条（rack）</td><td>按系列</td><td>直线齿列；长行程可拼接</td><td>螺栓或压板固定到导轨/机架</td><td>KHK 齿条页与样本；维基应用例</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  P[&quot;小齿轮转动&quot;] --&gt; R[&quot;齿条沿分度线平移&quot;]
+  R --&gt;|&quot;反向&quot;| P
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>小齿轮</td><td>1</td><td>把转动送入啮合</td><td>按系列</td><td>KHK；维基</td></tr><tr><td>齿条</td><td>1 或若干段拼接</td><td>输出直线运动</td><td>按系列</td><td>KHK 样本提到端面拼接</td></tr><tr><td>导轨或支承</td><td>来源未给出具体件</td><td>承受径向力、保持啮合</td><td>来源未给出</td><td>结构上必需，来源未给型号</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>直齿条与直齿轮只需模数（及压力角）相同；斜齿条需螺旋角匹配且旋向相反（KHK 齿条产品说明）。</li><li>调整小齿轮与齿条的中心距/啮合深度，留出侧隙。</li><li>长行程时按样本把齿条端面拼接，保证齿距连续。</li><li>齿条必须沿自身直线导引，不能只靠轮齿当导轨（推断：来源强调安装孔系列与拼接，未给导轨型号）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：小齿轮圆周力沿齿条分度线推动齿条；反力由齿条安装面和导轨承受。</li><li><strong>运动关系</strong>：小齿轮转一圈，齿条移动一个分度圆周长 π d = π z m。维基百科指出也可反过来：推齿条使小齿轮转动；一对平行反向齿条可由同一小齿轮同步反向移动。</li><li><strong>失效风险</strong>：拼接处齿距错位、固定松动、或没有导引导致轮齿承受侧向弯矩。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>齿距</td><td>p = π m</td><td>KHK 用语页</td></tr><tr><td>配对</td><td>直齿条与直齿轮模数相同即可；斜齿条要旋向、螺旋角匹配</td><td>KHK 齿条页</td></tr><tr><td>效率（KHK 产品页表述）</td><td>传动效率约 98%–99.5%（该页对齿轮齿条传动的表述，不是某一型号实测表）</td><td>KHK 齿条产品页检索/产品说明，引用时标明为产品页主张</td></tr><tr><td>高精度系列例</td><td>磨齿系列如 MRGF / KRGF-H；经济型如 SRF / SRF-H；SRF 可端面拼接</td><td>KHK 齿条页与样本</td></tr><tr><td>应用</td><td>维基：齿轨铁路、压力机、阀门、闸门、汽车转向齿条等</td><td>Wikipedia Rack and pinion</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>结构直观，转动和直线可以直接互转</li><li>行程主要受齿条长度限制，可以用拼接加长</li><li>直齿方案没有斜齿那样的轴向力</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>齿条要有自己的导引和安装刚度，不能把齿轮当成唯一支承</li><li>拼接和安装误差会直接变成周期误差或冲击</li><li>与滚珠丝杠相比，精度和预紧方式不同，不能互相套用回珠器那一套间隙规则</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先决定是直齿还是斜齿，斜齿要把旋向和轴向力一起设计</li><li>长行程优先考虑可拼接的齿条系列，并在接缝处检查齿距</li><li>汽车转向齿条是同一原理的产品化，不要写成另一种齿形</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></th><th><a href="../cases/滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）.html">滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）</a></th></tr></thead><tbody><tr><td>输出</td><td>直线运动</td><td>转动</td><td>直线运动</td></tr><tr><td>接触</td><td>齿面啮合</td><td>齿面啮合</td><td>钢珠滚动循环</td></tr><tr><td>关系</td><td>本篇</td><td>几何起点，齿条是「展开的齿轮」</td><td>另一条直线进给路线，效率与自锁特性都不同</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）.html">滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）</a></li><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://khkchilun.com/gearrack.html" target="_blank" rel="noopener noreferrer">KHK 齿条产品与说明</a> 及 <a href="https://khkchilun.com/pdf/vol3/rack-tech.pdf" target="_blank" rel="noopener noreferrer">齿条技术样本</a>。2026-11-28 打开，核对直齿/斜齿配对、磨齿与经济型系列、拼接说明。</li><li>补充来源：KHK 用语页关于齿条齿距 p=πm 的定义。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Rack_and_pinion" target="_blank" rel="noopener noreferrer">Wikipedia *Rack and pinion*</a>。2026-11-28 打开，核对旋转—直线互转定义，以及铁路、压力机、阀门、转向器等应用；双齿条反向同步的说明。未把维基未给出的效率数字写进 KHK 表。</li><li>核实：2026-11-28 打开上述来源。KHK 产品页上的 98%–99.5% 效率是该页主张，不作跨厂家通用值。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>齿轮/蜗杆传动</li><li>凸轮与连杆</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>直线进给</li><li>搬运与门闸</li><li>转向器齿条</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出单一材料；KHK 按系列提供</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>切削或磨齿；长行程可将齿条端面拼接</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://khkchilun.com/gearrack.html" target="_blank" rel="noopener noreferrer">https://khkchilun.com/gearrack.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://khkchilun.com/pdf/vol3/rack-tech.pdf" target="_blank" rel="noopener noreferrer">https://khkchilun.com/pdf/vol3/rack-tech.pdf</a></li><li><a class="source-link" href="https://khkchilun.com/gearknowledge/abc-b/basic-gear-terminology-calculation.html" target="_blank" rel="noopener noreferrer">https://khkchilun.com/gearknowledge/abc-b/basic-gear-terminology-calculation.html</a></li><li><a class="source-link" href="https://en.wikipedia.org/wiki/Rack_and_pinion" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Rack_and_pinion</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">齿条</span><span class="chip">齿轮齿条</span><span class="chip">直线运动</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）.html">滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）</a></li><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

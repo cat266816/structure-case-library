@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>曲柄滑块：曲柄整周回转，连杆推动滑块沿导路往复 · 结构设计案例库</title>
+  <meta name="description" content="曲柄滑块是含三个转动副和一个移动副的四杆机构：曲柄绕固定轴整周转动，连杆把曲柄销的圆周运动传给滑块，滑块被导路约束作直线往复；对心时往返对称，行程通常等于曲柄半径（偏距）的两倍。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>曲柄滑块：曲柄整周回转，连杆推动滑块沿导路往复</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>曲柄滑块：曲柄整周回转，连杆推动滑块沿导路往复</h1>
+      <p class="lede">曲柄滑块是含三个转动副和一个移动副的四杆机构：曲柄绕固定轴整周转动，连杆把曲柄销的圆周运动传给滑块，滑块被导路约束作直线往复；对心时往返对称，行程通常等于曲柄半径（偏距）的两倍。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/slider-crank-steam-engine.jpg" alt="slider-crank-steam-engine.jpg"></figure>
+<p><em>图源：Wikimedia Commons 蒸汽机曲柄滑块动画首帧；英文维基 Slider-crank linkage 条目配图（带十字头的蒸汽机）。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从曲柄轴到滑块（或活塞）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>机架（曲柄转轴 + 滑块导路）</td><td>来源未给出</td><td>对心时滑块铰点轨迹通过曲柄转轴；偏置时有偏距</td><td>固定</td><td>维基 in-line / offset；拓发直列/偏置</td></tr><tr><td>L2</td><td>曲柄</td><td>来源未给出</td><td>曲柄长度（半径）记为 r；曲柄销偏离回转中心</td><td>转动副与机架相连</td><td>维基；拓发：偏距决定行程，通常为两倍偏距</td></tr><tr><td>L3</td><td>连杆（连接杆）</td><td>来源未给出</td><td>长度记为 l</td><td>一端铰接曲柄销，一端铰接滑块</td><td>两来源</td></tr><tr><td>L4</td><td>滑块（活塞或十字头）</td><td>来源未给出</td><td>只能沿导路移动</td><td>移动副</td><td>维基：三个转动副 + 一个移动副；蒸汽机图中还有十字头</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  CR[&quot;曲柄整周回转，半径 r&quot;] --&gt; ROD[&quot;连杆长度 l&quot;]
+  ROD --&gt; SL[&quot;滑块沿导路往复&quot;]
+  SL --&gt; ST[&quot;对心时行程约为 2r&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>曲柄</td><td>1</td><td>原动件或从动件，提供整周转</td><td>来源未给出</td><td>两来源</td></tr><tr><td>连杆</td><td>1</td><td>在曲柄销与滑块之间传递运动和力</td><td>来源未给出</td><td>两来源</td></tr><tr><td>滑块</td><td>1</td><td>直线往复输出（或输入）</td><td>来源未给出</td><td>两来源</td></tr><tr><td>机架 / 导路</td><td>1</td><td>提供转动中心和直线约束</td><td>来源未给出</td><td>两来源</td></tr><tr><td>十字头（蒸汽机等）</td><td>按结构</td><td>把活塞杆的直线运动与连杆的摆动隔开</td><td>来源未给出</td><td>维基配图说明</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>先固定曲柄转轴与导路的相对位置：二者共线则为对心（直列），错开则为偏置。</li><li>装曲柄、连杆、滑块，保证销孔间隙适当。拓发指出间隙过大引起冲击，过小会卡滞；未给出具体微米值。</li><li>来源未给出通用预紧或润滑量，只强调导轨直线度和孔位对中。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>运动关系</strong>：维基把它定义为含三个转动副、一个移动副的四杆机构。曲柄驱动滑块是 crank-slider；活塞膨胀驱动曲柄是 slider-crank。对心时，滑块铰点的轨迹通过曲柄转轴，往返对称；偏置时往返时间不等，可做成急回机构。</li><li><strong>位移公式（维基，对心）</strong>：以曲柄转角 α 从止点量起，滑块端到曲柄轴的距离 x = r cos α + √(l² − r² sin² α)。当 l ≫ r 时接近简谐运动；高速发动机中这个二次偏差会引起需另加平衡的振动。</li><li><strong>行程</strong>：拓发写明，曲柄销相对回转中心的偏移距离决定行程，通常行程是该偏移的两倍。这与对心机构两个极限位置相差 180°、间距为 2r 一致。</li><li><strong>死点</strong>：维基：当曲柄由连杆驱动且位于 0° 或 180°（上下止点）时，连杆力不产生转矩，静止在该位置就无法自行启动。蒸汽机车因此把各缸曲柄错开一定角度。</li><li><strong>力与转矩</strong>：维基给出近似关系 τ ≈ F r sin(α+β)，并指出对给定活塞力，转矩最大值出现在上止点后不到 90° 处。其算例：连杆 6 in、曲柄半径 2 in 时，向下速度最大约在上止点后 73.17530°（该条目的数值算例，不是通用设计值）。</li><li><strong>失效风险</strong>：拓发：摩擦过大、不对中、应力不均和间隙过小会导致卡住；摩擦还会引起噪声。偏置机构横向力可能更大，更依赖对准。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>运动副</td><td>三个转动副 + 一个移动副</td><td>维基</td></tr><tr><td>对心 / 偏置</td><td>对心往返对称；偏置可急回，横向力更大</td><td>维基；拓发</td></tr><tr><td>行程</td><td>通常为曲柄偏距的两倍（对心即为 2r）</td><td>拓发；与维基极限位置描述一致</td></tr><tr><td>位移</td><td>x = r cos α + √(l² − r² sin² α)</td><td>维基</td></tr><tr><td>死点</td><td>0° 与 180° 处连杆力不产生转矩</td><td>维基</td></tr><tr><td>应用</td><td>内燃机、往复泵、压缩机；也用于冲压与包装中的往复</td><td>拓发；维基以蒸汽机为例</td></tr><tr><td>算例</td><td>l=6 in，r=2 in，最大向下速度约在上止点后 73.17530°</td><td>仅维基算例</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>结构简单，能在转动和直线往复之间可靠转换</li><li>对心时运动对称、行程关系清楚（2r）</li><li>偏置可以主动利用急回</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>止点附近传动角差，有死点问题</li><li>连杆摆动带来侧向力，导路和销孔是磨损点</li><li>高速时简单余弦近似不够，会出现二次不平衡</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先决定对心还是偏置，再定 r 和 l，不要把行程随口写成「连杆长度」</li><li>若要用滑块带动曲柄启动，必须处理两个止点，不能只靠一根曲柄</li><li>侧向力和销孔间隙往往比「算行程」更容易让机构失败</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/雨刮四连杆：电机曲柄整周回转，经连杆让刮臂往复摆动.html">雨刮四连杆：电机曲柄整周回转，经连杆让刮臂往复摆动</a></th><th><a href="../cases/盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径.html">盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</a></th></tr></thead><tbody><tr><td>输出</td><td>直线往复</td><td>摆动往复（摇杆）</td><td>由轮廓任意指定的往复（可带停歇）</td></tr><tr><td>关系</td><td>本篇是曲柄摇杆把摇杆换成滑块后的演化</td><td>同属四杆，输出运动副不同</td><td>也能把转动变成往复，但靠轮廓而不是杆长</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/雨刮四连杆：电机曲柄整周回转，经连杆让刮臂往复摆动.html">雨刮四连杆：电机曲柄整周回转，经连杆让刮臂往复摆动</a></li><li><a href="../cases/盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径.html">盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</a></li><li><a href="../cases/阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动.html">阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.tuofa-cncmachining.com/zh-CN/tuofa-blog/slider-crank-mechanism.html" target="_blank" rel="noopener noreferrer">拓发《滑块曲柄机构：工作原理、设计、数控加工及应用》</a>。2026-11-28 打开，核对曲柄、连杆、滑块的组成，对心与偏置的差别，以及「行程通常为偏距两倍」的陈述。未转抄该页电话、邮箱和地址。该页后半是加工能力介绍，不作为结构参数。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Slider-crank_linkage" target="_blank" rel="noopener noreferrer">Wikipedia *Slider-crank linkage*</a>。2026-11-28 打开，核对运动副组成、对心/偏置、位移公式、死点和配图。</li><li>核实：2026-11-28 打开上述来源。未把该页中「内燃机带动发电机」这类不严谨应用句写成原理。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>凸轮与连杆</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>内燃机活塞曲柄</li><li>往复泵与压缩机</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出单一材料</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>中文技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.tuofa-cncmachining.com/zh-CN/tuofa-blog/slider-crank-mechanism.html" target="_blank" rel="noopener noreferrer">https://www.tuofa-cncmachining.com/zh-CN/tuofa-blog/slider-crank-mechanism.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Slider-crank_linkage" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Slider-crank_linkage</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">曲柄滑块</span><span class="chip">连杆</span><span class="chip">行程</span><span class="chip">死点</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/雨刮四连杆：电机曲柄整周回转，经连杆让刮臂往复摆动.html">雨刮四连杆：电机曲柄整周回转，经连杆让刮臂往复摆动</a></li><li><a href="../cases/盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径.html">盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</a></li><li><a href="../cases/阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动.html">阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

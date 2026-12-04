@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变 · 结构设计案例库</title>
+  <meta name="description" content="悬臂卡扣的倒扣量要按材料的允许应变来定：一次插入和反复开合不能用同一个许用值，玻纤增强后允许应变会明显下降；BASF 与 Bayer/Covestro 给出的是各自材料体系的指南表，数字不一致时必须分列，不能折中成一条假标准。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变</h1>
+      <p class="lede">悬臂卡扣的倒扣量要按材料的允许应变来定：一次插入和反复开合不能用同一个许用值，玻纤增强后允许应变会明显下降；BASF 与 Bayer/Covestro 给出的是各自材料体系的指南表，数字不一致时必须分列，不能折中成一条假标准。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/basf-allowable-strain-table-iv-1.jpg" alt="basf-allowable-strain-table-iv-1.jpg"></figure>
+<p><em>图源：BASF《Snap-Fit Design Manual》第 IV-4 页（productdesignonline 转载 PDF）；Table IV-I 给出未填充与 30% 玻纤的允许应变 e0，Figure IV-3 同时标出导入角 α 和回扣角 α′。</em></p>
+<figure><img src="../images/bayer-table-2-allowable-strain.jpg" alt="bayer-table-2-allowable-strain.jpg"></figure>
+<p><em>图源：Bayer《Snap-Fit Joints for Plastics》第 12 页（MIT 课程站点转载的手册扫描件）https://fab.cba.mit.edu/classes/S62.12/people/vernelle.noel/Plastic_Snap_fit_design.pdf ；Table 2 为 23 °C 下一次装配的短时允许应变，并写明频繁分离再扣合时取这些值的约 60%。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。Covestro 官方下载此前遇到登录墙，本篇以这部 Bayer 手册的转载扫描件作为该体系的独立来源，并注明它与 BASF 手册不是同一份文件。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从卡扣臂根部到钩部倒扣面，关注的是应变而不是再分类三种卡扣</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>壳体或盖板壁</td><td>热塑性塑料，按牌号</td><td>来源未给出统一壁厚</td><td>与臂一体注塑</td><td>BASF Part IV；Bayer 悬臂章</td></tr><tr><td>L2</td><td>悬臂梁</td><td>与壁相同</td><td>臂长 L、根部厚 t、宽 b，按允许应变反推倒扣量</td><td>一端固支</td><td>BASF Figure IV-3 与公式；Bayer Table 1</td></tr><tr><td>L3</td><td>钩部倒扣</td><td>与臂相同</td><td>倒扣量在装配时等于挠度 y</td><td>钩住对方卡槽</td><td>Bayer：The deflection y occurring during the joining operation is equal to the undercut</td></tr><tr><td>L4</td><td>对方卡槽 / 挡边</td><td>来源未限定，可与本体不同</td><td>来源未给出统一槽深</td><td>提供回扣面</td><td>两份手册均讨论 mating part</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Wall[&quot;壳体壁&quot;] --&gt; Beam[&quot;悬臂梁&quot;]
+  Beam --&gt; Hook[&quot;倒扣 y&quot;]
+  Hook --&gt;|&quot;一次装配：可用较高允许应变&quot;| Material[&quot;材料 e0&quot;]
+  Hook --&gt;|&quot;反复开合：Bayer 建议取约 60%&quot;| Material
+  Material --&gt;|&quot;玻纤料允许应变更低&quot;| Design[&quot;缩短倒扣或改用 U/L 形臂&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>带悬臂卡扣的本体</td><td>1</td><td>弹性弯曲并锁住对方</td><td>按表选未增强或玻纤增强热塑性塑料</td><td>BASF Table IV-I；Bayer Table 2</td></tr><tr><td>对方零件上的卡槽</td><td>1</td><td>提供倒扣面</td><td>来源未给出</td><td>两手册的 mating / joining 讨论</td></tr><tr><td>根部圆角等细节</td><td>与臂一体</td><td>降低应力集中</td><td>与本体相同</td><td>库内已有专篇，本篇不把圆角规则作为主线</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>先确定是一次装配（装上后基本不再拆）还是预期反复开合。Bayer Table 2 标题写明：表值为单次接合的短时允许应变；频繁分离再扣合时，使用这些值的约 60%。</li><li>按材料查出允许应变，再用梁公式把允许应变转换成允许挠度（倒扣量）。BASF 给出改进后的最大应变公式；Bayer 另有常截面与变截面臂的公式。</li><li>将钩部导入斜面推入对方卡槽，臂弯曲，倒扣量等于挠度。到位后回弹锁住。</li><li>若按一次装配的应变设计却拿去反复开合，Bayer 的 60% 规则说明裕度不够。BASF Part VI 则把疲劳列为必须单独检查的第三类问题，预期数百或数千次循环时要用 S-N 曲线，而不是只用静力允许应变。</li><li>本篇不重写三种卡扣分类，也不把根部圆角作为主题；这两点见库内已有专篇。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：装配力作用在导入斜面，在根部产生最大弯曲应变。BASF 把允许材料应变记为 e0，并在注 1 中说明部分数值取拉伸屈服应变的 70%。Bayer Fig. 13 区分：有明显屈服点的材料，单次短时卡入时，部分结晶材料可接近屈服点，非晶材料大约到屈服应变的 70%；玻纤增强料通常没有明显屈服点，此时允许应变约为断裂伸长的一半。</li><li><strong>运动关系</strong>：锁合后一般无相对运动；开合时臂端有垂直于臂长的弹性挠度。</li><li><strong>失效风险</strong>：允许应变用高了，根部会屈服或折断；玻纤料更脆、允许应变更低，同样倒扣更容易直接裂。BASF 写 U 形或 L 形臂可以在有限空间里降低应变，适合允许应变很低的高玻纤材料。反复开合还要防疲劳，不能只校一次插入。</li></ul>
+<h2>设计要点与参数</h2>
+<p>两家手册的材料体系不同，下表分列，不平均、不合并。</p>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>BASF 未填充允许应变 e0（Table IV-I）</td><td>PEI 9.8%（注 2）；PC 4%（注 1）–9.2%（注 2）；Acetal 7%（注 1）；Nylon 6（干态 DAM，注 4）8%（注 5）；PBT 8.8%（注 2）；PC/PET 5.8%（注 2）；ABS 6%–7%（注 3）</td><td>BASF 第 IV-4 页。注 1：屈服应变的 70%。注 5 还写：Mating Force 公式中 Nylon 6 应使用 4%</td></tr><tr><td>BASF 30% 玻纤允许应变</td><td>Acetal 2.0%；Nylon 6 2.1%（注 1）；PBT 2.0%；PET 1.5%（注 1）。表中 PEI、PC、PC/PET、ABS 的 30% 玻纤栏为空白</td><td>同上。空白表示该手册未在此格给出数字，不能自行补值</td></tr><tr><td>Bayer 一次装配、23 °C（Table 2）</td><td>未增强：Apec 高热 PC 4%；Bayblend PC/ABS 2.5%；Makroblend PC 共混 3.5%；Makrolon PC 4%。玻纤：Makrolon 10% 为 2.2%，20% 为 2.0%</td><td>Bayer 第 12 页</td></tr><tr><td>反复装配</td><td>Bayer 明确：频繁分离再扣合时，取表值的约 60%。例如该手册例题把 Bayblend 的 2.5% 用 0.6 后得到 1.5%，本篇只转述规则，不把 1.5% 当成所有材料的通例</td><td>Bayer Table 2 题注及后续例题</td></tr><tr><td>BASF 对「一次 vs 反复」</td><td>Table IV-I 本身没有写成「乘 60%」；Part VI 要求在预期很多次循环时按疲劳（S-N）校核</td><td>BASF 第 IV-4 页与 Part VI。与 Bayer 的 60% 规则不是同一条，分列</td></tr><tr><td>玻纤降低允许应变</td><td>两家表都显示：加入玻纤后允许应变降到约 2% 量级（各自牌号不同，不得平均）</td><td>Table IV-I 与 Table 2</td></tr><tr><td>变截面臂</td><td>Bayer：臂厚线性减到根部厚度的一半，与等截面相比，允许挠度可提高 60% 以上</td><td>Bayer 第 12 页正文。这里的 60% 是挠度增益，不要与「反复装配取 60% 应变」混淆</td></tr></tbody></table></div>
+<blockquote><p>Think Plastics 等二手文若只是转述 BASF 数字，不能算第三家机构；本篇不以这类二手文的独特数字为依据。MIT 转载的是 Bayer 手册，不是 BASF 手册，故可作为与 BASF 独立的第二机构。</p></blockquote>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把材料选择和倒扣量直接连到可查的允许应变表，便于在方案阶段排除「倒扣过大」</li><li>一次装配与反复开合分开校核，避免用一次性装上的经验去做电池盖、维修盖</li><li>两家手册都指出玻纤会显著降低允许变形，这是选增强料时必须先问的问题</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>表值是指南，不是某一具体牌号在某一温度、湿度下的保证值；最终仍要回到该牌号的屈服应变、断裂伸长和供应商数据</li><li>BASF 与 Bayer 的材料名称、测试条件和一次/反复规则都不相同，不能合成一张「通用百分比表」</li><li>只校应变、不校根部圆角和疲劳，仍可能在后期开裂（见库内根部圆角与疲劳篇）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>设计检查表分成两栏：一次装配允许应变、反复开合允许应变（或疲劳），不要只填一个百分数</li><li>选玻纤料时先把允许应变降到手册给出的约 2% 量级再反推倒扣，不够就加长臂、改 U/L 形，而不是硬留大倒扣</li><li>引用数字时写明「BASF Table IV-I」或「Bayer Table 2、23 °C、一次装配」，两家不一致就并列</li><li>Nylon 6 在 BASF 表里有 8%（注 5）和 Mating Force 用 4% 的区分，引用时不要漏注</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/卡扣三种基本形式：悬臂、环形、扭转.html">卡扣三种基本形式：悬臂、环形、扭转</a></th><th><a href="../cases/卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）.html">卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）</a></th></tr></thead><tbody><tr><td>对象</td><td>一次/反复装配的允许应变与材料、玻纤影响</td><td>三类卡扣的几何分类</td><td>根部圆角与疲劳</td></tr><tr><td>关键参数</td><td>BASF e0 与 Bayer Table 2 分列；反复装配 Bayer 取约 60%</td><td>不以应变表为主线</td><td>R/t 至少 50%（该篇来源）</td></tr><tr><td>关系</td><td>本篇</td><td>分类背景，不重写定义</td><td>可对照阅读，但本篇不重写圆角规则</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/卡扣三种基本形式：悬臂、环形、扭转.html">卡扣三种基本形式：悬臂、环形、扭转</a></li><li><a href="../cases/卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）.html">卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）</a></li><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/带解锁拨杆或让位孔的可拆悬臂卡扣：用拨杆、工具孔或侧向让位主动抬起卡钩.html">带解锁拨杆或让位孔的可拆悬臂卡扣：用拨杆、工具孔或侧向让位主动抬起卡钩</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://productdesignonline.com/wp-content/uploads/2019/08/Snap-Fit-Design-Manual.pdf" target="_blank" rel="noopener noreferrer">BASF《Snap-Fit Design Manual》</a>。2026-11-28 打开 24 页 PDF，核对 Table IV-I 未填充与 30% 玻纤允许应变、注释（含 Nylon 6 的 DAM 与 Mating Force 用 4%）、以及 Part VI 对疲劳的要求。配图渲染自第 IV-4 页。</li><li>第二独立机构：<a href="https://fab.cba.mit.edu/classes/S62.12/people/vernelle.noel/Plastic_Snap_fit_design.pdf" target="_blank" rel="noopener noreferrer">Bayer《Snap-Fit Joints for Plastics》</a>（MIT 课程站点转载的 Bayer 手册，26 页）。2026-11-28 打开 PDF，核对 Table 2、23 °C、一次装配值、频繁开合约取 60%、玻纤料约取断裂伸长一半，以及变截面臂使允许挠度提高 60% 以上。该转载与 BASF 手册不是同一文件、不是同一公司，可作为第二机构；若只转载 BASF 则不能这样算。</li><li>Covestro 官方 PDF 链接此前为登录墙或非 PDF 页面，本篇不以那份失效文件为依据。Think Plastics 等二手文未作为独立参数来源。</li><li>核实：2026-11-28 打开上述两份 PDF。对照库内分类篇与根部圆角篇，只讨论允许应变和材料，不重写三类定义或圆角规则。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>卡扣</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>注塑外壳与盖板</li><li>需要按材料校核倒扣量的悬臂卡扣</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>BASF 表列：PEI、PC、POM（Acetal）、尼龙 6、PBT、PC/PET、ABS、PET 及其 30% 玻纤料；Bayer/Covestro 表列：Apec、Bayblend、Makroblend、Makrolon 及其玻纤料</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>注塑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://productdesignonline.com/wp-content/uploads/2019/08/Snap-Fit-Design-Manual.pdf" target="_blank" rel="noopener noreferrer">https://productdesignonline.com/wp-content/uploads/2019/08/Snap-Fit-Design-Manual.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://fab.cba.mit.edu/classes/S62.12/people/vernelle.noel/Plastic_Snap_fit_design.pdf" target="_blank" rel="noopener noreferrer">https://fab.cba.mit.edu/classes/S62.12/people/vernelle.noel/Plastic_Snap_fit_design.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">允许应变</span><span class="chip">悬臂卡扣</span><span class="chip">玻纤</span><span class="chip">一次装配</span><span class="chip">反复装配</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/卡扣三种基本形式：悬臂、环形、扭转.html">卡扣三种基本形式：悬臂、环形、扭转</a></li><li><a href="../cases/卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）.html">卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）</a></li><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/带解锁拨杆或让位孔的可拆悬臂卡扣：用拨杆、工具孔或侧向让位主动抬起卡钩.html">带解锁拨杆或让位孔的可拆悬臂卡扣：用拨杆、工具孔或侧向让位主动抬起卡钩</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

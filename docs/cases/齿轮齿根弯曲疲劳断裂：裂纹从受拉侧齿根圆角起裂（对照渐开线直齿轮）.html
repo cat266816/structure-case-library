@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>齿轮齿根弯曲疲劳断裂：裂纹从受拉侧齿根圆角起裂（对照渐开线直齿轮） · 结构设计案例库</title>
+  <meta name="description" content="轮齿在交变切向力下像悬臂梁一样弯曲，最大拉应力出现在工作齿侧的齿根圆角；圆角过小或未按弯曲强度校核时，裂纹由此起裂并导致断齿，不能只靠模数定义来保证安全。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>齿轮齿根弯曲疲劳断裂：裂纹从受拉侧齿根圆角起裂（对照渐开线直齿轮）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>齿轮齿根弯曲疲劳断裂：裂纹从受拉侧齿根圆角起裂（对照渐开线直齿轮）</h1>
+      <p class="lede">轮齿在交变切向力下像悬臂梁一样弯曲，最大拉应力出现在工作齿侧的齿根圆角；圆角过小或未按弯曲强度校核时，裂纹由此起裂并导致断齿，不能只靠模数定义来保证安全。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/gear-root-ydeltrelt.jpg" alt="gear-root-ydeltrelt.jpg"></figure>
+<p><em>图源：嘉立创 FA 机械设计手册《相对齿根圆角敏感系数 YδrelT》（GB/T 3480—1997 解读）https://www.jlcfa.com/mcbook/14174.htm；图中给出齿根过渡半径 ρF、齿根圆角参数 qs，以及试验齿轮 qsT = 2.5 处 YδrelT = 1。</em></p>
+<figure><img src="../images/gear-khk-yf-chart.jpg" alt="gear-khk-yf-chart.jpg"></figure>
+<p><em>图源：KHK《齿轮的强度》https://khkchilun.com/gearknowledge/gear_technical_reference/gear-strength-and-gear-durability.html 图 10.1；齿形系数 YF 与当量齿数、变位系数的关系，图注给出刀具圆角半径 r = 0.375 mn（αn = 20°）。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从啮合点的切向力，经轮齿到达齿根过渡圆角，再进入轮缘和轮毂</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>齿面啮合点</td><td>配对齿轮材料</td><td>KHK 摘录的 JGMA 401-01 适用范围：模数 1.5～25 mm，节圆直径 25～3200 mm</td><td>齿面接触传切向力 Ft</td><td>KHK《弯曲强度计算公式》适用围</td></tr><tr><td>L2</td><td>轮齿（悬臂梁）</td><td>同上</td><td>齿顶高 1.00 mn、齿根高 1.25 mn（KHK 图 10.1 的前提）</td><td>与轮缘一体</td><td>KHK 图 10.1 图注</td></tr><tr><td>L3</td><td>齿根过渡圆角</td><td>同上</td><td>KHK 图注刀具圆角半径 r = 0.375 mn；手册用 qs = sFn / (2ρF) 描述实际圆角</td><td>滚刀或插齿刀尖圆角生成</td><td>KHK 图 10.1；嘉立创手册图 1</td></tr><tr><td>L4</td><td>轮缘与轮毂</td><td>来源未给出单一结构</td><td>来源未给出</td><td>轴或键、过盈等，本篇不展开</td><td>—</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  F[&quot;啮合切向力 Ft&quot;] --&gt; T[&quot;轮齿弯曲&quot;]
+  T --&gt; R[&quot;受拉侧齿根圆角&quot;]
+  R --&gt;|&quot;交变拉应力超限则起裂&quot;| C[&quot;齿根疲劳断齿&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>主动齿轮</td><td>1</td><td>输入转矩，轮齿受弯曲</td><td>由许用齿根弯曲应力表选定</td><td>KHK 表 10.5～10.9 一类</td></tr><tr><td>从动齿轮</td><td>1</td><td>输出，同样要校核齿根</td><td>同上，两轮分别计算</td><td>KHK：σF ≤ σFlim 对所计算齿轮成立</td></tr><tr><td>轴与轴承</td><td>来源未给出</td><td>承受径向力和轴向力（斜齿轮）</td><td>来源未给出</td><td>本篇不展开轴系</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按配对模数、压力角和变位加工齿形，并控制刀具或砂轮形成的齿根圆角（KHK 图 10.1 以 αn = 20°、r = 0.375 mn 为例）。</li><li>按中心距和侧隙安装；侧隙和模数定义见库内「渐开线直齿轮」篇，本篇不重写。</li><li>按工况确定过载系数 KO、动载系数 KV 等，再校核 σF ≤ σFlim，且齿根安全系数 SF 至少为 1.2（KHK）。</li></ol>
+<blockquote><p>装配细节随减速箱而异；上列为强度页能够核实的步骤。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：端面啮合节圆上的切向力 Ft 使轮齿弯曲。KHK 要求 Ft ≤ Ftlim，且由 Ft 求得的齿根应力 σF ≤ 容许齿根弯曲应力 σFlim。</li><li><strong>运动关系</strong>：轮齿进入和退出啮合时，工作齿侧齿根圆角承受交变拉应力。嘉立创手册把齿根圆角敏感系数定义为：轮齿折断时，齿根处理论应力集中超过实际应力集中的程度；相对系数 YδrelT 是所计算齿轮与试验齿轮（qsT = 2.5）的比值。</li><li><strong>失效风险</strong>：圆角过小（ρF 小，qs 大）会提高应力集中。渗碳层过薄、淬裂或淬火不均会使 σFlim 显著下降（KHK 表注）。双向受载时，KHK 要求把表中的 σFlim 取为原来的 2/3。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>弯曲强度条件</td><td>Ft ≤ Ftlim，且 σF ≤ σFlim</td><td>KHK，JGMA 401-01:1974</td></tr><tr><td>齿根安全系数</td><td>SF 最少要在 1.2 以上</td><td>KHK (3)-9</td></tr><tr><td>许用应力的含义</td><td>负载方向一定时，σFlim 是材料脉动拉伸疲劳极限除以应力集中系数 1.4；双向受载取表值的 2/3</td><td>KHK (3)-10</td></tr><tr><td>JGMA 摘录适用范围</td><td>模数 1.5～25 mm，节圆直径 25～3200 mm，圆周速度 25 m/s 以下，转速 3600 rpm 以下</td><td>KHK</td></tr><tr><td>图 10.1 几何前提</td><td>αn = 20°，齿顶高 1.00 mn，齿根高 1.25 mn，刀具圆角半径 r = 0.375 mn</td><td>KHK 图 10.1</td></tr><tr><td>齿根圆角参数</td><td>qs = sFn / (2ρF)；试验齿轮 qsT = 2.5</td><td>嘉立创手册图 1 与正文</td></tr><tr><td>持久寿命近似</td><td>当 1.5＜qs＜4 时，持久寿命的 YδrelT 可近似取 1，误差不超过 5%</td><td>嘉立创手册</td></tr><tr><td>标准差异</td><td>KHK 按 JGMA 401-01；手册该页按 GB/T 3480—1997。两套系数体系不折中、不混用</td><td>两来源分列</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用齿根弯曲强度把「会不会断齿」从定性判断变成可校核的条件</li><li>增大刀尖圆角、控制 qs，可以直接降低齿根应力集中</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>只校核接触强度或只给定模数，并不保证齿根疲劳安全</li><li>热处理缺陷会明显降低许用应力</li><li>JGMA 与 GB/T 3480 的系数定义不同，不能把两家数字拼成一条公式</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>画齿根过渡时先确认实际 ρF 或刀具圆角，再进入弯曲强度校核，而不是只查模数</li><li>单向和双向受载要用不同的 σFlim（双向取 2/3）</li><li>SF 不要低于 1.2</li><li>与库内「渐开线直齿轮」篇对照：那篇定义模数、压力角和侧隙；本篇补上齿根圆角与弯曲疲劳，不重写啮合几何定义</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></th><th><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></th></tr></thead><tbody><tr><td>对象</td><td>齿根弯曲疲劳断齿</td><td>啮合几何定义</td><td>斜齿轮轴向力</td></tr><tr><td>焦点</td><td>齿根圆角、σF 与 σFlim</td><td>模数、压力角、侧隙</td><td>螺旋角与轴承</td></tr><tr><td>关系</td><td>本篇</td><td>对照，不重写定义</td><td>斜齿轮同样要做齿根校核，本篇不展开轴向力</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担.html">行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://khkchilun.com/gearknowledge/gear_technical_reference/gear-strength-and-gear-durability.html" target="_blank" rel="noopener noreferrer">KHK《齿轮的强度》</a>（日本小原齿轮工业中文官网，摘录 JGMA 401-01:1974）。2026-11-28 打开页面，核对弯曲强度条件、SF≥1.2、σFlim 含义、双向受载取 2/3，以及图 10.1 的刀具圆角。未转抄页面上的联系电话。</li><li>第二独立机构：<a href="https://www.jlcfa.com/mcbook/14174.htm" target="_blank" rel="noopener noreferrer">嘉立创 FA 机械设计手册《相对齿根圆角敏感系数 YδrelT》</a>（GB/T 3480—1997 解读）。2026-11-28 打开并下载图 1，核对 qs、qsT = 2.5，以及 1.5＜qs＜4 时 YδrelT 近似为 1 的说明。未与 JGMA 公式折中。</li><li>齿轮传动网与减速机信息网相关页打开失败（HTTP 500），未引用。HSM University 页面已打开，但未将其未交叉验证的数字写入正文。</li><li>核实：2026-11-28 打开上述页面。对照库内渐开线直齿轮篇，只讨论齿根弯曲疲劳，不重写模数定义。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>齿轮传动</li><li>反面案例</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>圆柱齿轮与斜齿轮动力传动</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>调质钢、渗碳淬火钢、氮化钢等（随许用应力表）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>滚齿或插齿</li><li>渗碳、感应或氮化（可选）</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://khkchilun.com/gearknowledge/gear_technical_reference/gear-strength-and-gear-durability.html" target="_blank" rel="noopener noreferrer">https://khkchilun.com/gearknowledge/gear_technical_reference/gear-strength-and-gear-durability.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.jlcfa.com/mcbook/14174.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/14174.htm</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">齿根</span><span class="chip">弯曲疲劳</span><span class="chip">圆角</span><span class="chip">齿轮</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担.html">行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

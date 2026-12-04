@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照 DualSense 蜗杆与滚珠丝杠） · 结构设计案例库</title>
+  <meta name="description" content="蜗轮蜗杆的自锁是指无法从蜗轮反向驱动蜗杆；导程角越小、蜗杆头数越少或分度圆越大，越容易自锁，但它依赖摩擦，稳定性不高，重要防逆转场合应另加制动。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照 DualSense 蜗杆与滚珠丝杠）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照 DualSense 蜗杆与滚珠丝杠）</h1>
+      <p class="lede">蜗轮蜗杆的自锁是指无法从蜗轮反向驱动蜗杆；导程角越小、蜗杆头数越少或分度圆越大，越容易自锁，但它依赖摩擦，稳定性不高，重要防逆转场合应另加制动。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/worm-lead-angle.jpg" alt="worm-lead-angle.jpg"></figure>
+<p><em>图源：KHK《蜗轮蜗杆的自锁原理》https://khkchilun.com/gearknowledge/gears-qanda/worm-gears-selflock.html；导程角示意。</em></p>
+<figure><img src="../images/worm-small-lead-angle.jpg" alt="worm-small-lead-angle.jpg"></figure>
+<p><em>图源：同上；导程角小时回转力小于摩擦，发生自锁。</em></p>
+<figure><img src="../images/worm-large-lead-angle.jpg" alt="worm-large-lead-angle.jpg"></figure>
+<p><em>图源：同上；导程角大时回转力大于摩擦，不能自锁。</em></p>
+<figure><img src="../images/worm-friction-angle.jpg" alt="worm-friction-angle.jpg"></figure>
+<p><em>图源：BJ-Gear 技术文 https://www.bj-gear.com/about-bj-gear/information-centre/technical-knowledge-base/how-to-interpret-the-self-locking-mechanism-of-worm-gearboxes；用静摩擦角与螺旋角比较自锁条件。</em></p>
+<figure><img src="../images/worm-vs-ballscrew-contact.jpg" alt="worm-vs-ballscrew-contact.jpg"></figure>
+<p><em>图源：KHK 同页；滚珠丝杠为滚动接触，摩擦系数小，通常不能自锁。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从输入蜗杆到输出蜗轮（轴交角通常为 90°）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（输入）</td><td>蜗杆（1～2 头常见）</td><td>KHK 例：S45C、SCM440、SUS303 等</td><td>模数 0.5～6（KHK 标准系列）</td><td>轴承支承，主动旋转</td><td>KHK 样本技术页；自锁页</td></tr><tr><td>L2</td><td>齿面啮合（滑动接触）</td><td>蜗杆钢 + 蜗轮铜或铸铁等</td><td>导程角随头数与分度圆变化</td><td>齿面摩擦与法向力</td><td>KHK 自锁页；样本「自锁」节</td></tr><tr><td>L3（输出）</td><td>蜗轮</td><td>KHK 例：铝青铜 CAC702、磷青铜 CAC502、铸铁 FC200、MC901 等</td><td>减速比 1/10～1/120（KHK 标准系列）</td><td>输出轴</td><td>KHK 样本</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  W[&quot;蜗杆（输入）&quot;] --&gt; G[&quot;蜗轮（输出）&quot;]
+  G --&gt;|&quot;反向驱动时：若回转力小于摩擦则自锁&quot;| W
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>蜗杆</td><td>1</td><td>主动件，以导程角把转动传给蜗轮</td><td>钢或不锈钢（系列而定）</td><td>KHK 样本与自锁页</td></tr><tr><td>蜗轮</td><td>1</td><td>从动件，得到大减速比</td><td>铜合金、铸铁或塑料等</td><td>KHK 样本</td></tr><tr><td>轴承与箱体</td><td>来源未给出（随减速箱而异）</td><td>支承并承受轴向力</td><td>来源未给出</td><td>BJ-Gear 讨论减速箱整体自锁，未给具体轴承型号</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按配对系列把蜗杆与蜗轮装到轴交角为 90° 的箱体或支架上（KHK 样本写明轴角 90° 的力关系）。</li><li>调整中心距与侧隙；KHK 双导程系列可通过蜗杆轴向移动调整侧隙。</li><li>按规定润滑。润滑会改变摩擦系数，从而改变自锁倾向（KHK 自锁页）。</li></ol>
+<blockquote><p>装配细节以具体减速箱为准；上列为样本与原理页能够核实的步骤。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：蜗杆主动时，轴交角 90° 的副中，蜗杆轴向力与蜗轮圆周力大小相同、方向相反（KHK 样本）。反向时，若沿齿面的回转分力小于摩擦力，蜗轮推不动蜗杆，即自锁。</li><li><strong>运动关系</strong>：减速比一般等于蜗轮齿数除以蜗杆头数。头数越多或分度圆越小时，导程角越大，越不容易自锁；头数少、分度圆大则导程角小，更容易自锁（KHK 自锁页）。BJ-Gear 写明：自锁讨论的是静态工况——在输出轴上施加扭矩时，输出轴转不动蜗杆。理论上，当静摩擦角大于蜗杆螺旋角时，蜗杆副自锁。</li><li><strong>失效风险</strong>：KHK 指出自锁依赖摩擦系数，稳定性低：同一导程角下，μ 较小的材料组合更不易自锁（铁–铁约 0.3，铁–铝青铜约 0.2，铁–磷青铜约 0.15）；运转中是动摩擦，速度越高摩擦系数越低；振动时可能逆转；齿面越光滑（如磨齿）越不易自锁。样本还写：一般情况下单头蜗杆位移角为 4° 以下时开始自锁，但自锁还受材料、加工精度、轴承种类、润滑等影响，不是仅仅由导程角决定；若要彻底防止逆转，应与其他制动机构并行使用。BJ-Gear 也指出，人们有时想靠自锁省掉制动系统，尤其在举升或保位场合，但自锁是静态条件下的现象。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>自锁定义</td><td>不能从蜗轮驱动蜗杆</td><td>KHK 自锁页；样本；BJ-Gear</td></tr><tr><td>导程角趋势</td><td>导程角越小越容易自锁；头数少、分度圆大则导程角更小</td><td>KHK 自锁页</td></tr><tr><td>经验界限</td><td>一般情况下，单头蜗杆位移角 4° 以下时开始自锁</td><td>KHK 样本技术页</td></tr><tr><td>材料摩擦系数（例）</td><td>铁与铁约 0.3；铁与铝青铜约 0.2；铁与磷青铜约 0.15</td><td>KHK 自锁页</td></tr><tr><td>与滚珠丝杠对照</td><td>滚珠丝杠螺纹部是滚动接触，摩擦系数小，通常不自锁</td><td>KHK 自锁页「其他」</td></tr><tr><td>KHK 标准系列范围</td><td>模数 0.5～6，减速比 1/10～1/120</td><td>KHK 蜗轮蜗杆技术样本</td></tr><tr><td>安全用法</td><td>彻底防逆转时不要只靠自锁，应另加制动</td><td>KHK 样本</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>单级即可得到大减速比，结构紧凑，常用于定位、翻转和举升保持</li><li>在满足自锁条件时，可在断电后由摩擦保持位置（静态）</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>自锁靠摩擦，受材料、润滑、速度、振动和齿面粗糙度影响，不能当作可靠的安全制动</li><li>齿面以滑动为主，效率通常低于滚动传动</li><li>磨齿、高速或低摩擦材料组合会削弱自锁</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要保位时，先按导程角、头数和材料组合判断是否容易自锁，再在重要场合并联制动器或逆止器</li><li>不要把滚珠丝杠的滚动螺旋当成同样可以自锁的结构</li><li>写清润滑和磨齿会降低摩擦系数，避免把样本里「4° 以下」理解成充分必要条件</li><li>与库内 DualSense 扳机的塑料蜗杆对照：那里用蜗杆做力反馈减速，来源并未给出自锁校核；本篇补上自锁条件和边界</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/DualSense%20自适应扳机：电机%2B蜗杆的力反馈机构.html">DualSense 自适应扳机：电机+蜗杆的力反馈机构</a></th><th><a href="../cases/滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）.html">滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）</a></th></tr></thead><tbody><tr><td>对象</td><td>蜗轮蜗杆的自锁条件</td><td>手柄扳机里的电机+蜗杆+摆臂</td><td>滚动螺旋进给</td></tr><tr><td>接触</td><td>齿面滑动</td><td>塑料蜗杆与圆形齿轮</td><td>钢珠滚动</td></tr><tr><td>能否自锁</td><td>小导程角时可能，但不稳定</td><td>来源未做自锁校核</td><td>KHK 明确：通常不能自锁</td></tr><tr><td>关系</td><td>本篇</td><td>同一类蜗杆传动的产品应用，不重写扳机模块</td><td>用滚动接触对照本篇</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/DualSense%20自适应扳机：电机%2B蜗杆的力反馈机构.html">DualSense 自适应扳机：电机+蜗杆的力反馈机构</a></li><li><a href="../cases/滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）.html">滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）</a></li><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://khkchilun.com/gearknowledge/gears-qanda/worm-gears-selflock.html" target="_blank" rel="noopener noreferrer">KHK《蜗轮蜗杆的自锁原理》</a>（日本小原齿轮工业中文官网，齿轮 Q&amp;A）。2026-11-28 打开页面，核对自锁定义、导程角与头数/分度圆的关系、三种材料组合的摩擦系数例、速度/振动/磨齿的影响，以及与滚珠丝杠滚动接触的对照。未转抄页面上的联系电话与邮箱。</li><li>补充来源：<a href="https://khkchilun.com/pdf/vol3/worm-tech.pdf" target="_blank" rel="noopener noreferrer">KHK 蜗轮蜗杆技术样本 PDF</a>。2026-11-28 打开，核对标准系列模数与减速比范围、轴角 90° 的力关系，以及「单头、位移角 4° 以下开始自锁、但不能只由导程角决定、彻底防逆转应并用制动」的原文。</li><li>第二独立机构：<a href="https://www.bj-gear.com/about-bj-gear/information-centre/technical-knowledge-base/how-to-interpret-the-self-locking-mechanism-of-worm-gearboxes" target="_blank" rel="noopener noreferrer">BJ-Gear《How to interpret the self-locking mechanism of worm gearboxes》</a>（丹麦 BJ-Gear A/S）。2026-11-28 打开，核对自锁是静态现象、输出轴扭矩无法反驱蜗杆的定义，以及「静摩擦角大于蜗杆螺旋角」的理论条件。未把 BJ-Gear 与 KHK 的数字合并。</li><li>核实：2026-11-28 打开上述页面与 PDF。对照库内 DualSense 蜗杆篇，只讨论自锁条件差异，不重写扳机结构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>定位与举升机构</li><li>蜗轮蜗杆减速箱</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>蜗杆常用钢（如 S45C、SCM440、SUS303）</li><li>蜗轮常用铜合金或铸铁、尼龙（KHK 系列）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>切削或滚压</li><li>磨齿（部分系列）</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://khkchilun.com/gearknowledge/gears-qanda/worm-gears-selflock.html" target="_blank" rel="noopener noreferrer">https://khkchilun.com/gearknowledge/gears-qanda/worm-gears-selflock.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://khkchilun.com/pdf/vol3/worm-tech.pdf" target="_blank" rel="noopener noreferrer">https://khkchilun.com/pdf/vol3/worm-tech.pdf</a></li><li><a class="source-link" href="https://www.bj-gear.com/about-bj-gear/information-centre/technical-knowledge-base/how-to-interpret-the-self-locking-mechanism-of-worm-gearboxes" target="_blank" rel="noopener noreferrer">https://www.bj-gear.com/about-bj-gear/information-centre/technical-knowledge-base/how-to-interpret-the-self-locking-mechanism-of-worm-gearboxes</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">蜗杆</span><span class="chip">自锁</span><span class="chip">导程角</span><span class="chip">摩擦</span><span class="chip">减速</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/DualSense%20自适应扳机：电机%2B蜗杆的力反馈机构.html">DualSense 自适应扳机：电机+蜗杆的力反馈机构</a></li><li><a href="../cases/滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）.html">滚珠丝杠：回珠器让钢珠在螺母内无限循环（对照滑动丝杠与蜗杆自锁）</a></li><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

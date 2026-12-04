@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿 · 结构设计案例库</title>
+  <meta name="description" content="一对渐开线直齿轮要能正确啮合，首先要模数相同、压力角相同（常用 20°）；全齿高齿形里齿顶高 1.00m、齿根高 1.25m、顶隙 0.25m，圆周侧隙则是保证平稳啮合所必需的齿面间隙，不是加工错误。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</h1>
+      <p class="lede">一对渐开线直齿轮要能正确啮合，首先要模数相同、压力角相同（常用 20°）；全齿高齿形里齿顶高 1.00m、齿根高 1.25m、顶隙 0.25m，圆周侧隙则是保证平稳啮合所必需的齿面间隙，不是加工错误。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/involute-gear-mesh.jpg" alt="involute-gear-mesh.jpg"></figure>
+<p><em>图源：KHK《齿轮的齿形》https://khkchilun.com/gearknowledge/gear_technical_reference/involute_gear_profile.html；渐开线齿轮啮合。</em></p>
+<figure><img src="../images/involute-tooth-depth.jpg" alt="involute-tooth-depth.jpg"></figure>
+<p><em>图源：KHK《齿轮的基本用语和尺寸计算》图 2.4；齿顶高、齿根高与齿厚。</em></p>
+<figure><img src="../images/involute-tip-clearance.jpg" alt="involute-tip-clearance.jpg"></figure>
+<p><em>图源：同上图 2.8；顶隙。</em></p>
+<figure><img src="../images/gear-circumferential-backlash.jpg" alt="gear-circumferential-backlash.jpg"></figure>
+<p><em>图源：KHK《齿轮的侧隙》https://khkchilun.com/gearknowledge/gear_technical_reference/gear-backlash.html；圆周方向侧隙示意。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>一对标准直齿轮按分度圆相切安装</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>小齿轮</td><td>按系列</td><td>d1 = z1 m</td><td>轴</td><td>KHK 用语页</td></tr><tr><td>L2</td><td>啮合齿面（渐开线）</td><td>—</td><td>压力角常用 20°；齿距 p = π m</td><td>滚动加滑动</td><td>KHK 齿形页、用语页</td></tr><tr><td>L3</td><td>大齿轮</td><td>按系列</td><td>d2 = z2 m；中心距 a = (d1+d2)/2</td><td>轴</td><td>KHK 用语页</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  M[&quot;模数 m、压力角 α、齿数 z&quot;] --&gt; D[&quot;分度圆 d = z m&quot;]
+  D --&gt; A[&quot;中心距 a = (d1+d2)/2&quot;]
+  D --&gt; H[&quot;齿顶高 1.00m，齿根高 1.25m，顶隙 0.25m&quot;]
+  A --&gt; J[&quot;圆周侧隙 jt，保证圆滑啮合&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>直齿轮副</td><td>2</td><td>平行轴定比传动</td><td>按系列</td><td>KHK</td></tr><tr><td>轴与轴承</td><td>各 2</td><td>保证中心距</td><td>来源未给出</td><td>KHK 中心距定义</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>选用模数相同、压力角相同的一对齿轮（KHK 齿形页）。</li><li>按 d = z m 和 a = (d1+d2)/2 确定中心距；若用增大中心距的方法得到侧隙，径向与圆周侧隙会一起变化（KHK 侧隙页）。</li><li>确认齿顶不会干涉：顶隙 c = 0.25 m（全齿高齿形）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：转矩经渐开线齿面传递，作用线沿啮合线（压力角方向）。标准直齿轮没有由螺旋角引起的轴向力（对照斜齿轮篇）。</li><li><strong>运动关系</strong>：速比等于齿数反比。渐开线的特点是中心距略有变化时仍能保持定传动比（KHK 齿形页所论渐开线啮合性质）。维基把齿廓定义为基圆上一条绷紧的线向外展开所形成的渐开线：啮合点沿两基圆的公切线（啮合线）移动，法向力始终沿这条作用线。因此，只要压力角和齿距（模数）相同，任意齿数的两只渐开线直齿轮都可以正确啮合，齿形不必为每一对齿轮单独设计。该条目配图算例为 z1=20、z2=50、α=20°、变位系数均为 0，重合度 ε=1.656（ISO 53:1998），仅作该图标注，不是本库实测。</li><li><strong>失效风险</strong>：侧隙过小会卡死或噪声大，过大则换向冲击；模数或压力角不一致则不能正确啮合。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>三大基本参数</td><td>模数 m、压力角 α、齿数 z</td><td>KHK 用语页</td></tr><tr><td>常用压力角</td><td>一般采用 20°；以前 14.5° 曾很普及</td><td>KHK 用语页；维基算例亦为 20°</td></tr><tr><td>可互换啮合</td><td>相同压力角和齿距（模数）的渐开线直齿轮可任意配对，不必按对方齿数特制齿形</td><td>维基</td></tr><tr><td>维基算例</td><td>z1=20，z2=50，α=20°，x=0，ε=1.656（ISO 53:1998）</td><td>维基配图标注</td></tr><tr><td>齿距</td><td>p = π m；例 m=3 时 p=9.4248</td><td>KHK 用语页式 2.1</td></tr><tr><td>全齿高齿形</td><td>ha=1.00m，hf=1.25m，h=2.25m，c=0.25m，齿厚 s=πm/2</td><td>KHK 用语页式 2.4–2.7、2.12</td></tr><tr><td>直径</td><td>d=z m，da=d+2m，df=d−2.5m</td><td>KHK 用语页</td></tr><tr><td>中心距</td><td>a=(d1+d2)/2</td><td>KHK 用语页式 2.11</td></tr><tr><td>侧隙</td><td>圆周方向齿面间隙 jt；直齿轮法向侧隙 jn=jt·cosα</td><td>KHK 侧隙页</td></tr><tr><td>计算例</td><td>m=2，z1=20，z2=40 时 a=60，c=0.5</td><td>KHK 用语页</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用很少几个参数就能把一对齿轮定义清楚，便于标准化和互换</li><li>渐开线齿形对中心距误差不那么敏感</li><li>直齿轮没有斜齿那样的螺旋轴向力，支承更简单</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>重合度低于斜齿轮，高速时噪声和振动通常更大</li><li>必须保留侧隙，不能按「零间隙」去理解标准齿轮</li><li>小齿数时可能发生根切（KHK 齿形页有根切相关讨论时才引用；若该段未作为本篇摘录重点，则只提示需要查最小齿数，不编造齿数值）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先锁死模数和压力角，再谈齿数和中心距，不要混用 20° 与 14.5° 的齿条</li><li>侧隙是功能间隙，图纸上要写明，不要当成废品</li><li>用顶隙 0.25m 检查齿顶是否顶到对方齿根</li><li>这是后面斜齿、齿条、锥齿各篇的共同几何起点，不在那些篇里重复推导全套公式</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></th><th><a href="../cases/齿轮齿条：把齿轮的转动变成齿条的直线运动.html">齿轮齿条：把齿轮的转动变成齿条的直线运动</a></th></tr></thead><tbody><tr><td>运动</td><td>两轮转动</td><td>两轮转动，齿斜</td><td>一轮转动，一条直线移动</td></tr><tr><td>轴向力</td><td>无螺旋角引起的轴向力</td><td>Fx=Ft tanβ</td><td>直齿条与直齿轮配对时无此轴向力</td></tr><tr><td>关系</td><td>本篇（基础几何）</td><td>在本篇公式上增加螺旋角</td><td>把齿轮的分度圆「展成」直线齿条</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/齿轮齿条：把齿轮的转动变成齿条的直线运动.html">齿轮齿条：把齿轮的转动变成齿条的直线运动</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://khkchilun.com/gearknowledge/abc-b/basic-gear-terminology-calculation.html" target="_blank" rel="noopener noreferrer">KHK《齿轮的基本用语和尺寸计算》</a>。2026-11-28 打开，核对模数、压力角、齿数、齿高公式、直径、中心距、顶隙及计算例。</li><li>补充来源（同一厂家）：<a href="https://khkchilun.com/gearknowledge/gear_technical_reference/involute_gear_profile.html" target="_blank" rel="noopener noreferrer">《齿轮的齿形》</a>、<a href="https://khkchilun.com/gearknowledge/gear_technical_reference/gear-backlash.html" target="_blank" rel="noopener noreferrer">《齿轮的侧隙》</a>。2026-11-28 打开，核对渐开线啮合图和圆周侧隙定义。上述同属 KHK，不能当作第二机构。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Involute_gear" target="_blank" rel="noopener noreferrer">Wikipedia *Involute gear*</a>。2026-11-28 打开，核对基圆展开定义、啮合线为两基圆公切线，以及「相同压力角和齿距即可配对」的性质与配图算例。</li><li>核实：2026-11-28 打开上述页面并下载配图。本篇是库内齿轮几何的基础篇，不写成通用减速箱样本换皮。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>齿轮传动</li><li>减速箱</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出单一材料；按 KHK 系列选用</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>切削或磨削</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://khkchilun.com/gearknowledge/abc-b/basic-gear-terminology-calculation.html" target="_blank" rel="noopener noreferrer">https://khkchilun.com/gearknowledge/abc-b/basic-gear-terminology-calculation.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://khkchilun.com/gearknowledge/gear_technical_reference/involute_gear_profile.html" target="_blank" rel="noopener noreferrer">https://khkchilun.com/gearknowledge/gear_technical_reference/involute_gear_profile.html</a></li><li><a class="source-link" href="https://khkchilun.com/gearknowledge/gear_technical_reference/gear-backlash.html" target="_blank" rel="noopener noreferrer">https://khkchilun.com/gearknowledge/gear_technical_reference/gear-backlash.html</a></li><li><a class="source-link" href="https://en.wikipedia.org/wiki/Involute_gear" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Involute_gear</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">渐开线</span><span class="chip">模数</span><span class="chip">压力角</span><span class="chip">侧隙</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/齿轮齿条：把齿轮的转动变成齿条的直线运动.html">齿轮齿条：把齿轮的转动变成齿条的直线运动</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

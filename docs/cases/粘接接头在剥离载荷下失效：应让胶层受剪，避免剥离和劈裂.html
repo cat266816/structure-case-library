@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂 · 结构设计案例库</title>
+  <meta name="description" content="结构胶在剪切、拉伸或压缩下能把载荷铺到整条胶缝，但剥离和劈裂会把力集中在胶缝前缘；接头应改成受剪，而不是靠加长搭接或加厚胶层去硬抗剥离。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂</h1>
+      <p class="lede">结构胶在剪切、拉伸或压缩下能把载荷铺到整条胶缝，但剥离和劈裂会把力集中在胶缝前缘；接头应改成受剪，而不是靠加长搭接或加厚胶层去硬抗剥离。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/adhesive-joint-types-stress.jpg" alt="adhesive-joint-types-stress.jpg"></figure>
+<p><em>图源：Henkel / LOCTITE《Design Guide for Bonding Metals》第 4–5 页 https://dm.henkel-dam.com/is/content/henkel/Metal_Bonding_Guide.pdf；接头形式（搭接、对接、斜接、夹板等）以及剪切、剥离、劈裂、拉伸、压缩的应力分布。该页为跨页，已注明页码。</em></p>
+<figure><img src="../images/adhesive-max-shear-min-peel.jpg" alt="adhesive-max-shear-min-peel.jpg"></figure>
+<p><em>图源：同上，第 6 页；设计准则「尽量受剪、尽量避免剥离和劈裂」，以及增加胶接宽度比单纯加长搭接更有效。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从基材 A 穿过胶层到基材 B</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>基材 A</td><td>金属或其他被粘材料</td><td>来源未给出单一厚度；柔性或刚性决定是剥离还是劈裂</td><td>待粘表面</td><td>3M：柔性基材更容易形成剥离；两刚性基材形成劈裂</td></tr><tr><td>L2</td><td>胶层</td><td>结构胶，品种随选型</td><td>本页 3M 文与 Henkel 第 4–7 页未给出必须采用的胶厚数值</td><td>固化后的粘接</td><td>3M「Common Stress Types」；Henkel 金属粘接指南</td></tr><tr><td>L3</td><td>基材 B</td><td>同上</td><td>来源未给出</td><td>待粘表面</td><td>同上</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  subgraph good[&quot;宜采用&quot;]
+    S[&quot;剪切 / 拉伸 / 压缩：力铺满胶缝&quot;]
+  end
+  subgraph bad[&quot;应避免&quot;]
+    P[&quot;剥离或劈裂：力集中在前缘&quot;]
+  end
+  A[&quot;外载荷&quot;] --&gt; J[&quot;接头几何&quot;]
+  J --&gt; good
+  J --&gt; bad
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>被粘件 A、B</td><td>各 1</td><td>传递结构载荷</td><td>金属或其他基材</td><td>Henkel 指南适用金属粘接；3M 页讨论一般胶接与胶带</td></tr><tr><td>结构胶</td><td>1 层</td><td>在胶缝中传力</td><td>丙烯酸、环氧等，随选型</td><td>Henkel 后续章节分胶种；本篇只讨论接头受力形式</td></tr><tr><td>底涂或活化剂（可选）</td><td>随工艺</td><td>改善表面并控制定位时间</td><td>随胶种</td><td>Henkel 第 7 页起讨论活化剂，不是本篇重点</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按载荷方向选择接头形式：优先搭接、斜接、夹板或把 T 形、直角改成受剪的几何（Henkel 第 4 页给出对接、搭接、偏置、斜接、夹板、圆柱接头）。</li><li>做表面处理并涂胶、装配、固化。具体清洗、活化和夹持时间随胶种，本篇来源未把某一种胶的工艺写成通式。</li><li>避免把柔性件从一端掀起（剥离），也避免两块刚性件像撬棍一样从一端分开（劈裂）。</li></ol>
+<blockquote><p>来源给的是接头设计原则。若只有拆解照片而没有粘接工艺卡，不应补写未给出的固化时间。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：3M 写明，胶和胶带在二维、铺满胶缝的应力下表现最好，在一维、集中于前缘的应力下表现最差。剪切、拉伸、压缩都属于把力铺到整条胶缝；劈裂是两刚性件从一端撬开，另一端理论上应力为零；剥离同样集中在前缘，且因为有一件是柔性的，集中程度比劈裂更高。</li><li><strong>运动关系</strong>：静态接头无相对运动；若有振动、冲击或疲劳，3M 指出剥离/劈裂更容易导致过早失效。</li><li><strong>失效风险</strong>：对接、T 形或从边缘掀起的几何，会把工作载荷变成剥离或劈裂。Henkel 还指出：剪切应力在搭接两端更大，中间较小，所以加宽比单纯加长更有效。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>优先的应力类型</td><td>让大部分载荷进入拉伸、压缩或剪切</td><td>3M「Designing Adhesive Joints」；Henkel「Maximize Shear / Minimize Peel and Cleavage」</td></tr><tr><td>应避免的应力类型</td><td>剥离、劈裂；二者都把应力集中在胶缝前缘</td><td>3M；Henkel 第 5 页应力分布图</td></tr><tr><td>剥离与劈裂的差别</td><td>劈裂：两件都刚；剥离：一件柔性，前缘集中更严重</td><td>3M</td></tr><tr><td>宽度优于单纯加长</td><td>增加胶接宽度，而不是只加长搭接；加长时两端应力集中区并不按比例增强</td><td>Henkel 第 6 页「Joint Width More Important Than Overlap」</td></tr><tr><td>压缩与拉伸</td><td>在多数胶膜中，抗压通常大于抗拉；受压的接头比受拉更不容易失效</td><td>Henkel 第 6 页</td></tr><tr><td>胶层厚度</td><td>本篇所打开的 3M 应力类型页与 Henkel 第 4–7 页均未给出必须采用的胶厚，写「来源未给出」</td><td>不引用未打开页上的独家数字</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把载荷改成剪切或压缩后，整条胶缝都能参与工作，接头可以做得更轻、少钻孔</li><li>用宽度而不是盲目加长，可以更有效地提高剪切承载力</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>许多传统钣金接头（对接、T 形、从边缘掀起的包边）天生带剥离或劈裂，必须改几何，而不是只换更强的胶</li><li>振动、冲击和疲劳会放大前缘集中，剥离接头尤其不适合这类工况（3M）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>画接头时先问：载荷是铺满胶缝，还是从一端掀开？若是后者，先改成搭接、斜接、套接或加翻边，再选胶</li><li>要提高剪切承载力时优先加宽，而不是只加长搭接</li><li>不要把未给出的胶厚或某个营销页上的「最佳厚度」写进本篇</li><li>与库内头盔弧面胶带篇对照：那篇讲可适形泡沫胶带和固化时间；本篇补上剥离/剪切的受力原则，不重写那条产品</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/头盔弧面粘贴底座：可适形丙烯酸泡沫胶带与固化时间.html">头盔弧面粘贴底座：可适形丙烯酸泡沫胶带与固化时间</a></th><th><a href="../cases/塑料件超声波焊接：导熔线、焊筋与溢胶槽.html">塑料件超声波焊接：导熔线、焊筋与溢胶槽</a></th></tr></thead><tbody><tr><td>对象</td><td>胶层受剥离开裂</td><td>弧面胶带粘接</td><td>超声焊接</td></tr><tr><td>关键</td><td>避免剥离/劈裂，改受剪</td><td>适形与固化时间</td><td>导熔线和焊筋</td></tr><tr><td>关系</td><td>本篇</td><td>同属粘接，不重写胶带工艺</td><td>对照另一种连接，不混为一谈</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/头盔弧面粘贴底座：可适形丙烯酸泡沫胶带与固化时间.html">头盔弧面粘贴底座：可适形丙烯酸泡沫胶带与固化时间</a></li><li><a href="../cases/拉伸释放电池胶：沿长度方向拉出颈缩失粘，避免弯折电芯.html">拉伸释放电池胶：沿长度方向拉出颈缩失粘，避免弯折电芯</a></li><li><a href="../cases/塑料件超声波焊接：导熔线、焊筋与溢胶槽.html">塑料件超声波焊接：导熔线、焊筋与溢胶槽</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/science-of-adhesion/common-stress-types-adhesive-joints/" target="_blank" rel="noopener noreferrer">3M《Common Stress Types in Adhesive Joints》</a>。2026-11-28 直接抓取被 403 后，改用 WebFetch 打开同一 URL，核对五种应力、剥离与劈裂的差别，以及「振动、冲击或疲劳下剥离/劈裂易过早失效」。未把页面上的电话写入正文。</li><li>第二独立机构：<a href="https://dm.henkel-dam.com/is/content/henkel/Metal_Bonding_Guide.pdf" target="_blank" rel="noopener noreferrer">Henkel / LOCTITE《Design Guide for Bonding Metals》</a>。2026-11-28 打开 PDF 并渲染第 4–7 页，核对接头类型、应力分布图，以及「尽量受剪、避免剥离/劈裂、宽度重于搭接长度」。loctitex.com 上的 Loctite 手册与 Henkel 属同一机构，不另计为独立来源。MIT 2.70 讲义打开后是螺栓接合，不是胶接，已排除。</li><li>核实：2026-11-28 打开上述页面与 PDF。未把未在这两份资料中出现的胶厚数字写进正文。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>粘接</li><li>反面案例</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>结构胶金属接头</li><li>搭接与T形粘接件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>结构胶（丙烯酸、环氧等，随胶种）</li><li>被粘金属或刚性/柔性基材</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>胶接</li><li>表面处理与固化（随胶种）</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/science-of-adhesion/common-stress-types-adhesive-joints/" target="_blank" rel="noopener noreferrer">https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/science-of-adhesion/common-stress-types-adhesive-joints/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://dm.henkel-dam.com/is/content/henkel/Metal_Bonding_Guide.pdf" target="_blank" rel="noopener noreferrer">https://dm.henkel-dam.com/is/content/henkel/Metal_Bonding_Guide.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">结构胶</span><span class="chip">剥离</span><span class="chip">劈裂</span><span class="chip">剪切</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/头盔弧面粘贴底座：可适形丙烯酸泡沫胶带与固化时间.html">头盔弧面粘贴底座：可适形丙烯酸泡沫胶带与固化时间</a></li><li><a href="../cases/拉伸释放电池胶：沿长度方向拉出颈缩失粘，避免弯折电芯.html">拉伸释放电池胶：沿长度方向拉出颈缩失粘，避免弯折电芯</a></li><li><a href="../cases/塑料件超声波焊接：导熔线、焊筋与溢胶槽.html">塑料件超声波焊接：导熔线、焊筋与溢胶槽</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

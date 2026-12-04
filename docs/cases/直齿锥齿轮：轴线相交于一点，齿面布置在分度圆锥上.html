@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上 · 结构设计案例库</title>
+  <meta name="description" content="锥齿轮把圆柱齿轮的分度圆柱换成分度圆锥，两轴必须相交于圆锥顶点；最常见是 90° 轴交角。直齿沿母线方向，啮合冲击比弧齿大，高速重载时通常改用弧齿。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上</h1>
+      <p class="lede">锥齿轮把圆柱齿轮的分度圆柱换成分度圆锥，两轴必须相交于圆锥顶点；最常见是 90° 轴交角。直齿沿母线方向，啮合冲击比弧齿大，高速重载时通常改用弧齿。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/khk-bevel-geometry.png" alt="khk-bevel-geometry.png"></figure>
+<p><em>图源：KHK 锥齿轮技术样本 https://khkchilun.com/pdf/vol3/bevel-tech.pdf 中的几何与配对说明页。</em></p>
+<figure><img src="../images/khk-bevel-catalog-page.png" alt="khk-bevel-catalog-page.png"></figure>
+<p><em>图源：同上样本的产品分类页；可见直齿与弧齿系列。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。KHK 样本中的齿数比范围只代表该厂标准件，不是几何极限。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从主动锥齿轮到从动锥齿轮（相交轴）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>主动锥齿轮（小轮）</td><td>按 KHK 系列</td><td>与配对轮同一模数</td><td>轴，轴线过圆锥顶点</td><td>维基：两轴必须相交于一点 O；KHK：须按相同模数成对选用</td></tr><tr><td>L2</td><td>齿面（直齿沿圆锥母线，或弧齿沿螺旋线）</td><td>—</td><td>节面为分度圆锥</td><td>啮合</td><td>维基 pitch cone；直齿平行于圆锥母线</td></tr><tr><td>L3</td><td>从动锥齿轮</td><td>按系列</td><td>轴交角最常见 90°，也可设计成其他角度</td><td>轴</td><td>维基</td></tr><tr><td>L4</td><td>能承受轴向力的轴承</td><td>来源未给出型号</td><td>来源未给出</td><td>因为圆锥齿面产生推力</td><td>KHK：锥齿轮因圆锥形会产生轴向力（推力）</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  AX[&quot;两轴相交于点 O&quot;] --&gt; CONE[&quot;分度圆锥顶点落在 O&quot;]
+  CONE --&gt; STR[&quot;直齿：齿向沿母线，啮合较冲击&quot;]
+  CONE --&gt; SPI[&quot;弧齿：齿向弯曲，进入啮合更逐渐&quot;]
+  CONE --&gt; THRUST[&quot;轴向力须由轴承承受&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>配对锥齿轮</td><td>2</td><td>改变转动轴线方向并按齿数比减速或等速</td><td>按系列；KHK 例：S45C 等</td><td>KHK；维基</td></tr><tr><td>轴与推力轴承</td><td>各 2</td><td>保持轴交角与圆锥顶点重合，承受推力</td><td>来源未给出</td><td>KHK 推力说明</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按相同模数选择配对型号。KHK 强调基本上要按产品型号成对选用，例如 MBSG2-4020R 应与 MBSG2-2040L 配对；直齿锥齿轮中也有型号不同仍可互换的产品，须查该厂配对表，不能任意混配。</li><li>保证两轴交点与两个分度圆锥顶点重合；轴交角按设计（常见 90°）。安装距离来源未在本篇摘录为通用公式，按所选型号的样本安装距装配。</li><li>轴承必须能承受轴向力。弧齿的推力还随旋转方向和螺旋方向变化（KHK）。</li><li>来源未给出通用预紧或齿隙牛顿数。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>几何</strong>：维基：锥齿轮的轴线相交，齿面为圆锥形；节面称为分度圆锥（pitch cone）。节锥角小于 90° 时为外锥齿轮（齿指向外），大于 90° 为内锥齿轮，恰好 90° 则齿与轴线平行，称为冠状齿轮（crown gear）。等齿数、轴交角 90°、传动比 1:1 的特例称为米制锥齿轮 / 直角等径锥齿轮（mitre gears）。</li><li><strong>直齿与弧齿</strong>：维基：直齿沿圆锥母线，每对齿进入啮合时有冲击；弧齿沿螺旋线逐渐接触，力从齿的一端扩到全齿，高速时更安静、更能承受载荷。该条目称直齿锥齿轮一般限于线速度小于 1000 feet/min，小型齿轮则约低于 1000 rpm（条目引文 [3]，属该文给出的经验界限，不是本库实测）。Zerol 齿是弯曲但不倾斜的中间类型。</li><li><strong>受力路径</strong>：转矩沿齿面传递，同时因圆锥形状产生轴向力（KHK）。这与斜齿轮的轴向力来源不同：斜齿来自螺旋角，锥齿来自圆锥节面。</li><li><strong>失效风险</strong>：顶点对不准会导致偏载和噪声；轴承若不能承推，齿轮会被推离啮合；直齿在高速下冲击过大。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>轴线条件</td><td>无论工作角度如何，两轴必须相交于一点</td><td>维基</td></tr><tr><td>常见轴交角</td><td>最常见 90°，也可设计其他角度</td><td>维基</td></tr><tr><td>节面</td><td>分度圆锥，顶点在轴交点</td><td>维基</td></tr><tr><td>等径直角</td><td>等齿数、90°、1:1，称 mitre gears</td><td>维基</td></tr><tr><td>KHK 标准件范围</td><td>该厂有直齿和弧齿两类；样本写齿数比 1.5～5，只代表其标准件供货范围</td><td>KHK</td></tr><tr><td>配对规则</td><td>相同模数成对；例 MBSG2-4020R 配 MBSG2-2040L</td><td>KHK</td></tr><tr><td>轴向力</td><td>圆锥形产生推力；弧齿推力还随旋向与螺旋方向变化</td><td>KHK</td></tr><tr><td>直齿速度界限</td><td>条目给出约 &lt;1000 feet/min，或小型齿轮 &lt;1000 rpm</td><td>维基，非通用标准</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>能在相交轴之间传递转动，布置比用多级圆柱齿轮拐弯更紧凑</li><li>直齿加工相对简单，低速清晰</li><li>等径直角副可以 1:1 拐 90°</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>必须精确保证轴交点与圆锥顶点重合，安装距敏感</li><li>一定有轴向力，轴承和箱体都要为此设计</li><li>直齿高速冲击大；弧齿性能更好但推力方向更复杂，配对也更严格</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>画锥齿轮时先画两个顶点重合的圆锥，再画齿，不要画成「斜着装的圆柱齿轮」</li><li>选型先分清直齿还是弧齿，再查同一模数的配对型号，不要只看齿数</li><li>箱体和轴承从一开始就要按轴向力来选，不能等装上再补推力面</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></th><th><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></th></tr></thead><tbody><tr><td>轴线</td><td>相交</td><td>平行</td><td>平行</td></tr><tr><td>节面</td><td>圆锥</td><td>圆柱</td><td>圆柱</td></tr><tr><td>轴向力来源</td><td>圆锥节面</td><td>螺旋角</td><td>标准直齿无螺旋角轴向力</td></tr><tr><td>关系</td><td>本篇</td><td>对照轴向力，不要混为一谈</td><td>圆柱齿轮基础，本篇是相交轴推广</td></tr></tbody></table></div>
+<p>也对照差速器：差速器里的行星轮和半轴齿轮就是直齿圆锥齿轮，但多了十字轴和壳体。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍.html">对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://khkchilun.com/pdf/vol3/bevel-tech.pdf" target="_blank" rel="noopener noreferrer">KHK 锥齿轮技术样本</a>。2026-11-28 打开并摘录，核对直齿/弧齿分类、须按相同模数成对选用及 MBSG2-4020R 与 MBSG2-2040L 的配对例，以及圆锥形产生轴向力、弧齿推力随旋向变化的注意事项。样本中的齿数比 1.5～5 只作为该厂标准件范围引用。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Bevel_gear" target="_blank" rel="noopener noreferrer">Wikipedia *Bevel gear*</a>。2026-11-28 打开，核对轴线必须相交、分度圆锥、常见 90°、外锥/内锥/冠状齿轮、mitre gears，以及直齿与弧齿啮合差异和条目给出的速度界限。</li><li>核实：2026-11-28 打开上述来源并保存样本页配图。未把准双曲面齿轮（轴线不相交）写成锥齿轮。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>相交轴传动</li><li>差速器</li><li>手摇钻</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>KHK 样本含 S45C、不锈钢与塑料等系列，须按配对型号选用</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>切削；弧齿锥齿轮还可磨齿（KHK 样本分类）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://khkchilun.com/pdf/vol3/bevel-tech.pdf" target="_blank" rel="noopener noreferrer">https://khkchilun.com/pdf/vol3/bevel-tech.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Bevel_gear" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Bevel_gear</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">锥齿轮</span><span class="chip">直齿锥齿轮</span><span class="chip">分度圆锥</span><span class="chip">轴交角</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍.html">对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

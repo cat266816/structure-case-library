@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍 · 结构设计案例库</title>
+  <meta name="description" content="普通对称式锥齿轮差速器把主减速器从动齿轮固定在差速器壳上，壳内十字轴带着行星锥齿轮既公转又可以自转：直线行驶时行星轮只公转，左右半轴等速；转弯时行星轮自转，使外轮快、内轮慢，且左右半轴转速之和等于壳体转速的两倍。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍</h1>
+      <p class="lede">普通对称式锥齿轮差速器把主减速器从动齿轮固定在差速器壳上，壳内十字轴带着行星锥齿轮既公转又可以自转：直线行驶时行星轮只公转，左右半轴等速；转弯时行星轮自转，使外轮快、内轮慢，且左右半轴转速之和等于壳体转速的两倍。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/zf-bevel-differential.jpg" alt="zf-bevel-differential.jpg"></figure>
+<p><em>图源：Wikimedia Commons《BAUMA_2004_ZF_Differentialgetriebe.jpg》；英文维基 Differential (mechanical device) 条目中 ZF 约 2004 年的后驱差速器实物。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从主减速器从动齿轮到左右半轴</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>主减速器从动齿轮（环形齿轮）</td><td>来源未给出</td><td>来源未给出齿数（桥速比属另一层）</td><td>用螺栓或铆钉固定在差速器壳凸缘上</td><td>教材；维基 ring-and-pinion 同时完成 90° 转向和减速</td></tr><tr><td>L2</td><td>差速器壳（可左右对开）</td><td>来源未给出</td><td>壳体上常有进油窗口</td><td>对开壳体用螺栓紧固；中级以下或用带大窗的整体壳</td><td>教材件 2、8、10</td></tr><tr><td>L3</td><td>行星齿轮轴（十字轴，或一根直销轴）</td><td>来源未给出</td><td>轴颈上可铣出平面以便进油</td><td>装在壳体接合面的孔中</td><td>教材件 9</td></tr><tr><td>L4</td><td>直齿圆锥行星齿轮（常 4 个，转矩不大时可用 2 个）</td><td>常带衬套</td><td>背面做成球面，配球面垫片</td><td>套在十字轴轴颈上，同时与两侧半轴齿轮啮合</td><td>教材件 6、5</td></tr><tr><td>L5</td><td>左右直齿圆锥半轴齿轮</td><td>来源未给出</td><td>轴颈支承在壳体孔中，内花键接半轴</td><td>背面配平垫片</td><td>教材件 4、3</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  RING[&quot;主减速器从动齿轮&quot;] --&gt; CASE[&quot;差速器壳公转&quot;]
+  CASE --&gt; CROSS[&quot;十字轴&quot;]
+  CROSS --&gt; P[&quot;行星锥齿轮：可公转也可自转&quot;]
+  P --&gt; L[&quot;左半轴齿轮&quot;]
+  P --&gt; R[&quot;右半轴齿轮&quot;]
+  L --&gt; RULE[&quot;ω左 + ω右 = 2 ω壳&quot;]
+  R --&gt; RULE
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>差速器壳</td><td>1（可分左右半）</td><td>输入转速与转矩的载体，也是行星轮的公转机架</td><td>来源未给出</td><td>教材；维基 carrier</td></tr><tr><td>行星齿轮轴</td><td>1 根十字轴或 1 根直销</td><td>给行星轮提供自转轴线</td><td>来源未给出</td><td>教材</td></tr><tr><td>行星锥齿轮</td><td>4 或 2</td><td>在左右半轴齿轮之间分配转速</td><td>来源未给出；轴颈常用滑动衬套</td><td>教材：驱动转矩不大时多用两颗行星轮</td></tr><tr><td>半轴齿轮</td><td>2</td><td>把运动传到半轴</td><td>来源未给出</td><td>教材；维基称 sun gears（红/黄）</td></tr><tr><td>垫片</td><td>各行星轮与半轴齿轮背面</td><td>承受锥齿轮轴向力，减少与壳体的磨损</td><td>软钢、铜或聚甲醛塑料</td><td>教材</td></tr><tr><td>主减速器从动齿轮</td><td>1</td><td>把传动轴转动拐 90° 并减速后交给壳体</td><td>来源未给出</td><td>教材；维基</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>先将行星轮（含衬套和球面垫片）装到十字轴上，再放入壳体接合面的孔中。</li><li>两侧半轴齿轮连同平垫片装入壳体孔，与行星轮啮合。</li><li>合上左右壳体并用螺栓紧固，再把主减速器从动齿轮固定到凸缘上。整体式壳体则通过大窗孔拆装齿轮（教材：中级以下、两行星轮方案）。</li><li>润滑与主减速器共用；壳体开窗口，行星轮轴颈铣平面，行星轮齿间钻径向油孔（教材）。来源未给出垫片厚度或螺栓扭矩的通用值。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>为什么需要差速</strong>：教材指出，转弯时外轮走过的路程比内轮长；即使直线行驶，轮胎尺寸、磨损、载荷和气压也会让滚动半径不同。若两侧刚性地连在同一根轴上，车轮必然边滚边滑，加剧磨损并影响转向和制动。因此改用两根半轴，由差速器分别驱动。</li><li><strong>直线行驶</strong>：两侧阻力相近时，行星轮只随壳体公转、不绕自身轴线自转，左右半轴齿轮等速（教材；维基同样描述 planet 不自转、两侧 sun 等速）。</li><li><strong>转弯</strong>：内侧阻力更大时，行星轮在公转的同时还绕自身轴线自转，使外侧半轴加快、内侧减慢（教材；维基左转例：左侧阻力大，行星轮逆时针自转，左慢右快）。</li><li><strong>转速关系</strong>：维基开篇就把差速器定义为三轴齿轮系，其中一根轴的转速是另外两根的平均。对称差速即 ω壳 = (ω左 + ω右) / 2，也就是 ω左 + ω右 = 2 ω壳。维基 <em>Epicyclic gearing</em> 对对称差速也给出同一关系。一端完全刹死时，另一端转速为壳体的两倍，这是开式差速器的直接推论，也是单边失去附着时容易空转的原因。</li><li><strong>受力路径</strong>：转矩由从动齿轮到壳体，再经行星轮轴传到行星轮，最后分到两侧半轴齿轮。锥齿轮啮合产生很大轴向力，所以背面要加平垫片和球面垫片（教材）。行星轮背面和壳体内表面做成球面，既加长轴孔，也有利于与两个半轴齿轮正确啮合。</li><li><strong>开式差速的限制</strong>：维基指出，普通开式差速会把大部分动力送到附着更差的一侧，出现单边打滑。锁止差速或限滑差速是后续对策，结构已不同，本篇不展开。</li><li><strong>与圆柱行星轮系的差别</strong>：本结构的行星轮和半轴齿轮是相交轴的直齿圆锥齿轮，不是平行轴内齿圈方案；但「一个构件的转速是另外两个的平均」这一运动本质相同。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>基本组成</td><td>壳体、行星轮轴、行星锥齿轮、半轴齿轮、垫片</td><td>教材</td></tr><tr><td>转速方程</td><td>ω左 + ω右 = 2 ω壳</td><td>维基（平均转速定义）</td></tr><tr><td>行星轮数</td><td>常用 4 个；转矩不大时可用 2 个加直销轴</td><td>教材</td></tr><tr><td>轴向力</td><td>锥齿轮轴向力大，需平垫片与球面垫片</td><td>教材</td></tr><tr><td>球面背面</td><td>加长行星轮轴孔，利于正确啮合</td><td>教材</td></tr><tr><td>润滑</td><td>与主减速器共用；壳体开窗，轴颈铣平面，齿间钻孔</td><td>教材</td></tr><tr><td>开式限制</td><td>动力倾向附着差的一侧</td><td>维基</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>转弯和轮胎半径不一致时都能保持驱动轮接近纯滚动</li><li>结构成熟，与主减速器集成为驱动桥</li><li>转速关系清楚，便于判断打滑和锁止需求</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>开式差速在一边失去附着时，另一边也几乎得不到转矩</li><li>锥齿轮轴向力和球面垫片是磨损点，润滑不良会很快损坏</li><li>不能把「有差速器」理解成左右永远等扭矩或永远等速</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先写壳体是输入件、行星轮能不能自转，再写左右转速，不要画成「一根轴穿过两个轮」</li><li>垫片和球面背面不是装饰，是为了锥齿轮轴向力和啮合对中</li><li>用 ω左 + ω右 = 2 ω壳 检查极限情况：一边为零，另一边必为壳体两倍</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担.html">行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担</a></th><th><a href="../cases/直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上.html">直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上</a></th></tr></thead><tbody><tr><td>轴线</td><td>行星轮与半轴齿轮相交</td><td>平行轴内外啮合</td><td>本差速器的齿形基础</td></tr><tr><td>固定件</td><td>没有固定齿圈，壳体是输入</td><td>常见减速中齿圈固定</td><td>—</td></tr><tr><td>输出</td><td>两根半轴，转速可不同</td><td>通常一根同轴输出</td><td>—</td></tr><tr><td>关系</td><td>本篇是锥齿轮周转轮系</td><td>对照平行轴行星</td><td>对照单对锥齿轮，本篇多了十字轴和左右输出</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担.html">行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担</a></li><li><a href="../cases/直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上.html">直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上</a></li><li><a href="../cases/阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动.html">阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.qclt.com/html/jiaoxue/dipan/bujin/chapter1/html/c5-3.htm" target="_blank" rel="noopener noreferrer">汽车底盘教材「差速器」一节</a>。2026-11-28 打开，核对对称式锥齿轮差速器的零件分解（壳体、十字轴、行星轮、半轴齿轮、垫片）、两轮/四轮方案、球面背面与润滑油路，以及直线与转弯时行星轮是否自转的说明。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Differential_(mechanical_device" target="_blank" rel="noopener noreferrer">Wikipedia *Differential (mechanical device)*</a>)。2026-11-28 打开，核对「一根轴转速为另外两根平均」的定义、直线与转弯时的运动描述、开式差速的附着限制，以及 ZF 实物配图。</li><li>核实：2026-11-28 打开上述来源。未把未能完整打开的续页或不可靠网站数字写入。未把轴间差速、托森或锁止差速写成同一结构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>汽车驱动桥轮间差速器</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>锥齿轮；垫片可用软钢、铜或聚甲醛（教材）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>壳体可对开用螺栓紧固，或制成带大窗孔的整体式（教材）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.qclt.com/html/jiaoxue/dipan/bujin/chapter1/html/c5-3.htm" target="_blank" rel="noopener noreferrer">https://www.qclt.com/html/jiaoxue/dipan/bujin/chapter1/html/c5-3.htm</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Differential_(mechanical_device)" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Differential_(mechanical_device)</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">差速器</span><span class="chip">锥齿轮</span><span class="chip">半轴</span><span class="chip">十字轴</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担.html">行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担</a></li><li><a href="../cases/直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上.html">直齿锥齿轮：轴线相交于一点，齿面布置在分度圆锥上</a></li><li><a href="../cases/阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动.html">阿克曼转向梯形：内轮转得更急，使左右车轮绕同一瞬心滚动</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

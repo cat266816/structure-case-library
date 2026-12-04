@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>奥氏体不锈钢在氯化物环境中的应力腐蚀开裂（SCC） · 结构设计案例库</title>
+  <meta name="description" content="普通奥氏体不锈钢（如 304、316）在拉伸应力、氯化物和敏感材料三者同时存在时会发生应力腐蚀开裂；裂纹可在屈服强度以下突然扩展，不能把 316 当成在含氯环境中「不会开裂」的材料。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>奥氏体不锈钢在氯化物环境中的应力腐蚀开裂（SCC）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>奥氏体不锈钢在氯化物环境中的应力腐蚀开裂（SCC）</h1>
+      <p class="lede">普通奥氏体不锈钢（如 304、316）在拉伸应力、氯化物和敏感材料三者同时存在时会发生应力腐蚀开裂；裂纹可在屈服强度以下突然扩展，不能把 316 当成在含氯环境中「不会开裂」的材料。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/scc-swagelok-three-factors.jpg" alt="scc-swagelok-three-factors.jpg"></figure>
+<p><em>图源：Swagelok《简化材料选择》CORP-0171 中文手册第 11 页 https://www.swagelok.com.cn/downloads/webcatalogs/cn/corp-0171.pdf；SCC 的三个必要条件，以及失效时间随镍含量升高而增加的示意曲线（图中标出 316、6Mo、Sanicro 28、825）。已注明页码。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从介质侧的暴露表面，经裂纹进入壁厚，再到达承力截面</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（介质侧）</td><td>与含氯介质接触的表面，可能先点蚀</td><td>304、316 等普通奥氏体不锈钢</td><td>来源未给出必须的壁厚下限</td><td>管路、接头或容器壁</td><td>Alleima：氯化物 SCC 的前兆常是点蚀</td></tr><tr><td>L2</td><td>承受拉伸或残余拉应力的壁厚</td><td>同上</td><td>来源未给出</td><td>装配预紧、焊接或冷加工引入拉应力</td><td>Alleima 三项因素之「拉伸应力」；Swagelok：拉伸应力（施加+残留）须高于临界水平</td></tr><tr><td>L3（结构侧）</td><td>远离介质的截面或连接件</td><td>可能与其他合金组合</td><td>来源未给出</td><td>焊接、螺纹或卡套</td><td>材料改选见下表，本篇不展开某一具体接头的装配尺寸</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  subgraph three[&quot;三项同时存在才会发生 SCC&quot;]
+    M[&quot;敏感材料（如 304、316）&quot;]
+    E[&quot;含氯介质（常伴升温）&quot;]
+    S[&quot;拉伸应力（外载或残余）&quot;]
+  end
+  three --&gt; C[&quot;穿晶或沿晶裂纹扩展&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>承压或承力不锈钢件</td><td>随系统</td><td>承载并接触介质</td><td>304、316 等普通奥氏体；或改选双相、高镍奥氏体、镍基合金</td><td>Alleima；Swagelok CORP-0171</td></tr><tr><td>焊接接头或冷弯区</td><td>随结构</td><td>常带残余拉应力</td><td>同材料，热影响区可能更敏感</td><td>Alleima：避免尖锐边缘和缺口处的应力集中</td></tr><tr><td>密封或连接件</td><td>随系统</td><td>本篇不展开卡套几何</td><td>选材时还要考虑电偶等问题，见 Swagelok 同手册其他章节</td><td>Swagelok 腐蚀类型页</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>先判断介质是否含氯化物、工作温度，以及零件上是否有持续拉应力或残余拉应力（Swagelok 第 11 页三个条件）。</li><li>若介质和温度无法改变，优先改选材料，而不是只提高壁厚。Alleima 列出对氯化物 SCC 抗性较好的牌号（双相 SAF 系列、Sanicro 28、254 SMO 等）。</li><li>设计和加工上避免尖锐边缘、缺口和集中的机械拉伸应力（Alleima）。</li><li>需要验证时，Alleima 提到可在沸腾 40% CaCl2 或含氯水中做氯化物 SCC 试验；本篇不把未给出的试验时长写成通式。</li></ol>
+<blockquote><p>来源是材料与腐蚀指南，不是某一台换热器的装配工艺卡。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：外载拉力、装配预紧或焊接/冷加工残余拉应力，在含氯介质中与材料共同作用。Swagelok 写明 SCC 很危险，因为它可能在低于合金屈服强度的应力水平下就破坏元件；离子与裂纹尖端材料相互作用，使裂纹更易发展，并可能难以检测到，最终突然失效。</li><li><strong>运动关系</strong>：无机构相对运动。裂纹可以穿晶或沿晶扩展（Alleima）。</li><li><strong>失效风险</strong>：Alleima 写明，即使氯化物含量很低、温度不高，ASTM 304 和 316 的耐 SCC 性也有限。氯化物 SCC 通常发生在 60 ℃（140 ℉）以上；含氯环境中若耐点蚀不足，点蚀会成为前兆。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>三个必要条件</td><td>敏感材料 + 有利的环境（流体或温度）+ 高于临界水平的拉伸应力（施加+残留）</td><td>Swagelok CORP-0171 第 11 页；Alleima 三项因素</td></tr><tr><td>氯化物 SCC 温度</td><td>Alleima：通常发生在 60 ℃（140 ℉）以上</td><td>Alleima 中文页</td></tr><tr><td>304 / 316 的限制</td><td>即使氯含量很低、温度不高，耐 SCC 性也有限</td><td>Alleima</td></tr><tr><td>典型出现场合</td><td>Swagelok：常见于不锈钢（氯化物诱发）、低碳钢（碱诱发）和黄铜（氨诱发）</td><td>CORP-0171 第 11 页</td></tr><tr><td>改选方向</td><td>Alleima：双相不锈钢，或镍含量 &gt; 25% 的奥氏体不锈钢；并列出 SAF 3207 / 2707 HD / 2507 / 2205、Sanicro 28、254 SMO 等</td><td>Alleima</td></tr><tr><td>镍含量趋势</td><td>Swagelok 第 11 页图：镍含量越高，对氯化物诱发 SCC 的抵抗性越高；图中标出 316、6Mo、Sanicro 28、825。图为示意曲线，纵轴为失效时间，未在正文另造读数</td><td>CORP-0171 第 11 页</td></tr><tr><td>耐氯化物 SCC 的材料举例</td><td>Swagelok 第 11 页：镍基合金、双相不锈钢</td><td>CORP-0171；与 Alleima 名单分列，不合并成一张「统一牌号表」</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把 SCC 写成「三项同时满足」，设计时可以分别削弱应力、介质或换材料</li><li>在无法改变介质时，改用双相或不锈钢中的高镍合金，是来源明确给出的路径</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>304、316 在许多含氯、升温场合并不足够，不能只看「不锈钢」三个字</li><li>裂纹可能在屈服前扩展且不易及时发现（Swagelok）</li><li>更高合金的成本更高，本篇来源未给出价格，不编造</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>检查清单：有没有持续拉应力或焊接残余应力，介质是否含氯，温度是否可能到 60 ℃ 以上，材料是不是 304/316</li><li>先减应力集中（圆角、避免缺口），再评估是否必须改选双相或高镍合金</li><li>不要把 Alleima 的 60 ℃ 和某份营销稿里未交叉的温度折中成一条「安全温度」</li><li>电偶腐蚀是另一种机制，见库内相关篇，不要和 SCC 混为一谈</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀.html">铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀</a></th><th><a href="../cases/高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）.html">高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）</a></th></tr></thead><tbody><tr><td>机制</td><td>拉应力+氯化物+敏感合金导致开裂</td><td>异种金属在电解液中形成电偶</td><td>氢进入高强度钢后延迟脆断</td></tr><tr><td>典型材料</td><td>304、316 奥氏体不锈钢</td><td>铝壳+不锈钢螺钉</td><td>电镀高强度螺栓</td></tr><tr><td>关系</td><td>本篇</td><td>同属腐蚀，机制不同，不重写</td><td>同属延迟开裂，机制不同，不重写</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀.html">铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀</a></li><li><a href="../cases/高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）.html">高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）</a></li><li><a href="../cases/不锈钢螺纹咬死（Galling）：装配时钝化膜被擦破后冷焊卡死（对照氢脆延迟断裂）.html">不锈钢螺纹咬死（Galling）：装配时钝化膜被擦破后冷焊卡死（对照氢脆延迟断裂）</a></li><li>分类索引：<a href="../categories/07.html">材料与工艺</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.alleima.cn/technical-center/corrosion/wet-corrosion/stress-corrosion-cracking-scc/" target="_blank" rel="noopener noreferrer">Alleima《应力腐蚀开裂（SCC）》中文技术页</a>。2026-11-28 打开原页，并用 WebFetch 核对完整正文：穿晶/沿晶、三项因素、氯化物 SCC 通常在 60 ℃ 以上、304/316 的限制，以及建议牌号。未把页面上的销售电话写入正文。同日打开英文对应页作对照，未另引入未出现在中文页的独家数字。</li><li>第二独立机构：<a href="https://www.swagelok.com.cn/downloads/webcatalogs/cn/corp-0171.pdf" target="_blank" rel="noopener noreferrer">Swagelok《简化材料选择》CORP-0171 中文手册</a>。2026-11-28 打开 37 页 PDF，并渲染第 11 页，核对三条件、低于屈服即可破坏、镍含量示意曲线，以及镍基合金和双相钢的改选方向。另打开 <a href="https://www.swagelok.com.cn/zh/resources/materials/corrosion-types" target="_blank" rel="noopener noreferrer">Swagelok 腐蚀类型页</a> 作目录交叉。重庆科技大学页面仅为论文题录，未打开全文，不引用。</li><li>核实：2026-11-28 打开上述页面与 PDF。两家对 304/316 风险和高镍、双相改选的方向一致；具体牌号名单分列，不合并。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>应力腐蚀</li><li>反面案例</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>管路、换热器与卡套管接头</li><li>含氯介质中的不锈钢结构</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>304、316 等普通奥氏体不锈钢</li><li>高镍奥氏体、双相不锈钢或镍基合金（改选）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>冷加工、焊接与装配引入的拉伸残余应力</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.alleima.cn/technical-center/corrosion/wet-corrosion/stress-corrosion-cracking-scc/" target="_blank" rel="noopener noreferrer">https://www.alleima.cn/technical-center/corrosion/wet-corrosion/stress-corrosion-cracking-scc/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.swagelok.com.cn/downloads/webcatalogs/cn/corp-0171.pdf" target="_blank" rel="noopener noreferrer">https://www.swagelok.com.cn/downloads/webcatalogs/cn/corp-0171.pdf</a></li><li><a class="source-link" href="https://www.swagelok.com.cn/zh/resources/materials/corrosion-types" target="_blank" rel="noopener noreferrer">https://www.swagelok.com.cn/zh/resources/materials/corrosion-types</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">SCC</span><span class="chip">氯化物</span><span class="chip">奥氏体不锈钢</span><span class="chip">应力腐蚀</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀.html">铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀</a></li><li><a href="../cases/高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）.html">高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）</a></li><li><a href="../cases/不锈钢螺纹咬死（Galling）：装配时钝化膜被擦破后冷焊卡死（对照氢脆延迟断裂）.html">不锈钢螺纹咬死（Galling）：装配时钝化膜被擦破后冷焊卡死（对照氢脆延迟断裂）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣） · 结构设计案例库</title>
+  <meta name="description" content="8P8C（常被称作 RJ45）水晶头顶部有一体成型的塑料弹片，插入插座后弹片钩住插座内的挡边，不按下锁扣就不能拔出；这和内存条那种双侧下压释放卡扣不是同一套机构。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣）</h1>
+      <p class="lede">8P8C（常被称作 RJ45）水晶头顶部有一体成型的塑料弹片，插入插座后弹片钩住插座内的挡边，不按下锁扣就不能拔出；这和内存条那种双侧下压释放卡扣不是同一套机构。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/wikipedia-rj45-plug-8p8c.png" alt="wikipedia-rj45-plug-8p8c.png"></figure>
+<p><em>图源：Wikimedia Commons「Rj45plug-8p8c.png」，见于英文维基百科 Modular connector 页 https://en.wikipedia.org/wiki/Modular_connector ；8P8C 插头端面 8 个接触位置编号。锁扣弹片在插头体另一侧（照片中朝向右上方的壳体台阶处）。</em></p>
+<figure><img src="../images/wikipedia-rj45-male-compare.jpg" alt="wikipedia-rj45-male-compare.jpg"></figure>
+<p><em>图源：Wikimedia Commons「Rj-45_male_compare.jpg」，同上条目；两只 8P8C 插头并排，可以清楚看到顶部那片向上翘起的锁扣弹片。</em></p>
+<figure><img src="../images/wikipedia-rj45-female-jack.jpg" alt="wikipedia-rj45-female-jack.jpg"></figure>
+<p><em>图源：Wikimedia Commons「RJ45_female_connector.jpg」，同上条目；8P8C 插座窗口。插头弹片进入后，是卡在窗口内侧的挡边（ridge）上，而不是再靠一套独立的插座卡臂。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从插头前端接触面到后端压线，再对到插座窗口</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（插头壳体）</td><td>胶料外壳</td><td>塑料（高岘称「胶料外壳」）</td><td>来源未给出壁厚。模块化连接器有 4、6、8、10 个位置四种宽度，8P 与 10P 共用更大的壳体宽度</td><td>注塑一体，含锁扣弹片和止回扣</td><td>高岘/电子发烧友网；Wikipedia「Size and contacts」</td></tr><tr><td>L2</td><td>锁扣弹片（latching tab）</td><td>与壳体一体</td><td>来源未给出弹片厚度或长度</td><td>插入时让开，到位后钩住插座挡边</td><td>Wikipedia「Latching tab and orientation」；高岘：「弹片用于卡位」</td></tr><tr><td>L3</td><td>插座窗口内的挡边（ridge）</td><td>来源未给出</td><td>来源未给出挡边高度或间距</td><td>限制插头向外拔出</td><td>Wikipedia：plastic tab locks against a ridge in the socket</td></tr><tr><td>L4</td><td>铜插接件 / 止回扣</td><td>铜接触件；止回扣与壳体一体</td><td>8P8C 最多 8 个接触位置</td><td>压接刺破导线绝缘；止回扣夹住网线外皮</td><td>高岘；Wikipedia 接触编号规则</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Plug[&quot;8P8C 插头壳体&quot;] --&gt; Tab[&quot;一体锁扣弹片&quot;]
+  Tab --&gt;|&quot;插入后钩住&quot;| Ridge[&quot;插座窗口内挡边&quot;]
+  Tab --&gt;|&quot;按下弹片才能脱离&quot;| Out[&quot;拔出&quot;]
+  Plug --&gt; Contacts[&quot;8 个接触件&quot;]
+  Plug --&gt; Boot[&quot;可选护套，防止弹片勾到他线&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>插头壳体（含弹片、止回扣）</td><td>1</td><td>导向插入、提供锁扣和压线</td><td>塑料</td><td>高岘；Wikipedia</td></tr><tr><td>铜插接件</td><td>最多 8（8P8C）</td><td>电连接</td><td>铜</td><td>高岘；Wikipedia 用 P/C 表示位置数和接触数</td></tr><tr><td>插座（jack）及窗口挡边</td><td>1</td><td>容纳插头并挡住弹片</td><td>来源未给出</td><td>Wikipedia</td></tr><tr><td>护套（boot，可选）</td><td>0 或 1</td><td>罩住弹片，减少勾线、折断</td><td>塑料</td><td>Wikipedia</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按压接规范把导线压入水晶头（本篇不展开压接工艺）。高岘指出止回扣用来固定网线，防止线被拉脱。</li><li>把插头沿固定方向插入插座。Wikipedia：弹片越过插座内的挡边后回弹锁住，不把弹片按向插头本体就拔不出来。</li><li>插座在竖直面板上的标准安装方向是锁扣朝下（Wikipedia）。</li><li>拔出时用手指按下弹片，使其脱离挡边，再向外抽。带护套的跳线要先按到弹片，而不是只拉护套。</li></ol>
+<blockquote><p>来源未给出弹片行程或窗口尺寸。IEC 60603-7 是 8 位无屏蔽自由端与固定端连接器的详细规范，本次打开的是标准预览样本，目录里有锁定装置机械操作附录和界面尺寸表，但样本页未包含这些图表，故不引用具体尺寸。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：拔出或意外拉线时，力经插头壳体传到弹片，再由弹片钩面传到插座挡边。高岘写弹片的作用是「避免水晶头与接口连接松动、掉下来或影响通信」。止回扣另管网线外皮，不承担插头–插座锁紧。</li><li><strong>运动关系</strong>：锁合后插头相对插座只有沿插入轴的一个意图脱出自由度，被弹片限制。按下弹片时，弹片向插头本体弯曲，钩面让开挡边。这和 SODIMM 那种「两侧锁臂翻下、下压内存条再锁住」不是同一路径。</li><li><strong>失效风险</strong>：Wikipedia 指出弹片容易勾到其他线或边沿，造成过度弯曲或折断，所以很多跳线加护套。来源未给出弹片疲劳次数。有的插座还会额外加防拉脱装置，属于附加结构，不是 8P8C 界面的基本锁。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>锁紧几何</td><td>插头上的塑料弹片钩住插座内的挡边；必须把弹片按向插头本体才能脱离</td><td>Wikipedia「Latching tab and orientation」</td></tr><tr><td>弹片功能</td><td>卡位，固定水晶头与插孔的连接</td><td>高岘/电子发烧友网</td></tr><tr><td>止回扣（易混淆）</td><td>夹住网线外皮，防止线脱出，不是插座锁扣</td><td>高岘。两者不要当成一个零件</td></tr><tr><td>接触编号</td><td>正对插头、锁扣机构朝下时：插座的 1 号在左，插头的 1 号在右</td><td>Wikipedia</td></tr><tr><td>护套</td><td>常在压接前先套上，避免弹片勾线折断</td><td>Wikipedia</td></tr><tr><td>界面标准</td><td>IEC 60603-7 针对 8 位无屏蔽自由端与固定端连接器；本次未打开到尺寸表，界面尺寸写「来源未给出」</td><td>IEC 60603-7:2020 预览样本的封面与目录</td></tr><tr><td>TIA-568</td><td>规定的是 T568A/T568B 线序，不是锁扣几何</td><td>Wikipedia 8P8C 节</td></tr></tbody></table></div>
+<blockquote><p>不要把网上流传的弹片厚度、窗口间距写成「标准值」。本次打开的资料没有给出这些毫米数。</p></blockquote>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>锁扣与插头一体，插入力向、不用工具，手按即可解锁</li><li>挡边在插座窗口内，结构简单，是模块化连接器的通用做法</li><li>加护套可以明显降低弹片被勾断的机会（Wikipedia）</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>外露弹片是薄弱点，勾线、踩踏或反复弯折会断</li><li>弹片一断，插头在插座里可能松动或反过来拔不出来（来源未给出失效统计，属结构上可直接看出的风险）</li><li>标准界面的锁只防拔出，并不等于防振动或防误拔的二次锁</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>画水晶头剖面时，把「弹片–插座挡边」和「止回扣–网线外皮」分成两条传力路径，不要混成一个卡扣</li><li>面板安装方向：锁扣朝下是 Wikipedia 写明的标准取向，改朝上要考虑操作和标识</li><li>跳线设计优先给弹片加护套或防勾结构</li><li>与 SODIMM 对照：内存条是两侧锁臂下压锁住模块，解锁要向外扳锁臂；网线是插头自己的悬臂弹片钩住插座挡边</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></th><th><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></th></tr></thead><tbody><tr><td>对象</td><td>8P8C 水晶头弹片与插座挡边</td><td>内存条两侧锁臂</td><td>FPC 翻盖把排线压在端子上</td></tr><tr><td>解锁动作</td><td>按下插头自己的弹片再拔出</td><td>向外扳两侧锁臂，模块弹起</td><td>翻开盖后抽排线</td></tr><tr><td>关键参数</td><td>本次来源未给出弹片尺寸；编号规则有来源</td><td>该篇的插槽与锁臂几何</td><td>该篇的锁盖类型</td></tr><tr><td>关系</td><td>本篇</td><td>同是连接器锁，但不是网线插头</td><td>同是连接器二次锁/压紧，几何完全不同</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.elecfans.com/news/830671.html" target="_blank" rel="noopener noreferrer">高岘《综合布线 3D 图文教学（1）—水晶头的构造》</a>（电子发烧友网转载）。2026-11-28 打开页面，核对：水晶头由胶料外壳和铜插接件组成；弹片用于卡位固定与插孔的连接；止回扣固定网线防止脱落。页面正文里的 3D 图在抓取到的 HTML 中是空位，故配图改用维基百科已下载的照片，不虚构高岘原图。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/Modular_connector" target="_blank" rel="noopener noreferrer">Wikipedia *Modular connector*</a>。2026-11-28 打开页面，核对锁扣弹片钩住插座挡边、必须按向本体才能拔出、护套防勾断、接触编号取向、8P/10P 壳体宽度。配图来自该页引用的 Wikimedia 文件。</li><li>已打开但未引用尺寸：IEC 60603-7:2020 预览样本（iTeh）只有封面、范围和目录，未包含锁定装置附录和界面尺寸表，故不编造间距。已打开的实用新型「一种 RJ45 水晶头的锁扣装置」是附加防脱结构，不是标准弹片本身，不作为本篇主结构。</li><li>核实：2026-11-28 打开上述页面。对照 SODIMM 篇，只写插头弹片与插座挡边，不把内存条锁臂写成同一机构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>卡扣</li><li>连接器</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>以太网跳线与水晶头</li><li>模块化插座 / Keystone</li><li>电话与数据模块化连接器</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>塑料插头壳体（高岘称胶料外壳）</li><li>铜插接件</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>注塑壳体</li><li>压接端子</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.elecfans.com/news/830671.html" target="_blank" rel="noopener noreferrer">https://www.elecfans.com/news/830671.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Modular_connector" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Modular_connector</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">RJ45</span><span class="chip">8P8C</span><span class="chip">锁扣</span><span class="chip">水晶头</span><span class="chip">模块化连接器</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担 · 结构设计案例库</title>
+  <meta name="description" content="行星轮系由太阳轮、若干行星轮、内齿圈和行星架组成：最常见是齿圈固定，太阳轮由电机驱动，行星轮一边自转一边沿齿圈公转，行星架同轴输出；负载被多颗行星轮分担，单级传动比由太阳轮和齿圈的齿数决定。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>行星齿轮减速：齿圈固定时太阳轮输入、行星架输出，负载由多颗行星轮分担</h1>
+      <p class="lede">行星轮系由太阳轮、若干行星轮、内齿圈和行星架组成：最常见是齿圈固定，太阳轮由电机驱动，行星轮一边自转一边沿齿圈公转，行星架同轴输出；负载被多颗行星轮分担，单级传动比由太阳轮和齿圈的齿数决定。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/planetary-epicyclic-stationary-ring.jpg" alt="planetary-epicyclic-stationary-ring.jpg"></figure>
+<p><em>图源：Wikimedia Commons《Epicyclic_Gearing_Stationary_Ring.gif》首帧；英文维基 Epicyclic gearing 条目中齿圈固定的周转轮系动画。条目还给出该示意的齿数为齿圈 56、太阳轮 24、行星轮 16。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。各厂给出的单级传动比范围不要混成一条「行业标准」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从输入轴上的太阳轮到行星架输出（齿圈固定的常见减速）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>太阳轮</td><td>来源未给出</td><td>齿数记为 Ns；图例 24 齿</td><td>与输入轴（电机轴）连接</td><td>纽卡特；维基；图例齿数来自维基动画说明</td></tr><tr><td>L2</td><td>行星轮（通常数颗均布）</td><td>来源未给出</td><td>图例 16 齿；纽卡特：多数情况三颗，其举例为四颗</td><td>由行星架上的销/滚针支承</td><td>纽卡特；维基</td></tr><tr><td>L3</td><td>内齿圈</td><td>来源未给出</td><td>齿数记为 Nr；图例 56 齿</td><td>常见减速中与箱体固定</td><td>纽卡特：箱体内有齿，多数情况固定；兆威与维基同</td></tr><tr><td>L4</td><td>行星架 / 输出轴</td><td>来源未给出</td><td>与输入同轴</td><td>纽卡特：多数行星减速机中行星架就是输出轴</td><td>纽卡特</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  SUN[&quot;太阳轮输入&quot;] --&gt; PL[&quot;多颗行星轮既自转又公转&quot;]
+  RING[&quot;内齿圈（常固定）&quot;] --&gt; PL
+  PL --&gt; CAR[&quot;行星架同轴输出&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>太阳轮</td><td>1</td><td>中心输入</td><td>来源未给出</td><td>纽卡特四构件；兆威</td></tr><tr><td>行星轮</td><td>常 3～4（纽卡特）；维基亦称通常 2～4</td><td>分流传递，齿数不进入该基本轮系的传动比</td><td>来源未给出</td><td>纽卡特明确：行星轮齿数不影响传动比</td></tr><tr><td>内齿圈</td><td>1</td><td>内啮合约束；固定时实现常见减速</td><td>来源未给出</td><td>两厂商；维基</td></tr><tr><td>行星架</td><td>1</td><td>把行星轮公转变成输出</td><td>来源未给出</td><td>纽卡特</td></tr><tr><td>箱体</td><td>1</td><td>常与齿圈做成一体并固定</td><td>来源未给出</td><td>纽卡特</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>先把行星轮装到行星架的销轴上，再与太阳轮和齿圈同时啮合。维基给出均布条件：若有 np 颗均布行星轮，须满足 (Ns + Nr) / np 为整数，否则无法均匀装入。</li><li>确定哪个构件固定。常见减速是齿圈（箱体）固定，太阳轮输入，行星架输出。</li><li>多级时把前一级行星架当作下一级太阳轮输入（纽卡特：可串联多个行星级；也可在太阳轮内再做一级）。来源未给出本篇可用的装配游隙数值。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：纽卡特指出总功率中只有一部分要以啮合功率形式传递，负载被多颗行星轮较均匀地分担，因此能在紧凑体积里传递较大扭矩。兆威也强调对称分流使中心轮和转臂轴承上的反力趋于平衡。</li><li><strong>运动关系</strong>：维基基本运动方程：Ns·ωs + Nr·ωr = (Ns + Nr)·ωc。齿圈固定（ωr = 0）时，ωc / ωs = Ns / (Ns + Nr)，减速比 i = (Ns + Nr) / Ns = 1 + Nr/Ns。用图例 24 与 56 齿计算：i = 1 + 56/24 = 10/3 ≈ 3.33（该图仅作核对，不是某厂型号参数）。</li><li><strong>传动比范围（须分来源）</strong>：纽卡特称单级在 3:1 到 10:1 之间是可实现的，超出则行星轮或太阳轮会太小；更高传动比用多级。兆威把「齿圈固定、太阳轮主动、行星架被动」这一组合的驱动比写作一般 2.5～5，并另外列出五种固定不同构件的升/降速组合及各自范围。两家区间不完全相同，分别保留，不折中成一个「标准值」。</li><li><strong>转向</strong>：该常见减速中输入与输出转向相同（兆威第 3 种组合；与公式符号一致）。若改成行星架固定、太阳轮输入、齿圈输出，则转向相反。</li><li><strong>失效风险</strong>：均布条件不满足则装不进去或受载不均；齿圈若未可靠固定，运动不唯一（维基：只驱动一个构件且其余不受约束时，运动不确定）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>四构件</td><td>太阳轮、行星轮、齿圈、行星架</td><td>纽卡特；兆威；维基</td></tr><tr><td>常见减速</td><td>齿圈固定，太阳轮输入，行星架输出，同向</td><td>三来源一致</td></tr><tr><td>传动比公式</td><td>i = 1 + Nr/Ns（齿圈固定）</td><td>由维基方程推出，推导已写明</td></tr><tr><td>单级范围</td><td>纽卡特 3:1–10:1；兆威该组合一般 2.5–5</td><td>分属两家，不合并</td></tr><tr><td>行星轮齿数</td><td>不影响该基本轮系传动比；主要影响均布和强度</td><td>纽卡特</td></tr><tr><td>均布条件</td><td>(Ns + Nr)/np 为整数</td><td>维基</td></tr><tr><td>图例齿数</td><td>齿圈 56、太阳轮 24、行星轮 16</td><td>维基动画说明</td></tr><tr><td>多级</td><td>串联行星级可得到更大减速比</td><td>纽卡特；兆威亦提到多级啮合</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>输入输出同轴，布置紧凑</li><li>多行星分流，刚度好、可传递较大扭矩</li><li>改哪个构件固定，就能在同一套齿轮里得到减速、增速或反向</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>同时啮合的内、外齿轮精度和均布要求高</li><li>单级传动比不能任意大，否则太阳轮过小</li><li>必须明确固定件，否则自由度多，输出不确定</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先写清「谁固定、谁输入、谁输出」，再写传动比，不要只说「这是行星减速」</li><li>传动比看太阳轮和齿圈齿数，不要把行星轮齿数算进基本比</li><li>均布颗数要满足 (Ns + Nr)/np 为整数，不能只按空间「能塞几颗塞几颗」</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></th><th><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></th></tr></thead><tbody><tr><td>啮合</td><td>渐开线内外齿同时啮合</td><td>柔轮与刚轮错齿</td><td>摆线轮与针齿</td></tr><tr><td>同轴减速</td><td>是</td><td>是，靠弹性变形</td><td>是，靠偏心和 W 机构</td></tr><tr><td>关系</td><td>本篇是最基本的同轴轮系</td><td>对照高减速比另一路线</td><td>对照高减速比另一路线；RV 则是渐开线一级加摆线一级，不单独立篇</td></tr></tbody></table></div>
+<p>不把 RV 写成又一则行星目录换皮：RV 的第一级虽是直齿轮，第二级是摆线，结构点已在摆线篇说明。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></li><li><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></li><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍.html">对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.zwgear.com/article/xxcljsjgzy_1.html" target="_blank" rel="noopener noreferrer">兆威《行星齿轮减速机工作原理》</a>。2026-11-28 打开，核对四构件组成，以及六种「固定不同构件」的驱动组合与该页给出的比值范围。未转抄页面上的企业邮箱和电话。</li><li>第二独立机构：<a href="https://www.neugart.com/zh-cn/wiki/xing-xing-chi-lun-jian-su-ji" target="_blank" rel="noopener noreferrer">纽卡特中文维基《行星齿轮减速机》</a>。2026-11-28 打开，核对太阳轮、行星轮、齿圈、行星架的分工，行星轮齿数不影响传动比，以及单级 3:1–10:1、多级串联的说明。未转抄该页联系地址与电话。</li><li>第三来源：<a href="https://en.wikipedia.org/wiki/Epicyclic_gearing" target="_blank" rel="noopener noreferrer">Wikipedia *Epicyclic gearing*</a>。2026-11-28 打开，核对运动方程、均布整数条件和动画齿数，并下载配图。维基与纽卡特为不同机构；兆威与纽卡特互为独立厂家。</li><li>核实：2026-11-28 打开上述来源。两家单级传动比范围不一致，已分别标注。未使用未能打开的兆威结构图页（403），也未引用不可靠的第三方「微米级」宣传数字。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>行星减速机</li><li>伺服减速</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出单一材料</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.zwgear.com/article/xxcljsjgzy_1.html" target="_blank" rel="noopener noreferrer">https://www.zwgear.com/article/xxcljsjgzy_1.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.neugart.com/zh-cn/wiki/xing-xing-chi-lun-jian-su-ji" target="_blank" rel="noopener noreferrer">https://www.neugart.com/zh-cn/wiki/xing-xing-chi-lun-jian-su-ji</a></li><li><a class="source-link" href="https://en.wikipedia.org/wiki/Epicyclic_gearing" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Epicyclic_gearing</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">行星齿轮</span><span class="chip">太阳轮</span><span class="chip">齿圈</span><span class="chip">行星架</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></li><li><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></li><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li><a href="../cases/对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍.html">对称式锥齿轮差速器：行星轮自转使左右半轴转速之和等于壳转速的两倍</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

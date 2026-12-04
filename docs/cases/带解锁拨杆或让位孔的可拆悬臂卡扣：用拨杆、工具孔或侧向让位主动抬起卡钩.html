@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>带解锁拨杆或让位孔的可拆悬臂卡扣：用拨杆、工具孔或侧向让位主动抬起卡钩 · 结构设计案例库</title>
+  <meta name="description" content="真正为拆卸设计的悬臂卡扣，要给卡钩留出被主动抬起的路径：做成可按压的拨杆或凸起、在对面壁上开让位或工具孔，或把回扣角做成可退出的斜面；只靠「硬撬不可拆倒钩」或在分类综述里一笔带过「可拆」，都还没有把解锁几何写清楚。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>带解锁拨杆或让位孔的可拆悬臂卡扣：用拨杆、工具孔或侧向让位主动抬起卡钩</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>带解锁拨杆或让位孔的可拆悬臂卡扣：用拨杆、工具孔或侧向让位主动抬起卡钩</h1>
+      <p class="lede">真正为拆卸设计的悬臂卡扣，要给卡钩留出被主动抬起的路径：做成可按压的拨杆或凸起、在对面壁上开让位或工具孔，或把回扣角做成可退出的斜面；只靠「硬撬不可拆倒钩」或在分类综述里一笔带过「可拆」，都还没有把解锁几何写清楚。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/us5577779-release-tab.jpg" alt="us5577779-release-tab.jpg"></figure>
+<p><em>图源：美国专利 US5577779A《Snap fit lock with release feature》（1996-11-26）附图第 1 页 https://patents.google.com/patent/US5577779A/en ；FIG. 1、FIG. 2 为解锁状态，FIG. 3、FIG. 4 为锁臂进入框架。锁臂 10 上的凸起 20 可被按压，使台阶 22 脱离横梁 26，无需工具。专利图说明一种具体几何，不代表所有产品的尺寸。</em></p>
+<figure><img src="../images/basf-allowable-strain-table-iv-1.jpg" alt="basf-allowable-strain-table-iv-1.jpg"></figure>
+<p><em>图源：BASF《Snap-Fit Design Manual》第 IV-4 页 Figure IV-3；图中同时标出导入角 α（Lead Angle）和回扣角 α′（Return Angle），并把推入与拉开力写成与这两个角有关的公式。</em></p>
+<figure><img src="../images/keystone-pcb-snap-supports.jpg" alt="keystone-pcb-snap-supports.jpg"></figure>
+<p><em>图源：Keystone Catalog M60.2 第 76 页的 Lock-In Release 系列；说明电路板被正向锁住，直到手动解锁后才能取下，是「锁死 + 预留手动释放」在商品上的例子。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从卡钩工作面到解锁操作点（拨杆、凸起或工具孔）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>第一零件上的弹性锁臂</td><td>专利优选聚丙烯，一体成型</td><td>来源未给出统一臂长臂厚</td><td>与第一零件一体注塑</td><td>US5577779：resilient locking arm integrally molded</td></tr><tr><td>L2</td><td>钩部 / 凸起（projection）</td><td>与锁臂一体</td><td>专利描述台阶 22 与凸轮面 21，未给毫米数</td><td>装配时被导入，锁合后台阶挡住框架横梁</td><td>专利 DETAILED DESCRIPTION</td></tr><tr><td>L3</td><td>第二零件上的锁框或卡槽</td><td>与第二零件一体</td><td>专利：矩形框，孔径略大于凸起，使锁臂通过时不必把框架撑坏</td><td>提供挡肩</td><td>专利：aperture slightly larger than the projection</td></tr><tr><td>L4</td><td>解锁操作点</td><td>与锁臂或第二件一体，或开在对面壁上</td><td>专利：直接按压凸起 20；商品上也可做成更长的拨杆。工具孔的具体孔径来源未给出统一值</td><td>把钩主动抬离挡肩</td><td>专利：pressing on projection 20 and pulling the two components apart，无需工具</td></tr><tr><td>L5</td><td>保持辅助（可选）</td><td>专利中的弹性舌片 28</td><td>来源未给出舌片厚度</td><td>把锁臂持续推向锁框，防止意外脱开</td><td>专利：resilient tab maintains a secure engagement</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Arm[&quot;弹性锁臂 + 台阶/钩&quot;] --&gt; Frame[&quot;对方锁框或卡槽&quot;]
+  Frame --&gt;|&quot;锁合：台阶挡住横梁&quot;| Hold[&quot;弹性舌片防止意外脱开&quot;]
+  Hold --&gt;|&quot;解锁：按压拨杆或凸起，或从让位孔抬钩&quot;| Release[&quot;台阶滑过横梁，两件可分开&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>弹性锁臂（可带加强肋）</td><td>至少 1</td><td>提供挠度和钩部</td><td>专利示例：聚丙烯</td><td>US5577779；大型护罩可用多组锁</td></tr><tr><td>锁框或卡槽</td><td>与锁臂对应</td><td>提供挡肩和通过孔</td><td>与第二零件相同</td><td>专利</td></tr><tr><td>解锁拨杆 / 可按凸起 / 让位孔</td><td>与锁臂对应</td><td>让操作者主动抬钩，而不必破坏锁</td><td>与本体一体，或在对面壁开口</td><td>专利的按压凸起；BASF 用回扣角 α′ 控制拉开力；Keystone Lock-In Release 为手动解锁商品例</td></tr><tr><td>弹性舌片（该专利中的附加件）</td><td>1（该结构）</td><td>保持锁合力，减少意外开启</td><td>与第二零件一体</td><td>专利 tab 28。不是所有可拆卡扣都有这一件</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>对准锁臂与锁框（或多组锁同时对准）。专利写大型线束护罩可能需要多颗锁。</li><li>推合：凸轮面碰到横梁，锁臂向第二件一侧弯曲；同时弹性舌片也被压下。台阶越过横梁后，锁臂回弹，台阶挡住横梁，舌片把锁臂持续推向框架。</li><li>解锁：用手把锁臂（专利中是按压凸起 20）推向第二件，台阶沿横梁滑过，两件即可拉开。锁臂和舌片随后恢复原状。专利强调可反复锁合与释放，且不降低保持能力，也不需要工具。</li><li>对比不可拆倒钩：回扣面接近 90°、又没有拨杆或让位时，拆卸只能靠破坏或用一字工具硬撬。该专利把这类先验结构写成：常用扁刃工具使母部变形，容易把锁拉伤或撬断，在狭窄位置还不容易下刀。</li><li>若采用「只改回扣角、不加拨杆」的可拆方案，BASF 把拉开力 W′ 与回扣角 α′、摩擦系数写在同一组公式里：回扣角越大，拉开越费力。具体角度来源未在本页指定为唯一标准值，须按允许应变和手拆力设计，不能编造「一律 45°」。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：工作状态下，试图分开两件的力由台阶/钩传到锁框横梁，再传到第二零件。专利中的弹性舌片把锁臂推向挡肩，用来抵抗意外脱开。解锁时，操作力直接加在拨杆或凸起上，使钩抬离挡肩，此时钩不再承担保持力。</li><li><strong>运动关系</strong>：锁合后无工作运动。解锁时锁臂向指定一侧弯曲，台阶相对横梁滑动并退出。BASF Figure IV-3 把导入运动与回退运动分别对应 α 和 α′。</li><li><strong>失效风险</strong>：没有让位或拨杆时，用户会从错误方向硬撬，导致钩或框永久变形（专利对先验技术的描述）。拨杆行程不够，钩抬不离挡肩；行程过大又可能超过材料允许挠度。反复开合应按允许应变篇中的「频繁分离」规则或疲劳校核，不能只用一次装配的应变。推断：让位孔开在外观面时要兼顾防误触和防水，来源未给出具体密封做法。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>解锁几何必须显式设计</td><td>可按压的凸起/拨杆、对面壁让位或工具孔，或可退出的回扣斜面；不能只写「可拆」而不画出抬钩路径</td><td>US5577779 对无工具释放的要求；BASF 的 α / α′</td></tr><tr><td>专利中的释放动作</td><td>按压凸起 20，锁臂弯向第二件，台阶 22 滑过横梁 26 后两件可拉开；不需要工具，可反复使用</td><td>专利 SUMMARY 与 DETAILED DESCRIPTION</td></tr><tr><td>避免拆坏的先验问题</td><td>用扁刃工具撬不可拆锁，容易把锁拉伸、折断或撬伤，狭窄处更难操作</td><td>专利 BACKGROUND FIGS. 7–9</td></tr><tr><td>导入角与回扣角</td><td>BASF：α 为 Lead Angle，α′ 为 Return Angle；推入力 W 与 α 有关，拉开力对应 α′。Bayer 也把打开力与倾角联系起来</td><td>BASF 第 IV-4 页符号表与公式。本篇不编造唯一推荐角度</td></tr><tr><td>可拆还要校核应变</td><td>反复开合不能直接用一次装配的允许应变；Bayer 对频繁分离再扣合给出「约 60%」的指南，BASF 则强调疲劳</td><td>见允许应变篇，本篇引用规则、不重抄整张材料表</td></tr><tr><td>商品上的手动解锁例</td><td>Keystone Lock-In Release：板被正向锁住，直到手动解锁，便于维修或升级</td><td>Keystone 第 76 页。这是隔离柱上的释放，不是同一零件，但同属「锁死 + 预留手动解锁」</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>维修和拆盖可以不破坏卡扣，也不必每次都准备专用撬棒</li><li>锁合仍可做得很明确（台阶挡住横梁），解锁路径与工作受力路径分开</li><li>一体成型，没有松动的金属销或螺钉</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>要在外观或侧面让出手指或工具空间，结构比永久倒钩复杂</li><li>拨杆外露时可能被误触；藏得太深又会回到「只能硬撬」</li><li>反复开合必须按反复装配的允许应变或疲劳来校核，否则钩根仍会裂</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>评审可拆外壳时，先在剖面上指出「手或工具从哪里把钩抬起来」，指不出来就不能算已经做了可拆设计</li><li>把导入角和回扣角分成两个尺寸：导入要容易装，回扣要在「保持力」和「可拉开」之间取舍，而不是都做成近 90°</li><li>需要防误开时，可同时做挡肩和像该专利舌片那样的保持件，但必须仍能从预定位置按到拨杆</li><li>多次拆装的盖，把本篇与「允许应变」篇一起看：解锁几何解决「怎么拆」，应变表解决「拆多少次还不坏」</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/卡扣三种基本形式：悬臂、环形、扭转.html">卡扣三种基本形式：悬臂、环形、扭转</a></th><th><a href="../cases/悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变.html">悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变</a></th></tr></thead><tbody><tr><td>对象</td><td>带拨杆、让位孔或可退出回扣角的可拆悬臂</td><td>三类卡扣的定义与场合</td><td>一次/反复装配的允许应变</td></tr><tr><td>结构重点</td><td>解锁路径和抬钩几何</td><td>综述里可能一笔带过可拆，但不展开拨杆或让位</td><td>材料百分数，不以解锁机构为主线</td></tr><tr><td>关键参数</td><td>专利的按压凸起与锁框；BASF 的 α、α′</td><td>分类，不给解锁尺寸</td><td>Bayer 约 60%、BASF 应变表</td></tr><tr><td>关系</td><td>本篇</td><td>对照，不重写三种形式</td><td>互补：本篇讲如何拆，那篇讲拆多少次</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/卡扣三种基本形式：悬臂、环形、扭转.html">卡扣三种基本形式：悬臂、环形、扭转</a></li><li><a href="../cases/悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变.html">悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变</a></li><li><a href="../cases/卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）.html">卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）</a></li><li><a href="../cases/PCB%20卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝.html">PCB 卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝</a></li><li><a href="../cases/DIN%20导轨卡装模块（IEC%2060715%20TH35）：卡钩挂住%2035%20mm%20顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚.html">DIN 导轨卡装模块（IEC 60715 TH35）：卡钩挂住 35 mm 顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://patents.google.com/patent/US5577779A/en" target="_blank" rel="noopener noreferrer">US5577779A Snap fit lock with release feature</a>（1996-11-26）。2026-11-28 打开专利页并下载 PDF，核对先验不可拆锁在撬拆时的破坏方式，以及本结构：锁臂、台阶、锁框、弹性舌片，通过按压凸起即可无工具、可重复地解锁。配图渲染自附图第 1 页。专利不是某一品牌量产件的证明，只作为解锁几何的具体例子。</li><li>设计指南：<a href="https://productdesignonline.com/wp-content/uploads/2019/08/Snap-Fit-Design-Manual.pdf" target="_blank" rel="noopener noreferrer">BASF《Snap-Fit Design Manual》</a> 第 IV-4 页的导入角 α、回扣角 α′ 与推入/拉开力公式；<a href="https://fab.cba.mit.edu/classes/S62.12/people/vernelle.noel/Plastic_Snap_fit_design.pdf" target="_blank" rel="noopener noreferrer">Bayer《Snap-Fit Joints for Plastics》</a> 对打开力与倾角、以及频繁开合应变的讨论。用于说明「可拆」还可以体现在回扣角，而不仅是加拨杆。</li><li>商品对照：<a href="https://datasheet.octopart.com/8813-Keystone-datasheet-15715708.pdf" target="_blank" rel="noopener noreferrer">Keystone Catalog M60.2 第 76 页</a> Lock-In Release 系列，核对「正向锁住、手动解锁后可拆」。它是 PCB 隔离柱，不是同一零件，只用来说明商品上也把「锁死」和「手动释放」分成明确系列。</li><li>核实：2026-11-28 打开上述专利、手册与样本。对照库内三类卡扣综述，本篇把解锁几何写完整，不重写分类定义，也不把根部圆角规则再写一遍。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>卡扣</li><li>可拆连接</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>可维修外壳与盖板</li><li>线束护罩与卡夹</li><li>需要徒手或预留工具孔解锁的注塑件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>专利示例为聚丙烯；Keystone 可解锁隔离柱为 Nylon 6/6；设计指南中的悬臂材料随牌号而变</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>注塑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>Google Patents</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://patents.google.com/patent/US5577779A/en" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/US5577779A/en</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://patentimages.storage.googleapis.com/35/46/ab/90b99ed16ec9aa/US5577779.pdf" target="_blank" rel="noopener noreferrer">https://patentimages.storage.googleapis.com/35/46/ab/90b99ed16ec9aa/US5577779.pdf</a></li><li><a class="source-link" href="https://productdesignonline.com/wp-content/uploads/2019/08/Snap-Fit-Design-Manual.pdf" target="_blank" rel="noopener noreferrer">https://productdesignonline.com/wp-content/uploads/2019/08/Snap-Fit-Design-Manual.pdf</a></li><li><a class="source-link" href="https://fab.cba.mit.edu/classes/S62.12/people/vernelle.noel/Plastic_Snap_fit_design.pdf" target="_blank" rel="noopener noreferrer">https://fab.cba.mit.edu/classes/S62.12/people/vernelle.noel/Plastic_Snap_fit_design.pdf</a></li><li><a class="source-link" href="https://datasheet.octopart.com/8813-Keystone-datasheet-15715708.pdf" target="_blank" rel="noopener noreferrer">https://datasheet.octopart.com/8813-Keystone-datasheet-15715708.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">可拆卡扣</span><span class="chip">解锁拨杆</span><span class="chip">让位孔</span><span class="chip">回扣角</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/卡扣三种基本形式：悬臂、环形、扭转.html">卡扣三种基本形式：悬臂、环形、扭转</a></li><li><a href="../cases/悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变.html">悬臂卡扣的允许应变与材料选用：一次装配与反复装配的允许应变随材料而变，玻纤会降低允许应变</a></li><li><a href="../cases/卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）.html">卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）</a></li><li><a href="../cases/PCB%20卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝.html">PCB 卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝</a></li><li><a href="../cases/DIN%20导轨卡装模块（IEC%2060715%20TH35）：卡钩挂住%2035%20mm%20顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚.html">DIN 导轨卡装模块（IEC 60715 TH35）：卡钩挂住 35 mm 顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

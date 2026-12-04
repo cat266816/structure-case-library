@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂 · 结构设计案例库</title>
+  <meta name="description" content="螺旋压缩弹簧受轴向力时，簧丝以扭转为主，再叠加曲率和升角的影响，最大切应力出现在簧圈内侧，疲劳裂纹也多由此起裂；偏载、导杆间隙不当或超出许用圈数，都会加快内侧断裂。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂</h1>
+      <p class="lede">螺旋压缩弹簧受轴向力时，簧丝以扭转为主，再叠加曲率和升角的影响，最大切应力出现在簧圈内侧，疲劳裂纹也多由此起裂；偏载、导杆间隙不当或超出许用圈数，都会加快内侧断裂。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/spring-misumi-precautions.jpg" alt="spring-misumi-precautions.jpg"></figure>
+<p><em>图源：MISUMI《How to Use Coil Springs and Precautions》技术页（目录页 2812）https://my.misumi-ec.com/pdf/tech/mech/p2811.pdf；导杆与内径间隙、安装面平行、异物卡入、并圈使用等注意事项。已从原跨页中裁出该页并注明页码。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从载荷作用面，经弹簧两端圈进入有效圈，再到簧丝截面的内侧点</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>安装座或弹簧座</td><td>来源未给出</td><td>安装面应保持平行</td><td>压紧或导向</td><td>MISUMI 第 (8) 条</td></tr><tr><td>L2</td><td>螺旋压缩弹簧</td><td>弹簧钢丝</td><td>线径、中径随选型；来源未给出本篇统一系列</td><td>两端支撑，可加导杆</td><td>课程文；MISUMI</td></tr><tr><td>L3</td><td>导杆或座孔（常用）</td><td>来源未给出</td><td>MISUMI：轴径大约比弹簧内径小 1.0 mm；座孔大约比外径大 1.5 mm</td><td>插入内径或套在外径</td><td>MISUMI 第 (2)(3) 条与 Fig-1</td></tr><tr><td>L4</td><td>簧丝截面内侧点 m</td><td>同弹簧</td><td>来源未给出该点的单独尺寸，它是截面上的应力最大点</td><td>—</td><td>课程文：最大应力在内侧 m 点</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  P[&quot;轴向载荷 P&quot;] --&gt; T[&quot;簧丝扭转 + 曲率效应&quot;]
+  T --&gt; M[&quot;截面内侧 m 点最大切应力&quot;]
+  M --&gt;|&quot;循环次数过高或偏载&quot;| F[&quot;内侧起裂并断裂&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>螺旋压缩弹簧</td><td>1（不要两只串联或并联凑合使用，见下）</td><td>提供轴向弹力并吸收行程</td><td>弹簧钢丝</td><td>MISUMI；课程文</td></tr><tr><td>导杆</td><td>0 或 1</td><td>防止失稳和内表面磨损集中</td><td>来源未给出</td><td>MISUMI 第 (1)(2) 条：无导杆时可能中部屈曲，内侧磨损后断裂</td></tr><tr><td>座孔或外导套</td><td>0 或 1</td><td>限制外径方向失稳</td><td>来源未给出</td><td>MISUMI 第 (3) 条</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>确认弹簧按制造商的最大挠度与允许使用次数选用，不要超过 MISUMI 给出的「300,000 次时的最大挠度」（第 (5) 条）。</li><li>需要导向时，把导杆插入内径：轴径大约比内径小 1.0 mm；若自由长度较长（MISUMI 写 free length/OD 为 4 或更大），导杆端部做台阶，防止弯曲时内侧蹭轴（Fig-1）。</li><li>座孔大约比外径大 1.5 mm；导杆或座孔的导向长度建议大于初始高度的一半，端部倒角约 C3（第 (3)(4) 条）。</li><li>两端安装面保持平行，避免弹簧侧弯（第 (8) 条）。不要把两只弹簧串联或并联来凑行程或载荷（第 (9)(10) 条）。</li><li>按拆解顺序反推时，还要检查圈间是否卡入异物（第 (7) 条）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：轴向载荷 P 在圆截面簧丝上主要引起扭转。课程文写明，由于升角和曲率，截面应力并不均匀，最大应力出现在簧丝截面内侧的 m 点；实践中弹簧破坏也大多由这一点开始。为计入升角和曲率，引入补偿系数（也称曲度系数）来写内侧最大应力和强度条件。</li><li><strong>运动关系</strong>：压缩时有效圈沿轴线缩短。若无导杆而中部屈曲，或安装面不平行，簧丝将额外受弯，内侧应力更高（MISUMI 第 (1)(8) 条）。</li><li><strong>失效风险</strong>：MISUMI 指出，无导杆时屈曲会使弯曲段内表面磨损并可能断裂；导杆间隙过小会磨内表面，间隙过大会屈曲；水平安装时内表面还可能与轴接触而磨损。圈间夹入异物等于减少有效圈数，应力升高后断裂。超过 300,000 次对应的最大挠度后，圈间依次贴死，载荷急剧上升。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>起裂位置</td><td>最大应力在簧丝截面内侧 m 点，破坏大多由此开始</td><td>课程文《圆柱螺旋压缩（拉伸）弹簧的设计计算》</td></tr><tr><td>曲度系数</td><td>用补偿系数（曲度系数）修正升角和曲率，再写内侧最大应力与强度条件</td><td>同上；公式以该页为准，本表不抄写整页算式</td></tr><tr><td>导杆间隙</td><td>轴径大约比弹簧内径小 1.0 mm</td><td>MISUMI 第 (2) 条、Fig-1</td></tr><tr><td>座孔间隙</td><td>座孔大约比外径大 1.5 mm</td><td>MISUMI 第 (3) 条</td></tr><tr><td>导向长度</td><td>建议大于初始高度的一半，端部倒角约 C3</td><td>MISUMI 第 (4) 条</td></tr><tr><td>使用次数与挠度</td><td>不要在超过「300,000 次时的最大挠度」的情况下使用；否则圈开始贴合，载荷急剧上升</td><td>MISUMI 第 (5) 条。该数字是 MISUMI 耐久试验条件，不与其他标准折中</td></tr><tr><td>安装</td><td>两端面平行；不要串联、并联两只弹簧；防止异物进入圈间</td><td>MISUMI 第 (7)–(10) 条</td></tr><tr><td>无导杆</td><td>可能中部屈曲，弯曲段内表面承受集中高应力并磨损、断裂</td><td>MISUMI 第 (1) 条</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>结构简单，单位体积储能高，广泛用于复位和缓冲</li><li>用导杆、平行安装面和限制挠度，可以明显降低内侧异常磨损和偏载</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>即使载荷是「纯压缩」，危险点仍在内侧，不能按直杆扭转的平均应力来判断</li><li>缺导向、端面倾斜或圈间进异物时，寿命会远低于样本上的圈数</li><li>不同来源的许用圈数和许用应力算法不同，不能把 MISUMI 的 300,000 次当成所有弹簧的通用极限</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>失效分析时先看断口是否从内侧开始，再查导杆间隙、安装平行度和是否超行程</li><li>需要导向时按「内径减约 1 mm、外径加约 1.5 mm、导向长度不短于初始高度一半」检查</li><li>不要用两只弹簧串联或并联来凑合</li><li>本篇不写 iMac 铰链塑料帽，那是另一类弹簧座失效</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/FDM%20螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用%20PLA）.html">FDM 螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用 PLA）</a></th><th><a href="../cases/iMac%2027%20英寸铰链弹簧塑料帽失效（反面案例）.html">iMac 27 英寸铰链弹簧塑料帽失效（反面案例）</a></th></tr></thead><tbody><tr><td>对象</td><td>金属螺旋压缩弹簧内侧疲劳</td><td>打印弹簧的线径与材料</td><td>弹簧帽塑料件失效</td></tr><tr><td>机制</td><td>曲率使内侧切应力最大</td><td>层间与材料疲劳</td><td>塑料帽而非簧丝本身</td></tr><tr><td>关系</td><td>本篇</td><td>对照工艺，不重写打印弹簧</td><td>明确排除，不重写</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/FDM%20螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用%20PLA）.html">FDM 螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用 PLA）</a></li><li><a href="../cases/Cherry%20MX%20机械键盘轴：轴心、螺旋弹簧与金交叉触点.html">Cherry MX 机械键盘轴：轴心、螺旋弹簧与金交叉触点</a></li><li><a href="../cases/Pogo%20Pin%20弹簧顶针：针头、弹簧与针管的工作行程和弹力.html">Pogo Pin 弹簧顶针：针头、弹簧与针管的工作行程和弹力</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.china-reducers.com/jxcjjp/kcnr/15/3.3.htm" target="_blank" rel="noopener noreferrer">《圆柱螺旋压缩（拉伸）弹簧的设计计算》</a>（减速机信息网转载的机械设计课程内容，页面注明原保存自教学课件）。2026-11-28 打开，核对轴向载荷下簧丝扭转、因升角和曲率使最大应力落在截面内侧 m 点，以及破坏多由此开始、需引入曲度系数。该页插图下载失败，未伪造应力图。</li><li>第二独立机构：<a href="https://my.misumi-ec.com/pdf/tech/mech/p2811.pdf" target="_blank" rel="noopener noreferrer">MISUMI《How to Use Coil Springs and Precautions》</a>（目录页 2811–2812）。2026-11-28 打开并渲染、裁出第 2812 页，核对导杆/座孔间隙、300,000 次挠度限制、平行安装面及禁止串并联。中文技术文 https://techinfo.misumi.com.cn/exportarticle/article/463/ 已打开，正文以该 PDF 为准。Associated Spring 手册下载被拒，未引用。GB/T 23935 的一份转载 PDF 已打开，但本篇不以抄录标准条文为主，仅作背景，不把标准表值写入正文。</li><li>核实：2026-11-28 打开上述页面与 PDF。未把课程文中的曲度系数公式与 MISUMI 的安装间隙折中成一条设计式。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>弹簧</li><li>反面案例</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>螺旋压缩弹簧</li><li>带导杆的压缩弹簧机构</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>弹簧钢丝（具体牌号随系列，来源未给出单一牌号）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>卷绕</li><li>可选喷丸</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.china-reducers.com/jxcjjp/kcnr/15/3.3.htm" target="_blank" rel="noopener noreferrer">https://www.china-reducers.com/jxcjjp/kcnr/15/3.3.htm</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://my.misumi-ec.com/pdf/tech/mech/p2811.pdf" target="_blank" rel="noopener noreferrer">https://my.misumi-ec.com/pdf/tech/mech/p2811.pdf</a></li><li><a class="source-link" href="https://techinfo.misumi.com.cn/exportarticle/article/463/" target="_blank" rel="noopener noreferrer">https://techinfo.misumi.com.cn/exportarticle/article/463/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">螺旋弹簧</span><span class="chip">疲劳</span><span class="chip">内侧起裂</span><span class="chip">导杆</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/FDM%20螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用%20PLA）.html">FDM 螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用 PLA）</a></li><li><a href="../cases/Cherry%20MX%20机械键盘轴：轴心、螺旋弹簧与金交叉触点.html">Cherry MX 机械键盘轴：轴心、螺旋弹簧与金交叉触点</a></li><li><a href="../cases/Pogo%20Pin%20弹簧顶针：针头、弹簧与针管的工作行程和弹力.html">Pogo Pin 弹簧顶针：针头、弹簧与针管的工作行程和弹力</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

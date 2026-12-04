@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转 · 结构设计案例库</title>
+  <meta name="description" content="摆线针轮减速机用偏心转臂让摆线轮在固定针齿壳里一边公转一边反向慢速自转，再用销轴式 W 机构滤掉公转、只把自转传到输出轴；常用两片相差 180° 的奇数齿摆线轮来平衡。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</h1>
+      <p class="lede">摆线针轮减速机用偏心转臂让摆线轮在固定针齿壳里一边公转一边反向慢速自转，再用销轴式 W 机构滤掉公转、只把自转传到输出轴；常用两片相差 180° 的奇数齿摆线轮来平衡。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/cycloid-drive-structure.jpg" alt="cycloid-drive-structure.jpg"></figure>
+<p><em>图源：自动化网《摆线针轮传动原理与摆线针轮减速机参数》https://www.zidonghua.com.cn/news/live/5681.html 文内配图（2009-12-24）。</em></p>
+<figure><img src="../images/sumitomo-cyclo-structure.png" alt="sumitomo-cyclo-structure.png"></figure>
+<p><em>图源：住友《サイクロ减速机の机构》PDF https://cyclo.shi.co.jp/product/gmoter/saikuro6000/pdf/cyclo_structure.pdf；内接式少齿差行星机构、等速度内齿轮（内销）与结构模型图。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从高速输入轴到低速输出轴（通常同轴）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（输入）</td><td>转臂：输入轴 + 偏心套；两偏心互成 180°</td><td>来源未给出</td><td>来源未给出偏心距</td><td>偏心套与摆线轮之间装滚柱轴承</td><td>自动化网文；住友「带偏心轴承的高速轴」</td></tr><tr><td>L2</td><td>摆线轮（曲线板），齿形为短幅外摆线等距曲线</td><td>来源未给出</td><td>齿数比针齿少 1（常见）</td><td>套在偏心轴承上，可公转+自转</td><td>自动化网文；住友</td></tr><tr><td>L3</td><td>针轮：针齿壳 + 均布针齿销（可加针齿套）</td><td>来源未给出</td><td>针齿数为偶数（自动化网文）</td><td>针齿壳通常固定</td><td>自动化网文；住友「配有外销钉的针齿壳」</td></tr><tr><td>L4（输出）</td><td>W 机构：输出轴法兰上的销轴（可加销套）插入摆线轮销孔</td><td>来源未给出</td><td>销轴在与输入轴同心的圆周上均布</td><td>销轴一端固定在输出法兰</td><td>自动化网文；住友内销/等速度机构</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  IN[&quot;输入轴+180°双偏心套&quot;] --&gt; CY[&quot;两片摆线轮（相差 180°）&quot;]
+  CY --&gt; PIN[&quot;固定针齿壳&quot;]
+  CY --&gt; W[&quot;W机构（销轴取出自转）&quot;]
+  W --&gt; OUT[&quot;输出轴（与输入同轴）&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>输入轴与双偏心套</td><td>1 套，两偏心相差 180°</td><td>形成转臂（H 机构），带动摆线轮公转</td><td>来源未给出</td><td>自动化网文；（住友：高速轴+偏心轴承）</td></tr><tr><td>滚柱轴承</td><td>2（偏心套与摆线轮之间）</td><td>减少公转摩擦</td><td>来源未给出</td><td>自动化网文</td></tr><tr><td>摆线轮</td><td>2（完全相同的奇数齿，相差 180°）</td><td>与针齿啮合，产生反向自转</td><td>来源未给出</td><td>自动化网文写明为平衡与提高承载而用两片；住友也称可用 1 或 2 片</td></tr><tr><td>针齿壳与针齿销</td><td>针齿为偶数个（自动化网文）</td><td>固定内齿圈角色，约束摆线轮</td><td>来源未给出</td><td>自动化网文；住友</td></tr><tr><td>销轴、销套与输出轴</td><td>一组均布销轴</td><td>滤掉公转，把自转传到输出</td><td>来源未给出</td><td>自动化网文 W 机构；住友内销</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>在输入轴上装互成 180° 的双偏心套，并在偏心上装滚柱轴承（自动化网文）。</li><li>把两片相同的奇数齿摆线轮分别套到两个偏心上，相位差 180°。</li><li>将针齿销（可带针齿套）均布装入针齿壳，使摆线轮与针齿作齿差为 1 的内啮合。</li><li>把销轴一端固定在输出法兰上，另一端插入两片摆线轮的等分销孔（可加销套），构成 W 机构。</li><li>因内销分布在与输入轴同心的圆周上，输出与输入自然同轴（住友结构 PDF）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：输入扭矩经偏心套到摆线轮，再由摆线轮齿廓传给针齿壳（反力由机座承受），自转扭矩经销轴传到输出轴。多齿同时啮合是这类机构的特点（住友：比普通渐开线少齿差有「比类無い同时啮合数」；自动化网文：重叠系数大）。</li><li><strong>运动关系</strong>：输入轴转一周，偏心套转一周，摆线轮绕针齿壳公转一周，同时反向自转一个齿，从而减速（自动化网文；住友：高速轴每转一周，曲线板移动一个凸缘，减速比在数值上等于曲线板的凸缘数量，且输出与输入转向相反）。住友给出齿数差 1 时 ω2/ω1 = −1/P。自动化网文还给出 WB 系列微型机单级可达 1:87、效率 90% 以上——这是该文对系列产品的陈述，不能当成所有摆线机的通值。</li><li><strong>失效风险</strong>：偏心质量若只用一片摆线轮会不平衡，所以常用两片 180° 布置（自动化网文）。针齿与销轴是滚动或带套的摩擦副，缺润滑会加快磨损（推断，来源强调加套是为减少摩擦损失）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>为什么不用普通渐开线做齿差 1</td><td>普通渐开线内啮合在齿差 1 时会发生齿尖干涉</td><td>住友结构 PDF</td></tr><tr><td>齿形对策</td><td>内齿用圆弧齿形（针齿），行星轮用外摆线平行曲线</td><td>住友结构 PDF；自动化网文：短幅外摆线等距曲线</td></tr><tr><td>双轮平衡</td><td>两偏心与两摆线轮均相差 180°</td><td>自动化网文</td></tr><tr><td>减速比</td><td>齿差 1 时约等于摆线轮齿数（凸缘数），转向相反</td><td>住友中文原理页与结构 PDF</td></tr><tr><td>同轴输出</td><td>靠同心均布的内销（W 机构）只取出自转</td><td>住友；自动化网文</td></tr><tr><td>自动化网文中的系列例</td><td>WB 微型机称单级可达 1:87，效率 90% 以上；主要零件高碳铬钢淬火 HRC58～62</td><td>自动化网文；不套用到住友全部型号</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>可以用很少的零件实现大减速比，并且输入输出同轴</li><li>多齿同时啮合，有利于承载和平稳（两家来源都强调这一点）</li><li>双摆线轮 180° 布置可以平衡惯性</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>结构上必须同时处理公转与自转，零件（偏心、销轴、针齿）比一对普通齿轮多</li><li>偏心和销孔精度要求高，否则会振动或卡死（推断：来源强调平衡与滚柱/销套，未给公差表）</li><li>与谐波相比，不是靠柔轮弹性变形，刚性和抗冲击特点不同，不能按同一套寿命公式混用</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>少齿差内啮合若用渐开线会干涉，改用「针齿（圆弧）+ 摆线轮」是本结构的关键</li><li>要同轴输出，不要把摆线轮的公转直接当输出，必须加 W 机构（销轴）只取自转</li><li>用两片 180° 摆线轮做动平衡，是可以写进检查清单的结构决定</li><li>与谐波对照：一个靠柔轮变椭圆退 2 齿，一个靠偏心摆线退 1 齿，速比来源不同</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></th><th>行星齿轮减速：齿圈固定时传动比由太阳轮与齿圈决定，行星轮齿数不参与</th></tr></thead><tbody><tr><td>核心运动</td><td>偏心公转 + 反向自转，销轴只取自转</td><td>柔轮弹性变椭圆，每转退 2 齿</td><td>行星轮既自转又随架公转</td></tr><tr><td>齿数差</td><td>常见差 1</td><td>刚轮比柔轮多 2</td><td>不靠齿数差 1 的内啮合</td></tr><tr><td>弹性件</td><td>无（刚性件+轴承）</td><td>柔轮必须弹性变形</td><td>刚性齿轮</td></tr><tr><td>关系</td><td>本篇</td><td>精密减速另一路线</td><td>单级速比通常小得多</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></li><li>行星齿轮减速：齿圈固定时传动比由太阳轮与齿圈决定，行星轮齿数不参与</li><li><a href="../cases/蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照%20DualSense%20蜗杆与滚珠丝杠）.html">蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照 DualSense 蜗杆与滚珠丝杠）</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.cyclo100.com/zh/cyclo-technology" target="_blank" rel="noopener noreferrer">住友传动《摆线齿轮的工作原理》</a>。2026-11-28 打开，核对五个基本部件（偏心轴承高速轴、曲线板、带外销钉的针齿壳、带滚柱的内销钉、低速轴）、凸缘数决定减速比、以及一对双偏心曲线板的说明。</li><li>同机构结构 PDF：<a href="https://cyclo.shi.co.jp/product/gmoter/saikuro6000/pdf/cyclo_structure.pdf" target="_blank" rel="noopener noreferrer">サイクロ减速机の机构</a>。2026-11-28 打开，核对比渐开线少齿差的齿尖干涉问题、圆弧内齿+外摆线平行曲线的对策、以及内销取自转以实现同轴的图 F3、F4。与中文原理页同属住友，不单独计为第二机构。</li><li>第二独立机构：<a href="https://www.zidonghua.com.cn/news/live/5681.html" target="_blank" rel="noopener noreferrer">自动化网《摆线针轮传动原理与摆线针轮减速机参数》</a>（2009-12-24）。2026-11-28 打开，核对转臂（双偏心 180°）、摆线轮齿形、针轮（偶数针齿）、W 机构销轴，以及输入转一周、摆线轮反向转过一齿的运动说明。文中 WB 系列 1:87、效率 90%、HRC58～62 只作为该文对系列产品的陈述引用，不与住友型号混用。</li><li>核实：2026-11-28 打开上述来源。未把纳博特斯克 RV 的两级结构写成本篇；RV 若另成篇，需有独立于住友体系的第二机构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>工业减速机</li><li>精密传动</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>主要零件常用高碳铬钢并淬火（自动化网文：HRC58～62）</li><li>针齿上可加针齿套</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未注明全部工艺；自动化网文提到淬火</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.cyclo100.com/zh/cyclo-technology" target="_blank" rel="noopener noreferrer">https://www.cyclo100.com/zh/cyclo-technology</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://cyclo.shi.co.jp/product/gmoter/saikuro6000/pdf/cyclo_structure.pdf" target="_blank" rel="noopener noreferrer">https://cyclo.shi.co.jp/product/gmoter/saikuro6000/pdf/cyclo_structure.pdf</a></li><li><a class="source-link" href="https://www.zidonghua.com.cn/news/live/5681.html" target="_blank" rel="noopener noreferrer">https://www.zidonghua.com.cn/news/live/5681.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">摆线针轮</span><span class="chip">少齿差</span><span class="chip">偏心套</span><span class="chip">W机构</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></li><li><a href="../cases/蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照%20DualSense%20蜗杆与滚珠丝杠）.html">蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照 DualSense 蜗杆与滚珠丝杠）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

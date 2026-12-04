@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂 · 结构设计案例库</title>
+  <meta name="description" content="圆柱面过盈联接靠结合压强传递转矩或轴向力，但轮毂孔壁的环向应力是拉伸；过盈量过大时，包容件会先塑性变形甚至涨裂，必须按「既要够传力、又不许塑性变形」同时校核最大和最小过盈。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</h1>
+      <p class="lede">圆柱面过盈联接靠结合压强传递转矩或轴向力，但轮毂孔壁的环向应力是拉伸；过盈量过大时，包容件会先塑性变形甚至涨裂，必须按「既要够传力、又不许塑性变形」同时校核最大和最小过盈。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/interference-hub-hoop-tension.jpg" alt="interference-hub-hoop-tension.jpg"></figure>
+<p><em>图源：Anhalt 应用科学大学 Stephan Voigt《Zylindrische Pressverbände: Tragfähigkeitsnachweis nach DIN 7190》第 20 页 https://www.hs-anhalt.de/fileadmin/Dateien/FB6/personen/voigt_st/Lehrunterlagen/01_ME/05_Zylindrische_Pressverbaende_DIN_7190.pdf；明确标出轮毂（Nabe）环向应力为拉伸（Zug），轴为压缩，并给出厚壁圆筒应力分布。已注明页码。</em></p>
+<figure><img src="../images/interference-hub-stress-plot.jpg" alt="interference-hub-stress-plot.jpg"></figure>
+<p><em>图源：同上讲义第 56 页；轮毂沿壁厚的应力分布。已注明页码。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从轴（被包容件）的外圆，穿过结合面，到轮毂（包容件）的内孔与外径</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（内）</td><td>轴 / 被包容件</td><td>由设计选定，手册用屈服点 σs、抗拉强度 σb 计算</td><td>结合直径 df，结合长度 lf</td><td>过盈产生的结合压强 pf</td><td>嘉立创手册 GB/T 5371—2004 计算页</td></tr><tr><td>L2</td><td>结合面</td><td>两件的配合表面</td><td>过盈量在所选公差带的上、下限之间</td><td>压入、油压或热装</td><td>手册：选出配合后须满足最小过盈传力、最大过盈不塑性变形</td></tr><tr><td>L3（外）</td><td>轮毂 / 包容件</td><td>同上，可与轴不同</td><td>内径为结合孔，外径影响直径比</td><td>与轴无键时仅靠过盈（KISSsoft 讲义不建议再叠加键槽）</td><td>Anhalt 讲义；KISSsoft 注意事项页</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  S[&quot;轴（环向受压）&quot;] --&gt; I[&quot;结合面压强 pf&quot;]
+  I --&gt; H[&quot;轮毂（环向受拉）&quot;]
+  H --&gt;|&quot;pf 超过许用最大结合压强&quot;| X[&quot;塑性变形或涨裂&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>轴（被包容件）</td><td>1</td><td>传入转矩或轴向力</td><td>用 σs、σb 代入许用压强公式</td><td>GB/T 5371 计算页</td></tr><tr><td>轮毂（包容件）</td><td>1</td><td>把载荷传到轮缘或本体，同时承受环向拉应力</td><td>同上</td><td>Anhalt：轮毂切向应力为拉</td></tr><tr><td>中间套（可选，锥面过盈）</td><td>0 或 1</td><td>便于多次装拆；小端内径小于 100 mm 时小端厚度约 2.5 mm，100～300 mm 时约 2.5～6 mm</td><td>来源未给出材料牌号</td><td>嘉立创《过盈联接的设计与计算》导言页</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>先按传递载荷计算所需最小结合压强和最小过盈，再按材料屈服或抗拉强度计算不产生塑性变形所允许的最大结合压强和最大有效过盈 δemax（手册把 pfmax 取为包容件与被包容件许用压强中的较小者，δemax = eamax + eimax）。</li><li>选择孔、轴公差带，使配合的最小、最大过盈分别满足传力和不塑性变形。手册写：在上下限范围内常有几种配合可选，一般应选择其最小过盈……（后续比较项以该页原文为准，不在此补写未读到的选用口诀）。</li><li>压入、油压或加热轮毂（或冷却轴）装配。手册指出：油压装拆时的油压高于工作结合压强，校核塑性变形时应按装拆油压计算。</li><li>有中间套的锥面过盈用于大型、重载或需多次装拆，或零件之一为铸件的场合。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：过盈使结合面产生压强 pf，靠摩擦传递圆周力或轴向力。Anhalt 讲义用厚壁圆筒公式表明：轴的径向和环向应力为压；轮毂孔壁径向为压，环向为拉，而且这是涨裂的控制项。</li><li><strong>运动关系</strong>：正常工作时两件无相对转动。过盈不足会打滑；过盈过大则轮毂先进入塑性，严重时开裂。</li><li><strong>失效风险</strong>：过盈按最大实际过盈（轴最大直径减孔最小直径）校核。薄壁轮毂、键槽或孔边锐角都会加剧孔壁拉应力集中。KISSsoft 技术页还写：过盈不宜再与键槽组合，因为键槽会严重扰乱应力状态。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>两个过盈界限</td><td>最小过盈要能产生传递载荷所需的结合压强；最大有效过盈不得超过不产生塑性变形所允许的 δemax</td><td>嘉立创 GB/T 5371 计算页</td></tr><tr><td>最大结合压强</td><td>pfmax 取包容件许用压强 pfamax 与被包容件 pfimax 中的较小者</td><td>同上</td></tr><tr><td>最大有效过盈</td><td>δemax = eamax + eimax（两端直径变化量之和）</td><td>同上</td></tr><tr><td>轮毂应力性质</td><td>环向应力为拉伸，是包容件的危险应力；轴侧主要为压缩</td><td>Anhalt 第 20 页（Zug!!）</td></tr><tr><td>油压装拆</td><td>装拆油压高于工作结合压强，塑性校核应按装拆油压；油压增加系数 U 是一个范围，装配取较小值，拆卸取较大值</td><td>嘉立创导言页</td></tr><tr><td>与键槽叠加</td><td>过盈不宜再与键槽组合，键槽会严重扰乱应力状态</td><td>KISSsoft《Cylindrical interference fit》注意事项（打开并阅读，数字以该页为准，不与手册折中）</td></tr><tr><td>标准体系</td><td>手册按 GB/T 5371—2004；Anhalt 讲义按 DIN 7190。公式符号不同，不把两套算式拼成一条</td><td>两来源分列</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不切键槽也能传递较大载荷，对中性好，结构紧凑</li><li>同时给出最小、最大过盈后，可以把「能传力」和「不涨裂」放在同一套计算里</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>轮毂孔壁受环向拉伸，过盈对包容件比对轴更危险</li><li>装拆，尤其是油压或多次拆装，可能比工作状态更容易把轮毂推入塑性</li><li>再开键槽或在薄壁、铸件轮毂上使用过大过盈，风险显著增加</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先按最大过盈校核轮毂孔壁是否进入塑性，再按最小过盈看能不能传力，两头都要过</li><li>设计评审时明确「环向拉应力在轮毂内孔」，不要只校核轴</li><li>尽量避免过盈再叠加键槽</li><li>GB/T 5371 与 DIN 7190 分列使用，不把系数折中</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力%20%3E%20盖板力矩」选型.html">恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力 &gt; 盖板力矩」选型</a></th><th><a href="../cases/橡胶膨胀螺母（Well%20nut）：橡胶套筒胀紧孔壁兼隔振.html">橡胶膨胀螺母（Well nut）：橡胶套筒胀紧孔壁兼隔振</a></th></tr></thead><tbody><tr><td>对象</td><td>轴毂过盈过大导致孔壁涨裂</td><td>卡簧过盈产生摩擦扭力</td><td>橡胶胀紧孔壁</td></tr><tr><td>危险应力</td><td>轮毂环向拉伸</td><td>扭力过小无法保位</td><td>橡胶或孔壁过载</td></tr><tr><td>关系</td><td>本篇</td><td>同属过盈，应用不同，不重写铰链</td><td>胀紧机制不同，不混写</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力%20%3E%20盖板力矩」选型.html">恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力 &gt; 盖板力矩」选型</a></li><li><a href="../cases/橡胶膨胀螺母（Well%20nut）：橡胶套筒胀紧孔壁兼隔振.html">橡胶膨胀螺母（Well nut）：橡胶套筒胀紧孔壁兼隔振</a></li><li><a href="../cases/Nord-Lock%20楔形防松垫圈：楔角大于螺纹升角的成对拉伸锁紧.html">Nord-Lock 楔形防松垫圈：楔角大于螺纹升角的成对拉伸锁紧</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.jlcfa.com/mcbook/new05278.htm" target="_blank" rel="noopener noreferrer">嘉立创 FA 机械设计手册《圆柱面过盈连接的计算（GB/T 5371—2004）》</a>。2026-11-28 打开并提取内嵌手册正文，核对最小过盈（传力）与最大有效过盈 δemax（不塑性变形）、pfmax 取较小者。同手册导言页 https://www.jlcfa.com/mcbook/W5-4-2-01.htm 核对油压装拆和中间套厚度范围。这两页同属嘉立创，只计为一个机构。</li><li>第二独立机构：<a href="https://www.hs-anhalt.de/fileadmin/Dateien/FB6/personen/voigt_st/Lehrunterlagen/01_ME/05_Zylindrische_Pressverbaende_DIN_7190.pdf" target="_blank" rel="noopener noreferrer">Anhalt 应用科学大学 DIN 7190 讲义</a>。2026-11-28 打开并渲染第 20、56 页，核对轮毂环向应力为拉、轴为压。另打开 KISSsoft《Cylindrical interference fit》PDF，核对「不宜与键槽组合」的实践说明。北京交通大学讲义下载失败，未引用。</li><li>核实：2026-11-28 打开上述页面与 PDF。GB/T 与 DIN 的公式不折中。未使用无法交叉验证的机加工营销站独家过盈数字。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>过盈联接</li><li>反面案例</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>轮毂与轴的过盈联接</li><li>圆柱面压配或热装</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>轴与轮毂（钢或其他，随设计）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>压入</li><li>油压装拆或热装（可选）</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.jlcfa.com/mcbook/new05278.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/new05278.htm</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.jlcfa.com/mcbook/W5-4-2-01.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/W5-4-2-01.htm</a></li><li><a class="source-link" href="https://www.hs-anhalt.de/fileadmin/Dateien/FB6/personen/voigt_st/Lehrunterlagen/01_ME/05_Zylindrische_Pressverbaende_DIN_7190.pdf" target="_blank" rel="noopener noreferrer">https://www.hs-anhalt.de/fileadmin/Dateien/FB6/personen/voigt_st/Lehrunterlagen/01_ME/05_Zylindrische_Pressverbaende_DIN_7190.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">过盈配合</span><span class="chip">轮毂</span><span class="chip">环向拉应力</span><span class="chip">塑性变形</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力%20%3E%20盖板力矩」选型.html">恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力 &gt; 盖板力矩」选型</a></li><li><a href="../cases/橡胶膨胀螺母（Well%20nut）：橡胶套筒胀紧孔壁兼隔振.html">橡胶膨胀螺母（Well nut）：橡胶套筒胀紧孔壁兼隔振</a></li><li><a href="../cases/Nord-Lock%20楔形防松垫圈：楔角大于螺纹升角的成对拉伸锁紧.html">Nord-Lock 楔形防松垫圈：楔角大于螺纹升角的成对拉伸锁紧</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

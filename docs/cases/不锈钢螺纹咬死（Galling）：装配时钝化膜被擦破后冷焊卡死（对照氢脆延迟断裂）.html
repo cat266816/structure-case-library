@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>不锈钢螺纹咬死（Galling）：装配时钝化膜被擦破后冷焊卡死（对照氢脆延迟断裂） · 结构设计案例库</title>
+  <meta name="description" content="不锈钢螺纹在高接触压力下会擦破表面钝化膜，露出的金属凸点摩擦生热后发生冷焊，螺母与螺栓在装配当时就会卡死；这和氢脆「装后延迟断裂」不是同一件事。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>不锈钢螺纹咬死（Galling）：装配时钝化膜被擦破后冷焊卡死（对照氢脆延迟断裂）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>不锈钢螺纹咬死（Galling）：装配时钝化膜被擦破后冷焊卡死（对照氢脆延迟断裂）</h1>
+      <p class="lede">不锈钢螺纹在高接触压力下会擦破表面钝化膜，露出的金属凸点摩擦生热后发生冷焊，螺母与螺栓在装配当时就会卡死；这和氢脆「装后延迟断裂」不是同一件事。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/galling-bodycote-demonstration.jpg" alt="galling-bodycote-demonstration.jpg"></figure>
+<p><em>图源：Bodycote《How to reduce galling in your stainless steel fastener applications》https://www.bodycote.com/more-news/more-news-2020/how-to-reduce-galling-in-your-stainless-steel-fastener-applications/ ；页面配图「Galling demonstration」，演示金属表面粘着磨损。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从外螺纹到内螺纹的接触面（装配拧紧方向）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>螺栓（外螺纹）</td><td>不锈钢常见；也可为铝、钛等</td><td>Fastenal 建议粗牙、2A/2B 配合，不要用细牙</td><td>拧入螺母或盲孔</td><td>Fastenal《Galling》</td></tr><tr><td>L2</td><td>螺纹接触面与氧化膜</td><td>不锈钢表面钝化膜</td><td>来源未给出膜厚</td><td>压力下膜被破坏后金属直接接触</td><td>Fastenal；Bodycote</td></tr><tr><td>L3</td><td>螺母或内螺纹孔</td><td>常与螺栓同材，同材更容易咬死</td><td>来源未给出</td><td>螺纹副</td><td>Fastenal：同材倾向更大</td></tr><tr><td>L4（可选）</td><td>润滑剂或 PTFE 等涂层</td><td>润滑剂 / PTFE 基涂层</td><td>来源未给出厚度</td><td>隔离金属、降低摩擦</td><td>Fastenal；Bodycote 也把缺润滑列为因素</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;拧紧：螺纹面高压&quot;] --&gt; B[&quot;钝化膜被擦破&quot;]
+  B --&gt; C[&quot;金属凸点直接接触，摩擦热上升&quot;]
+  C --&gt; D[&quot;冷焊咬死，无法拆出&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>螺栓</td><td>1</td><td>外螺纹承力件</td><td>不锈钢等</td><td>Fastenal</td></tr><tr><td>螺母或螺纹孔</td><td>1</td><td>内螺纹配对面</td><td>常为不锈钢；也可用异种合金降低咬死倾向</td><td>Fastenal</td></tr><tr><td>润滑或减摩涂层</td><td>按需</td><td>降低摩擦、隔离金属</td><td>润滑剂或 PTFE 基涂层；Bodycote 另介绍表面硬化</td><td>Fastenal；Bodycote</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>清洁螺纹，按规定使用润滑或确认涂层完好。Fastenal 强调润滑是最有效的预防措施之一，但会改变扭矩–预紧力关系。</li><li>用较低的扳手速度拧入。Fastenal 写：安装本身就会因摩擦生热，速度越快热量越大，越容易咬死。</li><li>尽量避免使用自锁螺母（prevailing torque），尤其是尼龙嵌件锁紧螺母；若必须使用，Fastenal 建议尽量减少伸出螺母的螺纹圈数。该文还写，Fastenal 通常会给不锈钢尼龙嵌件螺母加蜡，但蜡受热影响，时间长了可能消失。</li><li>一旦开始咬死，不要继续加大扭矩。Fastenal：继续拧可能导致螺栓扭断或滑牙；严重时螺母与螺栓完全焊住，无法拆下。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：拧紧时螺纹牙侧承受法向压力和切向摩擦力。Fastenal 写：压力破坏保护氧化膜后，金属高点互相暴露，摩擦增大，两者结合产生的热量足以把螺母和螺栓熔接在一起。Bodycote 把咬死定义为压缩载荷下滑动表面的摩擦与粘着共同造成的机械磨损，后果是螺纹损伤、紧固件折断、接头削弱和螺栓卡死。</li><li><strong>运动关系</strong>：装配过程中内外螺纹相对旋转并轴向前进。一旦冷焊，相对运动被锁死。</li><li><strong>失效风险</strong>：与氢脆对照——咬死发生在装配当时，氢脆是装夹后延迟断裂。Fastenal 还指出一个容易误判的点：已经咬死的螺母和螺栓可能仍能通过螺纹、材料和力学性能的全部检验，只是无法配在一起工作。盲孔中的螺钉也常受影响（Bodycote）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>定义</td><td>高压下的冷焊 / 粘着磨损，不锈钢尤其敏感</td><td>Fastenal；Bodycote</td></tr><tr><td>同类材料</td><td>同合金配对比异种合金更容易咬死</td><td>Fastenal</td></tr><tr><td>异种配对例</td><td>400 系螺母配 316 螺栓可以减轻咬死，但会降低组件整体耐蚀性</td><td>Fastenal。Bodycote 未给这一组合，故只记 Fastenal</td></tr><tr><td>牙型</td><td>用粗牙和 2A/2B 配合，不用细牙；粗牙公差更大、更能耐受搬运损伤</td><td>Fastenal</td></tr><tr><td>表面</td><td>滚压螺纹通常比切削螺纹更光，摩擦更小</td><td>Fastenal</td></tr><tr><td>润滑与涂层</td><td>润滑最有效；PTFE 基涂层能显著降低摩擦系数，但必须改用相应的扭矩–预紧关系</td><td>Fastenal</td></tr><tr><td>安装速度</td><td>降低扳手速度以减少摩擦热</td><td>Fastenal。来源未给出转速上限</td></tr><tr><td>锁紧螺母</td><td>尽量避免自锁螺母，尼龙嵌件不锈钢副最常见</td><td>Fastenal</td></tr><tr><td>表面硬化（Bodycote）</td><td>Kolsterising 把表面硬度提高到通常高于 1000 HV，并宣称保持基体耐蚀性</td><td>仅 Bodycote 给出该工艺与「通常 &gt;1000 HV」，Fastenal 未写，故分列</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>预防手段明确：润滑或减摩涂层、粗牙、低速、避免同材加自锁螺母，都可以在不改主体材料的情况下降低风险</li><li>异种不锈钢配对在部分场合可用（Fastenal 给出 400 系配 316 的例子）</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>润滑会改变扭矩与预紧力的关系，按干态扭矩拧可能预紧不足或过大</li><li>异种材料配对可能牺牲耐蚀性</li><li>一旦严重咬死，往往只能破坏拆解，无法无损取出</li><li>检验合格并不保证不会咬死（Fastenal）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>不锈钢对不锈钢、又无润滑、还用电动工具高速拧细牙，是最需要事先拦截的组合</li><li>在图纸上写清：润滑种类、是否允许自锁螺母、推荐粗牙，以及扭矩要以润滑状态为准</li><li>不要把「装配当时卡死」和「装后过几小时才断」当成同一种失效；后者见氢脆篇</li><li>尼龙嵌件锁紧螺母在不锈钢副上要特别谨慎，这与库内 Nyloc 防松篇的使用场景要分开看</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）.html">高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）</a></th><th><a href="../cases/尼龙嵌件锁紧螺母（DIN%20985%20Nyloc）：预紧力矩、120°C%20上限与安装方向.html">尼龙嵌件锁紧螺母（DIN 985 Nyloc）：预紧力矩、120°C 上限与安装方向</a></th></tr></thead><tbody><tr><td>时机</td><td>装配拧紧当时</td><td>装夹后数小时到数周才断</td><td>安装后靠嵌件摩擦防松</td></tr><tr><td>机制</td><td>钝化膜破坏后冷焊</td><td>氢原子在拉应力下导致延迟脆断</td><td>尼龙圈提供 Prevailing torque</td></tr><tr><td>外观</td><td>螺纹粘连，可能扭断</td><td>平齐脆断，几乎无塑性变形</td><td>本身不是咬死，但会增加摩擦热</td></tr><tr><td>关系</td><td>本篇</td><td>对照「装后延迟断」</td><td>Fastenal 指出该类螺母最容易诱发不锈钢咬死</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）.html">高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）</a></li><li><a href="../cases/尼龙嵌件锁紧螺母（DIN%20985%20Nyloc）：预紧力矩、120°C%20上限与安装方向.html">尼龙嵌件锁紧螺母（DIN 985 Nyloc）：预紧力矩、120°C 上限与安装方向</a></li><li><a href="../cases/全金属锁紧螺母（DIN%20980）：三点变形与金属嵌片的预紧力矩防松.html">全金属锁紧螺母（DIN 980）：三点变形与金属嵌片的预紧力矩防松</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.fastenal.com/fast/services-and-solutions/engineering/galling" target="_blank" rel="noopener noreferrer">Fastenal《Thread Galling》</a> 及同文 PDF <a href="https://www.fastenal.com/content/feds/pdf/Article%20-%20Galling.pdf" target="_blank" rel="noopener noreferrer">Article - Galling</a>（Rev. 3-4-09）。2026-11-28 经页面与 PDF 打开核对：冷焊定义、氧化膜破坏机制、粗牙 2A/2B、润滑与 PTFE、低速、避免尼龙嵌件锁紧螺母、同材与 400 系配 316 的说明。curl 对该域返回 403，正文以实际打开的页面为准。</li><li>第二独立机构：<a href="https://www.bodycote.com/more-news/more-news-2020/how-to-reduce-galling-in-your-stainless-steel-fastener-applications/" target="_blank" rel="noopener noreferrer">Bodycote《How to reduce galling in your stainless steel fastener applications》</a>。2026-11-28 打开，核对咬死是摩擦加粘着的机械磨损、缺润滑/细牙/锁紧螺钉/表面偏软等因素，以及 Kolsterising 通常高于 1000 HV 的表述。配图下载自该页「Galling demonstration」。未把 Bodycote 的硬度数与 Fastenal 合并。</li><li>已打开但降权使用：myquicksample.cn 2026-10-14 一文也讨论咬死，但日期新、口吻像整理稿，其「转速 ≤15 rpm」「Ra ≤1.6」等独特数字未能被 Fastenal 或 Bodycote 交叉，故不引用。该站与 zcjtech 同属盈锋志诚嘉，不作为第二独立机构。</li><li>核实：2026-11-28 打开上述来源。对照氢脆篇，只强调「当时卡死」与「延迟断裂」的差别。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>螺纹连接</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>不锈钢螺栓与螺母副</li><li>食品与腐蚀环境紧固</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>奥氏体不锈钢（Fastenal、Bodycote 均强调不锈钢最敏感）</li><li>也会发生在铝、钛等能自生成氧化膜的合金（Fastenal）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>螺纹滚压或切削</li><li>装配拧紧</li><li>可选 PTFE 等减摩涂层或表面硬化</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.fastenal.com/fast/services-and-solutions/engineering/galling" target="_blank" rel="noopener noreferrer">https://www.fastenal.com/fast/services-and-solutions/engineering/galling</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.fastenal.com/content/feds/pdf/Article%20-%20Galling.pdf" target="_blank" rel="noopener noreferrer">https://www.fastenal.com/content/feds/pdf/Article%20-%20Galling.pdf</a></li><li><a class="source-link" href="https://www.bodycote.com/more-news/more-news-2020/how-to-reduce-galling-in-your-stainless-steel-fastener-applications/" target="_blank" rel="noopener noreferrer">https://www.bodycote.com/more-news/more-news-2020/how-to-reduce-galling-in-your-stainless-steel-fastener-applications/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">咬死</span><span class="chip">Galling</span><span class="chip">不锈钢</span><span class="chip">冷焊</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）.html">高强度螺栓氢脆：电镀后若不去氢会在装夹后延迟脆断（对照螺纹咬死）</a></li><li><a href="../cases/尼龙嵌件锁紧螺母（DIN%20985%20Nyloc）：预紧力矩、120°C%20上限与安装方向.html">尼龙嵌件锁紧螺母（DIN 985 Nyloc）：预紧力矩、120°C 上限与安装方向</a></li><li><a href="../cases/全金属锁紧螺母（DIN%20980）：三点变形与金属嵌片的预紧力矩防松.html">全金属锁紧螺母（DIN 980）：三点变形与金属嵌片的预紧力矩防松</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

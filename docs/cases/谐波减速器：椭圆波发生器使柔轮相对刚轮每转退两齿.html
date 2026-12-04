@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿 · 结构设计案例库</title>
+  <meta name="description" content="谐波减速器只用波发生器、柔轮、刚轮三个基本零件：椭圆凸轮加柔性轴承把杯状柔轮撑成椭圆，长轴与刚轮啮合、短轴脱开；波发生器每转一圈，柔轮相对刚轮反向转过两个齿。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</h1>
+      <p class="lede">谐波减速器只用波发生器、柔轮、刚轮三个基本零件：椭圆凸轮加柔性轴承把杯状柔轮撑成椭圆，长轴与刚轮啮合、短轴脱开；波发生器每转一圈，柔轮相对刚轮反向转过两个齿。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-11-28</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/harmonic-drive-animation-frame.jpg" alt="harmonic-drive-animation-frame.jpg"></figure>
+<p><em>图源：Wikimedia Commons《HarmonicDriveAni.gif》首帧（对应英文维基 Strain wave gearing 原理动画）；外圈刚轮、中圈柔轮、内椭圆为波发生器。</em></p>
+<figure><img src="../images/harmonic-leaderdrive-structure.png" alt="harmonic-leaderdrive-structure.png"></figure>
+<p><em>图源：苏州绿的谐波招股说明书（2020 年 8 月 25 日巨潮资讯披露 PDF）约第 98 页「谐波减速器结构示意图」。</em></p>
+<figure><img src="../images/harmonic-leaderdrive-motion.png" alt="harmonic-leaderdrive-motion.png"></figure>
+<p><em>图源：同上，约第 99 页「谐波减速器运行示意图」；注记写明波发生器转动一周时，柔轮向相反方向转过两个齿的角度。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。未转抄招股书中的联系方式或个人邮箱。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从输入波发生器到输出柔轮（刚轮通常固定）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（输入）</td><td>波发生器：椭圆凸轮 + 薄壁滚珠轴承</td><td>来源未给出凸轮材料；轴承外圈可弹性变形</td><td>来源未给出椭圆尺寸</td><td>通常装在输入轴 / 电机轴上</td><td>哈默纳科中国站；英文技术页</td></tr><tr><td>L2</td><td>柔轮：薄壁杯状外齿轮，开口部有齿，底部膜片接输出</td><td>疲劳强度高的特殊钢（哈默纳科）；绿的称为薄壁齿轮</td><td>来源未给出壁厚</td><td>杯底通常接输出轴；开口被波发生器撑成椭圆</td><td>哈默纳科；绿的招股书定义</td></tr><tr><td>L3（固定）</td><td>刚轮：刚性内齿环，齿数比柔轮多 2 齿</td><td>来源未给出</td><td>来源未给出</td><td>通常固定在外壳上</td><td>哈默纳科；绿的定义</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  WG[&quot;波发生器（椭圆凸轮+柔性轴承）&quot;] --&gt; FS[&quot;柔轮（薄壁外齿，被撑成椭圆）&quot;]
+  FS --&gt; CS[&quot;刚轮（内齿，通常固定，比柔轮多 2 齿）&quot;]
+  FS --&gt; OUT[&quot;输出（常见为柔轮底部）&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>波发生器</td><td>1</td><td>输入，使柔轮按椭圆规律变形</td><td>凸轮 + 薄壁轴承</td><td>哈默纳科；绿的</td></tr><tr><td>柔轮</td><td>1</td><td>弹性外齿轮，通常作为输出</td><td>特殊钢（哈默纳科）</td><td>哈默纳科；绿的</td></tr><tr><td>刚轮</td><td>1</td><td>内齿圈，通常固定，齿数比柔轮多 2</td><td>刚性环</td><td>哈默纳科；绿的</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>把波发生器装入柔轮内圆，迫使柔轮呈椭圆（哈默纳科、绿的均如此描述）。</li><li>使柔轮长轴两端齿插入刚轮齿槽，短轴处完全脱开。</li><li>按产品连接方式固定刚轮或柔轮：绿的样本中常见「刚轮端固定、柔轮端输出」，部分中空翻边型号也可「柔轮端固定、刚轮端输出」。</li><li>波发生器与输入轴的连接，绿的列举了直接配平键或经十字滑块联轴器两种。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：输入扭矩经椭圆凸轮和柔性轴承传到柔轮，在长轴两端与刚轮啮合传力。哈默纳科称同时啮合齿数约占总齿数的 30%，且为面接触，单齿受力较小，因而转矩容量高。</li><li><strong>运动关系</strong>：刚轮固定、波发生器顺时针转时，啮合位置沿圆周移动。波发生器转 180°，柔轮反向移动 1 齿；转 360°，柔轮反向移动 2 齿（哈默纳科；绿的注记相同）。因此单级即可得到高减速比。哈默纳科给出一段同轴速比 1/30～1/320。</li><li><strong>失效风险</strong>：柔轮反复弹性变形。哈默纳科英文页写明：按样本额定使用时，应力远低于材料疲劳极限，可视为无限寿命；超出额定则不在此保证之内（推断：过载或错误安装会损伤柔轮，来源未给具体失效件照片）。绿的指出谐波存在扭转柔性（「风-up」在英文维基亦作为缺点提及，本篇不以维基数字为准）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>三个基本零件</td><td>波发生器、柔轮、刚轮（形状变化时可能有第四要素，原理相同）</td><td>哈默纳科中国站</td></tr><tr><td>齿数差</td><td>刚轮比柔轮多 2 齿</td><td>哈默纳科；绿的运行示意图注记</td></tr><tr><td>单级速比</td><td>1/30～1/320（哈默纳科）</td><td>哈默纳科「特长」第 1 条</td></tr><tr><td>啮合位置</td><td>长轴完全啮合，短轴完全脱离；180° 对称两处啮合</td><td>哈默纳科工作原理</td></tr><tr><td>同时啮合比例</td><td>约占总齿数的 30%</td><td>哈默纳科特长第 6 条</td></tr><tr><td>体积与重量（相对传统齿轮装置，同转矩与速比）</td><td>容量 1/3 以下，重量 1/2 以下</td><td>哈默纳科特长第 5 条</td></tr><tr><td>绿的结构变体</td><td>杯形标准筒、超薄中空翻边等；输入可直接配平键或经十字滑块联轴器</td><td>绿的招股书产品结构说明</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>零件少、同轴、单级速比高，装置容易做紧凑</li><li>同时啮合齿数多、对称啮合，有利于减小背隙并提高旋转精度（哈默纳科主张小背隙/滞后运动）</li><li>速比变化不必显著改变外形（哈默纳科英文页：尺寸和重量不随减速比明显变化）</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>柔轮必须长期承受弹性变形，要按样本额定使用，不能按普通刚性齿轮随便过载</li><li>存在扭转柔性，低转矩区可能出现「卷绕」感（英文技术说明与维基均提到这类现象；具体刚度以来源样本为准，本篇不编数字）</li><li>与摆线针轮 / RV 的刚性与抗冲击特点不同，绿的招股书把谐波与 RV 列为两类精密减速器，不能互换选型</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要很大单级速比、又要同轴和紧凑时，优先考虑「椭圆波发生器 + 齿数差 2」这套拓扑，而不是堆很多级行星</li><li>装配时一定要把长轴啮合、短轴脱开画清楚，避免当成整圈同时啮合的内齿轮</li><li>固定件可以是刚轮也可以是柔轮，速比符号和输出端会变，选型时要写清哪一端固定</li><li>重要场合按厂商额定校核柔轮寿命，不要只看「三个零件很简单」</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></th><th>行星齿轮减速：齿圈固定时传动比由太阳轮与齿圈决定，行星轮齿数不参与</th></tr></thead><tbody><tr><td>核心件</td><td>波发生器、柔轮、刚轮</td><td>偏心转臂、摆线轮、针齿壳、W 机构</td><td>太阳轮、行星轮、齿圈、行星架</td></tr><tr><td>变形</td><td>柔轮弹性变椭圆</td><td>零件本身刚性，靠偏心公转</td><td>刚性齿轮啮合</td></tr><tr><td>单级速比</td><td>哈默纳科：1/30～1/320</td><td>取决于摆线轮齿数（凸缘数）</td><td>纽卡特：单级约 3:1～10:1</td></tr><tr><td>关系</td><td>本篇</td><td>同属精密减速，结构完全不同</td><td>单级速比小得多，常需多级串联</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></li><li>行星齿轮减速：齿圈固定时传动比由太阳轮与齿圈决定，行星轮齿数不参与</li><li><a href="../cases/蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照%20DualSense%20蜗杆与滚珠丝杠）.html">蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照 DualSense 蜗杆与滚珠丝杠）</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.harmonicdrive.net.cn/Home/Harmonic" target="_blank" rel="noopener noreferrer">哈默纳科（上海）《了解 HarmonicDrive》原理页</a>。2026-11-28 通过抓取打开，核对三零件定义、长轴啮合/短轴脱离、每转 180° 移一齿、每转 360° 移两齿、速比 1/30～1/320、约 30% 齿同时啮合等。未写入页面上的公司地址、电话与邮箱。</li><li>同机构英文页：<a href="https://www.harmonicdrive.net/technology" target="_blank" rel="noopener noreferrer">Harmonic Drive LLC Technology</a> 用于核对波发生器、柔轮、刚轮的英文定义及「按额定使用时柔轮应力低于疲劳极限」的说明。与中国站同属哈默纳科体系，不作为第二独立机构。</li><li>第二独立机构：苏州绿的谐波传动科技股份有限公司《招股说明书》（2020-08-25，巨潮资讯 <a href="https://static.cninfo.com.cn/finalpage/2020-08-25/1208236965.PDF" target="_blank" rel="noopener noreferrer">PDF</a>）。2026-11-28 打开约第 98–99 页，核对三构件定义、波发生器主动/刚轮固定/柔轮输出的常见形式，以及「波发生器转一周、柔轮反向转过两个齿」的注记。未转抄个人作者信息或联系方式，也未把绿的自有齿形（「P 型齿」）写成哈默纳科的结构。</li><li>核实：2026-11-28 打开上述来源。两家都写齿数差为 2，本篇采用这一共同结构事实；未合并两家的产品型号参数。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>工业机器人关节</li><li>精密减速器</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>柔轮为薄壁合金钢（哈默纳科写明特殊钢）</li><li>波发生器含薄壁轴承</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未注明（柔轮需可控弹性变形）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-11-28</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.harmonicdrive.net.cn/Home/Harmonic" target="_blank" rel="noopener noreferrer">https://www.harmonicdrive.net.cn/Home/Harmonic</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.harmonicdrive.net/technology" target="_blank" rel="noopener noreferrer">https://www.harmonicdrive.net/technology</a></li><li><a class="source-link" href="https://static.cninfo.com.cn/finalpage/2020-08-25/1208236965.PDF" target="_blank" rel="noopener noreferrer">https://static.cninfo.com.cn/finalpage/2020-08-25/1208236965.PDF</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">谐波减速器</span><span class="chip">柔轮</span><span class="chip">波发生器</span><span class="chip">刚轮</span><span class="chip">少齿差</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></li><li><a href="../cases/蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照%20DualSense%20蜗杆与滚珠丝杠）.html">蜗轮蜗杆自锁：导程角越小越容易自锁，但不能只靠它当安全制动（对照 DualSense 蜗杆与滚珠丝杠）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>
