@@ -310,7 +310,7 @@ def inline_md(text: str, linker: Linker, depth: int) -> str:
     )
 
     text = htmlmod.escape(text)
-    for key, html in tokens:
+    for key, html in reversed(tokens):
         text = text.replace(htmlmod.escape(key), html)
         text = text.replace(key, html)
     return text
