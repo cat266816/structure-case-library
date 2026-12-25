@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印卡销：开槽双腿穿过孔后弹开，凸点钩住背面 · 结构设计案例库</title>
+  <meta name="description" content="打印卡销沿长度开一段槽，形成两条腿。插入时两腿向内合拢穿过孔，穿出后弹开，腿上的凸点钩住远端背面，因此不用螺母也能留在孔里，并且可以再拔出。它不是把两腿折弯后永久变形的金属开口销（KapyCAD）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>打印卡销：开槽双腿穿过孔后弹开，凸点钩住背面</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>打印卡销：开槽双腿穿过孔后弹开，凸点钩住背面</h1>
+      <p class="lede">打印卡销沿长度开一段槽，形成两条腿。插入时两腿向内合拢穿过孔，穿出后弹开，腿上的凸点钩住远端背面，因此不用螺母也能留在孔里，并且可以再拔出。它不是把两腿折弯后永久变形的金属开口销（KapyCAD）。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-snappin-section.png" alt="t29a-snappin-section.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/snap-pins-and-clips" target="_blank" rel="noopener noreferrer">KapyCAD《Snap pins and clips》</a>。剖面标出两块板、开槽、腿、凸点、导入角 25–35° 和槽根圆角。右图要求平躺打印，使两腿在层平面内弯曲。</em></p>
+<figure><img src="../images/t29a-snappin-types.png" alt="t29a-snappin-types.png"></figure>
+<p><em>图源：同上。另一种开槽销两端都有弹性端，插入时合拢，进入沉孔后张开；示例孔径 Ø4.8，两段长度各 8 mm。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿销轴，从销头到带凸点的末端。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>销头</td><td>打印塑料</td><td>来源未给出头径</td><td>挡住近端，防止整销穿过</td><td>KapyCAD 图</td></tr><tr><td>L2</td><td>近端板</td><td>来源未给出</td><td>来源未给出</td><td>被销穿过</td><td>KapyCAD</td></tr><tr><td>L3</td><td>远端板</td><td>来源未给出</td><td>槽长不能超过远端板厚，否则要在背面加凸台</td><td>背面被凸点钩住</td><td>KapyCAD</td></tr><tr><td>L4</td><td>开槽双腿与凸点</td><td>打印塑料</td><td>凸点高度 0.3–0.5 mm</td><td>穿过孔后弹开并钩住</td><td>KapyCAD</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  H[&quot;L1 销头&quot;] --&gt; A[&quot;L2 近端板&quot;]
+  A --&gt; B[&quot;L3 远端板&quot;]
+  B --&gt; N[&quot;L4 弹开的双腿与凸点&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>打印卡销</td><td>1</td><td>穿过孔后由凸点保持</td><td>PETG 或 PA 优先</td><td>KapyCAD</td></tr><tr><td>被连接板</td><td>2</td><td>被销穿过</td><td>来源未给出</td><td>KapyCAD</td></tr><tr><td>尼龙卡销</td><td>商品对照 1</td><td>腿在插入时压缩，到板背面后张开</td><td>尼龙 66</td><td>Vital Parts</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>测量实际孔径，再定凸点高度（KapyCAD）。</li><li>将销头一侧推入。导入斜面把两腿向内压拢。</li><li>凸点越过远端板背面后，两腿弹开并钩住。</li><li>拆卸时用力拉，使凸点的保持斜面把两腿再次压拢。保持面接近 80–90° 时，拉动不能再脱出（KapyCAD）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：插入时孔壁压凸点，两腿像悬臂一样向内弯。钩住后，轴向拔出力由凸点传到远端板背面（KapyCAD）。</li><li><strong>运动关系</strong>：装入和拔出是轴向运动，伴随两腿的弹性开合。若做成转轴销，中间轴段可让两侧零件相对转动（YouTube，Send to Print）。</li><li><strong>失效风险</strong>：槽根尖角会成为断裂起点。竖直打印时弯曲跨过层间，腿会沿层断开。预紧会因蠕变在数周后消失并重新晃动（KapyCAD）。金属开口销靠折弯屈服保持，塑料腿折弯会断，不能照抄（KapyCAD）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>腿根应变</td><td>ε ≈ 1.5·t·y/L²；腿向尖端减薄到一半时，系数改为 1.09</td><td>KapyCAD</td></tr><tr><td>槽宽</td><td>s ≈ 2·y + 0.3 mm，避免两腿尖端先碰到</td><td>KapyCAD</td></tr><tr><td>凸点高度</td><td>0.3–0.5 mm；小于 0.3 mm 时可能钩不住</td><td>KapyCAD</td></tr><tr><td>导入角</td><td>25–35°</td><td>KapyCAD</td></tr><tr><td>保持角</td><td>需要用力拔出时 30–45°；约 63–73° 以上拉动不能脱出；永久卡位常用 80–90°</td><td>KapyCAD</td></tr><tr><td>杆部配合</td><td>滑动配合，现代床式每边约 0.20 mm</td><td>KapyCAD</td></tr><tr><td>槽根</td><td>圆角约 0.5·t，槽端做成圆孔</td><td>KapyCAD</td></tr><tr><td>剪切</td><td>开槽起点放在接合面之后，使接合面切到完整圆截面</td><td>KapyCAD</td></tr><tr><td>打印方向</td><td>平躺，轴线水平，槽竖直，两腿在 XY 内弯曲</td><td>KapyCAD</td></tr><tr><td>商品尺寸示例</td><td>孔径 2.5 mm，板厚 6.0 mm，头径 5.1 mm，头高 1.3 mm，总长 8.0 mm</td><td>Vital Parts</td></tr><tr><td>打印转轴销</td><td>中心轴加两侧成对弹性钩，钩子内弯后回弹，轴段留间隙以便转动</td><td>YouTube Send to Print 文字稿</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不用工具即可装入和拔出（KapyCAD）。</li><li>弹性腿可以多次使用，不同于折弯后不能复原的金属开口销。</li><li>可以做成连接两板的销，也可以做成带转轴的销（YouTube）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>小销的凸点很小，打印波动会影响能否钩住（KapyCAD）。</li><li>PLA 反复拔出容易超过允许应变（KapyCAD）。</li><li>方向打错时，腿会在第一次或前几次插入时沿层断开。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>卡销的关键是槽长，因为应变随槽长的平方下降。</li><li>槽根做圆孔，不要留尖角。</li><li>接合面处保持实心截面，开槽放到远端板内部。</li><li>与悬臂卡扣区分：卡销是独立的销，穿过孔后由自身双腿钩住背面。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a> 相比：悬臂卡扣长在壳体边缘；本案例是单独的开槽销，两腿穿过孔后弹开。</li><li>与 <a href="../cases/中心销膨胀的塑料推入式铆钉：先插入空心脚，再压入中心销把脚撑开锁紧.html">中心销膨胀的塑料推入式铆钉：先插入空心脚，再压入中心销把脚撑开锁紧</a> 相比：推入式铆钉靠中心销把脚撑开；本案例靠销自身两腿的弹性开合。</li><li>与 <a href="../cases/3D%20打印后装销式铰链：交错轴套穿入金属销，并按叶距控制间隙（对照一体打印销铰）.html">3D 打印后装销式铰链：交错轴套穿入金属销，并按叶距控制间隙（对照一体打印销铰）</a> 相比：后装销式铰链用金属销穿过轴套；本案例的打印销自己带保持凸点。</li><li>与 <a href="../cases/汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚.html">汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚</a> 相比：树形卡扣是杆上多圈倒刺；本案例是开槽双腿末端的凸点。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/中心销膨胀的塑料推入式铆钉：先插入空心脚，再压入中心销把脚撑开锁紧.html">中心销膨胀的塑料推入式铆钉：先插入空心脚，再压入中心销把脚撑开锁紧</a></li><li><a href="../cases/3D%20打印后装销式铰链：交错轴套穿入金属销，并按叶距控制间隙（对照一体打印销铰）.html">3D 打印后装销式铰链：交错轴套穿入金属销，并按叶距控制间隙（对照一体打印销铰）</a></li><li><a href="../cases/汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚.html">汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/snap-pins-and-clips" target="_blank" rel="noopener noreferrer">KapyCAD《Snap pins and clips》</a>（英文，页面标注 Updated Nov 2026）。核对了开槽双腿、凸点、应变关系、角度、打印方向和附图。</li><li>交叉来源：<a href="https://www.vital-parts.co.uk/snap-lock-pins/44552-vslp-25-60-ny-n" target="_blank" rel="noopener noreferrer">Vital Parts《Snap Lock Pins》</a>（英文）。2026-12-25 打开。核对了弹性腿插入时压缩、到板背面后张开，以及孔径、板厚、头径和材料尼龙 66。该商品不是打印件，用来对照卡销动作。</li><li>交叉来源：<a href="https://www.youtube.com/watch?v=wXB3VfBBcdU" target="_blank" rel="noopener noreferrer">YouTube，Send to Print《How to Design a Stronger Snap-Fit Pin for 3D Printing》</a>（英文，发布于 2026-05-30）。2026-12-25 打开文字稿。核对了打印卡销的中心轴、两侧弹性钩、插入时内弯和回弹保持。</li><li>独立性：KapyCAD、Vital Parts、Send to Print 为不同机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>卡销</li><li>弹性销</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>穿过两块板后用手装入和拔出的打印销（KapyCAD）</li><li>穿过板孔后由弹性腿在背面张开的尼龙卡销（Vital Parts）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>打印销宜用 PETG 或 PA；PLA 只适合长槽或只装一次（KapyCAD）</li><li>商品卡销为尼龙 66（Vital Parts）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印，销轴平躺且开槽竖直（KapyCAD）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/snap-pins-and-clips" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/snap-pins-and-clips</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.vital-parts.co.uk/snap-lock-pins/44552-vslp-25-60-ny-n" target="_blank" rel="noopener noreferrer">https://www.vital-parts.co.uk/snap-lock-pins/44552-vslp-25-60-ny-n</a></li><li><a class="source-link" href="https://www.youtube.com/watch?v=wXB3VfBBcdU" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=wXB3VfBBcdU</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开 Vital Parts 页面与 YouTube 文字稿，并核对本地保存的 KapyCAD 页面）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">卡销</span><span class="chip">开槽</span><span class="chip">弹性腿</span><span class="chip">凸点</span><span class="chip">可拆</span><span class="chip">打印方向</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/中心销膨胀的塑料推入式铆钉：先插入空心脚，再压入中心销把脚撑开锁紧.html">中心销膨胀的塑料推入式铆钉：先插入空心脚，再压入中心销把脚撑开锁紧</a></li><li><a href="../cases/3D%20打印后装销式铰链：交错轴套穿入金属销，并按叶距控制间隙（对照一体打印销铰）.html">3D 打印后装销式铰链：交错轴套穿入金属销，并按叶距控制间隙（对照一体打印销铰）</a></li><li><a href="../cases/汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚.html">汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

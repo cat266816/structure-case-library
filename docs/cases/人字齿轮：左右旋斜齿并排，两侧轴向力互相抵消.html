@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>人字齿轮：左右旋斜齿并排，两侧轴向力互相抵消 · 结构设计案例库</title>
+  <meta name="description" content="人字齿轮把两列旋向相反的斜齿并排做在同一齿宽上，一侧斜齿产生的轴向力由另一侧抵消，从而保留斜齿啮合较平稳的特点，又不必像单斜齿轮那样让轴承承担啮合轴向力。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>人字齿轮：左右旋斜齿并排，两侧轴向力互相抵消</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>人字齿轮：左右旋斜齿并排，两侧轴向力互相抵消</h1>
+      <p class="lede">人字齿轮把两列旋向相反的斜齿并排做在同一齿宽上，一侧斜齿产生的轴向力由另一侧抵消，从而保留斜齿啮合较平稳的特点，又不必像单斜齿轮那样让轴承承担啮合轴向力。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t31-herring-shaft.webp" alt="t31-herring-shaft.webp"></figure>
+<p><em>图源：<a href="https://www.geartoutiao.com/tech/4243" target="_blank" rel="noopener noreferrer">齿轮头条《一种大模数单联人字齿轮轴制齿工艺方案》</a>。人字齿轮轴示意，左右两列斜齿在中部相接，图中标出中间退刀槽。</em></p>
+<figure><img src="../images/t31-herring-photo.jpg" alt="t31-herring-photo.jpg"></figure>
+<p><em>图源：同上。人字齿轮齿面照片，可见左右旋齿线呈人字形排列。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿齿宽从一侧斜齿到另一侧斜齿。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>一侧斜齿，旋向为左旋或右旋</td><td>来源未给出</td><td>大模数单联人字齿轮轴的模数一般 ≥ 14 mm</td><td>与轴或齿圈一体，或套装</td><td>齿轮头条</td></tr><tr><td>L2</td><td>中间退刀槽，或无退刀槽的连续人字齿</td><td>来源未给出</td><td>小退刀槽宽度 20~100 mm；无退刀槽时宽度为 0</td><td>加工让刀空间</td><td>齿轮头条</td></tr><tr><td>L3</td><td>另一侧旋向相反的斜齿</td><td>来源未给出</td><td>来源未给出</td><td>与 L1 同轴</td><td>英文维基：两列旋向相反的斜齿轮并排组合</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<p>~~~mermaid flowchart LR A[&quot;左旋斜齿&quot;] --&gt; B[&quot;中间退刀槽或连续人字交点&quot;] B --&gt; C[&quot;右旋斜齿&quot;] C --&gt; D[&quot;两侧轴向力互相抵消&quot;] ~~~</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>人字齿轮或人字齿轮轴</td><td>1</td><td>传递平行轴转矩，抵消轴向力</td><td>来源未给出</td><td>齿轮头条、LILY</td></tr><tr><td>套式人字齿轮（组装式）</td><td>视结构而定</td><td>加工后再用键与齿轮轴联结</td><td>来源未给出</td><td>齿轮头条：组装式人字齿轮轴</td></tr><tr><td>配对人字齿轮</td><td>1</td><td>与主动轮啮合</td><td>来源未给出</td><td>推断：成对传动</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源主要写制齿工艺，没有给出整机装配步骤。以下按结构形式整理。</p></blockquote>
+<ol><li>按退刀槽宽度选择制齿方法：大退刀槽可走滚齿—淬火—磨齿；小退刀槽一般刨齿或插齿；无退刀槽用铣齿仿形。</li><li>组装式结构在套式人字齿轮加工完成后，通过键和轴联结成齿轮轴。</li><li>整体式结构中轴和齿为一体，不再另装齿圈。</li><li>与配对齿轮啮合。中心距和侧隙具体值来源未给出。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：啮合处同时有圆周力和由螺旋角引起的轴向分力。LILY 写明，斜齿轮会产生轴向力，人字齿轮由两组旋向相反的斜齿轮组成，可相互抵消轴向力。英文维基也写明，一侧的侧推力由另一侧平衡。</li><li><strong>运动关系</strong>：两平行轴之间传递转动。斜齿使啮合更连续，传动较平稳。</li><li><strong>失效风险</strong>：中间没有退刀槽时，刀具容易碰到另一半齿，加工困难（英文维基）。左右两半对中不良会削弱轴向力抵消（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>齿部精度</td><td>人字齿轮轴齿部精度一般要求 GB-7 级；大退刀槽磨齿后可以达到 GB-6 级；小退刀槽一般在 GB-7 级</td><td>齿轮头条</td></tr><tr><td>大模数</td><td>大模数单联人字齿轮轴，模数一般 ≥ 14 mm</td><td>齿轮头条</td></tr><tr><td>小退刀槽</td><td>退刀槽在 20~100 mm 之间</td><td>齿轮头条</td></tr><tr><td>无退刀槽</td><td>退刀槽宽度为 0，结构紧凑，可减少齿轮轴长度</td><td>齿轮头条</td></tr><tr><td>轴向力</td><td>两组旋向相反的斜齿相互抵消轴向力</td><td>LILY、英文维基</td></tr><tr><td>螺旋角具体值</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>保留斜齿传动较平稳的特点，同时不产生需要轴承额外承担的啮合轴向力（英文维基、LILY）。</li><li>齿轮头条称其人字齿承载能力大、传动噪声相对较小。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>精密人字齿轮比相当的直齿或斜齿轮更难制造，成本更高，多用于重型机械（英文维基）。</li><li>普通滚齿时刀具会碰到另一半齿，往往要留退刀槽，或改用专门插齿、仿形铣（英文维基、齿轮头条）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>平行轴需要斜齿的平稳性、又不希望轴承承受轴向力时，可把左右旋斜齿并成人字齿。</li><li>先按退刀槽宽度决定能否磨齿，再谈精度等级；无退刀槽更紧凑，但制齿更难。</li><li>组装式便于分别加工齿圈，整体式传扭更大但工艺更复杂。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a> 相比：斜齿轮只有一个旋向，轴向力要由轴承承受；本案例用左右旋两列齿把轴向力抵消。</li><li>与 <a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a> 相比：直齿轮齿向平行于轴线；本案例关注的是人字齿的退刀槽和轴向力平衡，不是模数系列变体。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.geartoutiao.com/tech/4243" target="_blank" rel="noopener noreferrer">齿轮头条《一种大模数单联人字齿轮轴制齿工艺方案》</a>（2024-09-27，来源标注为《锻压装备与制造技术》）。2026-12-25 打开，核对组装式与整体式、退刀槽宽度、模数一般 ≥ 14 mm、精度 GB-7 / GB-6，以及配图。</li><li>交叉来源：<a href="https://www.lily-bearing.com/zh-cn/resources/blog/calculating-bearing-load-for-gear-mesh-transmission-equipment" target="_blank" rel="noopener noreferrer">LILY Bearing《直齿轮、斜齿轮及人字齿轮的轴承载荷公式》</a>（厂商技术文章，中文）。2026-12-25 打开，核对人字齿轮由两组旋向相反的斜齿轮组成并抵消轴向力。</li><li>交叉来源：<a href="https://en.wikipedia.org/wiki/Herringbone_gear" target="_blank" rel="noopener noreferrer">Wikipedia, Herringbone gear</a>。2026-12-25 打开，核对左右旋斜齿并排、轴向力平衡，以及退刀槽和加工困难。</li><li>独立性：齿轮头条所载工艺文章、LILY 轴承厂商文章、英文维基不是同一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>大模数单联人字齿轮轴</li><li>重载平行轴齿轮传动</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出具体牌号</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>滚齿—淬火—磨齿</li><li>刨齿或插齿</li><li>铣齿仿形</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>中文技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.geartoutiao.com/tech/4243" target="_blank" rel="noopener noreferrer">https://www.geartoutiao.com/tech/4243</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.lily-bearing.com/zh-cn/resources/blog/calculating-bearing-load-for-gear-mesh-transmission-equipment" target="_blank" rel="noopener noreferrer">https://www.lily-bearing.com/zh-cn/resources/blog/calculating-bearing-load-for-gear-mesh-transmission-equipment</a></li><li><a class="source-link" href="https://en.wikipedia.org/wiki/Herringbone_gear" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Herringbone_gear</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开齿轮头条工艺文、LILY 轴承载荷文与英文维基人字齿轮条目）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">人字齿轮</span><span class="chip">轴向力</span><span class="chip">退刀槽</span><span class="chip">重载传动</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力.html">斜齿轮：螺旋角既提高重合度又产生必须由轴承承受的轴向力</a></li><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

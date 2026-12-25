@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>井字网格加强筋：相对单向平行筋的刚度与翘曲差异 · 结构设计案例库</title>
+  <meta name="description" content="大面积注塑板上，井字或网格筋能在两个方向加劲、通常比单向平行筋更能压住面内翘曲，但交叉点容易堆料，而且筋若与熔体流向垂直还可能困气、把熔接痕送到外观区；长条件仍可用平行筋，但要接受沿筋方向的翘曲风险，并按受力轴而不是「满铺网格」来排。交叉节点怎么斜切或做圆筒，见交叉筋专篇。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>井字网格加强筋：相对单向平行筋的刚度与翘曲差异</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>井字网格加强筋：相对单向平行筋的刚度与翘曲差异</h1>
+      <p class="lede">大面积注塑板上，井字或网格筋能在两个方向加劲、通常比单向平行筋更能压住面内翘曲，但交叉点容易堆料，而且筋若与熔体流向垂直还可能困气、把熔接痕送到外观区；长条件仍可用平行筋，但要接受沿筋方向的翘曲风险，并按受力轴而不是「满铺网格」来排。交叉节点怎么斜切或做圆筒，见交叉筋专篇。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/kenddg-rib-stagger-layout.jpg" alt="kenddg-rib-stagger-layout.jpg"></figure>
+<p><em>图源：<a href="https://kenddg.tw/rib-design/" target="_blank" rel="noopener noreferrer">Ken’s Blog《塑膠件加強肋怎麼設計》</a> Figure 6（已打开）；多肋/框式布置的合理分布示意，用分格而不是把底板塞满筋来取得面内刚度</em></p>
+<figure><img src="../images/kenddg-rib-cylinder-node-grid.jpg" alt="kenddg-rib-cylinder-node-grid.jpg"></figure>
+<p><em>图源：同上 Figure 8；网状肋用于大面积平板，交点可用圆筒状节点，并可加对角肋或放射状肋提升整体刚性——交点减胶做法详见交叉筋篇</em></p>
+<figure><img src="../images/envalior-rib-direction.jpg" alt="envalior-rib-direction.jpg"></figure>
+<p><em>图源：<a href="https://www.envalior.com/zh-cn/services/design-guide/corrugations-ribs-and-gussets" target="_blank" rel="noopener noreferrer">Envalior《波纹、加强筋与肋板》</a> 图 3（已打开）；筋应沿弯曲轴布置以获得最大抗弯刚度，仅沿另一方向布置时提升有限</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。筋臂的厚度/高度通论见已有加强筋篇，本篇只写布局。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>在壳体背面的面内，从单向平行筋、到局部井字、再到满铺网格</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件/特征</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>主壁 / 大平面</td><td>热塑性塑料</td><td>飓嘉澄举例：ABS 常用 2.0–2.4 mm 等（壁厚通论见均匀壁厚篇，这里只作为布局背景）</td><td>一体注塑</td><td>飓嘉澄第一节</td></tr><tr><td>L2</td><td>单向平行筋</td><td>同上</td><td>飓嘉澄：筋根取主壁 0.5–0.6 倍（外观高时 0.4–0.5，上限 0.7），筋高不超过壁厚 3–5 倍，间距不小于 2 倍壁厚。Envalior：筋厚约壁厚 50%–60%，高不超过 3 倍壁厚，平行筋间距至少 2 倍壁厚。用于长条件，须留意沿筋方向的翘曲</td><td>一体</td><td>飓嘉澄第二节；Envalior 尺寸与布置</td></tr><tr><td>L3</td><td>井字 / 网格 / 放射状筋</td><td>同上</td><td>飓嘉澄：井字网格对抗翘曲最有效，间距 20–40 mm；圆形件适合放射状。Kenddg：网状肋适用大面积平板，框式两肋间距至少约 2.5s</td><td>一体</td><td>飓嘉澄第三节；Kenddg 第 4–5 节</td></tr><tr><td>L4</td><td>交叉节点（指向交叉筋篇）</td><td>同上</td><td>能错开则错开；必须相交时用圆筒节点或斜切减胶，不在本篇展开</td><td>一体</td><td>Kenddg；交叉筋篇</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Plate[&quot;大平面主壁&quot;] --&gt; Uni[&quot;单向平行筋：沿弯曲轴加劲，另一方向仍易翘&quot;]
+  Plate --&gt; Grid[&quot;井字/网格：两个方向加劲，抗翘曲通常更好&quot;]
+  Grid --&gt; Cost[&quot;代价：交叉点堆料、熔接痕路径更复杂&quot;]
+  Uni --&gt; Flow[&quot;筋走向尽量平行熔体流向&quot;]
+  Grid --&gt; Flow
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件/特征</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>主壁</td><td>1</td><td>外观与基准壁厚</td><td>热塑性塑料</td><td>各来源</td></tr><tr><td>平行筋族</td><td>按跨距</td><td>沿主弯曲方向提高抗弯刚度</td><td>同上</td><td>Envalior 图 3；飓嘉澄「长条件」</td></tr><tr><td>横向筋 / 井字格子</td><td>按分格</td><td>补上另一方向的刚度并分割大平面，抑制翘曲</td><td>同上</td><td>飓嘉澄第三节</td></tr><tr><td>放射状或对角肋</td><td>可选</td><td>圆件或抗扭；Envalior 写对角肋略微分开会使刚度降低 35%，再加短垂直肋抗扭刚度再降 5%</td><td>同上</td><td>飓嘉澄；Envalior 抗扭段</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>一体注塑。布局决策顺序按飓嘉澄的做法：</p>
+<ol><li>先画受力路径，让主筋垂直于可能的弯曲方向（与 Envalior「沿弯曲轴布置」一致）。</li><li>再和浇口位置核对：筋走向尽量与熔体流向平行。Envalior：熔体横穿筋会导致分流、滞气或注塑犹豫，增加内应力和短射风险。飓嘉澄：筋与前沿垂直时容易困气、短射，熔接痕还会停在显眼位置。</li><li>需要双向抗翘时再加井字或局部网格，而不是先满铺。飓嘉澄教训：一款面板满铺井字，熔接痕正好落在正面标识区，后来改成沿流向的平行筋加局部井字才解决。</li><li>交点按交叉筋篇处理。</li><li>用模流看体积收缩差异、冷却时间差和翘曲；飓嘉澄写允许翘曲量一般按装配间隙的三分之一给，例如间隙 0.5 mm 时翘曲控制在 0.15 mm 以内。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：单向筋只显著提高沿筋方向的抗弯刚度（Envalior：长薄板两端简支时，沿长度加筋显著增强；沿宽度加筋则提升有限）。井字/网格把两个方向的弯曲都撑住，并分割大平面。抗扭时，肋和壁的中性线应交于一点；把对角肋分开会掉刚度（Envalior 35% / 5%）。</li><li><strong>运动关系</strong>：静态结构。翘曲来自壁厚不均、筋不对称和冷却不均（飓嘉澄第五节；亦对照已有翘曲篇）。</li><li><strong>失效风险</strong>：满铺网格 → 交点缩痕（交给交叉筋篇）以及熔接痕落入外观区。只用平行筋 → 沿筋方向仍可能翘。筋对称和冷却对称仍然必要，网格不是万灵药。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>井字抗翘</td><td>井字网格对抗翘曲最有效，间距 20–40 mm</td><td>飓嘉澄第三节</td></tr><tr><td>单向筋适用</td><td>长条件用平行筋，但要留意沿筋方向的翘曲</td><td>飓嘉澄第三节</td></tr><tr><td>布置相对受力</td><td>筋沿弯曲轴才能最大提高抗弯刚度</td><td>Envalior 筋肋布置</td></tr><tr><td>布置相对流向</td><td>优选与熔体流向平行，避免横穿分流、滞气</td><td>Envalior；飓嘉澄</td></tr><tr><td>框式/网格间距</td><td>Kenddg：两肋间距至少约 2.5s。飓嘉澄一般相邻筋间距不小于 2 倍壁厚，井字另给 20–40 mm</td><td>Kenddg；飓嘉澄</td></tr><tr><td>局部优于满铺</td><td>先沿流向平行筋，只在需要处加局部井字</td><td>飓嘉澄案例</td></tr><tr><td>翘曲验收</td><td>允许翘曲约按装配间隙的 1/3，例：间隙 0.5 mm 则 0.15 mm 以内</td><td>飓嘉澄第五节</td></tr><tr><td>对角肋分开的刚度代价</td><td>略微分开降 35%，再加短垂直肋抗扭再降 5%</td><td>Envalior</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>两个方向都有加劲，通常比单向筋更能控制大平面翘曲。</li><li>分格后可用较薄主壁，不必整板加厚（与「不要只靠加厚」的总原则一致）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>交叉点多，缩痕、困气和模具清角都增加。</li><li>满铺网格可能把熔接痕送到标识区，还可能让流动分支。</li><li>为减胶而错开或打断对角肋，会付出可观的刚度（Envalior 的 35%）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先定主弯曲方向和浇口，再决定「平行筋 / 局部井字 / 满铺网格」，不要一上来画满井字。</li><li>井字间距用飓嘉澄的 20–40 mm 做第一轮，再用壁厚倍数（2t 或 2.5s）检查是否过密。</li><li>外观标识区不要让网格交点和熔接痕叠在一起。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照「塑料件加强筋设计：厚度、高度与间距比例」：那篇是单向筋断面；本篇是面内怎么排，以及网格和单向筋在刚度、翘曲上的差别。</li><li>对照本轮「交叉筋节点减胶」：交点斜切、圆筒节点以那篇为准；本篇不重复挖节点的细节。</li><li>对照「注塑件翘曲：壁厚不均与筋不对称…」：那篇讲翘曲机理；本篇给出井字相对平行筋的布局取舍和一条可引用的间距/验收数。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/塑料件加强筋设计：厚度、高度与间距比例.html">塑料件加强筋设计：厚度、高度与间距比例</a></li><li><a href="../cases/注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧.html">注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.szcen.com/news-detail.php?id=111" target="_blank" rel="noopener noreferrer">结构设计中的壁厚与加强筋：取值、布局与变形控制</a>（2025-11-12，苏州飓嘉澄设计团队；已打开第三、五节。页脚电话与地址未写入正文）</li><li>补充：<a href="https://www.envalior.com/zh-cn/services/design-guide/corrugations-ribs-and-gussets" target="_blank" rel="noopener noreferrer">波纹、加强筋与肋板</a>（Envalior 设计指南中文页，已打开布置原则、图 3 与抗扭 35%/5%）；<a href="https://kenddg.tw/rib-design/" target="_blank" rel="noopener noreferrer">Ken’s Blog 加强肋文</a>（已打开网状肋与 Figure 6、8，作第三机构补充）</li><li>核实：2026-12-04 打开上述页面并保存插图。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>壁厚与加强筋</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>大面积盖板、底座与面板类注塑件</li><li>需要控制面内翘曲的壳体</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>热塑性塑料（飓嘉澄给出 ABS、PC、PP 等常用壁厚区间；Envalior、Kenddg 按壁厚比例讨论筋）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>注塑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.szcen.com/news-detail.php?id=111" target="_blank" rel="noopener noreferrer">https://www.szcen.com/news-detail.php?id=111</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.envalior.com/zh-cn/services/design-guide/corrugations-ribs-and-gussets" target="_blank" rel="noopener noreferrer">https://www.envalior.com/zh-cn/services/design-guide/corrugations-ribs-and-gussets</a></li><li><a class="source-link" href="https://kenddg.tw/rib-design/" target="_blank" rel="noopener noreferrer">https://kenddg.tw/rib-design/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已打开飓嘉澄 2025-11-12《结构设计中的壁厚与加强筋》：井字网格对抗翘曲最有效、间距 20–40 mm，圆形件宜放射状，长条件用平行筋但要留意沿筋方向的翘曲，并举面板满铺井字导致熔接痕落在标识区、后改为沿流向平行筋加局部井字的例子；已打开 Envalior《波纹、加强筋与肋板》：筋应沿弯曲轴布置才能显著提高刚度，仅沿宽度方向布置则提升有限，筋宜与熔体流向平行，对角肋略微分开会使刚度降低 35%；已打开 Ken’s Blog 加强肋文：网状肋适用于大面积平板，交点可用圆筒节点。交叉点减胶细节以本轮交叉筋篇为准。页脚电话地址未写入正文。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">井字筋</span><span class="chip">网格筋</span><span class="chip">翘曲</span><span class="chip">单向筋</span><span class="chip">中文来源</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/塑料件加强筋设计：厚度、高度与间距比例.html">塑料件加强筋设计：厚度、高度与间距比例</a></li><li><a href="../cases/注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧.html">注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

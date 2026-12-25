@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减 · 结构设计案例库</title>
+  <meta name="description" content="磁粉离合器把主动件和从动件做成同轴的圆筒，中间留一道装满高磁导率磁粉的气隙。线圈不通电时，磁粉被离心力甩到工作面一侧，主、从动件脱开；通电后磁粉沿磁通排成链，靠粉与粉、粉与工作面的结合力和摩擦力传扭。扭矩主要随励磁电流变化，正常工作允许有滑差。它不是汽车空调那种端面摩擦片离合器，也不是磁力泵那种透过隔离套的同步磁传动。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减</h1>
+      <p class="lede">磁粉离合器把主动件和从动件做成同轴的圆筒，中间留一道装满高磁导率磁粉的气隙。线圈不通电时，磁粉被离心力甩到工作面一侧，主、从动件脱开；通电后磁粉沿磁通排成链，靠粉与粉、粉与工作面的结合力和摩擦力传扭。扭矩主要随励磁电流变化，正常工作允许有滑差。它不是汽车空调那种端面摩擦片离合器，也不是磁力泵那种透过隔离套的同步磁传动。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-12-05</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/mitsubishi-powder-clutch-structure.png" alt="mitsubishi-powder-clutch-structure.png"></figure>
+<p><em>图源：三菱电机《Electromagnetic Clutches/Brakes Technical Document》SH(NA)170030ENG-A 第 1 页「Basic structure and operation」示意图（2026-12-05 从该 PDF 渲染）。图中标出定子、线圈、磁粉、主动件、从动件及磁通路径；未通电时磁粉被离心力压向外缘，通电后沿磁通成链传扭。原文称它也可看作以磁粉为介质的摩擦离合器；从动件固定时即成为磁粉制动器。</em></p>
+<figure><img src="../images/mitsubishi-powder-clutch-current-torque.png" alt="mitsubishi-powder-clutch-current-torque.png"></figure>
+<p><em>图源：同一手册第 10 页「8. Excitation current vs. torque characteristics」，ZKB 系列电流—扭矩特性的典型例。原文写：扭矩在额定扭矩的 5% 至 100% 范围内与电流成正比。该页还写空转扭矩大约为额定扭矩的 2%，具体因型号而异，须查样本。不要把这张典型例曲线拟合成所有厂家的公式。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿径向，从轴心的主动件看向外侧的线圈和定子（按三菱「基本结构」）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（轴心）</td><td>主动件（输入侧）及其轴</td><td>来源未给出</td><td>气隙径向尺寸来源未给出</td><td>轴承支承，可自由旋转</td><td>三菱 §1</td></tr><tr><td>L2</td><td>磁粉气隙，内填高磁导率磁性铁粉</td><td>三菱：magnetic iron powder。格鲁夫：约 40 μm，FeCoNi、FeAlCr、Cr13 等原料，加润滑剂跑合成马铃薯状</td><td>粒径约 40 μm 仅见于格鲁夫；气隙毫米数两家均未给出</td><td>封闭在主动件与从动件之间的圆筒间隙中</td><td>三菱；格鲁夫</td></tr><tr><td>L3</td><td>从动件（输出侧）及其轴</td><td>来源未给出</td><td>来源未给出</td><td>轴承支承；若从动件固定则成为制动器</td><td>三菱</td></tr><tr><td>L4（最外）</td><td>励磁线圈与定子（磁轭）</td><td>来源未给出。ZX 系列样本写额定电压 24 V DC，不能推广为全部系列</td><td>来源未给出</td><td>线圈布置在外圈，使磁通流过气隙</td><td>三菱 §1；24 V 仅 ZX 系列该句</td></tr></tbody></table></div>
+<pre class="mermaid">
+flowchart TB
+  Coil[&quot;L4 励磁线圈通电&quot;] --&gt; Flux[&quot;磁通穿过气隙&quot;]
+  Flux --&gt; Chain[&quot;L2 磁粉沿磁通成链&quot;]
+  In[&quot;L1 主动件旋转&quot;] --&gt; Chain
+  Chain --&gt; Out[&quot;L3 从动件输出扭矩&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>主动件（驱动件 / 转子）</td><td>1</td><td>输入转速</td><td>来源未给出</td><td>三菱；格鲁夫图注件 6</td></tr><tr><td>从动件（外壳或输出轴侧）</td><td>1</td><td>输出扭矩；固定时作制动器</td><td>来源未给出</td><td>三菱</td></tr><tr><td>磁粉</td><td>填充气隙</td><td>通电成链传扭，断电散开</td><td>高磁导率铁粉；格鲁夫补充粒径与原料</td><td>两家</td></tr><tr><td>励磁线圈</td><td>1</td><td>建立穿过气隙的磁通</td><td>来源未给出</td><td>三菱</td></tr><tr><td>定子 / 磁轭</td><td>1</td><td>构成磁路</td><td>来源未给出</td><td>三菱</td></tr><tr><td>轴承、密封</td><td>按系列而异</td><td>支承主、从动件；密封须挡住磁粉外漏（格鲁夫指出泄漏风险）</td><td>三菱写轴承为考虑耐热的特殊品，型号随 ZKB 规格而变</td><td>三菱；格鲁夫</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>把主动件、从动件同轴装入，留出磁粉气隙，并用轴承支承。</li><li>在气隙中按规定量加入磁粉，再装定子和励磁线圈。已打开来源未给出装粉克数。</li><li>运输或存放后磁粉会沉在底部，投用前须按手册做跑合：例如把离合器输出轴固定，输入轴以约 200 r/min 转约 1 分钟，再以额定电流的 1/4 至 3/4、通电约 5 s、断电约 10 s，重复约 10 次（三菱 §9 的「常规跑合」例）。表面温度不得超过说明书或样本限值。</li><li>跑合不足时可能出现扭矩偏低、不稳、噪声或启动粘滞，不能把这种状态当成「额定特性」。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：线圈磁通穿过气隙后，磁粉排列成链。三菱和格鲁夫都写：扭矩来自磁粉之间的结合力，以及磁粉与工作面之间的摩擦力。</li><li><strong>运动关系</strong>：结合后允许主、从动件有滑差。格鲁夫写：转矩只取决于励磁电流，而与主、从动侧的滑差无关。因此它能在打滑状态下稳定传一个由电流设定的扭矩，适合张力控制和加载。汽车空调电磁离合器则是端面贴合后不应持续打滑。</li><li><strong>断电与空转</strong>：断电后磁粉不再成链，被离心力压向气隙外缘，主、从动件脱开。即使电流完全切断，三菱仍指出会有空转扭矩，来自磁粉剩磁、轴承润滑脂和密封摩擦，低于该值就无法再往下调扭。</li><li><strong>失效风险</strong>：滑差期间粉与粉摩擦生热（格鲁夫），冷却不足会降低稳定性和重复性，并可能出现残余拖曳。磁粉也可能从转子密封处漏到轴承（格鲁夫）。三菱 ZKB-BN/XN 等型号用压缩空气吹入气隙带走滑差热量；自然冷却型号则靠散热结构，允许连续滑差热量随输入转速变化。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>电流—扭矩（三菱 ZKB 典型例）</td><td>在额定扭矩的 5% 至 100% 范围内，扭矩与电流成正比</td><td>三菱 §8，原文 proportional</td></tr><tr><td>电流—扭矩（格鲁夫）</td><td>转矩与励磁电流在 5%～95% 范围内成线性关系</td><td>格鲁夫；与三菱区间写法不同，分别记录</td></tr><tr><td>空转扭矩</td><td>大约为额定扭矩的 2%，因型号而异，须查样本</td><td>三菱 §8</td></tr><tr><td>空转扭矩来源</td><td>磁粉剩磁、轴承油脂、密封摩擦</td><td>三菱 §11</td></tr><tr><td>磁粉粒径</td><td>约 40 μm</td><td>仅格鲁夫</td></tr><tr><td>跑合例</td><td>输入约 200 r/min；电流 1/4–3/4 额定；5 s 开 / 10 s 关，约 10 次</td><td>三菱 §9</td></tr><tr><td>气隙毫米数、装粉量、连续滑差许用功率</td><td>本技术资料要查样本，已打开页未给出统一值</td><td>来源未给出</td></tr><tr><td>与汽车空调离合器的差别</td><td>本结构以磁粉为介质，允许滑差调扭；空调离合器是干式端面摩擦，正常不应持续打滑</td><td>结构对比，不是第三家参数</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用电流连续设定扭矩，适合印刷、造纸、卷绕等恒张力场合，也适合当加载器。</li><li>扭矩对滑差不敏感（格鲁夫），可以在打滑状态下工作，这是摩擦片离合器很难长期做的。</li><li>控制功率小，动作快，过载时可以打滑保护（格鲁夫归纳）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>滑差就是发热，必须按冷却方式（自然冷却、吹气、热块加风扇等）限制连续滑差功率。</li><li>有空转扭矩和磁滞，电流降到很低时并不是线性回到零。</li><li>磁粉会磨损、泄漏，并可能污染轴承或工艺环境。</li><li>运输后必须跑合，否则特性会偏低或不稳。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要「用电流连续调扭、允许滑差」时，把传扭介质改成可磁化的粉链，而不是把摩擦片离合器的压紧力微调。</li><li>把「结合扭矩」和「空转扭矩」分开写进规格，控制系统不要往空转扭矩以下调。</li><li>对照汽车空调电磁离合器：两者都有线圈，但一个是端面贴合、一个是粉链剪切，不能共用气隙和许用打滑的假设。</li><li>对照磁力联轴器：联轴器追求同步、隔离套两侧无接触；磁粉离合器故意留一个可以剪切的粉层。</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例（磁粉离合器）</th><th><a href="../cases/KTR%20MINEX-S%20磁力联轴器：隔离套两侧磁转子无接触传扭.html">KTR MINEX-S 磁力联轴器：隔离套两侧磁转子无接触传扭</a></th><th><a href="../cases/电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放.html">电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放</a></th><th><a href="../cases/机床电永磁吸盘：脉冲充磁后停电仍保持夹紧.html">机床电永磁吸盘：脉冲充磁后停电仍保持夹紧</a></th></tr></thead><tbody><tr><td>传扭 / 传力介质</td><td>气隙中的磁粉链</td><td>内外磁转子的磁场，无接触</td><td>衔铁与锁体吸合面</td><td>盘面与工件</td></tr><tr><td>能否持续滑差</td><td>能，且扭矩主要由电流决定</td><td>正常同步，过载才失步</td><td>无旋转滑差</td><td>无旋转滑差</td></tr><tr><td>保持是否要持续通电</td><td>要，电流决定扭矩</td><td>永磁，不必通电</td><td>要</td><td>不必</td></tr><tr><td>典型用途</td><td>张力控制、加载、柔和启停</td><td>隔墙传扭、无泄漏搅拌/泵的联轴器段</td><td>门禁</td><td>机床夹持</td></tr><tr><td>何时用这篇</td><td>要连续可调扭矩的旋转离合器</td><td>只要同步传扭</td><td>静止吸合</td><td>停电仍夹紧</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/KTR%20MINEX-S%20磁力联轴器：隔离套两侧磁转子无接触传扭.html">KTR MINEX-S 磁力联轴器：隔离套两侧磁转子无接触传扭</a></li><li><a href="../cases/电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放.html">电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放</a></li><li><a href="../cases/机床电永磁吸盘：脉冲充磁后停电仍保持夹紧.html">机床电永磁吸盘：脉冲充磁后停电仍保持夹紧</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：三菱电机株式会社，Electromagnetic Clutches/Brakes Technical Document，文件号 SH(NA)170030ENG-A（PDF 元数据创建时间为 2022-03-31）。2026-12-05 下载并打开。基本结构、ZKB 系列冷却分型、电流—扭矩 5%–100%、空转扭矩约 2%、跑合步骤和磁滞说明，均来自该手册。配图由该 PDF 相应页渲染，不是另绘图。</li><li>交叉来源：<a href="https://www.gelufu.com/article/jidongjixiangguan/1373.html" target="_blank" rel="noopener noreferrer">格鲁夫机械设备制造有限公司，磁粉离合器的工作原理、特点与应用</a>（发布日期 2023-12-28。2026-12-05 打开。粒径约 40 μm、5%–95% 线性区间、离心甩粉与成链、发热和泄漏缺点，采用该页。未抄写页脚电话、传真与邮箱。）</li><li>说明：Mechtool「磁粉离合器的原理及特性」页 2026-12-05 已打开，但原理图 GIF 下载失败，故不引用其图，也不把它当作第三组关键参数来源。</li><li>核实：未把 5%–100% 与 5%–95% 合并成一个「标准区间」。未把汽车空调离合器的端面气隙写进本篇。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>磁吸</li><li>离合器</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>磁粉离合器</li><li>磁粉制动器</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>气隙内为高磁导率磁性铁粉（三菱电机技术资料）；格鲁夫文补充：体积约 40 μm、导磁率高、矫顽力低、耐磨损，原料可有 FeCoNi、FeAlCr、Cr13 等，加入润滑剂跑合成马铃薯状。线圈、转子与外壳材料来源未给出统一牌号</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>主动件与从动件同轴布置，中间留磁粉气隙，励磁线圈布置在外圈，使磁通穿过气隙（三菱）。新机或运输后须做跑合，使磁粉在气隙内分布均匀（同资料）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-05</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/clutch/sh-170030eng/sh170030eng-a.pdf" target="_blank" rel="noopener noreferrer">https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/clutch/sh-170030eng/sh170030eng-a.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.gelufu.com/article/jidongjixiangguan/1373.html" target="_blank" rel="noopener noreferrer">https://www.gelufu.com/article/jidongjixiangguan/1373.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-05 打开并渲染三菱电机技术资料 SH(NA)170030ENG-A：基本结构、磁粉链传扭、ZKB 系列剖视、励磁电流—扭矩在额定扭矩的 5%–100% 范围内与电流成正比，空转扭矩大约为额定扭矩的 2%（因型号而异）。交叉打开格鲁夫《磁粉离合器的工作原理、特点与应用》（2023-12-28）：未通电时磁粉被离心力甩向外壳、通电后成链，并写转矩与励磁电流在 5%–95% 范围内成线性。两家独立，线性区间写法不同，分别按原文记录，不合成一个区间。未抄写格鲁夫页脚电话与邮箱。Mechtool 原理图 GIF 未能下载，不作为配图来源。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">磁粉离合器</span><span class="chip">磁粉</span><span class="chip">励磁电流</span><span class="chip">滑差</span><span class="chip">张力控制</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/KTR%20MINEX-S%20磁力联轴器：隔离套两侧磁转子无接触传扭.html">KTR MINEX-S 磁力联轴器：隔离套两侧磁转子无接触传扭</a></li><li><a href="../cases/电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放.html">电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放</a></li><li><a href="../cases/机床电永磁吸盘：脉冲充磁后停电仍保持夹紧.html">机床电永磁吸盘：脉冲充磁后停电仍保持夹紧</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

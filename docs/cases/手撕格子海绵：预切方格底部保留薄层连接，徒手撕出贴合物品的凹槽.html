@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>手撕格子海绵：预切方格底部保留薄层连接，徒手撕出贴合物品的凹槽 · 结构设计案例库</title>
+  <meta name="description" content="手撕格子海绵是预切成方格的缓冲泡沫。每个小方格底部保留薄层连接，使用时沿划线撕下若干方块，形成贴合物品外形的凹槽，使器材在箱内定位并缓冲震动。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/05.html">密封与防护</a><span class="sep">/</span><span>手撕格子海绵：预切方格底部保留薄层连接，徒手撕出贴合物品的凹槽</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>手撕格子海绵：预切方格底部保留薄层连接，徒手撕出贴合物品的凹槽</h1>
+      <p class="lede">手撕格子海绵是预切成方格的缓冲泡沫。每个小方格底部保留薄层连接，使用时沿划线撕下若干方块，形成贴合物品外形的凹槽，使器材在箱内定位并缓冲震动。</p>
+      <div class="meta-row"><span class="chip chip-05">密封与防护</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t30-pick-cavity.jpg" alt="t30-pick-cavity.jpg"></figure>
+<p><em>图源：<a href="https://www.efoam.co.uk/pre-cubed-packaging-foam.php" target="_blank" rel="noopener noreferrer">eFoam 预切方格泡沫页</a>。已撕出凹槽的格子泡沫，旁边仍保留未撕的方格。</em></p>
+<figure><img src="../images/t30-pick-grid.gif" alt="t30-pick-grid.gif"></figure>
+<p><em>图源：<a href="https://tacticalgearguy.com/what-is-pick-and-pluck-foam/" target="_blank" rel="noopener noreferrer">Tactical Gear Guy《What is Pick and Pluck Foam》</a>。表面可见方格轮廓的泡沫块。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从箱盖向下到箱底。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（上）</td><td>箱盖内衬</td><td>薄衬垫泡沫</td><td>eFoam 提供用于盖、底和格子层之间的薄衬垫</td><td>放入箱盖</td><td>eFoam</td></tr><tr><td>L2</td><td>预切格子层，按物品外形撕出凹槽</td><td>高密度聚氨酯泡沫（淘宝百科）</td><td>淘宝百科按物品重量选厚度 20 mm 至 100 mm；Tactical Gear Guy 举例 50 mm 格子层配 12 mm 衬垫，方格边长 25 mm</td><td>放入箱内</td><td>淘宝百科、Tactical Gear Guy</td></tr><tr><td>L3（下）</td><td>箱底衬垫</td><td>薄衬垫泡沫</td><td>来源未给出统一厚度</td><td>放在格子层下方</td><td>eFoam</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;箱盖薄衬垫&quot;] --&gt; B[&quot;预切格子层&quot;]
+  B --&gt; C[&quot;撕去的方格形成贴合凹槽&quot;]
+  C --&gt; D[&quot;方格底部薄层连接，保留未撕部分&quot;]
+  D --&gt; E[&quot;箱底薄衬垫&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>预切方格</td><td>网格，数量来源未给出</td><td>可单独撕下，组成凹槽</td><td>泡沫</td><td>淘宝百科、Tactical Gear Guy</td></tr><tr><td>底部薄层连接</td><td>每个方格底部</td><td>未撕时把方格连在一起，撕时沿连接断开</td><td>同一泡沫</td><td>淘宝百科：每个小方格底部保留薄层连接</td></tr><tr><td>薄衬垫层</td><td>用于盖、底和层间</td><td>封闭凹槽上下面并缓冲</td><td>泡沫</td><td>eFoam</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按箱体尺寸裁切或选用格子海绵。淘宝百科建议预留 1–2 cm 边缘余量。</li><li>把物品放在泡沫上，估计或标出轮廓。</li><li>沿预切线撕下轮廓内的方格。Tactical Gear Guy 写方块沿预切线竖直、干净地取出。</li><li>放入物品，必要时在上方加薄衬垫，再合上箱盖。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：运输震动经箱体传到泡沫。凹槽侧壁限制物品移位，剩余泡沫压缩吸收冲击。</li><li><strong>运动关系</strong>：撕取时方格相对底层断开。使用中泡沫被压缩，没有机构运动。</li><li><strong>失效风险</strong>：凹槽过大则物品晃动；撕断底部薄层后，留下的孔可能贯通到下一层（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>结构</td><td>预切网格，方格底部保留薄层连接</td><td>淘宝百科</td></tr><tr><td>连接</td><td>小方块由薄桥连接</td><td>Tactical Gear Guy</td></tr><tr><td>厚度</td><td>20 mm 至 100 mm</td><td>淘宝百科</td></tr><tr><td>方格</td><td>标准方格边长 25 mm</td><td>Tactical Gear Guy、eFoam</td></tr><tr><td>组合</td><td>50 mm 格子层配 12 mm 衬垫</td><td>Tactical Gear Guy</td></tr><tr><td>板材</td><td>eFoam 可选 25 mm 和 50 mm 厚，板尺寸 560 × 350 mm</td><td>eFoam</td></tr><tr><td>边缘余量</td><td>建议预留 1–2 cm</td><td>淘宝百科</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不用刀具即可按物品外形做凹槽（淘宝百科）。</li><li>方格尺寸规则，凹槽边缘较整齐（淘宝百科）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>凹槽只能按方格阶梯逼近外形，不能做成任意曲线（推断）。</li><li>反复取放可能使薄连接处损坏（推断）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>预切深度不要切穿，底部留薄层，才能在未使用时保持整板。</li><li>格子层上下可加薄衬垫，避免物品直接接触箱壁。</li><li>按物品重量选厚度，而不是只按箱体大小。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/EPE%20发泡聚乙烯缓冲包装：用应力–能量法与缓冲曲线选定厚度.html">EPE 发泡聚乙烯缓冲包装：用应力–能量法与缓冲曲线选定厚度</a> 相比：EPE 是整块泡沫垫；本案例是可撕方格，主要解决定位和贴合。</li><li>与 <a href="../cases/纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能.html">纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能</a> 相比：纸浆模塑的凹腔在成型时固定；本案例由用户撕出凹槽。</li><li>与 <a href="../cases/气柱袋缓冲包装：独立气室充气与薄膜约束吸能.html">气柱袋缓冲包装：独立气室充气与薄膜约束吸能</a> 相比：气柱袋靠充气；本案例是预切泡沫。</li><li>第一轮因缺少可核参数未收防护箱格子海绵。本轮已打开中文和英文说明，厚度、方格和底部薄层连接可以核对，因此收录。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/EPE%20发泡聚乙烯缓冲包装：用应力–能量法与缓冲曲线选定厚度.html">EPE 发泡聚乙烯缓冲包装：用应力–能量法与缓冲曲线选定厚度</a></li><li><a href="../cases/纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能.html">纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能</a></li><li><a href="../cases/气柱袋缓冲包装：独立气室充气与薄膜约束吸能.html">气柱袋缓冲包装：独立气室充气与薄膜约束吸能</a></li><li>分类索引：<a href="../categories/05.html">密封与防护</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://bk.taobao.com/k/haimian_10497/036d40a95aba45618fef1e098030cfd2.html" target="_blank" rel="noopener noreferrer">淘宝百科《手撕格子海绵怎么选？DIY防震箱内衬规格与用法指南》</a>（中文，2026-11-19）。2026-12-25 打开，核对预切网格、底部薄层连接和 20 mm 至 100 mm 厚度。该页配图不是格子海绵结构，未采用。</li><li>交叉来源 1：<a href="https://tacticalgearguy.com/what-is-pick-and-pluck-foam/" target="_blank" rel="noopener noreferrer">Tactical Gear Guy《What is Pick and Pluck Foam》</a>（英文）。2026-12-25 打开，核对预切方块、薄桥、25 mm 方格和 50 mm 加 12 mm 组合。</li><li>交叉来源 2：<a href="https://www.efoam.co.uk/pre-cubed-packaging-foam.php" target="_blank" rel="noopener noreferrer">eFoam《Pre-cubed packaging foam》</a>（厂商，英文）。2026-12-25 打开，核对 25 mm 可撕方块、薄衬垫层、厚度选项和凹槽配图。</li><li>独立性：淘宝百科、Tactical Gear Guy、eFoam 为不同机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/05.html">05-密封与防护</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>跌落缓冲</li><li>防护箱内衬</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>防护箱、摄影器材箱的可撕格子内衬</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>高密度聚氨酯泡沫（淘宝百科）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>预切网格，方格底部保留薄层连接</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://bk.taobao.com/k/haimian_10497/036d40a95aba45618fef1e098030cfd2.html" target="_blank" rel="noopener noreferrer">https://bk.taobao.com/k/haimian_10497/036d40a95aba45618fef1e098030cfd2.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://tacticalgearguy.com/what-is-pick-and-pluck-foam/" target="_blank" rel="noopener noreferrer">https://tacticalgearguy.com/what-is-pick-and-pluck-foam/</a></li><li><a class="source-link" href="https://www.efoam.co.uk/pre-cubed-packaging-foam.php" target="_blank" rel="noopener noreferrer">https://www.efoam.co.uk/pre-cubed-packaging-foam.php</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开淘宝百科、Tactical Gear Guy 与 eFoam 页面）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">手撕格子海绵</span><span class="chip">预切</span><span class="chip">防护箱</span><span class="chip">内衬</span><span class="chip">缓冲</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/EPE%20发泡聚乙烯缓冲包装：用应力–能量法与缓冲曲线选定厚度.html">EPE 发泡聚乙烯缓冲包装：用应力–能量法与缓冲曲线选定厚度</a></li><li><a href="../cases/纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能.html">纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能</a></li><li><a href="../cases/气柱袋缓冲包装：独立气室充气与薄膜约束吸能.html">气柱袋缓冲包装：独立气室充气与薄膜约束吸能</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>硬盘音圈电机与磁头停靠锁：VCM驱动摆臂，停靠位由执行器锁或惯性锁保持 · 结构设计案例库</title>
+  <meta name="description" content="硬盘用音圈电机（VCM）驱动磁头叠臂在盘片上作摆动寻道：音圈位于强钕铁硼磁铁之间，通电后摆臂旋转。断电或受冲击时，磁头必须离开数据区并被锁在停靠位。已打开的两种结构并不相同——3.5 英寸 Seagate 例停在靠近主轴一侧，靠塑料执行器锁挡住摆臂；至顶网介绍的 2.5 英寸 WD 例把磁头停到盘外坡道上，再用惯性臂和 Interposer 在冲击时咬住线圈尾部。它是摆动执行器加停靠保护，不是手机镜头里的直线对焦 VCM，也不展开磁头悬架柔性件的舌片几何。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>硬盘音圈电机与磁头停靠锁：VCM驱动摆臂，停靠位由执行器锁或惯性锁保持</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>硬盘音圈电机与磁头停靠锁：VCM驱动摆臂，停靠位由执行器锁或惯性锁保持</h1>
+      <p class="lede">硬盘用音圈电机（VCM）驱动磁头叠臂在盘片上作摆动寻道：音圈位于强钕铁硼磁铁之间，通电后摆臂旋转。断电或受冲击时，磁头必须离开数据区并被锁在停靠位。已打开的两种结构并不相同——3.5 英寸 Seagate 例停在靠近主轴一侧，靠塑料执行器锁挡住摆臂；至顶网介绍的 2.5 英寸 WD 例把磁头停到盘外坡道上，再用惯性臂和 Interposer 在冲击时咬住线圈尾部。它是摆动执行器加停靠保护，不是手机镜头里的直线对焦 VCM，也不展开磁头悬架柔性件的舌片几何。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-05</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/hddscan-hsa-parking-area.jpg" alt="hddscan-hsa-parking-area.jpg"></figure>
+<p><em>图源：<a href="https://hddscan.com/doc/HDD_from_inside.html" target="_blank" rel="noopener noreferrer">Artem Rubtsov / HDDScan，HDD from Inside</a>（2026-12-05 打开并下载）。拆解对象为 3.5 英寸 Seagate ST31000333AS。原文：磁头装在 Head Stack Assembly（HSA）上；这台驱动器的停靠区更靠近主轴，未通电时 HSA 通常停在图中位置。不要把这张近主轴停靠图理解成坡道卸载。</em></p>
+<figure><img src="../images/hddscan-vcm-magnet.jpg" alt="hddscan-vcm-magnet.jpg"></figure>
+<p><em>图源：同一页，取下上磁铁后的视野。原文：硬盘使用很强的钕铁硼磁铁；磁铁上可见限制 HSA 行程的挡块（HSA stopper），防止磁头撞到盘片夹或飞出盘外。现代硬盘总有两个挡块。该文还写「这种磁铁可提起自身重量的 1300 倍」，这是作者的表述，不是本盘的实测起吊载荷。</em></p>
+<figure><img src="../images/hddscan-vcm-coil-and-actuator-latch.jpg" alt="hddscan-vcm-coil-and-actuator-latch.jpg"></figure>
+<p><em>图源：同一页。音圈是 HSA 的一部分，音圈与磁铁组成 Voice Coil Motor（VCM）；VCM 与 HSA 一起构成执行器（Actuator）。图中黑色塑料件被作者称为 Actuator latch：正常卸载（loading / un-parking）时它会释放 HSA；若硬盘在停靠状态下受到冲击，它应挡住 HSA，避免磁头在停靠区发生不希望的运动。原文没有把它写成永磁锁杆。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从盘片中心主轴看向摆臂转轴和 VCM 磁铁（按 HDDScan 的 3.5 英寸例）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>盘片（platter）与主轴</td><td>抛光铝或玻璃，表面有包括铁磁层在内的多层镀膜（HDDScan）</td><td>该文未给出盘片厚度毫米数</td><td>由主轴电机带动旋转</td><td>HDDScan</td></tr><tr><td>L2</td><td>磁头及悬架，装在摆臂（Arm）上，多臂组成 HSA</td><td>本文不展开 HGA 柔性件几何</td><td>来源未给出</td><td>磁头在盘面上飞或在停靠位驻留</td><td>HDDScan；对照库中柔性件案例，不重复</td></tr><tr><td>L3</td><td>摆臂转轴轴承</td><td>精密轴承（HDDScan）</td><td>来源未给出</td><td>固定在腔体（HDA / Base）上，摆臂绕此轴转动</td><td>HDDScan</td></tr><tr><td>L4</td><td>音圈，位于摆臂尾部，夹在上、下磁铁之间</td><td>线圈；磁铁为钕铁硼</td><td>气隙毫米数来源未给出</td><td>音圈随摆臂运动，磁铁固定在腔体上</td><td>HDDScan</td></tr><tr><td>L5</td><td>停靠锁。本例为塑料 Actuator latch；另一种打开的结构是坡道 + 惯性臂 + Interposer</td><td>本例为黑色塑料；惯性锁材料至顶网未给出牌号</td><td>来源未给出</td><td>停靠时限制 HSA；正常寻道时释放</td><td>HDDScan；至顶网</td></tr></tbody></table></div>
+<pre class="mermaid">
+flowchart TB
+  Coil[&quot;音圈通电&quot;] --&gt; Torque[&quot;与上下磁铁构成 VCM，产生摆动力矩&quot;]
+  Torque --&gt; HSA[&quot;HSA / 摆臂绕轴承转动，磁头寻道&quot;]
+  Park[&quot;断电或收到冲击信号&quot;] --&gt; Zone[&quot;进入停靠位&quot;]
+  Zone --&gt; A[&quot;类型 A（本拆解盘）：靠近主轴，塑料 Actuator latch 挡住 HSA&quot;]
+  Zone --&gt; B[&quot;类型 B（至顶网 WD 例）：磁头停到盘外坡道，惯性臂 + Interposer 防冲击滑回&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>上、下 VCM 磁铁</td><td>2（该拆解可见上下各一）</td><td>提供气隙磁场</td><td>钕铁硼</td><td>HDDScan</td></tr><tr><td>音圈</td><td>1</td><td>通电后在磁场中受力，驱动摆臂</td><td>来源未给出线径</td><td>HDDScan</td></tr><tr><td>HSA / 摆臂</td><td>1 组</td><td>把磁头送到目标磁道</td><td>臂的主体该文称由铝铣出</td><td>HDDScan</td></tr><tr><td>HSA 行程挡块</td><td>2</td><td>限制摆臂两端极限位置</td><td>本例一个在磁铁上，另一个在腔体上</td><td>HDDScan</td></tr><tr><td>Actuator latch（本例）</td><td>1</td><td>停靠时挡住 HSA，正常加载时释放</td><td>黑色塑料</td><td>HDDScan</td></tr><tr><td>坡道与惯性锁（另一类型）</td><td>坡道、惯性臂、Interposer</td><td>把磁头停在盘外，冲击时锁住 HSA 尾部</td><td>来源未给出</td><td>至顶网，针对其介绍的 2.5 英寸盘</td></tr><tr><td>FPC</td><td>1</td><td>连接 HSA 与前置放大板一侧的触点</td><td>柔性电路</td><td>HDDScan</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>来源是拆解叙述，不是工厂装配卡。按拆解的逆顺序：腔体内先有下磁铁、挡块、摆臂轴承和停靠锁，再装 HSA（音圈进入磁铁气隙，磁头对准盘片或停靠区），最后盖上上磁铁和盖板。</li><li>停靠类型必须按具体机型：不要给近主轴停靠的盘加装坡道，也不要把坡道盘的惯性锁画到本拆解照片上。</li><li>气隙、音圈匝数、锁的弹簧力，已打开页未给出，写来源未给出。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>寻道</strong>：音圈通电后，在上下磁铁的气隙中受到安培力，对摆臂转轴形成力矩，HSA 带着磁头在盘面上摆动。PCB 上的 VCM 控制器同时管主轴转速和磁头运动（HDDScan）。这是旋转音圈，不是手机镜头那种直线音圈。</li><li><strong>停靠类型 A（本拆解盘）</strong>：停靠区靠近主轴。未通电时 HSA 停在该区。Actuator latch 在正常加载时释放摆臂，在停靠状态下遇到跌落冲击时应锁住 HSA。HDDScan 的措辞是「should block / should protect」，并在冲击传感器一节提醒：理论上升盘停转可以保护，实际上仍不要摔盘。</li><li><strong>停靠类型 B（至顶网 WD 例）</strong>：磁头停在盘片外的坡道上。至顶网写：只有磁头停在坡道上时，坡道才对冲击有贡献；为防止磁头向内离开坡道回到盘片上方，要用惯性臂和 Interposer。惯性臂上有一大一小两个孔，大孔套在底托的针轴上，小孔连 Interposer。硬盘受到加速度时，惯性臂无论顺时针还是逆时针摆动，Interposer 都只向一个方向动作，咬合 HSA 尾部（VCM 线圈所在位置）的凸起，使磁头不能脱离坡道；外力消失后 Interposer 复位，磁头可以再回到盘面。</li><li><strong>失效风险</strong>：停靠锁失效或磁头在盘面降落，会划伤盘片。行程挡块失效可能让磁头撞夹具或飞出。不要把类型 A 的塑料锁直接称为「磁锁」——已打开来源没有这样命名。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>VCM 组成</td><td>音圈 + 磁铁；再与 HSA 组成 Actuator</td><td>HDDScan</td></tr><tr><td>磁铁</td><td>钕铁硼；该文称可提起自身重量的 1300 倍</td><td>HDDScan 作者表述</td></tr><tr><td>停靠位置（ST31000333AS）</td><td>靠近主轴</td><td>HDDScan</td></tr><tr><td>停靠锁（该盘）</td><td>黑色塑料 Actuator latch</td><td>HDDScan</td></tr><tr><td>停靠位置（至顶网 WD 2.5 英寸例）</td><td>盘片外坡道（Load/Unload）</td><td>至顶网</td></tr><tr><td>冲击锁（该例）</td><td>惯性臂 + Interposer，单向咬合 HSA 尾部</td><td>至顶网</td></tr><tr><td>音圈电流、力矩常数、寻道时间</td><td>已打开页未给出</td><td>来源未给出</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>VCM 没有齿轮或皮带，适合高速、小转角、反复寻道。</li><li>把「驱动」和「停靠保护」分开：磁场负责摆动，锁或坡道负责断电和冲击时的安全位置。</li><li>两种停靠策略可以按盘片尺寸和抗冲击需求选择，不必强行统一。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>停靠锁或坡道失效的后果是盘片划伤，属于不可逆损伤。</li><li>冲击保护不是绝对的（HDDScan 对传感器保护的保留态度）。</li><li>不同机型的停靠几何不能互换理解，维修和结构分析都必须先认类型。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>摆动执行器把线圈放在力臂尾部、磁铁固定，比在转轴上塞进旋转电机更省空间。</li><li>停靠保护要按「正常卸载路径」和「冲击时的单向锁」分开设计，至顶网的惯性臂就是一个「双向加速度、单向上锁」的例子。</li><li>对照库中「硬盘磁头悬架柔性件」：那篇写的是头的俯仰/侧倾万向支承，本篇写到臂和 VCM 为止，不重复舌片几何。</li><li>对照手机镜头 VCM：名字同为音圈电机，一个是直线对焦，一个是硬盘摆臂。</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例（硬盘 VCM 与停靠锁）</th><th><a href="../cases/硬盘磁头悬架柔性件（HGA%20flexure）：加载梁窝点与万向舌片形成俯仰和侧倾支点.html">硬盘磁头悬架柔性件（HGA flexure）：加载梁窝点与万向舌片形成俯仰和侧倾支点</a></th><th><a href="../cases/电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放.html">电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放</a></th><th><a href="../cases/机床电永磁吸盘：脉冲充磁后停电仍保持夹紧.html">机床电永磁吸盘：脉冲充磁后停电仍保持夹紧</a></th></tr></thead><tbody><tr><td>运动形式</td><td>摆臂绕轴承在盘面上寻道</td><td>磁头相对臂作微小俯仰/侧倾</td><td>门的开合，衔铁近似平动吸合</td><td>无宏观运动，只改磁路</td></tr><tr><td>本文是否展开柔性件</td><td>否，只点到 HGA 装在臂上</td><td>是，专写窝点与舌片</td><td>否</td><td>否</td></tr><tr><td>断电后要什么</td><td>磁头进入停靠位并被锁住</td><td>不负责整臂停靠</td><td>典型释放</td><td>仍夹紧</td></tr><tr><td>锁的性质</td><td>塑料执行器锁，或惯性锁；不是未证实的磁性锁杆</td><td>无</td><td>电磁吸合力</td><td>永磁保持</td></tr><tr><td>何时用这篇</td><td>硬盘摆臂驱动与停靠保护</td><td>磁头万向支承</td><td>门禁</td><td>机床夹持</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/硬盘磁头悬架柔性件（HGA%20flexure）：加载梁窝点与万向舌片形成俯仰和侧倾支点.html">硬盘磁头悬架柔性件（HGA flexure）：加载梁窝点与万向舌片形成俯仰和侧倾支点</a></li><li><a href="../cases/电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放.html">电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放</a></li><li><a href="../cases/机床电永磁吸盘：脉冲充磁后停电仍保持夹紧.html">机床电永磁吸盘：脉冲充磁后停电仍保持夹紧</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://hddscan.com/doc/HDD_from_inside.html" target="_blank" rel="noopener noreferrer">Artem Rubtsov，HDD from Inside: Hard Drive Main Parts</a>（2026-12-05 打开。拆解 Seagate ST31000333AS。近主轴停靠、VCM、钕铁硼磁铁、HSA 挡块、塑料 Actuator latch 及三张配图，均来自该页。）</li><li>交叉来源：<a href="http://stor-age.zhiding.cn/stor-age/2005/0514/399890.shtml" target="_blank" rel="noopener noreferrer">至顶网，硬盘构造再揭秘（坡道与抗冲击相关章节）</a>（页面标题在已保存 HTML 中可见，发布路径含 2005/0514。2026-12-05 打开。坡道停靠、惯性臂与 Interposer 的单向咬合，采用该文。配图主机下载失败，故不使用其照片。）</li><li>核实：两种停靠结构分开写。未使用「磁性锁杆」这一已打开来源中没有的名称。未展开 HGA 舌片几何。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>磁吸</li><li>驱动</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>硬盘音圈电机（VCM）与磁头停靠保护</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>VCM 使用钕铁硼磁铁（HDDScan 拆解 Seagate ST31000333AS）；音圈绕在磁头摆臂尾部。停靠锁在该 3.5 英寸例中为黑色塑料 Actuator latch；2.5 英寸坡道例中为惯性臂与 Interposer（至顶网）。悬架柔性件材料不在本文展开。</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>音圈位于上下磁铁之间，与磁头叠臂（HSA）一起构成摆动执行器。停靠方式因机型而异：本拆解盘停在靠近主轴一侧；至顶网介绍的 WD 2.5 英寸盘把磁头停到盘片外的坡道上，再用惯性锁防止冲击时滑回盘面。</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-05</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://hddscan.com/doc/HDD_from_inside.html" target="_blank" rel="noopener noreferrer">https://hddscan.com/doc/HDD_from_inside.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="http://stor-age.zhiding.cn/stor-age/2005/0514/399890.shtml" target="_blank" rel="noopener noreferrer">http://stor-age.zhiding.cn/stor-age/2005/0514/399890.shtml</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-05 打开 HDDScan《HDD from Inside》，拆解 3.5 英寸 Seagate ST31000333AS：停靠区靠近主轴；音圈与上下钕铁硼磁铁组成 VCM；黑色塑料件称为 Actuator latch，正常卸载时释放 HSA，受冲击时应挡住停靠区的摆臂。交叉打开至顶网 2005 年文：WD 2.5 英寸盘采用坡道停靠，并由惯性臂与 Interposer 在冲击时咬住 HSA 尾部，防止磁头离开坡道滑回盘片。两种停靠几何不同，分别按打开的照片和文字记录，不把坡道画进 Seagate 拆解图，也不把锁写成未出现的「磁性锁杆」。至顶网配图主机未能稳定下载，故本文配图全部来自 HDDScan。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">音圈电机</span><span class="chip">VCM</span><span class="chip">磁头停靠</span><span class="chip">执行器锁</span><span class="chip">坡道卸载</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/硬盘磁头悬架柔性件（HGA%20flexure）：加载梁窝点与万向舌片形成俯仰和侧倾支点.html">硬盘磁头悬架柔性件（HGA flexure）：加载梁窝点与万向舌片形成俯仰和侧倾支点</a></li><li><a href="../cases/电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放.html">电磁门锁（磁力锁）：通电线圈吸合衔铁，断电释放</a></li><li><a href="../cases/机床电永磁吸盘：脉冲充磁后停电仍保持夹紧.html">机床电永磁吸盘：脉冲充磁后停电仍保持夹紧</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

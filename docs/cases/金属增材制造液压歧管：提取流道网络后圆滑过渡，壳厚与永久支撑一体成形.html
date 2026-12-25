@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>金属增材制造液压歧管：提取流道网络后圆滑过渡，壳厚与永久支撑一体成形 · 结构设计案例库</title>
+  <meta name="description" content="传统液压歧管在金属坯料上交叉钻孔，再用堵塞引导油路，相邻流道之间留下突兀拐角，造成流动不畅或停滞；面向增材制造的重新设计先提取必要的流道网络，用 CFD 把拐角改成圆滑过渡，再给流道加壳厚，并把永久支撑构造作为零件的一部分。第一次迭代体积减少 52%、流动效率提高 60%，第二次迭代体积仅为原来的 21%（魔猴网）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>金属增材制造液压歧管：提取流道网络后圆滑过渡，壳厚与永久支撑一体成形</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>金属增材制造液压歧管：提取流道网络后圆滑过渡，壳厚与永久支撑一体成形</h1>
+      <p class="lede">传统液压歧管在金属坯料上交叉钻孔，再用堵塞引导油路，相邻流道之间留下突兀拐角，造成流动不畅或停滞；面向增材制造的重新设计先提取必要的流道网络，用 CFD 把拐角改成圆滑过渡，再给流道加壳厚，并把永久支撑构造作为零件的一部分。第一次迭代体积减少 52%、流动效率提高 60%，第二次迭代体积仅为原来的 21%（魔猴网）。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-manifold-block-to-am-iterations.png" alt="t29b-manifold-block-to-am-iterations.png"></figure>
+<p><em>图源：<a href="https://www.mohou.com/articles/article-9709.html" target="_blank" rel="noopener noreferrer">魔猴网《案例：基于增材制造技术重新设计液压歧管》</a>。从左到右为原始块状歧管、第一次迭代、第二次迭代。</em></p>
+<figure><img src="../images/t29b-manifold-extracted-channels.png" alt="t29b-manifold-extracted-channels.png"></figure>
+<p><em>图源：同上。从原始交叉钻孔设计中提取出的流道，可见明显的突兀拐角。</em></p>
+<figure><img src="../images/t29b-manifold-am-redesign.png" alt="t29b-manifold-am-redesign.png"></figure>
+<p><em>图源：同上。第一次迭代：流道加壳厚，并由支撑构造连接固定位置。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从流道内部向外。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>流动通道：提取原始交叉钻孔中必要的通道，去掉不需要的钻孔段，拐角改为圆滑过渡</td><td>液压油在其中流动</td><td>流道直径来源未给出</td><td>由壳壁包住</td><td>魔猴网：提取必要通道、CFD 优化拐角</td></tr><tr><td>L2</td><td>流道壳厚</td><td>二次迭代为 316L 不锈钢</td><td>按客户技术指标生成，具体数值来源未给出；也可用 CFD 压力做有限元确定</td><td>与流道一体成形</td><td>魔猴网</td></tr><tr><td>L3</td><td>永久支撑构造：连接流道并固定到安装位置，形成自支撑结构</td><td>与歧管同材（推断）</td><td>来源未给出</td><td>作为零件的一部分直接打印</td><td>魔猴网</td></tr><tr><td>—</td><td>安装与阀件接口</td><td>来源未给出</td><td>来源未给出</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;液压油&quot;] --&gt; B[&quot;L1 圆滑过渡的流道&quot;]
+  B --&gt; C[&quot;L2 流道壳厚&quot;]
+  C --&gt; D[&quot;L3 永久支撑构造与安装位置&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>一体打印歧管（流道 + 壳 + 永久支撑）</td><td>1</td><td>在紧凑单元内引导液压回路</td><td>二次迭代 316L</td><td>魔猴网</td></tr><tr><td>堵塞（传统方案）</td><td>来源未给出</td><td>传统交叉钻孔后引导油路</td><td>来源未给出</td><td>魔猴网</td></tr><tr><td>螺纹取出通道（原始设计）</td><td>来源未给出</td><td>便于把串联模块中的歧管取出；第一次迭代后因可徒手取出而取消</td><td>—</td><td>魔猴网</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>以下为来源描述的设计与制造流程，不是装配工序。</p></blockquote>
+<ol><li>从原始交叉钻孔模型中提取必要的流道，去掉不需要的钻孔段，得到管道网络。</li><li>简化流道并用 CFD 找出流动不畅或停滞的区域。</li><li>把突兀拐角改为圆滑过渡。</li><li>按客户指标给流道加壳厚（也可根据 CFD 压力用有限元确定）。</li><li>加入永久支撑构造，连接流道并固定到安装位置。</li><li>第一次迭代后取消螺纹取出通道，重新设计支撑构造以提高刚性，得到第二次迭代。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：油压作用在流道内壁，由壳厚承担；载荷经永久支撑构造传到安装位置（推断，依据魔猴网对各部分作用的描述）。</li><li><strong>运动关系</strong>：无相对运动，为静态流道结构。</li><li><strong>失效风险</strong>：传统设计的突兀拐角导致流动不畅或停滞；铝合金歧管耐磨性较差，颗粒会刮伤流道（魔猴网）。iHydrostatics 指出，金属增材制造加工大直径流道时精度和表面质量较难保证；圆形截面流道顶部容易变形，改用带圆角的菱形截面可减小变形。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>第一次迭代</td><td>体积减少 52%，流动效率提高 60%</td><td>魔猴网</td></tr><tr><td>第二次迭代</td><td>体积仅为原始歧管的 21%，刚性进一步提高</td><td>魔猴网</td></tr><tr><td>材料更换</td><td>改用 316L 不锈钢后净重仍减少 37%（不锈钢约 8 g/cm³，铝合金 &lt;3 g/cm³）</td><td>魔猴网</td></tr><tr><td>壳厚</td><td>按客户指标生成，或由 CFD 压力经有限元确定；数值来源未给出</td><td>魔猴网</td></tr><tr><td>支撑</td><td>把支撑构造设计成零件的一部分，减少后续去除支撑的浪费</td><td>魔猴网</td></tr><tr><td>圆滑过渡效果</td><td>圆滑过渡流道的压损低于传统形式，流量越大改善越明显；低流量时差异较小</td><td>iHydrostatics</td></tr><tr><td>截面形状</td><td>带圆角的菱形截面比圆形截面变形小，变形多为正值</td><td>iHydrostatics</td></tr><tr><td>内表面粗糙度</td><td>优化工艺参数后最优值可达 11.0565 μm</td><td>iHydrostatics</td></tr><tr><td>流道直径、壁厚、压力等级</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>流道可空间任意走向并做成圆滑过渡，减少直角转向带来的压损（魔猴网、iHydrostatics）。</li><li>去掉不承载的坯料，体积和重量显著下降；体积缩小后可换用不锈钢而不增加重量（魔猴网）。</li><li>永久支撑构造成零件的一部分，减少后处理去除支撑（魔猴网）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>流道内表面粗糙度较高，需要优化工艺参数（iHydrostatics）。</li><li>大直径流道的成形精度和表面质量较难保证（iHydrostatics）。</li><li>设计依赖 CFD 和多轮迭代（魔猴网描述两次迭代）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>重新设计流道件时，先提取「功能必需的流道网络」，再决定外壳和支撑。</li><li>把打印支撑当作永久结构的一部分来设计，而不是打印后再去除。</li><li>水平悬垂的圆形流道可考虑改成带圆角的菱形截面，以减小顶部变形（iHydrostatics）。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/SLS%20管道与挡板的泪滴剖面：为气流和烧结收缩服务，不是%20FDM%20悬垂补救.html">SLS 管道与挡板的泪滴剖面：为气流和烧结收缩服务，不是 FDM 悬垂补救</a>、<a href="../cases/SLS%20中空功能件的清粉孔：开口太小粉末会结块留在腔内.html">SLS 中空功能件的清粉孔：开口太小粉末会结块留在腔内</a> 相比：那些案例处理的是单一孔道的截面形状或清粉开口；本案例处理的是整个歧管的流道网络重构、壳厚和永久支撑构造，结构层级不同。</li><li>与首轮 3D 打印案例中的壁厚、间隙规则类条目相比：本案例不讨论通用打印规则，而是流体通道与承载结构一体化的功能设计。</li><li>库内按「歧管」「流道」检索未发现同类案例。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/SLS%20管道与挡板的泪滴剖面：为气流和烧结收缩服务，不是%20FDM%20悬垂补救.html">SLS 管道与挡板的泪滴剖面：为气流和烧结收缩服务，不是 FDM 悬垂补救</a></li><li><a href="../cases/SLS%20中空功能件的清粉孔：开口太小粉末会结块留在腔内.html">SLS 中空功能件的清粉孔：开口太小粉末会结块留在腔内</a></li><li><a href="../cases/蒙皮点阵一体化结构：卫星肼瓶支架的外蒙皮与内部点阵.html">蒙皮点阵一体化结构：卫星肼瓶支架的外蒙皮与内部点阵</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.mohou.com/articles/article-9709.html" target="_blank" rel="noopener noreferrer">魔猴网《案例：基于增材制造技术重新设计液压歧管》</a>（中文，雷尼绍案例转载）。2026-12-25 打开，核对了传统交叉钻孔与堵塞、流道提取、CFD 优化、壳厚、永久支撑构造、两次迭代数据，并下载配图。</li><li>交叉来源 1：<a href="https://www.ihydrostatics.com/10720/" target="_blank" rel="noopener noreferrer">iHydrostatics《采用金属增材制造的液压阀块通道结构优化》</a>（中文，2019-05-28）。2026-12-25 打开，核对圆滑过渡降低压损、菱形截面减小变形、粗糙度最优值。</li><li>交叉来源 2：<a href="https://www.renishaw.com/en/race-to-innovate-metal-am-manifolds-for-land-rover-bar--42131" target="_blank" rel="noopener noreferrer">Renishaw《Race to innovate: metal AM manifolds improve power flow for Land Rover BAR》</a>（英文）。2026-12-25 打开，核对金属增材制造歧管改善流动并减轻重量。</li><li>独立性：魔猴网文章为雷尼绍案例转载，与 Renishaw 页面不视为相互独立；iHydrostatics 介绍的是浙江大学团队研究，与雷尼绍相互独立。独立机构数：2。</li><li>排除：魔猴网与 iHydrostatics 页面含平台联系方式，未写入正文。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>金属增材制造功能结构</li><li>液压流道</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>液压歧管（雷尼绍与客户的重新设计案例，魔猴网转载）</li><li>液压集成块 / 阀块（iHydrostatics 介绍的浙江大学团队研究）</li><li>Land Rover BAR 赛艇液压歧管（Renishaw）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>原始歧管：铝合金或不锈钢坯料（魔猴网）</li><li>二次迭代：316L 不锈钢（魔猴网）</li><li>iHydrostatics：选区激光熔化金属；概念验证阶段用光固化树脂</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>金属增材制造（魔猴网称 AM / 3D 打印，未写具体工艺名）</li><li>选区激光熔化（iHydrostatics）</li><li>传统：坯料切割后交叉钻孔，再插入堵塞</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.mohou.com/articles/article-9709.html" target="_blank" rel="noopener noreferrer">https://www.mohou.com/articles/article-9709.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.ihydrostatics.com/10720/" target="_blank" rel="noopener noreferrer">https://www.ihydrostatics.com/10720/</a></li><li><a class="source-link" href="https://www.renishaw.com/en/race-to-innovate-metal-am-manifolds-for-land-rover-bar--42131" target="_blank" rel="noopener noreferrer">https://www.renishaw.com/en/race-to-innovate-metal-am-manifolds-for-land-rover-bar--42131</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开魔猴网、iHydrostatics、Renishaw 页面核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">液压歧管</span><span class="chip">流道优化</span><span class="chip">金属增材制造</span><span class="chip">CFD</span><span class="chip">轻量化</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/SLS%20管道与挡板的泪滴剖面：为气流和烧结收缩服务，不是%20FDM%20悬垂补救.html">SLS 管道与挡板的泪滴剖面：为气流和烧结收缩服务，不是 FDM 悬垂补救</a></li><li><a href="../cases/SLS%20中空功能件的清粉孔：开口太小粉末会结块留在腔内.html">SLS 中空功能件的清粉孔：开口太小粉末会结块留在腔内</a></li><li><a href="../cases/蒙皮点阵一体化结构：卫星肼瓶支架的外蒙皮与内部点阵.html">蒙皮点阵一体化结构：卫星肼瓶支架的外蒙皮与内部点阵</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

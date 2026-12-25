@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>桨叶流量开关：水流推动桨叶偏转，经弹性垫圈驱动微动开关（以 R1D 为例） · 结构设计案例库</title>
+  <meta name="description" content="桨叶流量开关把一片柔性的塑料桨叶伸进水管，水流把桨叶推向下游，桨叶根部穿过一个热塑性橡胶弹性垫圈去推动上部壳体内的微动开关；弹性垫圈既让桨叶可以摆动，又把水路和电气部分隔开。动作设定值主要由桨叶长度和面积、微动开关驱动力和管道直径决定，所以桨叶上做了可剪断的分段，按管径剪短。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>桨叶流量开关：水流推动桨叶偏转，经弹性垫圈驱动微动开关（以 R1D 为例）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>桨叶流量开关：水流推动桨叶偏转，经弹性垫圈驱动微动开关（以 R1D 为例）</h1>
+      <p class="lede">桨叶流量开关把一片柔性的塑料桨叶伸进水管，水流把桨叶推向下游，桨叶根部穿过一个热塑性橡胶弹性垫圈去推动上部壳体内的微动开关；弹性垫圈既让桨叶可以摆动，又把水路和电气部分隔开。动作设定值主要由桨叶长度和面积、微动开关驱动力和管道直径决定，所以桨叶上做了可剪断的分段，按管径剪短。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-11</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/b4-paddle-flow-ultimheat-foreword-paddle-microswitch.png" alt="b4-paddle-flow-ultimheat-foreword-paddle-microswitch.png"></figure>
+<p><em>图源：Ultimheat《流量开关和合并控制装置》中文技术目录（第二版本，29/02/2024）「流量开关历史及技术序言」页；上半部「桨叶和微动开关型号」两幅剖面：1 电缆、2 主体、3 微动开关、4 树脂填充、5 ¾&quot; 松动螺母或 ½&quot; 公螺纹、6 接头垫圈、7 桨叶垫圈、8 桨叶，箭头表示流向；下半部为桨叶和磁簧开关型号（对照）</em></p>
+<figure><img src="../images/b4-paddle-flow-ultimheat-r1d-datasheet.png" alt="b4-paddle-flow-ultimheat-r1d-datasheet.png"></figure>
+<p><em>图源：同上，R1D 数据页「桨叶流量开关，微动开关触点，½&quot; BSPP 公螺纹」；产品照片、尺寸图、组装在管道上的桨叶长度示意，以及平均流量探测值与管内径、桨叶长度的对比表</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<p>本篇只写<strong>桨叶 + 微动开关</strong>这一路径。同一目录里还有「桨叶和磁簧开关型号」（桨叶带磁铁，靠磁铁相互排斥提供回位力），本篇只作为对照，不展开。</p>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从上（电气侧）到下（伸入管道的桨叶）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最上）</td><td>电缆 1</td><td>PVC 绝缘，H05VVF 类型，3 × 0.75 mm²</td><td>来源未给出</td><td>从主体引出</td><td>Ultimheat 序言图例；JPCI R1D 页</td></tr><tr><td>L2</td><td>主体 2（电气腔）</td><td>聚苯醚（PPO），加强的玻璃纤维</td><td>来源未给出</td><td>—</td><td>R1D 数据页</td></tr><tr><td>L3</td><td>微动开关 3</td><td>来源未给出</td><td>来源未给出</td><td>装在主体内，周围树脂填充 4</td><td>序言图例</td></tr><tr><td>L4</td><td>接头：¾&quot; 松动的螺母或 ½&quot; 公螺纹 5 + 接头垫圈 6</td><td>来源未给出（R1D 水管连接为公螺纹 ½&quot; BSPP 和 NBR 垫圈）</td><td>R1D ½&quot; BSPP</td><td>螺纹旋入管道上的 ½&quot; 母接头</td><td>序言图例；JPCI R1D 页</td></tr><tr><td>L5</td><td>桨叶垫圈 7：柔性弹性垫圈，位于桨叶和电气开关之间</td><td>热塑性橡胶（JPC 英文序言为 Santoprene 弹性体垫圈）</td><td>来源未给出</td><td>套在桨叶根部</td><td>序言；R1D 数据页</td></tr><tr><td>L6（最下）</td><td>桨叶 8：平行的桨叶，垂直于主流量</td><td>聚丙烯</td><td>桨叶可剪开，每相隔 5 mm 有编号 1–9 的切割线</td><td>穿过垫圈伸入管道</td><td>R1D 数据页；JPCI R1D 页</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  FLOW[&quot;水流 →&quot;] --&gt; PADDLE[&quot;桨叶 8 被推向下游&quot;]
+  PADDLE --&gt; GASKET[&quot;桨叶根部在弹性垫圈 7 处摆动/变形&quot;]
+  GASKET --&gt; MS[&quot;上部的微动开关 3 被驱动&quot;]
+  MS --&gt; OUT[&quot;单刀双掷接点切换&quot;]
+</pre>
+<p><strong>工作原理（Ultimheat 中文序言）</strong>：在桨叶和流量开关中，桨叶被水流推动，并驱动一个微动开关。桨叶和电子配件之间是通过弹性垫圈进行密封的。设定点的校正值主要是由桨叶的长度及其表面、微动开关驱动力、管道直径所决定。由于桨叶的重量，根据安装位置（水平或垂直，若垂直则流量从顶端到底部或从底部到顶端流入），设置会发生少许的变化。</p>
+<p><strong>艾力塔的描述</strong>：挡板式（也称靶式或桨叶式）流量开关的核心部件是一块安装在杠杆上的挡板（或称桨叶）；流体的动能推动挡板使其偏转，挡板的另一端连接着一个机械杠杆系统，当偏转角度达到一定程度时，杠杆就会拨动一个微动开关；开关的触发点通常可以通过调整弹簧的预紧力或杠杆的机械位置来进行设定。</p>
+<blockquote><p>两家对回位方式的描述不同：Ultimheat R1D 文字只说「柔性的弹性垫圈位于桨叶和电气开关之间」，没有写独立的回位弹簧；艾力塔提到触发点可通过调整弹簧预紧力设定。本篇按 Ultimheat 的弹性垫圈密封传力路径来写，不把艾力塔的弹簧说法套到 R1D 上。</p></blockquote>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>桨叶 8</td><td>1</td><td>受水流推动偏转，把流体动力传到微动开关</td><td>聚丙烯</td><td>序言图例；R1D</td></tr><tr><td>桨叶垫圈 7</td><td>1</td><td>密封水路与电气部分，同时允许桨叶摆动</td><td>热塑性橡胶</td><td>序言；R1D</td></tr><tr><td>微动开关 3</td><td>1</td><td>输出开关信号</td><td>来源未给出</td><td>序言图例</td></tr><tr><td>树脂填充 4</td><td>—</td><td>填充主体内电气部分</td><td>来源未给出</td><td>序言图例</td></tr><tr><td>主体 2</td><td>1</td><td>容纳微动开关，连接管道接头</td><td>PPO 加玻纤</td><td>序言图例；R1D</td></tr><tr><td>接头垫圈 6</td><td>1</td><td>接头与管道之间密封</td><td>NBR（R1D）</td><td>序言图例；JPCI R1D</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>来源未给出工厂装配顺序。JPCI R1D 页给出的安装说明：</p>
+<ol><li>仔细检查桨叶的方向：壳体上的箭头必须完全平行于管道。</li><li>在桨叶末端和 ¾&quot; 接头对面的管壁之间必须要有一条最小 5 mm 的缝隙。</li><li>在垫圈座和管内部之间，建议管嘴长度小于或等于 18 mm，内直径大于或等于 20 mm，以免阻碍桨叶的动作。</li><li>建议安装位置：垂直安装，桨叶向下。其他位置也可，但校正值会变化，与桨叶的重量有关。</li><li>建议的扭矩 7 Nm。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：水流 → 桨叶 8 → 桨叶根部在弹性垫圈 7 处偏转 → 桨叶上端推动微动开关 3 → 接点切换。</li><li><strong>运动关系</strong>：桨叶绕根部（垫圈处）偏转；垫圈既是柔性铰，又是密封件。Ultimheat 序言指出，使用桨叶操作开关的一个重要问题是避免水循环与电气开关之间的壁通道渗漏；垫圈并非有效，而且会降低流量测量的灵敏度，尤其是小体积的电器（原文为机器翻译风格，此处照录大意）。</li><li><strong>失效风险</strong>：艾力塔指出，桨叶和杠杆直接与流体接触，更容易受到杂质、水垢或腐蚀的影响，长时间运行后转轴处可能因磨损或结垢导致动作不灵敏；安装时必须保证流体正面冲击桨叶。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>电气额定值</td><td>3A 电阻性负载，交流电 250V</td><td>R1D 数据页</td></tr><tr><td>电触点型号</td><td>单刀双掷，流量上升常开或关闭</td><td>R1D 数据页</td></tr><tr><td>标称压力</td><td>在 20°C 时 1 MPa（PN10）</td><td>R1D 数据页</td></tr><tr><td>适用管道</td><td>能用于内直径 25 至 63 mm 的管道</td><td>JPCI R1D 页</td></tr><tr><td>桨叶切割</td><td>可剪开，每相隔 5 mm 有编号 1–9 的切割线</td><td>JPCI R1D 页</td></tr><tr><td>桨叶末端与对面管壁间隙</td><td>最小 5 mm</td><td>JPCI R1D 页</td></tr><tr><td>防护等级</td><td>IP65</td><td>JPCI R1D 页</td></tr><tr><td>液体温度范围</td><td>5 至 80℃</td><td>JPCI R1D 页</td></tr><tr><td>平均流量探测值</td><td>随管内径和桨叶长度变化，例如管内径 25 mm、桨叶长度 1：闭合 67、打开 63 升/分钟（平均值，公差 ±30%）</td><td>R1D 数据页表格</td></tr></tbody></table></div>
+<blockquote><p>来源没有给出的参数一律写「来源未给出」，不估算、不编造。</p></blockquote>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>结构简单，桨叶直接感受水流。</li><li>不含磁铁，可与可能含有磁性粒子的液体一起使用（Ultimheat 序言）。</li><li>桨叶可按管径剪短，一个型号覆盖多种管径。</li><li>电气额定值较高（Ultimheat 序言：这些型号具有高电气额定值的优点）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>桨叶和垫圈直接接触液体，易受杂质、水垢影响（艾力塔）。</li><li>设定值随安装位置和桨叶重量变化（Ultimheat）。</li><li>艾力塔认为挡板式精度较低，更多是「流量有/无」的指示器，且挡板对流体阻碍更大，压力损失更高。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>柔性弹性垫圈同时承担密封和柔性铰两个功能，减少零件数；但要评估它对灵敏度的影响。</li><li>桨叶上预留等间距切割线（5 mm），按管径现场剪短，调整动作流量。</li><li>安装检查项：桨叶方向与流向一致、桨叶末端与对面管壁留间隙、管嘴不要太长阻碍桨叶。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li><a href="../cases/机械式膜片与活塞压力开关：预紧弹簧设定动作点并触发微动开关.html">机械式膜片与活塞压力开关：预紧弹簧设定动作点并触发微动开关</a>：膜片/活塞压力开关取静压，膜片或活塞位移克服预紧弹簧后触发微动开关。桨叶流量开关取的是流动流体对桨叶的推力，桨叶偏转后经弹性垫圈推动微动开关。</li><li><a href="../cases/电缆浮球液位开关：浮球随液面倾转，内部钢珠滚动压动微动开关.html">电缆浮球液位开关：浮球随液面倾转，内部钢珠滚动压动微动开关</a>：浮球开关检测液面高度，靠浮球倾转和钢珠滚动。桨叶流量开关检测管内是否有流动，靠桨叶受水流偏转。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/机械式膜片与活塞压力开关：预紧弹簧设定动作点并触发微动开关.html">机械式膜片与活塞压力开关：预紧弹簧设定动作点并触发微动开关</a></li><li><a href="../cases/电缆浮球液位开关：浮球随液面倾转，内部钢珠滚动压动微动开关.html">电缆浮球液位开关：浮球随液面倾转，内部钢珠滚动压动微动开关</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.jpci.cn/product_content/?id=85" target="_blank" rel="noopener noreferrer">JPCI 毅力温控器（佛山市高明毅力温控器有限公司）《产品 | 型号R1D》</a>（中文）。本轮直接打开核对功能原理、材料、额定值、安装说明。</li><li>补充来源（同集团，提供剖面图与序言）：Ultimheat《流量开关和合并控制装置》中文技术目录（第二版本编辑 29/02/2024，www.ultimheat.cn）。使用上一轮保存的 PDF（85 页，本轮确认完整可读），核对「流量开关历史及技术序言」中「桨叶和微动开关型号」的剖面图例与工作原理、R1D 数据页的材料、额定值和流量表；本轮两幅配图取自该 PDF。该目录与 JPCI 网站页脚互链 ultimheat（法国）官网，二者同集团，<strong>不计为两个独立机构</strong>。</li><li>交叉来源：<a href="https://www.eletta.cn/news/1968583903917056000.html" target="_blank" rel="noopener noreferrer">艾力塔（北京）仪器仪表有限公司《挡板式流量开关和活塞式流量开关有何区别？》</a>（发布时间 2025-09-18；中文）。独立机构。本轮直接打开，核对挡板/桨叶+杠杆+微动开关的描述、安装方向与失效风险。</li><li>旁证（不计独立）：<a href="https://www.jpcfrance.eu/technical-informations/level-and-flow/flow-switches-technical-foreword/" target="_blank" rel="noopener noreferrer">JPC France《Flow switches technical foreword》</a>（英文）。本轮打开，内容与 Ultimheat 中文序言对应，配图为本轮下载的两幅桨叶+微动开关剖面图。</li><li>核实：2026-12-11（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>按键机构</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>水管上的水流检测，如热水器、空调、水泵的断水保护与水流连锁</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>主体：聚苯醚（PPO），加强的玻璃纤维；桨叶：聚丙烯；桨叶垫圈：热塑性橡胶（R1D，Ultimheat 中文目录）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出；主体内电气部分以树脂填充（Ultimheat 序言图例「树脂填充」）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-11</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.jpci.cn/product_content/?id=85" target="_blank" rel="noopener noreferrer">https://www.jpci.cn/product_content/?id=85</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.eletta.cn/news/1968583903917056000.html" target="_blank" rel="noopener noreferrer">https://www.eletta.cn/news/1968583903917056000.html</a></li><li><a class="source-link" href="https://www.jpcfrance.eu/technical-informations/level-and-flow/flow-switches-technical-foreword/" target="_blank" rel="noopener noreferrer">https://www.jpcfrance.eu/technical-informations/level-and-flow/flow-switches-technical-foreword/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（主来源 JPCI R1D 中文产品页本轮直接打开；Ultimheat 中文目录为上一轮保存的 PDF，本轮确认 85 页完整可读，未能重新下载原 PDF 的 URL，配图取自该 PDF；艾力塔文章本轮直接打开；JPC France 序言页本轮打开，但与 Ultimheat/JPCI 同属一集团，不计为独立机构）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">流量开关</span><span class="chip">桨叶</span><span class="chip">微动开关</span><span class="chip">弹性垫圈</span><span class="chip">水流检测</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/机械式膜片与活塞压力开关：预紧弹簧设定动作点并触发微动开关.html">机械式膜片与活塞压力开关：预紧弹簧设定动作点并触发微动开关</a></li><li><a href="../cases/电缆浮球液位开关：浮球随液面倾转，内部钢珠滚动压动微动开关.html">电缆浮球液位开关：浮球随液面倾转，内部钢珠滚动压动微动开关</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

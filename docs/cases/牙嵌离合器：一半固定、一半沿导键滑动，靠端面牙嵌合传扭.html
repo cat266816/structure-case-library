@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭 · 结构设计案例库</title>
+  <meta name="description" content="牙嵌离合器由两个端面带牙的半离合器组成：一半固联在主动轴上，另一半用导键或花键装在从动轴上并可轴向移动，两轴靠端面牙嵌合来连接，对中环帮助两轴对中。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭</h1>
+      <p class="lede">牙嵌离合器由两个端面带牙的半离合器组成：一半固联在主动轴上，另一半用导键或花键装在从动轴上并可轴向移动，两轴靠端面牙嵌合来连接，对中环帮助两轴对中。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t31-jaw.png" alt="t31-jaw.png"></figure>
+<p><em>图源：<a href="https://www.sh-handong.com/index.php?m=home&amp;c=View&amp;a=index&amp;aid=330" target="_blank" rel="noopener noreferrer">上海韩东《牙嵌式离合器工作原理及其组成》</a>。半离合器、对中环和操纵环的剖面。</em></p>
+<figure><img src="../images/t31-jaw-teeth.gif" alt="t31-jaw-teeth.gif"></figure>
+<p><em>图源：<a href="https://www.jlcfa.com/mcbook/06223.htm" target="_blank" rel="noopener noreferrer">嘉立创FA机械设计手册《牙嵌离合器的牙型、特点与使用条件》</a>。正三角形牙的展开牙型，标出角度 α。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<h3>堆叠方案</h3>
+<p>方向：沿轴线从主动半离合器到从动半离合器。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>半离合器Ⅰ，端面带牙</td><td>来源未给出</td><td>来源未给出</td><td>固联在主动轴上</td><td>韩东</td></tr><tr><td>L2</td><td>对中环</td><td>来源未给出</td><td>来源未给出</td><td>固定在半离合器Ⅰ上，从动轴可在其中转动</td><td>韩东</td></tr><tr><td>L3</td><td>半离合器Ⅱ，端面带牙</td><td>来源未给出</td><td>来源未给出</td><td>用导键或花键与从动轴联接，可轴向移动</td><td>韩东</td></tr><tr><td>L4</td><td>操纵机构</td><td>来源未给出</td><td>来源未给出</td><td>推动半离合器Ⅱ沿导键移动</td><td>韩东</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<p>~~~mermaid flowchart LR A[&quot;主动轴上的半离合器Ⅰ&quot;] --&gt; B[&quot;对中环&quot;] B --&gt; C[&quot;端面牙嵌合&quot;] C --&gt; D[&quot;从动轴上可滑动的半离合器Ⅱ&quot;] ~~~</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>半离合器Ⅰ</td><td>1</td><td>固定在主动轴上，端面有牙</td><td>来源未给出</td><td>韩东</td></tr><tr><td>半离合器Ⅱ</td><td>1</td><td>沿从动轴滑动，与Ⅰ嵌合或脱开</td><td>来源未给出</td><td>韩东</td></tr><tr><td>导键或花键</td><td>来源未给出</td><td>传递转矩并允许轴向移动</td><td>来源未给出</td><td>韩东</td></tr><tr><td>对中环</td><td>1</td><td>使两轴对中</td><td>来源未给出</td><td>韩东</td></tr><tr><td>操纵机构</td><td>1</td><td>使半离合器Ⅱ轴向移动</td><td>来源未给出</td><td>韩东</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源没有逐步装配说明。以下按结构关系反推。</p></blockquote>
+<ol><li>半离合器Ⅰ固联在主动轴上，并装上对中环。</li><li>半离合器Ⅱ用导键或花键装到从动轴上，保持可轴向滑动。</li><li>从动轴伸入对中环。</li><li>操纵机构与半离合器Ⅱ连接，用于接合或分离。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：主动轴转矩经半离合器Ⅰ的端面牙传到半离合器Ⅱ，再经导键或花键传到从动轴。</li><li><strong>运动关系</strong>：接合后两半离合器一起转动。分离时半离合器Ⅱ沿轴向离开，端面牙退出啮合。</li><li><strong>失效风险</strong>：矩形牙接合和分离都较困难。三角形牙强度较低。牙数过多时各牙分担载荷不均匀（嘉立创）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>梯形牙侧面</td><td>侧面制成 α＝2°～8° 的斜角，牙根强度较高，可补偿磨损产生的齿侧间隙</td><td>韩东</td></tr><tr><td>矩形牙</td><td>牙数 3～15，传递转矩大，接合和脱开较困难，需在静止或极低转速下接合</td><td>嘉立创</td></tr><tr><td>三角形牙</td><td>α＝30°～45°，牙数 15～60，适用于轻载低速</td><td>嘉立创</td></tr><tr><td>锯齿形牙</td><td>只能单向工作，牙根强度高</td><td>韩东</td></tr><tr><td>接合条件</td><td>多数牙型要求在静止或低速下接合</td><td>嘉立创</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>结构简单，靠端面牙传递转矩，接合后没有摩擦片打滑。</li><li>梯形牙接合与分离比较容易，应用较广（韩东）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>一般要在静止或极低转速下接合，否则会发生冲击。</li><li>矩形牙不便于接合和分离。</li><li>操纵机构需要提供轴向行程，行程数值来源未给出。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>滑动半离合器用导键或花键传扭，同时保留轴向自由度。</li><li>对中环放在固定半离合器上，避免两轴在接合时错位。</li><li>按是否双向传扭和是否需要补偿磨损选择梯形牙或锯齿形牙。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转.html">棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</a> 相比：棘轮靠棘爪单向止逆；牙嵌离合器是两端面牙的可操纵接合，梯形牙可以双向传扭。</li><li>与 <a href="../cases/磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减.html">磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减</a> 相比：磁粉离合器靠磁场和摩擦传扭；本案例是刚性牙嵌合。</li><li>与 <a href="../cases/滚柱式超越离合器：滚柱在星轮楔形槽内楔紧传扭，反向时退回宽端空转.html">滚柱式超越离合器：滚柱在星轮楔形槽内楔紧传扭，反向时退回宽端空转</a> 相比：超越离合器按相对转速自动接合或脱开；牙嵌离合器由操纵机构轴向推动。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转.html">棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</a></li><li><a href="../cases/磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减.html">磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.sh-handong.com/index.php?m=home&amp;c=View&amp;a=index&amp;aid=330" target="_blank" rel="noopener noreferrer">上海韩东《牙嵌式离合器工作原理及其组成》</a>（2018-08-10）。2026-12-25 打开，核对两个半离合器、导键、对中环和牙型特点，以及配图。</li><li>交叉来源：<a href="https://www.jlcfa.com/mcbook/06223.htm" target="_blank" rel="noopener noreferrer">嘉立创FA机械设计手册《牙嵌离合器的牙型、特点与使用条件》</a>。2026-12-25 打开，核对矩形牙、三角形牙的牙数、角度和使用条件。</li><li>独立性：上海韩东与嘉立创FA手册不是同一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>离合器</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>机械传动牙嵌离合器</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.sh-handong.com/index.php?m=home&amp;c=View&amp;a=index&amp;aid=330" target="_blank" rel="noopener noreferrer">https://www.sh-handong.com/index.php?m=home&amp;c=View&amp;a=index&amp;aid=330</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.jlcfa.com/mcbook/06223.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/06223.htm</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开韩东亚嵌离合器说明与嘉立创牙型表）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">牙嵌离合器</span><span class="chip">端面牙</span><span class="chip">梯形牙</span><span class="chip">对中环</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转.html">棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</a></li><li><a href="../cases/磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减.html">磁粉离合器：气隙里的磁粉在线圈磁场中排成链，扭矩随电流增减</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

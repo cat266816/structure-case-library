@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>柔顺滚动接触关节（CORE）：柔性约束下的滚动接触副实现大转角纯滚 · 结构设计案例库</title>
+  <meta name="description" content="CORE（Compliant Rolling-contact Element，滚动支撑柔性单元）用两个或多个圆柱或椭圆柱滚子相互滚动，并用柔性元件保持接触：接触面以纯滚得到较大转角，柔性件负责约束和储能。它不是十字簧片枢轴，也不是普通销轴铰或剖管柔性铰。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/03.html">转轴与铰链</a><span class="sep">/</span><span>柔顺滚动接触关节（CORE）：柔性约束下的滚动接触副实现大转角纯滚</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>柔顺滚动接触关节（CORE）：柔性约束下的滚动接触副实现大转角纯滚</h1>
+      <p class="lede">CORE（Compliant Rolling-contact Element，滚动支撑柔性单元）用两个或多个圆柱或椭圆柱滚子相互滚动，并用柔性元件保持接触：接触面以纯滚得到较大转角，柔性件负责约束和储能。它不是十字簧片枢轴，也不是普通销轴铰或剖管柔性铰。</p>
+      <div class="meta-row"><span class="chip chip-03">转轴与铰链</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/core-compliant-rolling-jme2015-fig2.jpg" alt="core-compliant-rolling-jme2015-fig2.jpg"></figure>
+<p><em>图源：<a href="https://qikan.cmes.org/jxgcxb/EN/PDF/10.3901/JME.2015.13.053" target="_blank" rel="noopener noreferrer">于靖军等，《柔性机构及其应用研究进展》</a> 图 2「CORE」；综述把该构型概括为：基于辅助接触式柔性设计理念，通过两个或多个圆柱型及椭圆柱型滚子之间的滚动接触，构造滚动支撑柔性单元。图为该文所附模型示意</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<p>于靖军等人 2015 年发表在《机械工程学报》的综述，在「辅助接触式柔性机构」一节写：HOWELL 等基于辅助接触式柔性设计理念，通过两个或多个圆柱型及椭圆柱型滚子之间的滚动接触，构造滚动支撑柔性单元（CORE），如图 2 所示；在此基础上分别设计了人工脊椎关节和人工膝关节。综述把 CORE 归入接触辅助柔顺机构（contact-aided compliant mechanisms），认为这类机构可以弥补传动柔顺机构的若干缺陷，同时保留传统高副的某些优点，并提到可实现非线性刚度、缓解应力集中、输出大转角等。这些是综述对 CCMs 和 CORE 的概括，不是一份带尺寸的产品样本。</p>
+<p>Brigham Young University 的 Halverson 2007 年硕士论文《Multi-stable Compliant Rolling-contact Elements》官方页面摘要，从提出该机构的研究组给出更具体的定义：CORE 是一种接触辅助柔顺机构，让两个表面在彼此上滚动，从而消除摩擦和磨损问题；接触还改善了柔顺机构在受压时通常较差的表现。装置利用势能极小来实现多稳态，而不必依赖易疲劳的棘爪。摘要列举了若干实现多稳态的途径，包括把 CORE 柔性件（CORE flexure）置于拉伸，或使用连到焦点的柔性段，以及改变柔性件初始曲率、CORE 表面曲率、柔性件截面或材料特性。该摘要还写：装置能够实现大转角偏转（360），并且给出的模型可用于应力、应变和驱动力的工程设计。360 是摘要对能力的表述，不是某一只样品的实测转角表，不能写成「所有 CORE 都转满一圈」。</p>
+<p>本次未能打开该论文 PDF（仓储返回 403），因此柔性带的宽度、滚子半径、预拉伸力等几何参数一律记为来源未给出，不从搜索摘要里补数字。</p>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从一侧连架件到另一侧连架件，经过滚动接触面和柔性约束</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>滚子 / 滚动体</td><td>两个或多个圆柱或椭圆柱滚子</td><td>来源未给出牌号</td><td>半径等来源未给出</td><td>工作中保持滚动接触</td><td>于靖军等</td></tr><tr><td>柔性约束（CORE flexure）</td><td>柔性件，摘要提到可受拉，或连到焦点</td><td>来源未给出</td><td>来源未给出</td><td>保持两滚动面接触并参与储能、多稳态</td><td>Halverson 摘要</td></tr><tr><td>连架 / 输出件</td><td>与滚子相连的杆或关节端</td><td>来源未给出</td><td>来源未给出</td><td>随纯滚而相对转动</td><td>综述应用：脊椎、膝关节</td></tr></tbody></table></div>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;两件圆柱或椭圆柱滚子&quot;] --&gt; B[&quot;接触面纯滚动&quot;]
+  C[&quot;柔性件约束并保持接触&quot;] --&gt; B
+  B --&gt; D[&quot;得到较大相对转角&quot;]
+  C --&gt; E[&quot;可储能，也可按势能极小设计多稳态&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>滚动体</td><td>两个或多个</td><td>提供滚动接触高副</td><td>来源未给出</td><td>于靖军等</td></tr><tr><td>柔性件</td><td>来源未给出件数</td><td>保持接触、约束相对运动、储能</td><td>来源未给出</td><td>Halverson 摘要</td></tr><tr><td>连接端</td><td>两侧各一</td><td>接到被转动的构件</td><td>来源未给出</td><td>综述应用描述</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按设计曲率加工或成形两件滚动体。</li><li>装入柔性件，使两滚动面在工作范围内保持接触（具体预拉或固定方式，全文 PDF 未打开，不编造步骤）。</li><li>把两端连到需要相对转动的构件上，并检查是否出现滑动或脱离接触。</li></ol>
+<blockquote><p>以上只是按已打开文字能确定的结构关系，不是可照做的工艺规程。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：传递的力和力矩经过滚动接触面；柔性件承受约束力和可能的拉伸，并储存变形能。</li><li><strong>运动关系</strong>：期望是接触点处的纯滚动，从而得到比普通切口柔性铰大得多的转角。摘要强调它可以做到大转角，并改善柔顺机构不耐压的问题。</li><li><strong>失效风险</strong>：若接触不能保持，就会变成滑动或脱落；若把柔性件当作普通销轴的代用品而不校核应力，可能在大转角下过载。具体许用应力，来源未给出可引用的通用表。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>定义</td><td>滚动接触的辅助接触式柔顺转动单元</td><td>于靖军等；Halverson 摘要</td></tr><tr><td>滚动体形状</td><td>圆柱型或椭圆柱型滚子，两个或多个</td><td>于靖军等</td></tr><tr><td>柔性件作用</td><td>保持接触；摘要提到可置于拉伸，或使用连到焦点的柔性段</td><td>Halverson 摘要</td></tr><tr><td>大转角能力</td><td>摘要写能够 360° 偏转</td><td>Halverson 摘要（能力表述）</td></tr><tr><td>应用例子</td><td>综述提到人工脊椎关节和人工膝关节</td><td>于靖军等</td></tr><tr><td>滚子半径、带厚、预拉力</td><td>来源未给出（全文 PDF 未打开）</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用纯滚接触换取较大转角，同时用柔性件避免传统销轴的间隙和润滑问题（综述与摘要的论述方向）。</li><li>接触使机构在受压时比许多纯柔性铰更有承载能力（摘要）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>必须始终保持接触，对几何和柔性件预载更敏感。</li><li>公开综述和摘要都没有给出可直接下料的尺寸表，设计仍要回到原始论文或自行建模。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>若切口柔性铰的转角不够，又想避免销轴间隙，可以把「滚动高副」和「柔性约束」分成两个功能，而不是把梁越做越长。</li><li>不要把 CORE 写成「又一种十字簧片」：十字簧片没有滚动接触面。</li><li>引用 360° 时要标明这是 Halverson 摘要对能力的表述，并在自己的样件上实测。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/十字交叉簧片枢轴（Cross-spring%20pivot）：交叉位置对寄生位移的影响与%20C-Flex%20I-10%20实例.html">十字交叉簧片枢轴（Cross-spring pivot）：交叉位置对寄生位移的影响与 C-Flex I-10 实例</a>：十字簧片是无接触的柔性转动铰，转角通常较小；CORE 靠滚动接触做大转角。</li><li><a href="../cases/接触辅助十字簧片柔性铰（CAFP）：接触缩短簧片自由长度以改变单向刚度.html">接触辅助十字簧片柔性铰（CAFP）：接触缩短簧片自由长度以改变单向刚度</a>：CAFP 用接触改变簧片有效长度，不是两件滚子互滚。</li><li><a href="../cases/卡特轮柔性铰链（Cartwheel%20flexure）：中心交叉梁转动副，对照切口短铰与十字簧片.html">卡特轮柔性铰链（Cartwheel flexure）：中心交叉梁转动副，对照切口短铰与十字簧片</a>：卡特轮仍是一体梁弯曲，没有滚动副。</li><li>分类索引：<a href="../categories/03.html">转轴与铰链</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://qikan.cmes.org/jxgcxb/EN/PDF/10.3901/JME.2015.13.053" target="_blank" rel="noopener noreferrer">于靖军、郝广波、陈贵敏、毕树生，《柔性机构及其应用研究进展》</a>（《机械工程学报》2015 年 7 月，第 51 卷第 13 期，DOI: 10.3901/JME.2015.13.053。第一作者单位：北京航空航天大学机器人研究所。中文主来源）</li><li>补充来源：<a href="https://scholarsarchive.byu.edu/etd/895" target="_blank" rel="noopener noreferrer">Peter Andrew Halverson, *Multi-stable Compliant Rolling-contact Elements*</a>（Brigham Young University 硕士学位论文，提交 2007-05-03。已打开官方页面摘要；PDF 本次 403，未当作已读全文）</li><li>核实：2026-12-04 下载并阅读综述 PDF，打开 BYU 论文落地页。D-CORE 论文 PDF 同样 403，未引用其未读页。未把 CORE 写成十字簧片或销轴铰。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/03.html">03-转轴与铰链</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>柔顺机构</li><li>活动铰链/柔性铰链</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>大转角柔顺转动关节，以及文献中的人工脊椎、膝关节等接触辅助设计</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出通用材料牌号；图 2 为文献中的 CORE 模型示意</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>两个或多个圆柱或椭圆柱滚子保持滚动接触，并用柔性元件约束（BYU 论文摘要称为 CORE flexure）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://qikan.cmes.org/jxgcxb/EN/PDF/10.3901/JME.2015.13.053" target="_blank" rel="noopener noreferrer">https://qikan.cmes.org/jxgcxb/EN/PDF/10.3901/JME.2015.13.053</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://scholarsarchive.byu.edu/etd/895" target="_blank" rel="noopener noreferrer">https://scholarsarchive.byu.edu/etd/895</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（打开于靖军、郝广波、陈贵敏、毕树生《柔性机构及其应用研究进展》，《机械工程学报》2015 年第 51 卷第 13 期：HOWELL 等通过圆柱或椭圆柱滚子之间的滚动接触构造 CORE，并附图 2，后续用于人工脊椎和膝关节；打开 Brigham Young University Halverson 2007 年硕士论文官方页面摘要：CORE 是接触辅助柔顺机构，两表面互滚，柔性件可受拉，并能实现大转角（摘要写能力达 360）。BYU 仓储 PDF 本次 HTTP 403，未能打开全文图页，参数只采用摘要和综述中已写明的内容，不编造带长或半径。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">CORE</span><span class="chip">柔顺机构</span><span class="chip">滚动接触</span><span class="chip">接触辅助</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/十字交叉簧片枢轴（Cross-spring%20pivot）：交叉位置对寄生位移的影响与%20C-Flex%20I-10%20实例.html">十字交叉簧片枢轴（Cross-spring pivot）：交叉位置对寄生位移的影响与 C-Flex I-10 实例</a></li><li><a href="../cases/接触辅助十字簧片柔性铰（CAFP）：接触缩短簧片自由长度以改变单向刚度.html">接触辅助十字簧片柔性铰（CAFP）：接触缩短簧片自由长度以改变单向刚度</a></li><li><a href="../cases/卡特轮柔性铰链（Cartwheel%20flexure）：中心交叉梁转动副，对照切口短铰与十字簧片.html">卡特轮柔性铰链（Cartwheel flexure）：中心交叉梁转动副，对照切口短铰与十字簧片</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

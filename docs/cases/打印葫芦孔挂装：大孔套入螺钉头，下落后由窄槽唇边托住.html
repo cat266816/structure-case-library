@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印葫芦孔挂装：大孔套入螺钉头，下落后由窄槽唇边托住 · 结构设计案例库</title>
+  <meta name="description" content="打印件背面做葫芦孔：螺钉头从下方大孔穿入，零件下落，螺钉杆进入上方窄槽，螺钉头被槽两侧的唇边挡住，靠重量保持挂住。它不储存弹性变形，和卡扣不同；从下方一碰就可能脱钩（KapyCAD）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>打印葫芦孔挂装：大孔套入螺钉头，下落后由窄槽唇边托住</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>打印葫芦孔挂装：大孔套入螺钉头，下落后由窄槽唇边托住</h1>
+      <p class="lede">打印件背面做葫芦孔：螺钉头从下方大孔穿入，零件下落，螺钉杆进入上方窄槽，螺钉头被槽两侧的唇边挡住，靠重量保持挂住。它不储存弹性变形，和卡扣不同；从下方一碰就可能脱钩（KapyCAD）。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-keyhole-geometry.png" alt="t29a-keyhole-geometry.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/keyhole-hook-and-slot" target="_blank" rel="noopener noreferrer">KapyCAD《Keyhole hook and slot》</a>。左图标出入口大孔、窄槽、行程和每侧重叠 s = dk/2 − w/2；右图剖面标出唇边厚度 t、头部口袋深度 c 和螺钉头高度。</em></p>
+<figure><img src="../images/t29a-keyhole-orientation.png" alt="t29a-keyhole-orientation.png"></figure>
+<p><em>图源：同上。背面贴床、槽沿 Z 竖直时可以打印；背面朝上或槽横跨 Z 时，唇边或槽侧会出现桥接、支撑或层间开裂。</em></p>
+<figure><img src="../images/t29a-keyhole-bracket.png" alt="t29a-keyhole-bracket.png"></figure>
+<p><em>图源：<a href="https://patents.google.com/patent/CN203099265U/zh" target="_blank" rel="noopener noreferrer">Google Patents CN203099265U</a>。支架板上可见多个上窄下宽的葫芦孔。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从墙面螺钉到打印件背面。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（墙侧）</td><td>挂装螺钉，头部加杆部</td><td>金属，来源未给出具体牌号</td><td>示例 M4 盘头 ISO 7045：头径 dk 8.0 mm，头高 k 3.1 mm</td><td>拧在墙上或支架上</td><td>KapyCAD</td></tr><tr><td>L2</td><td>窄槽两侧的唇边</td><td>打印塑料</td><td>唇边厚度 t；示例中 t = 3 mm</td><td>挡住螺钉头，阻止向外拉出</td><td>KapyCAD</td></tr><tr><td>L3</td><td>唇边后方的头部口袋</td><td>打印塑料</td><td>口袋高度 c；示例 c = 3.6 mm</td><td>容纳螺钉头</td><td>KapyCAD</td></tr><tr><td>L4（零件侧）</td><td>打印件本体</td><td>打印塑料</td><td>来源未给出</td><td>与葫芦孔一体</td><td>KapyCAD</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  S[&quot;L1 墙上螺钉头&quot;] --&gt; L[&quot;L2 窄槽唇边&quot;]
+  L --&gt; P[&quot;L3 头部口袋&quot;]
+  P --&gt; B[&quot;L4 打印件本体&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>打印件及葫芦孔</td><td>1</td><td>大孔进入、窄槽保持</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>挂装螺钉</td><td>与孔对应，专利为多个葫芦孔</td><td>头部被唇边托住</td><td>金属</td><td>KapyCAD、CN203099265U</td></tr><tr><td>螺钉头下方的定位部</td><td>专利中有</td><td>阻止葫芦孔大孔继续穿过，减少支架碰撞</td><td>来源未给出</td><td>CN203099265U</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>测量实际螺钉的头径、头高和杆径。墙上常用木螺钉，头部尺寸因厂家而异（KapyCAD）。</li><li>把打印件背面的大孔对准螺钉头，向墙面推入。</li><li>让零件下落，螺钉杆进入窄槽，头部留在唇边后方。</li><li>取下时先上抬，再向外退出大孔。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：零件重量使螺钉杆坐在窄槽上端。向外拉时，螺钉头压在窄槽两侧唇边上（KapyCAD）。</li><li><strong>运动关系</strong>：挂上后靠重力保持。上抬并退出是拆卸运动。专利在螺钉头下方增加定位部，用来挡住大孔穿过（CN203099265U）。</li><li><strong>失效风险</strong>：重叠太小，零件一倾斜，头部会从唇边滑出。沉头螺钉的锥面只沿一条边接触唇边，外拉时会把唇边楔开，应使用盘头或圆头（KapyCAD）。入口到窄槽若做成斜坡，从下方推会让杆部退回入口。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>每侧重叠</td><td>s = dk/2 − w/2；至少 1.5 mm，1 mm 为绝对下限</td><td>KapyCAD</td></tr><tr><td>示例重叠</td><td>M4 盘头 dk 8.0 mm，槽宽 4.86 mm，s = 1.57 mm</td><td>KapyCAD</td></tr><tr><td>入口</td><td>至少自由配合，每边 0.25–0.30 mm</td><td>KapyCAD</td></tr><tr><td>槽与杆</td><td>滑动配合；现代床式每边 0.20 mm</td><td>KapyCAD</td></tr><tr><td>口袋深度</td><td>c ≥ k + (p − t) + 0.3 mm，覆盖口袋顶面下垂</td><td>KapyCAD</td></tr><tr><td>螺钉伸出</td><td>到螺钉头下表面的距离取 t + 0.2 mm，使零件贴平</td><td>KapyCAD</td></tr><tr><td>头部形式</td><td>盘头、圆头或带垫圈的螺钉；不用沉头</td><td>KapyCAD</td></tr><tr><td>专利关系</td><td>头部小于大孔、大于小孔；连接部小于小孔</td><td>CN203099265U</td></tr><tr><td>承载重量</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不用工具即可挂上和取下。</li><li>不依赖卡扣的弹性变形，唇边主要受压（KapyCAD）。</li><li>盲孔式葫芦孔可做在厚打印件背面，外观面不必开穿。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>只在重量把杆部压在槽底时保持，从下方碰撞可能脱钩（KapyCAD）。</li><li>尺寸必须按实际螺钉测量，不能只按螺纹公称直径。</li><li>打印方向不对时，唇边需要支撑或形成桥接（KapyCAD 方向图）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>挂装孔按螺钉头而不是按螺纹规格设计，并检查每侧重叠。</li><li>入口与窄槽之间做成台阶，不要做成斜坡。</li><li>口袋深度要给打印下垂留余量。</li><li>需要防上跳时，另加限位；葫芦孔本身不锁死向上运动（推断，依据其靠重量保持的原理）。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a> 相比：卡扣靠弹性变形越过并钩住；葫芦孔不储存弹性能，靠头部被唇边挡住。</li><li>与 <a href="../cases/DIN%20导轨卡装模块（IEC%2060715%20TH35）：卡钩挂住%2035%20mm%20顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚.html">DIN 导轨卡装模块（IEC 60715 TH35）：卡钩挂住 35 mm 顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚</a> 相比：导轨卡装有弹簧卡脚锁紧；本案例是螺钉头与葫芦孔的重力挂装。</li><li>与 <a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a> 相比：榫接是两打印件之间的滑动互锁；本案例是打印件挂到外部螺钉上。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/DIN%20导轨卡装模块（IEC%2060715%20TH35）：卡钩挂住%2035%20mm%20顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚.html">DIN 导轨卡装模块（IEC 60715 TH35）：卡钩挂住 35 mm 顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚</a></li><li><a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/keyhole-hook-and-slot" target="_blank" rel="noopener noreferrer">KapyCAD《Keyhole hook and slot》</a>（英文，页面标注 Updated Nov 2026）。核对了盲孔葫芦孔、重叠、间隙、头部形式和打印方向图。</li><li>交叉来源：<a href="https://patents.google.com/patent/CN203099265U/zh" target="_blank" rel="noopener noreferrer">Google Patents CN203099265U《一种电子设备及其挂接装置》</a>（中文）。核对了葫芦孔大孔与小孔、螺钉头尺寸关系，以及头下定位部。该专利不是 3D 打印专文，用来对照葫芦孔几何。</li><li>独立性：KapyCAD 与该中国专利的申请人不是同一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>挂装</li><li>葫芦孔</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>相框、路由器、插线板、钥匙架的背面挂装（KapyCAD）</li><li>电子设备支架上的葫芦孔挂接（CN203099265U）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>打印塑料（KapyCAD）</li><li>挂接螺钉为金属，专利未限定支架材料</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印（KapyCAD 讨论打印方向）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/keyhole-hook-and-slot" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/keyhole-hook-and-slot</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://patents.google.com/patent/CN203099265U/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN203099265U/zh</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>部分核实（KapyCAD 页面与附图已核对；专利依据本轮已下载的页面文本和附图）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">葫芦孔</span><span class="chip">钥匙孔</span><span class="chip">挂装</span><span class="chip">螺钉头</span><span class="chip">唇边</span><span class="chip">可拆</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/DIN%20导轨卡装模块（IEC%2060715%20TH35）：卡钩挂住%2035%20mm%20顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚.html">DIN 导轨卡装模块（IEC 60715 TH35）：卡钩挂住 35 mm 顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚</a></li><li><a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

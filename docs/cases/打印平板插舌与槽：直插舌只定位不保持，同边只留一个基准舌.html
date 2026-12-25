@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印平板插舌与槽：直插舌只定位不保持，同边只留一个基准舌 · 结构设计案例库</title>
+  <meta name="description" content="打印平板可以在边缘做插舌，插入相邻板的槽里，不用螺钉拼成盒子。直插舌能定位，但不能阻止沿插入方向脱出。同一条边上如果每个槽都按同样间隙做，舌距和槽距稍有偏差，两端的舌就会卡住，所以只让一个基准舌定位，其余槽沿边加长（KapyCAD）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>打印平板插舌与槽：直插舌只定位不保持，同边只留一个基准舌</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>打印平板插舌与槽：直插舌只定位不保持，同边只留一个基准舌</h1>
+      <p class="lede">打印平板可以在边缘做插舌，插入相邻板的槽里，不用螺钉拼成盒子。直插舌能定位，但不能阻止沿插入方向脱出。同一条边上如果每个槽都按同样间隙做，舌距和槽距稍有偏差，两端的舌就会卡住，所以只让一个基准舌定位，其余槽沿边加长（KapyCAD）。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-tab-datum.png" alt="t29a-tab-datum.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/demountable-tab-and-slot" target="_blank" rel="noopener noreferrer">KapyCAD《Demountable tab and slot》</a>。上排所有槽相同，两端会卡住；下排只有一个基准槽定位，其余槽沿边加长，厚度方向间隙保持不变。</em></p>
+<figure><img src="../images/t29a-tab-freedoms.png" alt="t29a-tab-freedoms.png"></figure>
+<p><em>图源：同上。只靠一条边时，3 mm 板、每边间隙 0.20 mm，60 mm 高的墙顶端可晃约 7.7 mm；再由相邻墙的转角固定后，顶端移动降到约 0.24 mm。</em></p>
+<figure><img src="../images/t29a-tab-retention.png" alt="t29a-tab-retention.png"></figure>
+<p><em>图源：同上。保持方式包括穿过插舌的 1:10 楔、横销、开缝插舌和挂钩。直插舌本身不提供这些保持。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿插舌插入方向，从带舌的板到带槽的板。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>板 A，边缘带插舌</td><td>打印塑料</td><td>板厚 t，示例 3 mm</td><td>插舌进入槽</td><td>KapyCAD</td></tr><tr><td>L2</td><td>插舌</td><td>与板 A 一体</td><td>舌宽 b</td><td>限制槽平面内的两个平移和绕插入轴的转动</td><td>KapyCAD</td></tr><tr><td>L3</td><td>板 B 上的槽</td><td>打印塑料</td><td>基准槽为 (t + 2c) × (b + 2c)</td><td>容纳插舌</td><td>KapyCAD</td></tr><tr><td>L4</td><td>板 A 的肩部</td><td>与板 A 一体</td><td>来源未给出</td><td>靠在板 B 的表面上</td><td>KapyCAD</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;L1 板 A&quot;] --&gt; T[&quot;L2 插舌&quot;]
+  T --&gt; S[&quot;L3 板 B 的槽&quot;]
+  A --&gt; H[&quot;L4 肩部靠住板 B&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>带插舌的平板</td><td>按盒子边数，来源未规定数量</td><td>插入相邻板</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>带槽的平板</td><td>与插舌对应</td><td>接受插舌</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>基准舌</td><td>每条边 1 个</td><td>沿边定位</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>楔、横销或挂钩</td><td>需要保持时另加</td><td>阻止沿插入方向脱出</td><td>打印塑料或销</td><td>KapyCAD</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>面板平躺打印，使插舌位于层平面内（KapyCAD）。</li><li>去掉槽口的象脚，并在插舌尖端做导入倒角。</li><li>将插舌插入对应槽，肩部靠住相邻板。</li><li>盒子要靠两条不平行的边共同固定，例如底边加转角，否则单边会晃。</li><li>需要拿起时不散开，再加楔、横销、开缝舌或挂钩。直舌本身不保持。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：插舌侧面接触槽壁，限制板在槽平面内的移动。沿插入方向的拉力若没有保持结构，板会原路退出（KapyCAD）。</li><li><strong>运动关系</strong>：直插舌留下插入方向的自由度。只固定一条边时，板会绕该边摇摆，摆角约为 θ ≈ 2c / T（KapyCAD）。</li><li><strong>失效风险</strong>：同一边多个相同槽会过定位，端部卡住。板竖直打印且舌朝上时，舌根可能沿层断开（KapyCAD）。Slant 3D 也指出，简单的舌与槽容易做，但彼此不容易保持在一起。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>基准槽</td><td>(t + 2c) × (b + 2c)</td><td>KapyCAD</td></tr><tr><td>其余槽</td><td>厚度方向仍为 t + 2c，沿边加长 b + 2c + 2 × 0.5 mm</td><td>KapyCAD</td></tr><tr><td>厚度方向间隙</td><td>滑动配合每边：现代床式 0.20 mm，封闭 CoreXY 0.15 mm，旧式床式 0.25–0.30 mm</td><td>KapyCAD</td></tr><tr><td>摩擦配合</td><td>约每边 0.10 mm，只用于不靠保持结构也要留在原位的板</td><td>KapyCAD</td></tr><tr><td>单边摇摆</td><td>3 mm 板、c = 0.20 mm 时，θ ≈ 7.6°，60 mm 墙顶端约 8 mm</td><td>KapyCAD</td></tr><tr><td>两边固定</td><td>转角处顶端移动约 0.24 mm</td><td>KapyCAD 图</td></tr><tr><td>楔</td><td>斜度 1:10，约 5.7°</td><td>KapyCAD</td></tr><tr><td>打印</td><td>面板平躺；板厚宜为层高的整数倍，例如 3.0 mm = 15 × 0.20</td><td>KapyCAD</td></tr><tr><td>直舌的保持</td><td>简单舌与槽可以滑动或压入，但保持力不足；可在舌端倒角，利用层纹增加阻力，仍缺少把接缝拉紧的力</td><td>Slant 3D 文字稿</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>平板可以分开打印、运输，再徒手拼装（KapyCAD）。</li><li>基准舌规则避免同一边过定位。</li><li>通槽便于在伸出的舌上加楔或销（KapyCAD）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>直插舌不保持，盒子可能放在桌上不散、拿起来就散（KapyCAD）。</li><li>只固定一条边时晃动明显。</li><li>加保持结构会增加零件或弹性卡位，卡位寿命受应变限制（KapyCAD）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先分清定位和保持：直插舌只做定位。</li><li>同一条边只设一个基准舌，其余槽沿边放宽。</li><li>每块板至少由两条不平行的边固定。</li><li>需要可拆保持时，优先考虑穿过舌孔的楔或横销。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/钣金插舌与槽（Tab%20and%20Slot）：自定位拼装并避开尖角应力集中.html">钣金插舌与槽（Tab and Slot）：自定位拼装并避开尖角应力集中</a> 相比：后者是钣金插舌与槽的自定位和尖角；本案例是打印平板的基准舌、沿边间隙和打印方向。</li><li>与 <a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a> 相比：榫接靠榫头形状互锁保持；直插舌没有这种保持，要另加楔、销或钩。</li><li>与 <a href="../cases/壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位.html">壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位</a> 相比：两者都用一个基准加一个放松方向来避免过定位；本案例放松的是同一条边上其余槽的长度方向。</li><li>与 <a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a> 相比：后者给互锁接头的工艺公差范围；本案例给出打印插舌槽的基准槽做法和每边滑动间隙。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/钣金插舌与槽（Tab%20and%20Slot）：自定位拼装并避开尖角应力集中.html">钣金插舌与槽（Tab and Slot）：自定位拼装并避开尖角应力集中</a></li><li><a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a></li><li><a href="../cases/壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位.html">壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/demountable-tab-and-slot" target="_blank" rel="noopener noreferrer">KapyCAD《Demountable tab and slot》</a>（英文，页面标注 Updated Nov 2026）。核对了直舌只定位不保持、基准舌、间隙、摇摆和保持方式。</li><li>交叉来源：<a href="https://www.youtube.com/watch?v=vsHpiHhB3RU" target="_blank" rel="noopener noreferrer">YouTube，Slant 3D《Ultimate Guide to Connecting 3D Printed Parts | Pins, Fins, Slots, &amp; Snaps》</a>（英文，发布于 2025-11-21）。2026-12-25 打开文字稿。核对了打印件的舌与槽可以滑动或压入，但保持不好，以及倒角和层纹只能部分增加阻力。</li><li>独立性：KapyCAD 与 Slant 3D 为不同机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>插舌与槽</li><li>平板拼装</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>打印成平板后再拼成的盒子、机架或抽屉隔板（KapyCAD）</li><li>互相插接的打印零件，直舌与槽可滑动或压入（Slant 3D）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>PLA、PETG（KapyCAD 的间隙说明针对这两种材料）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印，面板平躺打印</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/demountable-tab-and-slot" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/demountable-tab-and-slot</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.youtube.com/watch?v=vsHpiHhB3RU" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=vsHpiHhB3RU</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开 Slant 3D 视频文字稿，并核对本地保存的 KapyCAD 页面和附图）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">插舌</span><span class="chip">插槽</span><span class="chip">基准舌</span><span class="chip">平板拼装</span><span class="chip">可拆</span><span class="chip">过定位</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/钣金插舌与槽（Tab%20and%20Slot）：自定位拼装并避开尖角应力集中.html">钣金插舌与槽（Tab and Slot）：自定位拼装并避开尖角应力集中</a></li><li><a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a></li><li><a href="../cases/壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位.html">壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

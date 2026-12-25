@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足 · 结构设计案例库</title>
+  <meta name="description" content="多材料打印中，TPU 与 PLA 等材料彼此粘结不强，受力时容易在接缝处剥离。互锁梁在两种材料的交界处生成跨越边界的细小梁状结构，让一种材料嵌入另一种材料，形成机械咬合，同时增加接触面积，从而降低剥离、分层的风险（Bambu Lab Wiki）；PrusaSlicer 的同类功能在相邻材料之间生成交叉网格状边界。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足</h1>
+      <p class="lede">多材料打印中，TPU 与 PLA 等材料彼此粘结不强，受力时容易在接缝处剥离。互锁梁在两种材料的交界处生成跨越边界的细小梁状结构，让一种材料嵌入另一种材料，形成机械咬合，同时增加接触面积，从而降低剥离、分层的风险（Bambu Lab Wiki）；PrusaSlicer 的同类功能在相邻材料之间生成交叉网格状边界。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-beam-interlock-direction-10.png" alt="t29b-beam-interlock-direction-10.png"></figure>
+<p><em>图源：<a href="https://wiki.bambulab.com/zh/software/bambu-studio/beam-interlocking" target="_blank" rel="noopener noreferrer">Bambu Lab Wiki《梁功能使用指南》</a>。切片预览中，红色与蓝色两种材料的交界处出现交错的梁，左侧参数栏显示互锁梁设置。</em></p>
+<figure><img src="../images/t29b-beam-interlock-depth-6.png" alt="t29b-beam-interlock-depth-6.png"></figure>
+<p><em>图源：同上。互锁深度设为 6 时，梁向材料内部延伸得更深。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿两种材料的交界面，从一侧材料到另一侧材料。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>第一种材料主体，例如刚性外壳</td><td>PLA 或 PETG</td><td>来源未给出</td><td>—</td><td>Bambu Lab Wiki</td></tr><tr><td>L2</td><td>交界区：跨界细梁交错嵌入两侧材料</td><td>两种材料交替</td><td>梁宽默认 0.8 mm；层数默认 2；深度默认 2</td><td>机械咬合加接触面粘结</td><td>Bambu Lab Wiki</td></tr><tr><td>L3</td><td>第二种材料主体，例如柔性边缘</td><td>TPU</td><td>来源未给出</td><td>与交界区相连</td><td>Bambu Lab Wiki</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;L1 刚性材料主体&quot;] --&gt; B[&quot;L2 交界区：跨界互锁梁&quot;]
+  B --&gt; C[&quot;L3 柔性材料主体&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>刚性部分</td><td>1</td><td>提供形状和刚度</td><td>PLA / PETG</td><td>Bambu Lab Wiki</td></tr><tr><td>柔性部分</td><td>1</td><td>提供柔软触感、缓冲或弯曲</td><td>TPU</td><td>Bambu Lab Wiki</td></tr><tr><td>互锁梁</td><td>沿交界分布，数量来源未给出</td><td>把两种材料机械锚定在一起</td><td>两种材料</td><td>Bambu Lab Wiki</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>一体打印，无后续装配。以下为生成流程。</p></blockquote>
+<ol><li>将模型的不同部分分配给不同材料，或用绘制工具指定材料（Prusa）。</li><li>在切片软件中启用互锁梁：Bambu Studio 路径为「全局 → 其他 → 高级选项 → 启用互锁梁」；PrusaSlicer 为「Use beam interlocking」。</li><li>设置梁宽、方向、层数、深度和边界偏移。</li><li>在预览中逐层检查交界处是否生成了梁。</li><li>先打印小测试件确认结合效果，再打印正式件（Bambu Lab Wiki）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：界面受到剥离或剪切时，载荷一部分由材料粘结承担，一部分由跨界梁的机械咬合承担（推断，依据 Bambu Lab「机械咬合力」与「热粘结性」的表述）。</li><li><strong>运动关系</strong>：界面本身不运动；柔性部分弯曲时，交界处随之受力。Bambu Lab 举例称启用互锁梁后，TPU 中层与上下刚性外壳结合更牢，同时允许 TPU 正常弯曲。</li><li><strong>失效风险</strong>：梁宽过小（0.2 mm）时结合非常脆弱，柔性 TPU 膜甚至可能脱落（Bambu Lab Wiki）。TPU 与普通 PLA 搭配容易分层，尤其在拐角处（Bambu Lab Wiki）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>互锁梁宽度</td><td>默认 0.8 mm；小型件 0.4–0.8 mm 较理想；0.2 mm 结合很弱；0.9 mm 更牢但间距增大</td><td>Bambu Lab Wiki</td></tr><tr><td>互锁方向</td><td>默认 22.5°，梁略微倾斜</td><td>Bambu Lab Wiki</td></tr><tr><td>互锁梁层数</td><td>默认 2；层数较少结合更强但更易出缺陷，层数较多结合较弱但更稳定</td><td>Bambu Lab Wiki</td></tr><tr><td>互锁深度</td><td>默认 2；增大到 6 时梁深入更多材料，结合更牢固，可能影响换料次数</td><td>Bambu Lab Wiki</td></tr><tr><td>边界偏移</td><td>设为 1 时梁靠近外壁，强度高；设为 10 时梁向内偏移，表面更平整但边缘强度降低</td><td>Bambu Lab Wiki</td></tr><tr><td>适用范围</td><td>仅在单个对象内部生效，独立对象需先组合</td><td>Bambu Lab Wiki</td></tr><tr><td>材料搭配</td><td>TPU 与 PETG 粘结较好；避免 TPU 与普通 PLA</td><td>Bambu Lab Wiki</td></tr><tr><td>结合强度数值</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不需要在模型里手工设计锚固结构，切片即可生成界面互锁（Prusa）。</li><li>对经常弯折、受压的软硬结合件，降低接缝剥离风险（Bambu Lab Wiki）。</li><li>互锁结构藏在内部，外观接缝更干净（Bambu Lab Wiki、Prusa）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>梁占用交界附近空间，薄壁或细节处可能影响设计（Bambu Lab Wiki）。</li><li>增加深度可能增加换料次数（Bambu Lab Wiki）。</li><li>来源没有给出强度提升的实测数值。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>软硬双材料件在界面受力时，优先考虑界面几何互锁，而不是只依赖材料粘结。</li><li>外观要求高时，用边界偏移把互锁梁藏进内部。</li><li>小件先用 0.4–0.8 mm 梁宽试打。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/双色注塑：硬胶先射、软胶后射的结构拆件规则.html">双色注塑：硬胶先射、软胶后射的结构拆件规则</a> 相比：双色注塑讨论硬软胶的成型顺序和拆件；本案例讨论多材料打印界面上由切片生成的跨界互锁梁。</li><li>与 <a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a> 相比：后者讨论分体互锁接头的配合公差；本案例的互锁发生在同一打印件内部两种材料的界面，目的是防止界面剥离。</li><li>与本轮欠挤出纤维界面相比：互锁梁是两种打印材料之间的界面；欠挤出纤维是打印硬质件与后浇注硅胶之间的界面。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/双色注塑：硬胶先射、软胶后射的结构拆件规则.html">双色注塑：硬胶先射、软胶后射的结构拆件规则</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li><li><a href="../cases/欠挤出多孔纤维界面：硬质打印件与浇注硅胶靠纤维网格机械互锁.html">欠挤出多孔纤维界面：硬质打印件与浇注硅胶靠纤维网格机械互锁</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://wiki.bambulab.com/zh/software/bambu-studio/beam-interlocking" target="_blank" rel="noopener noreferrer">Bambu Lab Wiki《梁功能使用指南》</a>（中文）。2026-12-25 打开，核对原理、启用路径和各项参数，并查看切片截图。</li><li>交叉来源：<a href="https://blog.prusa3d.com/prusaslicer-2-9-1-smarter-sequential-printing-stronger-multi-material-interlocking_111458/" target="_blank" rel="noopener noreferrer">Prusa Blog《PrusaSlicer 2.9.1: Smarter Sequential Printing &amp; Stronger Multi-Material Interlocking》</a>（英文，2025-03-11）。2026-12-25 打开，核对交叉网格边界、适用材料 PLA/PETG/FLEX、提手与过线护套示例。</li><li>独立性：Bambu Lab 与 Prusa 为不同机构。Prusa 说明该功能最初在 Ultimaker Cura 中开发，后移植到 OrcaSlicer，再派生到 PrusaSlicer；功能来源相同不影响两家文档作为各自说明。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>多材料界面</li><li>机械互锁</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>手机壳的 TPU 软边与硬壳（Bambu Lab Wiki）</li><li>购物袋提手的柔性握把、柔性线缆通道与刚性外框的过线护套（Prusa）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>TPU 与 PLA、PETG（Bambu Lab Wiki）</li><li>PLA、PETG、FLEX（Prusa）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>多材料 FDM 打印，切片软件生成互锁梁（Bambu Studio、PrusaSlicer）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://wiki.bambulab.com/zh/software/bambu-studio/beam-interlocking" target="_blank" rel="noopener noreferrer">https://wiki.bambulab.com/zh/software/bambu-studio/beam-interlocking</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://blog.prusa3d.com/prusaslicer-2-9-1-smarter-sequential-printing-stronger-multi-material-interlocking_111458/" target="_blank" rel="noopener noreferrer">https://blog.prusa3d.com/prusaslicer-2-9-1-smarter-sequential-printing-stronger-multi-material-interlocking_111458/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开 Bambu Lab Wiki 与 Prusa 博客核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">互锁梁</span><span class="chip">多材料</span><span class="chip">软硬结合</span><span class="chip">TPU</span><span class="chip">界面</span><span class="chip">机械咬合</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/双色注塑：硬胶先射、软胶后射的结构拆件规则.html">双色注塑：硬胶先射、软胶后射的结构拆件规则</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li><li><a href="../cases/欠挤出多孔纤维界面：硬质打印件与浇注硅胶靠纤维网格机械互锁.html">欠挤出多孔纤维界面：硬质打印件与浇注硅胶靠纤维网格机械互锁</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

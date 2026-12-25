@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>欠挤出多孔纤维界面：硬质打印件与浇注硅胶靠纤维网格机械互锁 · 结构设计案例库</title>
+  <meta name="description" content="在 FDM 打印的硬质 PLA 件上，把需要与软材料结合的区域改成低流量欠挤出，打印出比喷嘴细的纤维，纤维交织成类似结缔组织的多孔网格；随后浇注的硅胶渗入孔隙并包裹纤维，固化后与硬质件形成机械互锁。30% 流量的样品在搭接剪切和剥离测试中优于硅酮胶粘合（星芒科学仪器）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>欠挤出多孔纤维界面：硬质打印件与浇注硅胶靠纤维网格机械互锁</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>欠挤出多孔纤维界面：硬质打印件与浇注硅胶靠纤维网格机械互锁</h1>
+      <p class="lede">在 FDM 打印的硬质 PLA 件上，把需要与软材料结合的区域改成低流量欠挤出，打印出比喷嘴细的纤维，纤维交织成类似结缔组织的多孔网格；随后浇注的硅胶渗入孔隙并包裹纤维，固化后与硬质件形成机械互锁。30% 流量的样品在搭接剪切和剥离测试中优于硅酮胶粘合（星芒科学仪器）。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-underextrusion-fiber-process.png" alt="t29b-underextrusion-fiber-process.png"></figure>
+<p><em>图源：<a href="https://www.xingmangtech.com/news_details_1/16.html" target="_blank" rel="noopener noreferrer">星芒科学仪器《基于欠挤出的生物启发式 3D 打印：实现软质与硬质材料牢固结合》</a>。图 a 为指甲与甲床的纤维连接；图 b 为混合抓手流程；图 c 为正常挤出与欠挤出区域；图 d 为不同流量下的纤维；图 e 为硅胶包裹纤维的显微图。</em></p>
+<figure><img src="../images/t29b-underextrusion-balloon-test.png" alt="t29b-underextrusion-balloon-test.png"></figure>
+<p><em>图源：同上。混合充气样品的气球膨胀测试：硅酮胶粘合样品与 30% 欠挤出样品的对比，以及不同流量下的耐受压力和 1000 次循环结果。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从硬质基底到软质硅胶。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>刚性段：100% 流量打印的底层</td><td>PLA</td><td>来源未给出</td><td>—</td><td>星芒</td></tr><tr><td>L2</td><td>欠挤出多孔段：低流量形成的细纤维网格</td><td>PLA</td><td>流量 10%–50%；10% 流量下纤维直径 73 μm</td><td>与刚性段层间融合</td><td>星芒</td></tr><tr><td>L3</td><td>硅胶：浇入多孔段并包裹纤维</td><td>Ecoflex 00-10 或 Dragon Skin 10</td><td>来源未给出</td><td>渗入孔隙后固化，机械互锁</td><td>星芒</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;L1 刚性 PLA 段（正常流量）&quot;] --&gt; B[&quot;L2 欠挤出多孔纤维网格&quot;]
+  B --&gt; C[&quot;L3 渗入并包裹纤维的硅胶&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>硬质打印件（含多孔结合区）</td><td>1</td><td>提供支撑，并在结合区形成纤维网格</td><td>PLA</td><td>星芒</td></tr><tr><td>软质硅胶件</td><td>1</td><td>提供柔性和变形能力</td><td>硅胶</td><td>星芒</td></tr><tr><td>模具</td><td>1</td><td>限定浇注形状</td><td>来源未给出</td><td>星芒</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>将刚性段与欠挤出多孔段分开设计，修改 G 代码，为多孔段设置低流量。</li><li>用 FDM 打印机打印 PLA 基底：底层为 100% 流量刚性段，上层为欠挤出多孔段。</li><li>将打印件放入模具，向多孔段浇注硅胶。</li><li>真空除泡后固化，得到软硬混合部件。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：软硬界面受剪切或剥离时，载荷经包裹纤维的硅胶传到纤维网格，再经层间融合传到刚性段（推断，依据「机械互锁」描述）。</li><li><strong>运动关系</strong>：界面本身固定；软质部分在充气或弯曲时变形，界面承受拉伸和剥离。</li><li><strong>失效风险</strong>：硅酮胶粘合样品因粘合界面分离失效；欠挤出样品因界面应力集中失效（星芒图注）。流量过低时纤维过细，强度可能不足（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>流量范围</td><td>10%–50%；打印速度以 80 mm/s 为主</td><td>星芒</td></tr><tr><td>纤维直径</td><td>10% 流量下 73 μm；实测与理论平均误差 7 μm</td><td>星芒</td></tr><tr><td>推荐参数</td><td>30% 流量效果最好；25% 填充率 + 30% 流量剥离力 13.88±0.54 N</td><td>星芒</td></tr><tr><td>搭接剪切</td><td>Ecoflex 00-10：30% 欠挤出比胶粘提升 106%；Dragon Skin 10：提升 68%</td><td>星芒</td></tr><tr><td>剥离</td><td>Ecoflex 00-10：提升 226%，断裂力 12.45±1.22 N，胶粘 6.03±1.08 N；Dragon Skin 10：提升 281%，34.82±5.29 N</td><td>星芒</td></tr><tr><td>气球压力</td><td>Ecoflex 样品 8.2±0.4 kPa（胶粘 5 kPa）；Dragon Skin 10 样品 36.6±0.4 kPa（胶粘低于 8 kPa）</td><td>星芒</td></tr><tr><td>循环</td><td>30% 欠挤出 Ecoflex 样品在最大耐受压力 80% 下循环 1000 次，界面保持完整</td><td>星芒</td></tr><tr><td>总体结论</td><td>搭接剪切和剥离强度接近传统粘合剂的 200%，耐压约为现有粘合方案的三倍</td><td>arXiv 摘要</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>普通 FDM 打印机即可制作，不需要多材料专用设备（星芒、arXiv）。</li><li>结合强度和耐压优于硅酮胶粘合（星芒）。</li><li>把打印缺陷转化为结合结构。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>需要修改 G 代码区分流量区域（星芒）。</li><li>需要模具浇注和真空除泡，增加工序（星芒）。</li><li>界面仍可能因应力集中失效（星芒）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>硬质打印件与浇注弹性体结合时，可在结合区打印多孔纤维网格，让弹性体渗入形成机械锁合。</li><li>用流量和填充率控制孔隙，而不是另加嵌件。</li><li>对比粘接方案时，同时做剪切、剥离和压力测试。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/双色注塑：硬胶先射、软胶后射的结构拆件规则.html">双色注塑：硬胶先射、软胶后射的结构拆件规则</a> 相比：双色注塑是两种熔体在模具中结合；本案例是打印硬质件后再浇注硅胶，靠欠挤出纤维网格互锁。</li><li>与本轮多材料互锁梁相比：互锁梁连接两种打印丝材；本案例连接打印件与浇注硅胶。</li><li>与 <a href="../cases/暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面.html">暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面</a> 相比：预埋是把零件放进打印件；本案例不预埋零件，而是改变打印区域的孔隙。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/双色注塑：硬胶先射、软胶后射的结构拆件规则.html">双色注塑：硬胶先射、软胶后射的结构拆件规则</a></li><li><a href="../cases/多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足.html">多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足</a></li><li><a href="../cases/包裹式多材料打印自锁厚板折纸：刚性面板外包%20TPU%20柔性铰链，压缩转为铰链拉伸.html">包裹式多材料打印自锁厚板折纸：刚性面板外包 TPU 柔性铰链，压缩转为铰链拉伸</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.xingmangtech.com/news_details_1/16.html" target="_blank" rel="noopener noreferrer">星芒科学仪器《基于欠挤出的生物启发式 3D 打印：实现软质与硬质材料牢固结合》</a>（中文）。2026-12-25 打开，核对流程、流量、纤维直径、强度与压力数据，并下载配图。</li><li>交叉来源：<a href="https://arxiv.org/abs/2408.01210" target="_blank" rel="noopener noreferrer">arXiv:2408.01210《From Problem to Solution: Bio-inspired 3D Printing for Bonding Soft and Rigid Materials via Underextrusions》</a>（英文，2024-08-02）。2026-12-25 打开，核对欠挤出形成多孔结构、层间融合、与软材料互锁、强度接近 200%、耐压三倍。</li><li>独立性：星芒科学仪器为转述研究的中文机构文章，arXiv 为研究论文页面，二者机构不同。Scientific Reports 原文页面本轮访问返回 503，未作为引用。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>软硬界面</li><li>多材料结合</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>带刚性指甲的软体执行器抓手</li><li>六边形充气抓手（刚性 PLA 框架与软质充气面板）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>PLA（硬质打印基底）</li><li>硅胶：Ecoflex 00-10、Dragon Skin 10（星芒写作伊科菲克斯 00-10、龙皮 10）</li><li>对照：Sil-Poxy 硅酮胶</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>FDM 打印，多孔段降低挤出流量</li><li>模具浇注硅胶并真空除泡</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.xingmangtech.com/news_details_1/16.html" target="_blank" rel="noopener noreferrer">https://www.xingmangtech.com/news_details_1/16.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://arxiv.org/abs/2408.01210" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2408.01210</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开星芒文章与 arXiv 页面核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">欠挤出</span><span class="chip">软硬结合</span><span class="chip">多孔纤维</span><span class="chip">硅胶</span><span class="chip">机械互锁</span><span class="chip">软体机器人</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/双色注塑：硬胶先射、软胶后射的结构拆件规则.html">双色注塑：硬胶先射、软胶后射的结构拆件规则</a></li><li><a href="../cases/多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足.html">多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足</a></li><li><a href="../cases/包裹式多材料打印自锁厚板折纸：刚性面板外包%20TPU%20柔性铰链，压缩转为铰链拉伸.html">包裹式多材料打印自锁厚板折纸：刚性面板外包 TPU 柔性铰链，压缩转为铰链拉伸</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

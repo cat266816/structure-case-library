@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>拨盘开关（拨轮编码开关）：转盘带动四个一体的小刀片在印刷电路板的环形铜箔上滑动，把十进制数字编成 8-4-2-1 BCD 码 · 结构设计案例库</title>
+  <meta name="description" content="拨盘开关是一位数字一个模块的面板开关：数字印在转盘圆周上，从正面观察窗只看到当前数字；转盘背后装着由四个制成一体的小刀片 K1～K4 组成的动片，动片与公共引出端 A 接通；转盘转动时，四个刀片在固定的印刷电路板上沿不同半径的环形铜箔滑动，每个刀片对应一位 BCD 码（1、2、4、8），铜箔在各角度处断开或连通，于是观察窗显示的十进制数字被编成 8-4-2-1 码输出；转盘边缘的齿形由簧片顶住，给出跳步定位（《无线电》1986 年第 8 期，KBP1-3 型）。它与旋转 BCD 编码开关的区别是：旋转 BCD 用螺丝刀转动小转子，本篇用手指拨动露出面板的数字轮；与鼠标滚轮编码器的区别是：鼠标滚轮输出增量脉冲，本篇输出每一位的绝对 BCD 码。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>拨盘开关（拨轮编码开关）：转盘带动四个一体的小刀片在印刷电路板的环形铜箔上滑动，把十进制数字编成 8-4-2-1 BCD 码</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>拨盘开关（拨轮编码开关）：转盘带动四个一体的小刀片在印刷电路板的环形铜箔上滑动，把十进制数字编成 8-4-2-1 BCD 码</h1>
+      <p class="lede">拨盘开关是一位数字一个模块的面板开关：数字印在转盘圆周上，从正面观察窗只看到当前数字；转盘背后装着由四个制成一体的小刀片 K1～K4 组成的动片，动片与公共引出端 A 接通；转盘转动时，四个刀片在固定的印刷电路板上沿不同半径的环形铜箔滑动，每个刀片对应一位 BCD 码（1、2、4、8），铜箔在各角度处断开或连通，于是观察窗显示的十进制数字被编成 8-4-2-1 码输出；转盘边缘的齿形由簧片顶住，给出跳步定位（《无线电》1986 年第 8 期，KBP1-3 型）。它与旋转 BCD 编码开关的区别是：旋转 BCD 用螺丝刀转动小转子，本篇用手指拨动露出面板的数字轮；与鼠标滚轮编码器的区别是：鼠标滚轮输出增量脉冲，本篇输出每一位的绝对 BCD 码。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-11</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/a10-thumbwheel-radio1986-internal-structure.png" alt="a10-thumbwheel-radio1986-internal-structure.png"></figure>
+<p><em>图源：<a href="https://software-archive.tifan.la/radio-magazine/1986/000670.html" target="_blank" rel="noopener noreferrer">《无线电》杂志 1986 年第 8 期《拨盘开关的构造原理与应用》（作者 沙占友），第 28 页，软件档案馆存档页</a> 图 3「KBP1-3 型内部结构」；(a) 底座：塑料外壳、转盘、簧片、动片、刀；(b) 印刷电路板：阴影为铜箔，引出端 1、2、4、8、A；本轮下载原图，未改绘</em></p>
+<figure><img src="../images/a10-thumbwheel-radio1986-exterior.png" alt="a10-thumbwheel-radio1986-exterior.png"></figure>
+<p><em>图源：同上，图 1（a）KBP1-1 型外形与（b）内部接点示意、图 2 KBP1-3 型外形。标注：拨盘、观察窗、螺钉孔、定位销、引出端</em></p>
+<figure><img src="../images/a10-thumbwheel-integral-tws80-photo-dimensions.png" alt="a10-thumbwheel-integral-tws80-photo-dimensions.png"></figure>
+<p><em>图源：<a href="https://www.integralsys.in/pdf/2thumb_wheel.pdf" target="_blank" rel="noopener noreferrer">Integral《Thumb Wheel Switches Series TWS-80》</a> 第 1 页；本轮下载，等比例栅格化并裁去页脚，未改绘。交叉来源的拨轮开关外观与尺寸：多位模块并排，每个数字轮上下露出可拨的轮缘</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从正面（面板观察窗）到背面（印刷电路板）</strong>，以《无线电》KBP1-3 型为主线。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（正面）</td><td>塑料外壳正面，带观察窗；两个注塑螺钉孔、四个定位销</td><td>塑料</td><td>KBP1 系列 59×54×13 mm；小型 30.5×30.5×8 mm</td><td>夹板与螺钉固定在仪器面板上</td><td>《无线电》</td></tr><tr><td>L2</td><td>转盘（拨盘），圆周按顺序标数字 0～9</td><td>来源未给出</td><td>来源未给出</td><td>装在底座内，可转动</td><td>《无线电》</td></tr><tr><td>L3</td><td>簧片，顶在转盘边缘</td><td>来源未给出</td><td>来源未给出</td><td>固定在底座上（图 3a）</td><td>《无线电》图 3(a)</td></tr><tr><td>L4</td><td>动片：四个制成一体的小刀片 K1～K4，与引出端 A 接通</td><td>来源未给出</td><td>来源未给出</td><td>随转盘转动</td><td>《无线电》</td></tr><tr><td>L5（背面）</td><td>印刷电路板：铜箔形成环形轨道与引出端 2、4、8、A、1</td><td>印刷电路板</td><td>来源未给出</td><td>装配时固定在底壳上</td><td>《无线电》</td></tr></tbody></table></div>
+<p>运动链（文字，非尺寸图）：</p>
+<pre class="mermaid">
+flowchart LR
+  F[&quot;手指拨动转盘边缘&quot;] --&gt; W[&quot;转盘转动，观察窗显示新数字&quot;]
+  W --&gt; D[&quot;簧片越过转盘边缘齿形 → 跳步定位&quot;]
+  W --&gt; M[&quot;动片（四个一体小刀片 K1～K4）随转盘转过相应角度&quot;]
+  M --&gt; P[&quot;刀片在印刷电路板不同半径的环形铜箔上滑动&quot;]
+  P --&gt; B[&quot;各刀片与引出端 1、2、4、8 接通或断开 → 输出 8-4-2-1 BCD 码&quot;]
+  A[&quot;公共引出端 A&quot;] --- M
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>塑料外壳（底座）</td><td>1</td><td>容纳转盘、簧片、动片，固定印刷电路板</td><td>塑料</td><td>《无线电》</td></tr><tr><td>转盘</td><td>1</td><td>显示数字，带动动片</td><td>来源未给出</td><td>《无线电》</td></tr><tr><td>簧片</td><td>1</td><td>顶住转盘边缘，跳步定位（推断：文中称「跳步清晰」，图 3a 中簧片靠在转盘边缘）</td><td>来源未给出</td><td>《无线电》图 3(a)</td></tr><tr><td>动片（K1～K4）</td><td>1 件，4 个小刀片</td><td>四个刀片制成一体，与 A 接通，分别滑过各环形铜箔</td><td>来源未给出</td><td>《无线电》</td></tr><tr><td>印刷电路板</td><td>1</td><td>铜箔构成编码轨道和五个引出端</td><td>印刷电路板</td><td>《无线电》</td></tr><tr><td>定位弹簧（交叉）</td><td>来源未给出</td><td>定位</td><td>不锈钢丝（Integral）</td><td>Integral TWS-80 材料表</td></tr><tr><td>凸轮（交叉）</td><td>来源未给出</td><td>材料表列出「BODY, WHEEL AND CAM」，具体作用来源未给出</td><td>工程热塑性塑料</td><td>Integral TWS-80</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>按《无线电》文字反推（推断）。</p></blockquote>
+<ol><li>底座塑料外壳内装入转盘、簧片和动片。</li><li>把印刷电路板固定在底壳上；要求刀与印刷电路之间接触良好，没有松动或卡滞现象（《无线电》）。</li><li>若干个拨盘开关组合排列成套件，配专门的夹板，用螺钉固定在仪器面板上；夹板有左右之分，不能装反（《无线电》）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>拨动</strong>：手指拨动转盘露出的边缘，转盘转动，观察窗中的数字随之改变。</li><li><strong>编码</strong>：动片由四个制成一体的小刀片 K1～K4 组成，动片和引出端 A 接通；KBP1-3 共有五个引出端，分别标有「2、4、8、A、1」。当动片转到直线 MN 所示的角度时，刀片 K1 悬空，K2 与引出端 A 接通，K3 与 4 接通，K4 与 2 接通；转到其他角度时接通的部位各不相同（《无线电》）。</li><li><strong>示例</strong>：拨盘数字拨至 6 时，K2 和 K3 接通，K1 和 K4 断开；若 A 端接高电平，则引出端 4 和 2 为高电平，引出端 1 和 8 为低电平，把十进制 6 转换成 BCD 码 0110（《无线电》图 4）。</li><li><strong>定位</strong>：图 3(a) 显示转盘边缘有齿形，簧片压在边缘上；《无线电》称拨盘开关「跳步清晰」。Integral 称开关有确定的定位动作（positive detent action），使各位置卡入到位，并列出不锈钢丝定位弹簧。</li><li><strong>接触</strong>：刀片在铜箔上滑动，要求接触良好、无松动或卡滞（《无线电》）。交叉来源的滑动触点与定子触点为硬金覆镍覆铜（Integral、KEP）。</li><li><strong>失效风险</strong>（推断）：刀片与铜箔长期滑动会磨损镀层；若定位簧片疲劳，会出现档位不清、刀片停在铜箔间隙上。来源未给出磨损数据。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>类型</td><td>KBP1-1 单刀十位（0～9）；KBP1-2 二刀二位（＋、－）；KBP1-3 8、4、2、1 编码（BCD 码）</td><td>《无线电》</td></tr><tr><td>KBP1-1 引出端</td><td>共 11 个引出端，A 表示动片，另外 10 个引出端标 0～9 表示定片</td><td>《无线电》</td></tr><tr><td>KBP1-3 引出端</td><td>五个引出端：2、4、8、A、1</td><td>《无线电》</td></tr><tr><td>尺寸</td><td>KBP1 系列 59×54×13 mm；小型 30.5×30.5×8 mm</td><td>《无线电》</td></tr><tr><td>组合</td><td>一个拨盘开关只能表示一位十进制数；四位数需四个拨盘开关</td><td>《无线电》</td></tr><tr><td>交叉：Integral TWS-80</td><td>接触额定：切换 125 mA max，载流 1 A continuous；工作电压 50 mV～28 V DC 或 120 V AC；接触电阻小于 150 mΩ；电气寿命 100,000 次定位操作；工作温度 −25 °C～+70 °C；位数 8 和 10；数字字符 4.5 mm；最多 10 个模块并排</td><td>Integral 第 2 页</td></tr><tr><td>交叉：KEP TWTB/TWSTB</td><td>10 个开关位置，0～9；寿命大于 100,000 次定位操作；切向操作力 6–20 oz；温度 −10 °C～+65 °C；切换负载 0.125 A（115 VAC 或 28 VDC）；塑料 ABS；电路板玻璃环氧 G-10；每位宽 .500&quot;（12.7 mm）；TWTB 内部密封防尘、防污、防潮，TWSTB 只防尘防污</td><td>KEP 数据表</td></tr><tr><td>转盘齿数、定位力矩</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>结构紧凑、外形美观、跳步清晰、操作方便、寿命长（《无线电》）。</li><li>观察窗显示的数字既代表接通位置，也能反映数字电路的设定状态（《无线电》）。</li><li>可直接输出 BCD 码，便于与数字电路配合（《无线电》）。</li><li>多位模块可并排组合（Integral：最多 10 个模块）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>刀片在印刷电路铜箔上滑动，属于滑动接触，接触电阻与磨损需考虑（推断）。</li><li>一个模块只表示一位，多位需要多个模块并排（推断）。</li><li>《无线电》未给接触压力、定位力等数值（来源未给出）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>用印刷电路板上不同半径的环形铜箔作为编码轨道，用一体的多个刀片同时读取各位，是把「机械位置」转成「多位代码」的紧凑做法。</li><li>数字直接印在转盘上，观察窗只露出当前数字，省去面板刻度标记。</li><li>多位组合时用左右夹板固定，装配时注意左右不能装反。</li><li>评审时检查刀片与铜箔的接触压力，以及定位簧片/定位弹簧的跳步手感。</li></ul>
+<h2>与库内最相似案例的差异</h2>
+<ul><li>与 <a href="../cases/旋转BCD编码开关：编码转子把档位编成4位代码（对照%20Nidec%20SC%20与%20Omron%20A6A）.html">旋转BCD编码开关：编码转子把档位编成4位代码（对照 Nidec SC 与 Omron A6A）</a>：旋转 BCD 是小型 PCB 元件，用螺丝刀转动转子；本篇是面板拨盘，数字轮露出面板用手指拨动，动片是四个一体小刀片，在印刷电路板的环形铜箔上滑动。</li><li>与 <a href="../cases/鼠标滚轮编码器：机械触点码盘与光栅遮光两种取信号方式.html">鼠标滚轮编码器：机械触点码盘与光栅遮光两种取信号方式</a>：鼠标滚轮输出连续增量脉冲；本篇输出每位的绝对 BCD 码，并有数字显示窗。</li><li>与 <a href="../cases/DIP%20滑动拨码开关：挡块推动%20V%20形滑块，使一对镀金固定触点接通或断开.html">DIP 滑动拨码开关：挡块推动 V 形滑块，使一对镀金固定触点接通或断开</a>：DIP 拨码是直线滑动的单个开关位；本篇是旋转数字轮，一次给出四位编码。</li><li>与本轮 B 组 <a href="../cases/晶片式旋转波段开关：多层绝缘晶片由侧撑杆与隔套串接，转轴带动各层转子动片同步滑过定片，前端跳步定位机构给出档位.html">晶片式旋转波段开关：多层绝缘晶片由侧撑杆与隔套串接，转轴带动各层转子动片同步滑过定片，前端跳步定位机构给出档位</a>：晶片式波段开关用多层晶片和转轴上的转子动片切换多路信号；本篇是一位数字轮、印刷电路板铜箔编码，面向数字设定。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/旋转BCD编码开关：编码转子把档位编成4位代码（对照%20Nidec%20SC%20与%20Omron%20A6A）.html">旋转BCD编码开关：编码转子把档位编成4位代码（对照 Nidec SC 与 Omron A6A）</a></li><li><a href="../cases/鼠标滚轮编码器：机械触点码盘与光栅遮光两种取信号方式.html">鼠标滚轮编码器：机械触点码盘与光栅遮光两种取信号方式</a></li><li><a href="../cases/DIP%20滑动拨码开关：挡块推动%20V%20形滑块，使一对镀金固定触点接通或断开.html">DIP 滑动拨码开关：挡块推动 V 形滑块，使一对镀金固定触点接通或断开</a></li><li><a href="../cases/旋转凸轮开关：每一级最多两个触点，由凸轮按档位独立通断.html">旋转凸轮开关：每一级最多两个触点，由凸轮按档位独立通断</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://software-archive.tifan.la/radio-magazine/1986/000670.html" target="_blank" rel="noopener noreferrer">《无线电》杂志 1986 年第 8 期，第 28 页，《拨盘开关的构造原理与应用》，作者 沙占友（软件档案馆存档页）</a>（中文）。2026-12-11 重新打开，与上一轮保存文件 MD5 一致；核对种类、外形尺寸、底座组成、动片四个小刀片、印刷电路板铜箔、图 3 内部结构、图 4 工作原理。该存档页为第三方存档，内容为杂志原文扫描排版。</li><li>交叉来源 1：<a href="https://www.integralsys.in/pdf/2thumb_wheel.pdf" target="_blank" rel="noopener noreferrer">Integral《Thumb Wheel Switches Series TWS-80》</a>（英文）。2026-12-11 下载，核对定位动作、材料（本体/轮/凸轮工程热塑性塑料、滑动触点、定子触点、不锈钢丝定位弹簧）、电气参数与外观尺寸图。</li><li>交叉来源 2：<a href="https://www.helgem.com.tw/KEP/PDFFiles/PLC.pdf" target="_blank" rel="noopener noreferrer">Kessler-Ellis Products（KEP）《TWTB/TWSTB BCD Thumbwheel Switches》，Helgem 托管的 KEP 目录页</a>（英文）。2026-12-11 下载，核对密封、操作力、寿命、材料与触点镀层。</li><li>独立性：《无线电》杂志、Integral、Kessler-Ellis Products 为 3 个不同机构。</li><li>排除线索：Omron 中英文拨轮页上一轮为空或打不开，本轮未再使用；住友电装「拨盘式开关」专利（X技术）讲的是车载拨盘旋钮的柱塞定位，不是数字编码拨轮，未采用；乐清瑞阳 CN221057309U「旋转式拨码开关」为旋转轴驱动通断执行件，接近旋转 BCD，未采用。</li><li>核实日期：2026-12-11（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>按键机构</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>KBP1-3 型 8、4、2、1 编码（BCD 码）拨盘开关（上海无线电九厂，《无线电》1986 年第 8 期）；TWS-80 拨轮开关（Integral）；TWTB/TWSTB BCD 拨轮开关（Kessler-Ellis Products，KEP）</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>底座：塑料外壳（《无线电》）；KEP：塑料 ABS，电路板玻璃环氧（G-10），旋转触点贵金属覆铜合金，定子触点金覆镍覆铜；Integral TWS-80：本体、轮与凸轮为工程热塑性塑料（聚碳酸酯/ABS/聚甲醛），滑动触点硬金覆镍覆铜合金，定子触点硬金覆镍覆铜在 FR4 玻璃环氧层压板上，定位弹簧不锈钢丝</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>底座上注塑成形两个螺钉孔和四个定位销（《无线电》）；Integral：数字热压印（hot-stamped）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-11</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>《无线电》杂志</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://software-archive.tifan.la/radio-magazine/1986/000670.html" target="_blank" rel="noopener noreferrer">https://software-archive.tifan.la/radio-magazine/1986/000670.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.integralsys.in/pdf/2thumb_wheel.pdf" target="_blank" rel="noopener noreferrer">https://www.integralsys.in/pdf/2thumb_wheel.pdf</a></li><li><a class="source-link" href="https://www.helgem.com.tw/KEP/PDFFiles/PLC.pdf" target="_blank" rel="noopener noreferrer">https://www.helgem.com.tw/KEP/PDFFiles/PLC.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（转盘、簧片、动片四个小刀片与印刷电路板铜箔的结构以 2026-12-11 重新打开的《无线电》1986 年第 8 期为准；定位弹簧、凸轮、触点镀层与寿命以本轮下载的 Integral 与 KEP 数据表为准）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">拨盘开关</span><span class="chip">拨轮开关</span><span class="chip">BCD</span><span class="chip">印刷电路板</span><span class="chip">动片</span><span class="chip">刀片</span><span class="chip">定位</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/旋转BCD编码开关：编码转子把档位编成4位代码（对照%20Nidec%20SC%20与%20Omron%20A6A）.html">旋转BCD编码开关：编码转子把档位编成4位代码（对照 Nidec SC 与 Omron A6A）</a></li><li><a href="../cases/鼠标滚轮编码器：机械触点码盘与光栅遮光两种取信号方式.html">鼠标滚轮编码器：机械触点码盘与光栅遮光两种取信号方式</a></li><li><a href="../cases/DIP%20滑动拨码开关：挡块推动%20V%20形滑块，使一对镀金固定触点接通或断开.html">DIP 滑动拨码开关：挡块推动 V 形滑块，使一对镀金固定触点接通或断开</a></li><li><a href="../cases/旋转凸轮开关：每一级最多两个触点，由凸轮按档位独立通断.html">旋转凸轮开关：每一级最多两个触点，由凸轮按档位独立通断</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

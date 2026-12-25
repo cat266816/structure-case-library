@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>钣金冲压凸点与凸包（Emboss、dimple）：局部拉伸成形的定位与接触凸点，对照半剪 · 结构设计案例库</title>
+  <meta name="description" content="冲压凸点/凸包（Emboss、dimple）是用成形模具把板材局部拉伸，在一面形成凸起、另一面形成对应凹坑的成形特征；小凸点（昊淇：D6.0 mm 以下、净高小于 1 倍板厚）常用于点焊时增加熔融面积或在两块板之间接触传递静电，较大的凸包用于避位、垫高、便于装卸或增加强度（昊淇）。它与半剪的区别在于：凸点靠拉伸成形，凸台根部与板面之间是圆滑过渡；半剪靠剪切挤出，凸台侧面有剪切面（推断：依据两种特征的成形描述对比）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>钣金冲压凸点与凸包（Emboss、dimple）：局部拉伸成形的定位与接触凸点，对照半剪</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>钣金冲压凸点与凸包（Emboss、dimple）：局部拉伸成形的定位与接触凸点，对照半剪</h1>
+      <p class="lede">冲压凸点/凸包（Emboss、dimple）是用成形模具把板材局部拉伸，在一面形成凸起、另一面形成对应凹坑的成形特征；小凸点（昊淇：D6.0 mm 以下、净高小于 1 倍板厚）常用于点焊时增加熔融面积或在两块板之间接触传递静电，较大的凸包用于避位、垫高、便于装卸或增加强度（昊淇）。它与半剪的区别在于：凸点靠拉伸成形，凸台根部与板面之间是圆滑过渡；半剪靠剪切挤出，凸台侧面有剪切面（推断：依据两种特征的成形描述对比）。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-18</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/a5-emboss-haoqi-dimples.jpg" alt="a5-emboss-haoqi-dimples.jpg"></figure>
+<p><em>图源：<a href="https://www.haoqimetal.com/news/12.html" target="_blank" rel="noopener noreferrer">昊淇精密《钣金上的沙拉孔，抽孔，铆合，凸点，卡槽，翻边都有什么区别》</a>「凸点」一节配图；钣金件边缘附近的圆形小凸点</em></p>
+<figure><img src="../images/a5-emboss-haoqi-bump.jpg" alt="a5-emboss-haoqi-bump.jpg"></figure>
+<p><em>图源：同上（昊淇精密），标注「一般的突包」；钣金件上较大的长圆形凸包和圆形凸点</em></p>
+<figure><img src="../images/a5-emboss-conic-dimple-sheet.png" alt="a5-emboss-conic-dimple-sheet.png"></figure>
+<p><em>图源：<a href="https://www.conic.co.jp/en/tech/forming_tools/pdf/EMBOSS_DIMPLE.pdf" target="_blank" rel="noopener noreferrer">Conic《EMBOSS (DIMPLE)》成形模具技术资料 PDF</a> 上半部分（对应页面 <a href="https://www.conic.co.jp/en/tech/forming_tools/vol2.html" target="_blank" rel="noopener noreferrer">Conic vol2</a>）；左侧为凸点样件照片，右侧为向上成形与向下成形剖面，标出 φA、φB、球面半径 SRC、SRD 与高度 H。原 PDF 页等比例栅格化并裁去页脚，未改绘</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>垂直于板面，从凸起顶面到背面凹坑</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件/部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（凸起侧）</td><td>凸点/凸包顶部</td><td>与板同材</td><td>凸点：D6.0 mm 以下，净高 &lt; 1 倍板厚（昊淇）；Conic：H 宜 &lt; 40% 直径 A，H 宜 &lt; 3 倍板厚</td><td>与板一体</td><td>昊淇「凸点」；Conic NOTE 1、2</td></tr><tr><td>L2</td><td>凸起侧壁与根部过渡圆角</td><td>与板同材</td><td>来源未给出</td><td>与板一体</td><td>Conic 剖面</td></tr><tr><td>L3</td><td>母板</td><td>来源未给出</td><td>来源未给出</td><td>—</td><td>—</td></tr><tr><td>L4（背面）</td><td>背面凹坑</td><td>与板同材</td><td>来源未给出</td><td>—</td><td>Conic 剖面</td></tr></tbody></table></div>
+<p>剖面示意（文字，非尺寸图）：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;L1 凸点/凸包顶部&quot;] --&gt; B[&quot;L2 侧壁与根部圆角过渡&quot;]
+  B --&gt; C[&quot;L3 母板&quot;]
+  C --&gt; D[&quot;L4 背面凹坑&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>带凸点/凸包的钣金件</td><td>1</td><td>提供定位、接触、避位、垫高或加强</td><td>来源未给出</td><td>昊淇、Conic</td></tr><tr><td>配合板或配合件</td><td>来源未给出</td><td>与凸点接触（点焊、静电传递）或被凸包避位/垫高</td><td>来源未给出</td><td>昊淇</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>以下按来源描述整理成形顺序。</p></blockquote>
+<ol><li>选用与凸点/凸包尺寸对应的成形模具，装在数控冲床、抽孔机或折床上（昊淇）。</li><li>模具夹紧板料（鑫捷浅凸包成形示意：上方夹板夹紧材料），成形冲头把板料局部拉伸成凸起，下模确定形状和尺寸（鑫捷）。</li><li>成形后由脱料板推出工件（鑫捷）。</li><li>凸包较高时按高度决定工艺：昊淇原文「总高HK4T」「总高H4T」字符有缺失，无法可靠判断阈值，本篇不引用具体倍数；原文称较高时必须做相应的工艺线或工艺口处理，否则工件变形严重。</li><li>点焊时凸点处先接触，增加熔融面积（昊淇，推断其接触过程）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：配合件压在凸点顶部，载荷经侧壁和根部过渡传到母板；点焊时凸点是电流集中和熔融的位置（推断，依据昊淇用途）。</li><li><strong>运动关系</strong>：静态特征，无相对运动。</li><li><strong>失效风险</strong>：材料延展性不足会开裂（鑫捷）；凸包过高会使工件变形严重（昊淇）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>凸点尺寸</td><td>D6.0 mm 以下，净高小于 1 倍板厚，半圆形</td><td>昊淇「凸点」</td></tr><tr><td>凸点用途</td><td>点焊过程中增加熔融面积，增加点焊强度；两块板材之间接触传递静电</td><td>昊淇</td></tr><tr><td>凸包用途</td><td>对其他产品上某个特征避位；满足其他部件装配时的相对高度；便于装卸；增加产品强度</td><td>昊淇「突包的主要作用」</td></tr><tr><td>成形高度与直径</td><td>H 宜小于直径 A 的 40%</td><td>Conic NOTE 1</td></tr><tr><td>成形高度与板厚</td><td>H 宜小于板厚的 3 倍</td><td>Conic NOTE 2</td></tr><tr><td>球面半径</td><td>D ≥ H（Conic 原文如此，D 对应图中 SRD）</td><td>Conic NOTE 3</td></tr><tr><td>Conic 用途</td><td>定位或装饰图案</td><td>Conic「OUTLINE OF FORMING」</td></tr><tr><td>浅凸包</td><td>深度较小，适合单次冲压一步成形</td><td>鑫捷「浅凸包成形」</td></tr><tr><td>板厚范围</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>与板一体成形，不增加零件（昊淇、Conic）。</li><li>点焊凸点可增加熔融面积，提高点焊强度（昊淇）。</li><li>凸包可同时起避位、垫高和加强作用（昊淇）。</li><li>浅凸包可一步成形（鑫捷）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>拉伸成形会使局部板料变薄，过高易开裂或引起周围变形（推断；昊淇提到凸包较高时工件变形严重）。</li><li>背面留下凹坑，若背面是外观面或贴合面需评估（推断）。</li><li>凸点高度受直径和板厚限制（Conic）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>点焊搭接处可设计小凸点，增加熔融面积（昊淇）。</li><li>需要钣金件之间导电接触时，可用凸点做接触点（昊淇）。</li><li>凸点高度按 Conic 建议控制在直径的 40% 以内、板厚的 3 倍以内。</li><li>区分凸点、凸包与半剪：需要侧面有明显剪切台阶或可拆安装位时考虑半剪；需要圆滑凸起时考虑凸点/凸包（推断）。</li><li>凸包较高时与供应商确认是否需要工艺线或工艺口。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>与 <a href="../cases/钣金压筋（加强肋）：半圆筋与梯形筋用板料起伏补刚度.html">钣金压筋（加强肋）：半圆筋与梯形筋用板料起伏补刚度</a>：压筋是长条形起伏，主要用于提高平面刚度；凸点是局部圆形凸起，主要用于定位、点焊或接触，凸包才兼有加强作用。</li><li>与 <a href="../cases/钣金拉深：拉深比、压边力与起皱拉裂.html">钣金拉深：拉深比、压边力与起皱拉裂</a>：拉深把整块板料拉成杯形或盒形；凸点/凸包只在局部拉伸，变形范围小。</li><li>与 <a href="../cases/电阻点焊：按薄件厚度选熔核直径、搭边宽度与最小点距.html">电阻点焊：按薄件厚度选熔核直径、搭边宽度与最小点距</a>：该篇讲点焊熔核与点距；本篇的凸点可作为点焊前的接触特征（昊淇）。</li><li>与本轮 <a href="../cases/钣金半剪（Half%20shear、shear%20button）：冲头切入部分板厚挤出仍与板相连的凸台，用于定位或限位.html">钣金半剪（Half shear、shear button）：冲头切入部分板厚挤出仍与板相连的凸台，用于定位或限位</a>：半剪靠剪切挤出，凸台侧面有剪切面；凸点靠拉伸，过渡圆滑。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/钣金压筋（加强肋）：半圆筋与梯形筋用板料起伏补刚度.html">钣金压筋（加强肋）：半圆筋与梯形筋用板料起伏补刚度</a></li><li><a href="../cases/钣金拉深：拉深比、压边力与起皱拉裂.html">钣金拉深：拉深比、压边力与起皱拉裂</a></li><li><a href="../cases/电阻点焊：按薄件厚度选熔核直径、搭边宽度与最小点距.html">电阻点焊：按薄件厚度选熔核直径、搭边宽度与最小点距</a></li><li><a href="../cases/钣金半剪（Half%20shear、shear%20button）：冲头切入部分板厚挤出仍与板相连的凸台，用于定位或限位.html">钣金半剪（Half shear、shear button）：冲头切入部分板厚挤出仍与板相连的凸台，用于定位或限位</a>（本轮同批收录）</li><li>分类索引：<a href="../categories/07.html">材料与工艺</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.haoqimetal.com/news/12.html" target="_blank" rel="noopener noreferrer">昊淇精密《钣金上的沙拉孔，抽孔，铆合，凸点，卡槽，翻边都有什么区别》</a>（中文，2020-01-20）。2026-12-18 打开，核对凸点定义（D6.0 mm 以下、净高小于 1 倍板厚的半圆形）、功用、加工方式，凸包作用与加工方式，并下载凸点与「一般的突包」配图。</li><li>交叉来源 1：<a href="https://www.conic.co.jp/en/tech/forming_tools/vol2.html" target="_blank" rel="noopener noreferrer">Conic《EMBOSS (DIMPLE)》技术指南页</a> 及 <a href="https://www.conic.co.jp/en/tech/forming_tools/pdf/EMBOSS_DIMPLE.pdf" target="_blank" rel="noopener noreferrer">PDF</a>（英文）。2026-12-18 打开，核对用途（定位或装饰图案）、H &lt; 40% 直径 A、H &lt; 3 倍板厚、D ≥ H 及样件照片与剖面。</li><li>交叉来源 2：<a href="https://www.xinjiecn.com/?p=3001" target="_blank" rel="noopener noreferrer">中山市鑫捷金属《钣金加工厂家：钣金设计的规范设计要求（续）》</a>（中文，2025-06-17）。2026-12-18 打开，核对「七、钣金件的凸包成形」定义、浅凸包一步成形、模具组成（夹板、脱料板、成形冲头、下模）与材料延展性要求。</li><li>独立性：昊淇精密、Conic、鑫捷金属为 3 个不同机构。</li><li>排除线索：昊淇原文凸包工艺段「总高HK4T」「总高H4T」存在字符缺失，含义不确定，未引用为参数。</li><li>核实日期：2026-12-18（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>钣金</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>点焊钣金件（凸点增加熔融面积，昊淇精密）</li><li>需要板间接触传递静电的钣金件（昊淇精密）</li><li>需要避位、垫高、加强的钣金件（凸包，昊淇精密）</li><li>数控冲床成形件的定位或装饰图案（Conic）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>未注明（昊淇、Conic 均未指定板材牌号；鑫捷称材料延展性需满足冲压要求）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>钣金冲压局部成形（昊淇：数控冲床、抽孔机或折床配合专用模具；凸包用压板简易模成形；Conic：数控冲床成形模具）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-18</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.haoqimetal.com/news/12.html" target="_blank" rel="noopener noreferrer">https://www.haoqimetal.com/news/12.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.conic.co.jp/en/tech/forming_tools/vol2.html" target="_blank" rel="noopener noreferrer">https://www.conic.co.jp/en/tech/forming_tools/vol2.html</a></li><li><a class="source-link" href="https://www.conic.co.jp/en/tech/forming_tools/pdf/EMBOSS_DIMPLE.pdf" target="_blank" rel="noopener noreferrer">https://www.conic.co.jp/en/tech/forming_tools/pdf/EMBOSS_DIMPLE.pdf</a></li><li><a class="source-link" href="https://www.xinjiecn.com/?p=3001" target="_blank" rel="noopener noreferrer">https://www.xinjiecn.com/?p=3001</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（昊淇精密、Conic vol2 页面及 PDF、鑫捷金属页面均于 2026-12-18 本轮打开核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">凸点</span><span class="chip">凸包</span><span class="chip">emboss</span><span class="chip">dimple</span><span class="chip">点焊凸点</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/钣金压筋（加强肋）：半圆筋与梯形筋用板料起伏补刚度.html">钣金压筋（加强肋）：半圆筋与梯形筋用板料起伏补刚度</a></li><li><a href="../cases/钣金拉深：拉深比、压边力与起皱拉裂.html">钣金拉深：拉深比、压边力与起皱拉裂</a></li><li><a href="../cases/电阻点焊：按薄件厚度选熔核直径、搭边宽度与最小点距.html">电阻点焊：按薄件厚度选熔核直径、搭边宽度与最小点距</a></li><li><a href="../cases/钣金半剪（Half%20shear、shear%20button）：冲头切入部分板厚挤出仍与板相连的凸台，用于定位或限位.html">钣金半剪（Half shear、shear button）：冲头切入部分板厚挤出仍与板相连的凸台，用于定位或限位</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

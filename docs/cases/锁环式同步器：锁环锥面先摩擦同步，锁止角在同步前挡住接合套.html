@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>锁环式同步器：锁环锥面先摩擦同步，锁止角在同步前挡住接合套 · 结构设计案例库</title>
+  <meta name="description" content="锁环式惯性同步器在接合套与待啮合齿圈之间设置带内锥面的锁环：换挡时锥面摩擦使转速接近，锁环上的锁止角在同步前挡住接合套，同步后锁止解除，接合套再与齿圈啮合。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>锁环式同步器：锁环锥面先摩擦同步，锁止角在同步前挡住接合套</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>锁环式同步器：锁环锥面先摩擦同步，锁止角在同步前挡住接合套</h1>
+      <p class="lede">锁环式惯性同步器在接合套与待啮合齿圈之间设置带内锥面的锁环：换挡时锥面摩擦使转速接近，锁环上的锁止角在同步前挡住接合套，同步后锁止解除，接合套再与齿圈啮合。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t31-sync.png" alt="t31-sync.png"></figure>
+<p><em>图源：<a href="https://baike.so.com/doc/25761778-26896304.html" target="_blank" rel="noopener noreferrer">360百科「锁环式同步器」</a>。锁环式惯性同步器零件分解图和装配图，可见锁环、滑块、花键毂和接合套。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<h3>堆叠方案</h3>
+<p>方向：沿第二轴，从一侧齿圈到另一侧齿圈。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>待啮合齿轮及其接合齿圈</td><td>来源未给出</td><td>来源未给出</td><td>齿圈端部有外锥面</td><td>360百科</td></tr><tr><td>L2</td><td>锁环，带内锥面和外短花键齿</td><td>来源未给出</td><td>端部均布三个缺口</td><td>锥面与齿圈外锥面组成摩擦副</td><td>360百科</td></tr><tr><td>L3</td><td>花键毂</td><td>来源未给出</td><td>内外都有花键</td><td>内花键与第二轴连接，外花键与接合套滑动连接</td><td>360百科</td></tr><tr><td>L4</td><td>滑块和弹簧圈</td><td>来源未给出</td><td>三个滑块</td><td>滑块装在花键毂的三个轴向槽中，弹簧圈把滑块压向接合套</td><td>360百科</td></tr><tr><td>L5</td><td>接合套</td><td>来源未给出</td><td>外圆有拨叉环槽</td><td>内花键与花键毂滑动连接</td><td>360百科</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<p>~~~mermaid flowchart LR A[&quot;接合齿圈外锥面&quot;] --&gt; B[&quot;锁环内锥面摩擦&quot;] B --&gt; C[&quot;锁止角挡住接合套&quot;] C --&gt; D[&quot;同步后接合套与齿圈啮合&quot;] D --&gt; E[&quot;花键毂连接第二轴&quot;] ~~~</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>花键毂</td><td>1</td><td>把接合套的转矩传到第二轴</td><td>来源未给出</td><td>360百科</td></tr><tr><td>接合套</td><td>1</td><td>轴向移动后与齿圈接合</td><td>来源未给出</td><td>360百科</td></tr><tr><td>锁环</td><td>两侧各 1</td><td>锥面摩擦同步，并用锁止角防止提前接合</td><td>来源未给出</td><td>360百科</td></tr><tr><td>滑块</td><td>3</td><td>把接合套的轴向移动传给锁环</td><td>来源未给出</td><td>360百科</td></tr><tr><td>弹簧圈</td><td>2</td><td>把滑块压在接合套内表面</td><td>来源未给出</td><td>360百科</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源没有给出装配步骤。以下按结构关系反推。</p></blockquote>
+<ol><li>花键毂装到第二轴上，用垫圈和卡环轴向定位。</li><li>三个滑块放入花键毂轴向槽，弹簧圈把滑块向外压。</li><li>两侧放入锁环，使滑块端部进入锁环缺口。</li><li>接合套套在花键毂外花键上。</li><li>两侧齿轮的接合齿圈外锥面与锁环内锥面相对。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：拨叉推动接合套。接合套经滑块推动锁环，锁环内锥面压向齿圈外锥面，产生摩擦力矩，使锁环相对接合套转过一个角度，锁止角相抵，阻止接合套继续前进。</li><li><strong>运动关系</strong>：同步前，接合套与待啮合齿圈圆周速度不同。摩擦力矩使二者转速接近。同步后，锁止作用消失，接合套越过锁环，与接合齿圈啮合。</li><li><strong>失效风险</strong>：锥面油膜会降低摩擦。锁环内锥面的细密螺纹槽用于破坏油膜、提高摩擦系数（360百科）。同步前强行挂挡会造成冲击，甚至损伤轮齿（58汽车）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>适用</td><td>结构紧凑，锥面间摩擦力矩较小，多用于传递转矩不大的轿车和轻型货车</td><td>360百科</td></tr><tr><td>对照</td><td>锁环式和锁销式中，前者适用于轿车，后者可产生较大摩擦力矩，适用于大、中型货车</td><td>58汽车</td></tr><tr><td>锁止角</td><td>锁环和齿圈的花键齿端部倒角与接合套内花键齿端倒角相同，称为锁止角</td><td>360百科</td></tr><tr><td>滑块</td><td>三个滑块分别装在花键毂的三个轴向槽中</td><td>360百科</td></tr><tr><td>锥角数值</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>同步前阻止接合，减少换挡冲击（58汽车、360百科）。</li><li>结构紧凑，适合轿车和轻型货车（360百科）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>锥面摩擦力矩较小，不适合需要更大摩擦力矩的大、中型货车（58汽车）。</li><li>锁环、滑块和弹簧圈增加零件，锥面和锁止角需要配合。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把“产生同步”和“阻止提前接合”分成锥面摩擦和锁止角两件事。</li><li>滑块负责把接合套的轴向力送到锁环，缺口宽度要允许锁环转过锁止所需的角度。</li><li>锥面上的螺纹槽是为了刮破油膜，不是传动螺纹。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭.html">牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭</a> 相比：牙嵌离合器靠端面牙直接嵌合，通常要在静止或低速下接合；同步器在接合套啮合前先用锥面摩擦同步，并用锁止角挡住提前接合。</li><li>与 <a href="../cases/滚柱式超越离合器：滚柱在星轮楔形槽内楔紧传扭，反向时退回宽端空转.html">滚柱式超越离合器：滚柱在星轮楔形槽内楔紧传扭，反向时退回宽端空转</a> 相比：超越离合器按相对转向自动楔紧或脱开；同步器是换挡过程中的摩擦同步和锁止。</li><li>库内没有单独的锁环式同步器篇。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转.html">棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://baike.so.com/doc/25761778-26896304.html" target="_blank" rel="noopener noreferrer">360百科「锁环式同步器」</a>。2026-12-25 打开，核对花键毂、接合套、锁环、滑块、弹簧圈、锥面螺纹槽和锁止角，以及配图。</li><li>交叉来源：<a href="https://car.58.com/7602058/" target="_blank" rel="noopener noreferrer">58汽车《汽车手动变速器及分动器构造与维修详解 同步器作用与原理是什么》</a>。2026-12-25 打开，核对同步器防止同步前啮合，以及锁环式与锁销式的适用差别。</li><li>独立性：360百科与58汽车不是同一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>离合器</li><li>齿轮/蜗杆传动</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>轿车和轻型货车手动变速器</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>锁环内锥面一般制有细密螺纹槽</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>中文技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://baike.so.com/doc/25761778-26896304.html" target="_blank" rel="noopener noreferrer">https://baike.so.com/doc/25761778-26896304.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://car.58.com/7602058/" target="_blank" rel="noopener noreferrer">https://car.58.com/7602058/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开 360 百科锁环式同步器与 58 汽车同步器说明）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">同步器</span><span class="chip">锁环</span><span class="chip">锥面摩擦</span><span class="chip">变速器</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转.html">棘轮与棘爪：只允许单向步进，止动爪在回程时防止逆转</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

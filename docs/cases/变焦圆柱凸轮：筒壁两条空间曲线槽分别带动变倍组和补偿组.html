@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>变焦圆柱凸轮：筒壁两条空间曲线槽分别带动变倍组和补偿组 · 结构设计案例库</title>
+  <meta name="description" content="大口径连续变焦结构在圆柱凸轮筒壁上开两条空间曲线槽，一条驱动变倍镜组，一条驱动补偿镜组；凸轮转动时，导钉沿槽运动，再由导向轴把镜组约束为沿光轴的直线移动。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>变焦圆柱凸轮：筒壁两条空间曲线槽分别带动变倍组和补偿组</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>变焦圆柱凸轮：筒壁两条空间曲线槽分别带动变倍组和补偿组</h1>
+      <p class="lede">大口径连续变焦结构在圆柱凸轮筒壁上开两条空间曲线槽，一条驱动变倍镜组，一条驱动补偿镜组；凸轮转动时，导钉沿槽运动，再由导向轴把镜组约束为沿光轴的直线移动。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t31-zoom-cam.png" alt="t31-zoom-cam.png"></figure>
+<p><em>图源：<a href="http://hwjs.nvir.cn/article/id/hwjs201603005" target="_blank" rel="noopener noreferrer">《红外技术》韩西达等《一种大口径连续变焦距系统的结构设计》</a>。论文页面中的变焦凸轮结构。</em></p>
+<figure><img src="../images/t31-zoom-model.png" alt="t31-zoom-model.png"></figure>
+<p><em>图源：同上。凸轮及变倍、补偿相关结构图。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<h3>堆叠方案</h3>
+<p>方向：沿光轴，并区分凸轮筒内外。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>圆柱凸轮，类圆筒</td><td>来源未给出</td><td>外径 170 mm，内径 158 mm，长 160 mm</td><td>由步进电机经减速箱带动转动</td><td>论文</td></tr><tr><td>L2</td><td>两条空间曲线槽</td><td>来源未给出</td><td>槽角度为 150°，凸轮升角小于 45°</td><td>开在凸轮圆周上</td><td>论文</td></tr><tr><td>L3</td><td>导环、导钉</td><td>来源未给出</td><td>来源未给出</td><td>伸入曲线槽，连接变倍组和补偿组</td><td>论文</td></tr><tr><td>L4</td><td>三根圆柱导轨</td><td>来源未给出</td><td>来源未给出</td><td>引导镜组沿光轴直线移动</td><td>论文</td></tr><tr><td>L5</td><td>变倍镜组与补偿镜组</td><td>来源未给出</td><td>来源未给出</td><td>沿导向轴移动</td><td>论文</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<p>~~~mermaid flowchart LR A[&quot;步进电机与减速箱&quot;] --&gt; B[&quot;圆柱凸轮转动&quot;] B --&gt; C[&quot;变倍曲线槽与导钉&quot;] B --&gt; D[&quot;补偿曲线槽与导钉&quot;] C --&gt; E[&quot;变倍镜组沿光轴移动&quot;] D --&gt; F[&quot;补偿镜组沿光轴移动&quot;] ~~~</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>圆柱凸轮</td><td>1</td><td>用两条曲线槽规定两组镜组的轴向位置</td><td>来源未给出</td><td>论文</td></tr><tr><td>导钉、导环</td><td>来源未给出数量</td><td>把凸轮转动传给镜组</td><td>来源未给出</td><td>论文</td></tr><tr><td>圆柱导轨</td><td>3</td><td>导向并定位，减少卡死</td><td>来源未给出</td><td>论文</td></tr><tr><td>变倍镜组</td><td>1</td><td>改变焦距，作线性运动</td><td>来源未给出</td><td>论文</td></tr><tr><td>补偿镜组</td><td>1</td><td>补偿像面移动，作非线性运动</td><td>来源未给出</td><td>论文</td></tr><tr><td>步进电机</td><td>1</td><td>驱动凸轮</td><td>来源未给出</td><td>论文</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源没有给出装配步骤。以下按结构关系反推。</p></blockquote>
+<ol><li>圆柱凸轮装在可转动的支承上。</li><li>变倍镜组和补偿镜组装到三根圆柱导轨上。</li><li>导钉分别进入两条曲线槽。</li><li>步进电机经行星减速箱连接凸轮。论文采用较大减速比 16:1，以便非工作状态下自锁。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：电机转矩驱动凸轮。导钉与槽壁接触，推动镜组。论文把导钉、导环对凸轮的作用按滚动摩擦考虑。</li><li><strong>运动关系</strong>：变倍组改变焦距，补偿组补偿像面移动，使固定接收靶面上保持清晰像。两条曲线不同，所以两组镜组的位移规律不同。</li><li><strong>失效风险</strong>：滑块式凸轮机构和两根圆柱杆式机构在工作中容易卡死，论文因此采用三根圆柱导轨。凸轮槽与凸轮销之间的间隙会造成透镜位置误差；专利指出可用弹簧使凸轮销贴靠槽的一侧（CN1214459A）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>光学指标</td><td>口径 1 m，焦距 2000～6000 mm 连续变焦</td><td>论文</td></tr><tr><td>凸轮尺寸</td><td>外径 170 mm，内径 158 mm，长 160 mm</td><td>论文</td></tr><tr><td>槽与升角</td><td>槽角度为 150°，凸轮升角小于 45°</td><td>论文</td></tr><tr><td>精度</td><td>该凸轮结构下连续变焦距系统的精度为 3.3 μm</td><td>论文</td></tr><tr><td>减速比</td><td>16:1</td><td>论文</td></tr><tr><td>电机扭矩</td><td>计算所需扭矩 Tm＝0.2087 N·m，电机扭矩应大于该值</td><td>论文</td></tr><tr><td>一阶固有频率</td><td>872.2 Hz</td><td>论文</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>两条曲线槽可以分别给定变倍组和补偿组的运动规律。</li><li>三根圆柱导轨使运动较平稳，不易卡死（论文）。</li><li>较大减速比有利于非工作状态自锁（论文）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>空间曲线槽加工要求高。</li><li>槽与销之间的间隙会带来位置误差。</li><li>凸轮是精度关键件，需要控制变形（论文有限元分析）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>两组从动件需要不同位移规律时，可在同一圆柱凸轮上开两条槽，而不是用两套独立驱动硬凑同步。</li><li>大口径镜组优先检查导向是否会卡死，三根导轨是该论文的选择。</li><li>限制凸轮升角，论文取升角小于 45°。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径.html">盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</a> 相比：盘形凸轮的轮廓在垂直于转轴的平面内；本案例的工作轮廓是圆柱面上的空间曲线槽，并且同时驱动两组镜组。</li><li>与 <a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a> 相比：分割器用于间歇分度；本案例用于连续变焦中的轴向定位。</li><li>库内没有单独的变焦圆柱凸轮篇。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径.html">盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</a></li><li><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="http://hwjs.nvir.cn/article/id/hwjs201603005" target="_blank" rel="noopener noreferrer">韩西达、赵永志、王治臣、张尧禹《一种大口径连续变焦距系统的结构设计》</a>（《红外技术》2016 年第 38 卷第 3 期）。2026-12-25 打开页面和 PDF，核对两条曲线槽、三根圆柱导轨、凸轮尺寸、槽角度、升角、精度和减速比，以及配图。</li><li>交叉来源：<a href="https://patents.google.com/patent/CN1214459A/zh" target="_blank" rel="noopener noreferrer">CN1214459A《带有变焦镜头的相机》</a>。2026-12-25 打开，核对变焦镜头用凸轮槽和凸轮销使透镜组沿光轴移动，以及槽销间隙和弹簧贴靠。</li><li>独立性：长春光机所作者的期刊论文与该专利不是同一文献来源；专利页为公开专利文本。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>凸轮与连杆</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>大口径连续变焦距系统</li><li>带变焦镜头的相机</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>学术文献</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="http://hwjs.nvir.cn/article/id/hwjs201603005" target="_blank" rel="noopener noreferrer">http://hwjs.nvir.cn/article/id/hwjs201603005</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://patents.google.com/patent/CN1214459A/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN1214459A/zh</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开红外技术期刊论文页及 PDF，以及 CN1214459A 专利页）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">圆柱凸轮</span><span class="chip">变焦</span><span class="chip">曲线槽</span><span class="chip">导钉</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径.html">盘形凸轮：轮廓决定从动件的升—停—降—停，基圆是最小向径</a></li><li><a href="../cases/滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）.html">滚子齿轮凸轮分割器：预压滚子沿锥度肋滚动，停歇段自锁（对照蜗杆分度）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

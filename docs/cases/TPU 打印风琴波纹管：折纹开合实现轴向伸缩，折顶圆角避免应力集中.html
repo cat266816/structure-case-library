@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TPU 打印风琴波纹管：折纹开合实现轴向伸缩，折顶圆角避免应力集中 · 结构设计案例库</title>
+  <meta name="description" content="波纹管是绕轴线折成之字形的单层薄壁，靠折纹张开和闭合来伸长和缩短，没有滑动面，也不需要额外密封。打印时轴线竖直，折顶处的弯曲应变穿过层间，因此用 TPU 打印；折顶内侧圆角至少等于壁厚，避免在应变最大处形成缺口（KapyCAD）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/05.html">密封与防护</a><span class="sep">/</span><span>TPU 打印风琴波纹管：折纹开合实现轴向伸缩，折顶圆角避免应力集中</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>TPU 打印风琴波纹管：折纹开合实现轴向伸缩，折顶圆角避免应力集中</h1>
+      <p class="lede">波纹管是绕轴线折成之字形的单层薄壁，靠折纹张开和闭合来伸长和缩短，没有滑动面，也不需要额外密封。打印时轴线竖直，折顶处的弯曲应变穿过层间，因此用 TPU 打印；折顶内侧圆角至少等于壁厚，避免在应变最大处形成缺口（KapyCAD）。</p>
+      <div class="meta-row"><span class="chip chip-05">密封与防护</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-bellows-dust-boot-folds.png" alt="t29b-bellows-dust-boot-folds.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/accordion-bellows" target="_blank" rel="noopener noreferrer">KapyCAD《3D printed bellows: fold size, TPU and travel》</a>。左侧为套在丝杠外的 TPU 防尘套剖面，中位长度 80 mm，行程 65–95 mm；右侧为一个折纹的放大，应变集中在折顶，壁厚 t = 1.2 mm。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿轴线，从一端袖口到另一端袖口。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>固定袖口：夹在轴承座一侧</td><td>TPU</td><td>来源未给出袖口尺寸</td><td>夹紧</td><td>KapyCAD 图注</td></tr><tr><td>L2</td><td>折纹段：N 个折纹，每个折纹由两片斜壁组成</td><td>TPU 95A</td><td>算例 D_i = 16 mm，D_o = 36 mm，h = 10 mm，β = 45°，t = 1.2 mm，N = 4</td><td>与袖口一体</td><td>KapyCAD</td></tr><tr><td>L3</td><td>活动袖口：随滑台移动</td><td>TPU</td><td>来源未给出</td><td>夹紧在滑台上</td><td>KapyCAD 图注</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;L1 固定袖口&quot;] --&gt; B[&quot;L2 折纹段：斜壁与折顶&quot;]
+  B --&gt; C[&quot;L3 活动袖口&quot;]
+  D[&quot;丝杠：与内折顶保持间隙&quot;] -.穿过内部.-&gt; B
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>波纹管</td><td>1</td><td>随行程伸缩并遮挡丝杠</td><td>TPU</td><td>KapyCAD</td></tr><tr><td>两端夹紧件</td><td>来源未给出</td><td>固定袖口</td><td>来源未给出</td><td>KapyCAD 图注</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>轴线竖直打印波纹管，避免侧面放置时下半部折纹需要支撑（KapyCAD）。</li><li>将一端袖口夹在固定座上。</li><li>将另一端袖口装在滑台上，并在行程中点安装，使波纹管在中点两侧伸缩（KapyCAD 算例）。</li><li>拉伸限位做在机构上，不靠波纹管本身（KapyCAD）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：轴向力经过每一片斜壁。斜壁两端与相邻斜壁共用折顶，因此斜壁像两端保持平行的导向梁一样弯曲，最大应变在折顶（KapyCAD）。</li><li><strong>运动关系</strong>：轴向伸缩一个自由度。压缩时折纹闭合，节距降到约两倍壁厚时相碰；拉伸时没有硬止挡，斜壁变陡，波纹管逐渐变硬（KapyCAD）。</li><li><strong>失效风险</strong>：尖锐折顶是缺口，TPU 的破坏多来自缺口（KapyCAD）。刚性塑料在折顶处是层间弯曲，容易断裂（KapyCAD）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>折纹深度</td><td>h = (D_o − D_i) / 2</td><td>KapyCAD</td></tr><tr><td>节距</td><td>45° 时节距为深度的两倍；算例 p = 20 mm</td><td>KapyCAD</td></tr><tr><td>壁厚</td><td>垂直于斜壁测量；算例 t = 1.2 mm</td><td>KapyCAD</td></tr><tr><td>折顶圆角</td><td>内侧半径至少等于壁厚 t</td><td>KapyCAD</td></tr><tr><td>压缩裕量</td><td>约 N·(p − 2t)；算例约 70 mm</td><td>KapyCAD</td></tr><tr><td>轴向刚度</td><td>k ≈ 1.6·E·D_m·t³ / (N·h³)；算例约 0.16 N/mm</td><td>KapyCAD</td></tr><tr><td>折顶应变</td><td>ε ≈ 3·t·δ / (2·N·h²)；算例约 7%</td><td>KapyCAD</td></tr><tr><td>打印方向</td><td>轴线竖直，无需支撑</td><td>KapyCAD</td></tr><tr><td>一体化</td><td>可把波纹管与刚性端部接头一次打印成整体</td><td>GreatLight</td></tr><tr><td>疲劳寿命</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>一个封闭零件同时完成伸缩和遮挡（KapyCAD）。</li><li>没有滑动密封面（KapyCAD）。</li><li>可与端部接头一体打印（GreatLight）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>单位长度行程不如螺旋弹簧，循环寿命也不如螺旋弹簧（KapyCAD）。</li><li>折顶应变穿过层间，必须用柔性材料（KapyCAD）。</li><li>拉伸没有自身止挡（KapyCAD）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>丝杠或导轨防尘时，把波纹管装在行程中点，按两端行程校核应变。</li><li>折顶圆角不要小于壁厚。</li><li>拉伸限位放在机构上。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/橡胶波纹防尘套：波纹兼顾摆角与轴向位移，两端箍紧挡泥水.html">橡胶波纹防尘套：波纹兼顾摆角与轴向位移，两端箍紧挡泥水</a> 相比：橡胶防尘套是模压橡胶件；本案例讨论 TPU 打印波纹管的折纹尺寸、折顶圆角和竖直打印带来的层间应变。</li><li>与 <a href="../cases/金属波纹管轴向补偿器（膨胀节）：单式波纹管吸收管道轴向热位移，刚度由单波刚度除以波数得到.html">金属波纹管轴向补偿器（膨胀节）：单式波纹管吸收管道轴向热位移，刚度由单波刚度除以波数得到</a>、<a href="../cases/波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙.html">波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙</a> 相比：那些是金属波纹管，用于补偿位移或传递扭矩；本案例是柔性打印防护套。</li><li>与 <a href="../cases/FDM%20螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用%20PLA）.html">FDM 螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用 PLA）</a> 相比：螺旋弹簧提供轴向弹性；波纹管同时封闭内部空间。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/橡胶波纹防尘套：波纹兼顾摆角与轴向位移，两端箍紧挡泥水.html">橡胶波纹防尘套：波纹兼顾摆角与轴向位移，两端箍紧挡泥水</a></li><li><a href="../cases/金属波纹管轴向补偿器（膨胀节）：单式波纹管吸收管道轴向热位移，刚度由单波刚度除以波数得到.html">金属波纹管轴向补偿器（膨胀节）：单式波纹管吸收管道轴向热位移，刚度由单波刚度除以波数得到</a></li><li><a href="../cases/FDM%20螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用%20PLA）.html">FDM 螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用 PLA）</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/accordion-bellows" target="_blank" rel="noopener noreferrer">KapyCAD《3D printed bellows: fold size, TPU and travel》</a>（英文）。2026-12-25 打开，核对折纹几何、公式、算例、打印方向和配图。</li><li>交叉来源：<a href="https://metal-3dprinting.com/3d-printed-bellows-flexible-design/" target="_blank" rel="noopener noreferrer">GreatLight《3D Printed Bellows: Flexible Design》</a>（英文）。2026-12-25 打开，核对打印波纹管可把柔性段与刚性端部一体成形。该页偏概述，参数主要来自 KapyCAD。</li><li>独立性：KapyCAD 与 GreatLight 为不同机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/05.html">05-密封与防护</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>柔性防护套</li><li>打印波纹管</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>丝杠防尘套（KapyCAD 算例）</li><li>防尘罩、封闭容积和短行程轴向弹簧（KapyCAD）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>TPU 95A（KapyCAD 算例）</li><li>对照：PETG 刚性波纹管（KapyCAD）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印，轴线竖直，无需支撑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/accordion-bellows" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/accordion-bellows</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://metal-3dprinting.com/3d-printed-bellows-flexible-design/" target="_blank" rel="noopener noreferrer">https://metal-3dprinting.com/3d-printed-bellows-flexible-design/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开 KapyCAD 与 GreatLight 页面核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">波纹管</span><span class="chip">风琴折纹</span><span class="chip">TPU</span><span class="chip">防尘套</span><span class="chip">轴向伸缩</span><span class="chip">折顶圆角</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/橡胶波纹防尘套：波纹兼顾摆角与轴向位移，两端箍紧挡泥水.html">橡胶波纹防尘套：波纹兼顾摆角与轴向位移，两端箍紧挡泥水</a></li><li><a href="../cases/金属波纹管轴向补偿器（膨胀节）：单式波纹管吸收管道轴向热位移，刚度由单波刚度除以波数得到.html">金属波纹管轴向补偿器（膨胀节）：单式波纹管吸收管道轴向热位移，刚度由单波刚度除以波数得到</a></li><li><a href="../cases/FDM%20螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用%20PLA）.html">FDM 螺旋压缩弹簧：线径、圈隙与材料选择（TPU、PETG，慎用 PLA）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

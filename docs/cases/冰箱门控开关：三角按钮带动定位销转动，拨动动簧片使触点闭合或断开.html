@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>冰箱门控开关：三角按钮带动定位销转动，拨动动簧片使触点闭合或断开 · 结构设计案例库</title>
+  <meta name="description" content="冰箱门控开关装在门框与门体接触处：门打开时，扭簧把露出的三角按钮顶出，按钮经定位销把动簧片向上拨，动触点与静触点接触，门灯亮；门关上压下三角按钮，定位销随按钮顺时针向下转，动簧片靠自身弹力回转，动、静触点分开，门灯灭。它把「门推按钮」的直线运动变成定位销的转动，再由定位销拨动簧片触点。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>冰箱门控开关：三角按钮带动定位销转动，拨动动簧片使触点闭合或断开</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>冰箱门控开关：三角按钮带动定位销转动，拨动动簧片使触点闭合或断开</h1>
+      <p class="lede">冰箱门控开关装在门框与门体接触处：门打开时，扭簧把露出的三角按钮顶出，按钮经定位销把动簧片向上拨，动触点与静触点接触，门灯亮；门关上压下三角按钮，定位销随按钮顺时针向下转，动簧片靠自身弹力回转，动、静触点分开，门灯灭。它把「门推按钮」的直线运动变成定位销的转动，再由定位销拨动簧片触点。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-11</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/b2-door-switch-huafeng-exploded.png" alt="b2-door-switch-huafeng-exploded.png"></figure>
+<p><em>图源：<a href="https://patents.google.com/patent/CN201655605U/zh" target="_blank" rel="noopener noreferrer">中国实用新型专利 CN201655605U《冰箱门开关》，张家港华峰电接插元件有限公司</a> 说明书附图第 5 页（图 5 爆炸结构示意图）；基座 1、三角按钮 2（下端方形定位孔 21）、扭簧 3（扭簧臂 31）、固定端子 4 与静触点 5、动簧片 6 与动触点 7、定位销 8（弧形让位槽 81、接触凸台 82、定位方柱 83）、盖板 9（方孔 91）、基座卡爪 11</em></p>
+<figure><img src="../images/b2-door-switch-huafeng-fig4-closed-contact.png" alt="b2-door-switch-huafeng-fig4-closed-contact.png"></figure>
+<p><em>图源：同上，说明书附图第 4 页（图 4，拆掉盖板后开关闭合时）；扭簧臂 31 顶住按钮 2 下端，定位销 8 的接触凸台 82 托住动簧片 6，动触点 7 与静触点 5 接触</em></p>
+<figure><img src="../images/b2-door-switch-gree-exploded.png" alt="b2-door-switch-gree-exploded.png"></figure>
+<p><em>图源：<a href="https://patents.google.com/patent/CN109585190A/zh" target="_blank" rel="noopener noreferrer">中国发明专利申请 CN109585190A《门控开关及烤箱》，珠海格力电器股份有限公司</a> 说明书附图第 5 页（图 5 爆炸结构示意图）；安装壳 10（滑槽 11、限位台 13）、传动件 30（插销结构 31、避让结构 33）、触发开关（微动开关）20 与开关触点 21、弹簧 40。这是另一种门控路径：弹簧推动滑动传动件去压微动开关，关门时门体把传动件推离开关触点</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从门外侧（门体压按钮的一侧）向壳体内触点</strong>（华峰 CN201655605U）</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最外）</td><td>按钮 2：露在基座外的三角（扇形）按钮，被门体压下</td><td>来源未给出</td><td>来源未给出</td><td>在基座上端，可转动</td><td>CN201655605U 摘要、具体实施方式</td></tr><tr><td>L2</td><td>扭簧 3：装在基座型腔安装孔内，扭簧臂 31 与按钮下端相抵</td><td>来源未给出</td><td>来源未给出</td><td>装在安装孔内</td><td>同上</td></tr><tr><td>L3</td><td>定位销 8：一端为定位方柱 83，插入按钮下端方形定位孔 21；另一端有弧形让位槽 81 和接触凸台 82，与动簧片配合</td><td>来源未给出</td><td>来源未给出</td><td>定位方柱与按钮方形定位孔形成转动连接</td><td>同上；权利要求 2</td></tr><tr><td>L4</td><td>动簧片 6：一端引出基座作为端子，另一端与定位销配合，其上有动触点 7</td><td>来源未给出</td><td>来源未给出</td><td>引出端为端子</td><td>同上</td></tr><tr><td>L5</td><td>固定端子 4：位于型腔底部一侧，其上有静触点 5</td><td>来源未给出</td><td>来源未给出</td><td>装在基座型腔底部</td><td>同上</td></tr><tr><td>L6</td><td>盖板 9：盖住基座型腔，方孔 91 与基座卡爪 11 配合</td><td>来源未给出</td><td>来源未给出</td><td>卡爪卡入方孔</td><td>权利要求 3</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  DOOR[&quot;门体关闭 → 压下三角按钮 2&quot;] --&gt; PIN[&quot;按钮带动定位销 8 顺时针向下转&quot;]
+  PIN --&gt; LEAF[&quot;动簧片 6 靠自身弹力逆时针转动&quot;]
+  LEAF --&gt; OPEN[&quot;动触点 7 离开静触点 5 → 门灯灭&quot;]
+  TS[&quot;门打开：扭簧 3 扭簧臂 31 顶出按钮&quot;] --&gt; PIN2[&quot;定位销 8 回转，接触凸台 82 向上拨动簧片&quot;]
+  PIN2 --&gt; CLOSE[&quot;动触点 7 与静触点 5 接触 → 门灯亮&quot;]
+</pre>
+<p><strong>门打开（按钮弹出）</strong>：按钮 2 在扭簧 3 的弹力作用下，通过定位销 8 把作用力传到动簧片 6，把动簧片向上拨动，使其上的动触点 7 与固定端子 4 上的静触点 5 接触，开关闭合。</p>
+<p><strong>门关闭（按钮压下）</strong>：按钮 2 按下时带动定位销 8 顺时针向下转动，动簧片 6 在自身弹力作用下逆时针转动，动触点 7 与静触点 5 分离，开关断开。</p>
+<p><strong>改进点（弧形让位槽与接触凸台）</strong>：背景技术中的传统结构定位销 109 平直且较短，触点位置剪切力大，容易在触点位置出现动簧片断裂，且触点完全断开需要的行程较大。本实用新型在定位销与动簧片配合的一端设置弧形让位槽 81 和接触凸台 82。专利给出的对比（原文）：</p>
+<ul><li>背景技术：按钮 102 压下到 13.3 位置时，动触点 108 与静触点 106 的断开距离只有 0.5 mm，A 点作用力 F_A＝1.79F_1，触点力矩 P_A＝8.41F_1；</li><li>本实用新型：按钮 2 压下到 13.3 位置时，动触点 7 与静触点 5 的断开距离有 1.0 mm，A 点作用力 F_A＝1.37F_1，触点力矩 P_A＝4.11F_1。 （原文「13.3 位置」未注明单位，本文照录。）</li></ul>
+<p><strong>另一条门控路径（格力 CN109585190A，烤箱门控开关，也可用于冰箱、微波炉、电蒸箱）</strong>：安装壳 10 内装微动开关 20，传动件 30 在底壳滑槽 11 内滑动，弹簧 40 在传动件与底壳侧壁之间。门打开时，弹簧推动传动件按压微动开关的开关触点 21（第一工作位置，输出门体打开信号）；门关闭时，门体推动传动件上凸出安装壳的插销结构 31，传动件往里滑动脱离开关触点（第二工作位置），弹簧被进一步压缩。安装壳上的限位台 13 限制传动件向前的行程，避免微动开关过分受力；弹性件的伸缩行程大于传动件在两个工作位置之间的运动行程，门完全关闭后传动件还能继续往里移动一个值为 X 的行程（原文未给 X 数值），以容纳装配误差。该专利指出，现有技术中门体作用力直接作用在开关触点上，装配公差较大时微动开关会被过度挤压甚至撞坏。</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>按钮 2</td><td>1</td><td>接受门体压力，带动定位销转动</td><td>来源未给出</td><td>CN201655605U</td></tr><tr><td>扭簧 3</td><td>1</td><td>门打开时把按钮顶出，并经定位销把动簧片拨向闭合</td><td>来源未给出</td><td>同上</td></tr><tr><td>定位销 8</td><td>1</td><td>连接按钮与动簧片；弧形让位槽和接触凸台减小剪切力</td><td>来源未给出</td><td>同上</td></tr><tr><td>动簧片 6 + 动触点 7</td><td>1</td><td>被定位销拨动，实现通断；引出端为端子</td><td>来源未给出</td><td>同上</td></tr><tr><td>固定端子 4 + 静触点 5</td><td>1</td><td>静触点，引出接线</td><td>来源未给出</td><td>同上</td></tr><tr><td>基座 1</td><td>1</td><td>容纳并支承内部零件</td><td>来源未给出</td><td>同上</td></tr><tr><td>盖板 9</td><td>1</td><td>封闭型腔</td><td>来源未给出</td><td>同上</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>来源未给出工厂装配顺序。按 CN201655605U 图 5 爆炸图和文字关系推断（推断）：</p>
+<ol><li>固定端子 4（带静触点 5）和动簧片 6（带动触点 7）装入基座 1 型腔底部两侧。</li><li>扭簧 3 装入基座型腔安装孔。</li><li>定位销 8 放入型腔，使其接触凸台 82 与动簧片配合。</li><li>按钮 2 装到基座上端，下端方形定位孔 21 套在定位销定位方柱 83 上，扭簧臂 31 抵住按钮下端。</li><li>盖上盖板 9，基座卡爪 11 卡入盖板方孔 91。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径（关门）</strong>：门体 → 三角按钮 2 → 定位销 8 转动 → 动簧片 6 回弹离开静触点 5。</li><li><strong>受力路径（开门）</strong>：扭簧 3 扭簧臂 31 → 按钮 2 → 定位销 8 → 接触凸台 82 向上拨动簧片 6 → 动触点 7 压向静触点 5。</li><li><strong>运动关系</strong>：按钮与定位销通过定位方柱与方形定位孔形成转动连接，一起转动；动簧片一端固定、另一端随定位销摆动。按钮的转动把门外的推力转换成定位销对簧片的拨动。</li><li><strong>失效风险</strong>：背景技术指出传统平直定位销会使触点位置剪切力大，动簧片可能在触点位置断裂；改进后的弧形让位槽和接触凸台用于减小剪切力（CN201655605U）。创乐电子 CN2845137Y 的背景技术提到，两对触点的桥式门开关在实际动作中常因触片不能平衡移动而出现闪断，缩短开关寿命。格力 CN109585190A 指出装配公差较大时，门体直接压微动开关会过度挤压甚至撞坏微动开关。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>按钮压下到 13.3 位置时触点断开距离（传统）</td><td>0.5 mm</td><td>CN201655605U 具体实施方式</td></tr><tr><td>按钮压下到 13.3 位置时触点断开距离（改进）</td><td>1.0 mm</td><td>同上</td></tr><tr><td>A 点作用力（传统 / 改进）</td><td>1.79F_1 / 1.37F_1</td><td>同上</td></tr><tr><td>触点力矩（传统 / 改进）</td><td>8.41F_1 / 4.11F_1</td><td>同上</td></tr><tr><td>格力方案的过行程</td><td>门完全关闭后传动件还能继续往里移动一个值为 X 的行程（原文未给数值）</td><td>CN109585190A 具体实施方式</td></tr><tr><td>按钮行程、操作力、寿命、额定电流</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<blockquote><p>来源没有给出的参数一律写「来源未给出」，不估算、不编造。</p></blockquote>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>三角按钮外露，门体关门即可压下，结构简单（推断，基于图 1、图 4）。</li><li>定位销上的弧形让位槽和接触凸台减小动簧片剪切力，专利称提高了使用寿命，并使通断行程减小、通断迅速。</li><li>扭簧同时承担按钮复位和触点闭合的施力，零件少（推断）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>按钮与定位销的转动连接依赖定位方柱与方形定位孔，磨损后可能影响拨动位置（推断）。</li><li>触点间隙在专利对比中以「按钮压下到 13.3 位置」为条件，实际安装时门体压下位置不同会影响断开距离（推断）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把外部直线运动转成内部转动再拨动簧片：门的推力不必直接压在触点上，接触力由簧片弹力和定位销几何决定。</li><li>在传力件与簧片接触处做弧形让位槽和接触凸台，减小剪切力并增大断开距离。</li><li>需要吸收装配公差时，可借鉴格力的做法：让传动件在开关已切换之后仍有一段过行程，并由限位台限制弹簧对微动开关的压力。</li><li>门控开关的逻辑要先确认：本篇华峰专利为「门开闭合、门关断开」（控制门灯）；格力专利为「门开时传动件压微动开关、门关时脱离」，用于检测门开并切断发热管。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li><a href="../cases/工业限位开关：在微动开关外面加防护壳和滚轮杠杆等致动器.html">工业限位开关：在微动开关外面加防护壳和滚轮杠杆等致动器</a>：工业限位开关在微动开关外加防护壳和滚轮杠杆等致动器，常用于检测机械部件到位。本篇冰箱门控开关把触点和簧片直接装在基座里，由三角按钮经定位销转动拨动簧片，没有外置滚轮杠杆；格力方案虽然也用微动开关，但传动件由弹簧反向推压开关，门体只负责把传动件推离。</li><li><a href="../cases/脚踏开关：后铰轴踏板、独立防护罩与多级操作边界.html">脚踏开关：后铰轴踏板、独立防护罩与多级操作边界</a>：脚踏开关用后铰轴踏板承受脚踩力并带防护罩，操作者是人。门控开关的「操作者」是门体，按钮与门体长期接触、反复开关，设计重点是复位可靠和断开距离。</li><li><a href="../cases/微波炉门三联联锁：第一、第二联锁断开供电，监控开关在门开时短接熔断保护.html">微波炉门三联联锁：第一、第二联锁断开供电，监控开关在门开时短接熔断保护</a>：微波炉门三联联锁由门钩依次压动三个微动开关，包含监控开关的失效保护逻辑。本篇是单个门控开关，只做门灯/门状态切换，没有多开关顺序联锁。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/工业限位开关：在微动开关外面加防护壳和滚轮杠杆等致动器.html">工业限位开关：在微动开关外面加防护壳和滚轮杠杆等致动器</a></li><li><a href="../cases/脚踏开关：后铰轴踏板、独立防护罩与多级操作边界.html">脚踏开关：后铰轴踏板、独立防护罩与多级操作边界</a></li><li><a href="../cases/微波炉门三联联锁：第一、第二联锁断开供电，监控开关在门开时短接熔断保护.html">微波炉门三联联锁：第一、第二联锁断开供电，监控开关在门开时短接熔断保护</a></li><li><a href="../cases/滚筒洗衣机门联锁：门钩到位后电磁铁或热变形锁舌锁住，满足条件才释放.html">滚筒洗衣机门联锁：门钩到位后电磁铁或热变形锁舌锁住，满足条件才释放</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://patents.google.com/patent/CN201655605U/zh" target="_blank" rel="noopener noreferrer">中国实用新型专利 CN201655605U《冰箱门开关》</a>（张家港华峰电接插元件有限公司，申请日 2010-03-19，授权公告日 2010-11-24；中文）。本轮 Google Patents 网页 curl 返回 503，改用本轮从 patentimages.storage.googleapis.com 下载的该专利原 PDF（12 页图像版，与上一轮保存文件 MD5 一致）核对附图图 1–图 7，并用上一轮保存的 Google Patents 页面文本核对摘要、背景技术、具体实施方式中的零件名称、动作方向和 0.5 mm / 1.0 mm 等对比数据。</li><li>交叉来源：<a href="https://patents.google.com/patent/CN109585190A/zh" target="_blank" rel="noopener noreferrer">中国发明专利申请 CN109585190A《门控开关及烤箱》</a>（珠海格力电器股份有限公司，申请日 2018-12-20，公开日 2019-04-05；中文）。独立机构。本轮从 patentimages 下载原 PDF（11 页）核对附图图 1–图 5，文字用上一轮保存的 Google Patents 页面文本核对。</li><li>交叉来源：<a href="https://patents.google.com/patent/CN2845137Y/zh" target="_blank" rel="noopener noreferrer">中国实用新型专利 CN2845137Y《一种门开关结构》</a>（申请人为汇达机电（惠州）有限公司，2008 年转让给创乐电子工业（惠州）有限公司；授权公告日 2006-12-06；中文）。独立机构。本轮经 WebFetch 打开 Google Patents 页面核对全文：按挚、压缩弹簧、活动顶针、触片与端子触点、复位弹簧的轴向柱塞堆叠，以及背景技术中桥式触片闪断的问题。该专利附图未能下载，本篇未配其图。</li><li>排除线索：<a href="https://www.microswitchsupplier.com/zh-cn/article-5716361327418163.html" target="_blank" rel="noopener noreferrer">优力纬尔《为什么你的冰箱灯打不开：深入了解冰箱门开关》</a>。本轮打开，正文为概述和故障排查，内部结构只写「驱动按钮、金属弹簧、接触系统、外壳」，且文中常闭逻辑前后表述不一致；页面图片为本轮下载核对后确认的产品宣传图，不是结构图。未作为结构依据。</li><li>核实：2026-12-11（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>按键机构</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>冰箱、冷藏柜等家用电器的门灯/门状态检测开关</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-11</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>Google Patents</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://patents.google.com/patent/CN201655605U/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN201655605U/zh</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://patents.google.com/patent/CN109585190A/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN109585190A/zh</a></li><li><a class="source-link" href="https://patents.google.com/patent/CN2845137Y/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN2845137Y/zh</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（Google Patents 网页本轮 curl 返回 503；CN201655605U、CN109585190A 用本轮从 patentimages 下载的原 PDF 附图核对，文字用上一轮保存的 Google Patents 页面文本核对；CN2845137Y 本轮经 WebFetch 打开 Google Patents 页面核对全文）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">门控开关</span><span class="chip">冰箱门开关</span><span class="chip">定位销</span><span class="chip">动簧片</span><span class="chip">扭簧复位</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/工业限位开关：在微动开关外面加防护壳和滚轮杠杆等致动器.html">工业限位开关：在微动开关外面加防护壳和滚轮杠杆等致动器</a></li><li><a href="../cases/脚踏开关：后铰轴踏板、独立防护罩与多级操作边界.html">脚踏开关：后铰轴踏板、独立防护罩与多级操作边界</a></li><li><a href="../cases/微波炉门三联联锁：第一、第二联锁断开供电，监控开关在门开时短接熔断保护.html">微波炉门三联联锁：第一、第二联锁断开供电，监控开关在门开时短接熔断保护</a></li><li><a href="../cases/滚筒洗衣机门联锁：门钩到位后电磁铁或热变形锁舌锁住，满足条件才释放.html">滚筒洗衣机门联锁：门钩到位后电磁铁或热变形锁舌锁住，满足条件才释放</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>蒙皮点阵一体化结构：卫星肼瓶支架的外蒙皮与内部点阵 · 结构设计案例库</title>
+  <meta name="description" content="蒙皮点阵结构把零件外表面做成连续薄蒙皮，内部填充点阵：蒙皮承担外形、局部刚度和封闭表面，点阵在内部传递载荷并减重，两者由激光选区熔化一次成形。铂力特的卫星肼瓶支架采用点阵+蒙皮整体方案，整体减重超过 60%，结构频率提升近 50%（南极熊）；航天器惯组梁的自支撑蒙皮点阵设计减重超过 40%（宇航总体技术）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>蒙皮点阵一体化结构：卫星肼瓶支架的外蒙皮与内部点阵</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>蒙皮点阵一体化结构：卫星肼瓶支架的外蒙皮与内部点阵</h1>
+      <p class="lede">蒙皮点阵结构把零件外表面做成连续薄蒙皮，内部填充点阵：蒙皮承担外形、局部刚度和封闭表面，点阵在内部传递载荷并减重，两者由激光选区熔化一次成形。铂力特的卫星肼瓶支架采用点阵+蒙皮整体方案，整体减重超过 60%，结构频率提升近 50%（南极熊）；航天器惯组梁的自支撑蒙皮点阵设计减重超过 40%（宇航总体技术）。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-skin-lattice-bracket-outer.png" alt="t29b-skin-lattice-bracket-outer.png"></figure>
+<p><em>图源：<a href="https://www.nanjixiong.com/thread-159747-1-1.html" target="_blank" rel="noopener noreferrer">南极熊《铂力特：金属 3D 打印点阵+蒙皮卫星结构》帖</a>（帖内图 2「点阵+蒙皮 肼瓶支架」附近配图）。支架外形为带弧面的壳体，外表面为蒙皮。</em></p>
+<figure><img src="../images/t29b-skin-lattice-bracket-cutaway.png" alt="t29b-skin-lattice-bracket-cutaway.png"></figure>
+<p><em>图源：同上。左侧剖开处可见内部点阵，右侧为带蒙皮的外表面，说明内部点阵与外部蒙皮共存。</em></p>
+<figure><img src="../images/t29b-skin-lattice-design-process.png" alt="t29b-skin-lattice-design-process.png"></figure>
+<p><em>图源：<a href="https://yhztjs.spacejournal.cn/cn/article/pdf/preview/yhztjs_20240603.pdf" target="_blank" rel="noopener noreferrer">《宇航总体技术》2024 年第 8 卷第 6 期《增材制造自支撑蒙皮点阵结构设计方法与应用研究》PDF</a>。图 4 为自支撑蒙皮点阵设计流程：离散设计域、曲面边界识别、胞元分类、填充设计域、布筋运算、蒙皮点阵结构；图 5 展示蒙皮点阵惯组梁及局部点阵。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从外表面到内部。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外）</td><td>外蒙皮：连续薄壁，构成零件外形</td><td>铝合金（南极熊）；AlSi10Mg（宇航总体技术）</td><td>惯组梁蒙皮厚度 2 mm</td><td>与内部点阵一体成形</td><td>宇航总体技术：抽壳后蒙皮厚度取 2 mm</td></tr><tr><td>L2</td><td>内部点阵：填充蒙皮内部</td><td>同上</td><td>惯组梁填充为体心立方（BCC）胞元；靠近装配区域的胞元尺寸 8 mm、杆径 3 mm、相对密度约 0.5</td><td>节点与蒙皮相连</td><td>宇航总体技术</td></tr><tr><td>L3</td><td>蒙皮附近的细化点阵：对蒙皮边界处胞元做八叉树细化，增加节点密度以支撑蒙皮</td><td>同上</td><td>来源未给出细化尺寸</td><td>与蒙皮和内部点阵相连</td><td>宇航总体技术</td></tr><tr><td>—</td><td>非设计区域：保留为实体，如安装接口</td><td>同上</td><td>来源未给出</td><td>一体成形</td><td>宇航总体技术</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;L1 外蒙皮（惯组梁 2 mm）&quot;] --&gt; B[&quot;L3 蒙皮附近细化点阵（自支撑）&quot;]
+  B --&gt; C[&quot;L2 内部点阵（BCC，分区变密度）&quot;]
+  D[&quot;安装接口等实体区&quot;] --- A
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>蒙皮点阵一体件</td><td>1</td><td>在保证刚度的情况下减重，并减少螺接、胶接和焊缝</td><td>铝合金</td><td>南极熊、宇航总体技术</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>以下为来源描述的设计与成形流程。</p></blockquote>
+<ol><li>对结构做拓扑优化，区分非设计实体区与设计区（宇航总体技术）。</li><li>对设计区抽壳，得到中空蒙皮（惯组梁为 2 mm），内部填充点阵。</li><li>按承载需要分区填充不同相对密度的点阵。</li><li>对蒙皮边界处的胞元做八叉树细化，使蒙皮在成形时得到支撑。</li><li>用外蒙皮中心曲面对点阵芯层裁剪，再与实体蒙皮合并。</li><li>激光选区熔化整体成形，减少支撑和连接结构（南极熊）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：外部载荷经蒙皮扩散，再由内部点阵杆件传递到安装实体区（推断，依据蒙皮与点阵的分工描述）。</li><li><strong>运动关系</strong>：无相对运动，静态承力结构。</li><li><strong>失效风险</strong>：胞元尺寸过大时，蒙皮表面局部刚度过低（宇航总体技术），因此在蒙皮附近细化胞元。点阵杆件细，成形方向和支撑会影响质量（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>肼瓶支架效果</td><td>整体减重超过 60%；整星结构质量占比降至 15% 以内；结构频率提升近 50%</td><td>南极熊</td></tr><tr><td>成形设备与尺寸</td><td>BLT-S600，最大成形尺寸 600 mm × 600 mm × 600 mm</td><td>南极熊</td></tr><tr><td>惯组梁蒙皮厚度</td><td>2 mm</td><td>宇航总体技术</td></tr><tr><td>惯组梁点阵</td><td>BCC；承载区胞元 8 mm、杆径 3 mm、相对密度约 0.5</td><td>宇航总体技术</td></tr><tr><td>惯组梁减重</td><td>超过 40%</td><td>宇航总体技术</td></tr><tr><td>自支撑</td><td>蒙皮边界胞元八叉树细化，提高成形质量</td><td>宇航总体技术</td></tr><tr><td>连接</td><td>整体制造减少螺接、胶接、焊缝数量，提高可靠性</td><td>南极熊</td></tr><tr><td>肼瓶支架蒙皮厚度、杆径</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>蒙皮提供连续外形和局部刚度，点阵减轻内部重量（宇航总体技术）。</li><li>一次成形减少连接件和焊缝（南极熊）。</li><li>可按载荷分区改变点阵密度（宇航总体技术）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>内部点阵复杂，有限元网格划分和计算代价大，论文采用均匀化和多尺度分析（宇航总体技术）。</li><li>封闭蒙皮内部若有残留粉末，排出路径来源未给出。</li><li>设计和参数选择依赖优化流程（宇航总体技术）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要封闭外形又要减重的承力件，可考虑「薄蒙皮 + 内部点阵」，而不是整体加筋。</li><li>蒙皮附近把胞元加密，远处用较大胞元，兼顾蒙皮支撑和减重。</li><li>承载区与非承载区分区设置点阵相对密度。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>库内按「蒙皮」「点阵」「晶格」检索没有同类案例。</li><li>与 <a href="../cases/SLS%20壁厚：过薄会过烧结增厚，过厚则积热翘曲（对照各家最小壁厚）.html">SLS 壁厚：过薄会过烧结增厚，过厚则积热翘曲（对照各家最小壁厚）</a> 相比：壁厚案例讨论最小壁厚与工艺限制；本案例讨论蒙皮与内部点阵的功能分工和分区填充。</li><li>与本轮 <a href="../cases/分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬.html">分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬</a> 相比：蒙皮点阵是金属承力结构，外部蒙皮封闭；晶格弹性垫是弹性体缓冲件，靠胞元变化分区软硬，没有承力蒙皮。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/SLS%20壁厚：过薄会过烧结增厚，过厚则积热翘曲（对照各家最小壁厚）.html">SLS 壁厚：过薄会过烧结增厚，过厚则积热翘曲（对照各家最小壁厚）</a></li><li><a href="../cases/金属增材制造液压歧管：提取流道网络后圆滑过渡，壳厚与永久支撑一体成形.html">金属增材制造液压歧管：提取流道网络后圆滑过渡，壳厚与永久支撑一体成形</a></li><li><a href="../cases/分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬.html">分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.nanjixiong.com/thread-159747-1-1.html" target="_blank" rel="noopener noreferrer">南极熊论坛帖（撰写单位：西安铂力特增材技术股份有限公司）</a>（中文）。2026-12-25 打开，核对点阵+蒙皮方案、BLT-S600、减重超过 60%、频率提升近 50%，并下载配图。</li><li>交叉来源：<a href="https://yhztjs.spacejournal.cn/cn/article/pdf/preview/yhztjs_20240603.pdf" target="_blank" rel="noopener noreferrer">《宇航总体技术》2024, 8(6)《增材制造自支撑蒙皮点阵结构设计方法与应用研究》</a>（中文）。2026-12-25 打开 PDF，核对蒙皮 2 mm、BCC、胞元 8 mm、杆径 3 mm、相对密度约 0.5、减重超过 40%、SLM、AlSi10Mg。</li><li>独立性：铂力特与《宇航总体技术》论文作者单位不同，视为 2 个独立机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>金属增材制造功能结构</li><li>点阵与蒙皮</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>卫星肼瓶支架（南极熊，铂力特）</li><li>航天器惯组梁（宇航总体技术）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>铝合金粉末（南极熊）</li><li>AlSi10Mg（宇航总体技术）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>激光选区熔化（南极熊：BLT-S600；宇航总体技术：SLM）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.nanjixiong.com/thread-159747-1-1.html" target="_blank" rel="noopener noreferrer">https://www.nanjixiong.com/thread-159747-1-1.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://yhztjs.spacejournal.cn/cn/article/pdf/preview/yhztjs_20240603.pdf" target="_blank" rel="noopener noreferrer">https://yhztjs.spacejournal.cn/cn/article/pdf/preview/yhztjs_20240603.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开南极熊帖子与宇航总体技术 PDF 核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">蒙皮点阵</span><span class="chip">点阵填充</span><span class="chip">卫星结构</span><span class="chip">轻量化</span><span class="chip">激光选区熔化</span><span class="chip">自支撑</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/SLS%20壁厚：过薄会过烧结增厚，过厚则积热翘曲（对照各家最小壁厚）.html">SLS 壁厚：过薄会过烧结增厚，过厚则积热翘曲（对照各家最小壁厚）</a></li><li><a href="../cases/金属增材制造液压歧管：提取流道网络后圆滑过渡，壳厚与永久支撑一体成形.html">金属增材制造液压歧管：提取流道网络后圆滑过渡，壳厚与永久支撑一体成形</a></li><li><a href="../cases/分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬.html">分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

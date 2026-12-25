@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印宝塔倒刺接头：软管越过尖棱后回缩，靠棱后台阶密封并防拔 · 结构设计案例库</title>
+  <meta name="description" content="宝塔接头是带一道或多道环脊的插管。软管被撑开越过脊顶，在脊后试图回到原来的内径，这一收缩既是密封，也几乎是全部夹持力。打印时要把脊后做成尖棱台阶，并按实际软管内径定尺寸（KapyCAD）。专利 CN219692559U 的宝塔头同样用倒刺式安装防止接头松动或脱落。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>打印宝塔倒刺接头：软管越过尖棱后回缩，靠棱后台阶密封并防拔</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>打印宝塔倒刺接头：软管越过尖棱后回缩，靠棱后台阶密封并防拔</h1>
+      <p class="lede">宝塔接头是带一道或多道环脊的插管。软管被撑开越过脊顶，在脊后试图回到原来的内径，这一收缩既是密封，也几乎是全部夹持力。打印时要把脊后做成尖棱台阶，并按实际软管内径定尺寸（KapyCAD）。专利 CN219692559U 的宝塔头同样用倒刺式安装防止接头松动或脱落。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-barb-section.png" alt="t29a-barb-section.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/hose-barbs-and-fluid-fittings" target="_blank" rel="noopener noreferrer">KapyCAD《Hose barbs and fluid fittings》</a>。半剖图标出导入斜面 α = 10–20°、脊顶、脊后台阶、脊间平段和卡箍位置。下图说明脊距过近时软管架空，以及内压会把软管抬离脊顶。</em></p>
+<figure><img src="../images/t29a-barb-orientation.png" alt="t29a-barb-orientation.png"></figure>
+<p><em>图源：同上。尖端朝上竖直打印可保留密封棱；平躺打印会使圆截面变椭圆，并让层间通道穿过密封线。</em></p>
+<figure><img src="../images/t29a-barb-patent.png" alt="t29a-barb-patent.png"></figure>
+<p><em>图源：<a href="https://patents.google.com/patent/CN219692559U/zh" target="_blank" rel="noopener noreferrer">Google Patents CN219692559U</a> 图3。宝塔头 2 上有多道朝后的倒刺剖面。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从接头根部沿轴向到插入软管的尖端。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（根部）</td><td>挡肩或六角</td><td>打印塑料</td><td>来源未给出具体高度</td><td>限制软管插入深度</td><td>KapyCAD</td></tr><tr><td>L2</td><td>光杆段</td><td>打印塑料</td><td>约等于软管内径</td><td>卡箍夹在这一段</td><td>KapyCAD</td></tr><tr><td>L3</td><td>倒刺脊</td><td>打印塑料</td><td>脊顶约为软管内径的 1.10–1.30 倍</td><td>软管越过脊顶后回缩</td><td>KapyCAD</td></tr><tr><td>L4（尖端）</td><td>导入尖端</td><td>打印塑料</td><td>斜面 α = 10–20°</td><td>引导软管套入</td><td>KapyCAD</td></tr><tr><td>外侧</td><td>软管</td><td>硅胶或塑料软管</td><td>按实际内径测量</td><td>回缩后抱住接头</td><td>KapyCAD</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  C[&quot;L1 根部挡肩&quot;] --&gt; S[&quot;L2 光杆，卡箍位置&quot;]
+  S --&gt; B[&quot;L3 倒刺脊与脊后台阶&quot;]
+  B --&gt; T[&quot;L4 导入尖端&quot;]
+  H[&quot;软管套在脊外&quot;] --&gt; B
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>打印宝塔接头</td><td>1</td><td>插入软管并形成密封棱</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>软管</td><td>1</td><td>越过脊顶后回缩</td><td>硅胶、PVC、PU、PE</td><td>KapyCAD</td></tr><tr><td>卡箍</td><td>需要时 1</td><td>夹在最后一道脊后面的光杆上</td><td>来源未给出</td><td>KapyCAD</td></tr><tr><td>宝塔头与接管端头</td><td>专利中一体</td><td>宝塔头插入软管内侧</td><td>来源未给出</td><td>CN219692559U</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>测量将要使用的软管内径，不要只按商品名称。4 mm 气管和 3/16 英寸气管内径分别是 4.0 mm 和 4.76 mm（KapyCAD）。</li><li>将软管套上导入尖端，沿斜面推过脊顶。</li><li>推到软管端部接近挡肩。</li><li>需要卡箍时，把卡箍装在最后一道脊后面的光杆上，不要压在脊顶上。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：软管被脊顶撑开，在脊后回缩并压在尖棱上。向外拉软管时，软管变细，抱得更紧；内压升高时，软管膨胀并可能离开脊顶，所以泄漏往往先于脱落（KapyCAD）。</li><li><strong>运动关系</strong>：装配后软管与接头不应相对滑出。拆卸通常需要把软管再次撑开或剪开，来源未给出拆卸力。</li><li><strong>失效风险</strong>：脊后圆角会让软管滑回。脊距太近时，软管从脊顶架到下一脊顶，只有最后一道起作用。卡箍压在脊顶上会把软管抬离密封棱（KapyCAD）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>脊顶直径</td><td>软管内径的 1.10–1.30 倍</td><td>KapyCAD</td></tr><tr><td>导入角</td><td>10–20°</td><td>KapyCAD</td></tr><tr><td>脊数</td><td>起点用 2 或 3 道；软硅胶一道也能密封</td><td>KapyCAD</td></tr><tr><td>脊间平段</td><td>至少为软管壁厚的 2 倍</td><td>KapyCAD</td></tr><tr><td>脊后形状</td><td>垂直于轴线的尖棱台阶，不要圆角</td><td>KapyCAD</td></tr><tr><td>卡箍位置</td><td>最后一道脊之后的光杆；光杆长度约为卡箍带宽加 2 mm</td><td>KapyCAD</td></tr><tr><td>打印方向</td><td>尖端朝上竖直打印，保留尖棱；平躺会破坏圆截面和密封线</td><td>KapyCAD</td></tr><tr><td>专利作用</td><td>倒刺式安装防止接头松动或脱落</td><td>CN219692559U</td></tr><tr><td>耐压</td><td>来源未给出打印接头的耐压值</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>零件少，软管自身的回缩同时承担密封和夹持（KapyCAD）。</li><li>多一道脊可在第一道密封有缺陷时作为备用密封线（KapyCAD）。</li><li>专利图能直接看到多道倒刺的轴向剖面。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>密封依赖脊后尖棱，打印层纹和方向会削弱这条棱（KapyCAD）。</li><li>反复插拔后软管可能不再回缩，需要卡箍（KapyCAD）。</li><li>不适合把普通气管快插的卡爪结构直接套用；本案例没有独立卡爪。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>宝塔接头按软管内径设计，并实测软管。</li><li>脊后保持尖棱，打印时让尖端朝上。</li><li>卡箍放在脊后光杆，不压脊顶。</li><li>脊间距至少留出软管壁厚两倍的平段，避免软管架空。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚.html">汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚</a> 相比：树形卡扣的倒刺穿过板孔后卡在板背；本案例的倒刺在软管内，靠软管回缩密封。</li><li>与 <a href="../cases/气动快插接头（SMC%20KQ2%20一类）：卡爪咬管、密封圈密封，按解锁套后拔出.html">气动快插接头（SMC KQ2 一类）：卡爪咬管、密封圈密封，按解锁套后拔出</a> 相比：快插用卡爪和密封圈；本案例没有卡爪，密封来自软管回缩。</li><li>与 <a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a> 相比：鲁尔靠锥面密封；本案例靠倒刺后的尖棱密封。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚.html">汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚</a></li><li><a href="../cases/气动快插接头（SMC%20KQ2%20一类）：卡爪咬管、密封圈密封，按解锁套后拔出.html">气动快插接头（SMC KQ2 一类）：卡爪咬管、密封圈密封，按解锁套后拔出</a></li><li><a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/hose-barbs-and-fluid-fittings" target="_blank" rel="noopener noreferrer">KapyCAD《Hose barbs and fluid fittings》</a>（英文，页面标注 Updated Nov 2026）。核对了脊顶比例、导入角、脊距、卡箍位置、打印方向和剖面图。</li><li>交叉来源：<a href="https://patents.google.com/patent/CN219692559U/zh" target="_blank" rel="noopener noreferrer">Google Patents CN219692559U《宝塔式冷藏软管接头结构》</a>（中文）。核对了倒刺式安装防止松动或脱落，以及图3的倒刺剖面。该专利不是 3D 打印专文，用来对照宝塔倒刺几何。</li><li>独立性：KapyCAD 与该专利申请人不是同一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>软管接头</li><li>倒刺</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>打印的软管接头，用于硅胶管、PVC 管等（KapyCAD）</li><li>冷藏系统软管端部的宝塔接头（CN219692559U）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>接头为打印塑料（KapyCAD）</li><li>软管为硅胶、PVC、PU、PE 等（KapyCAD）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印，倒刺尖棱受打印方向影响（KapyCAD）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/hose-barbs-and-fluid-fittings" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/hose-barbs-and-fluid-fittings</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://patents.google.com/patent/CN219692559U/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN219692559U/zh</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>部分核实（KapyCAD 已核对；专利依据本轮已下载文本和附图）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">宝塔接头</span><span class="chip">倒刺</span><span class="chip">软管</span><span class="chip">密封</span><span class="chip">防拔</span><span class="chip">打印方向</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚.html">汽车树形（杉树头）膨胀卡扣：杆上多圈倒刺插入光孔后回弹卡在板背，适配一段板厚</a></li><li><a href="../cases/气动快插接头（SMC%20KQ2%20一类）：卡爪咬管、密封圈密封，按解锁套后拔出.html">气动快插接头（SMC KQ2 一类）：卡爪咬管、密封圈密封，按解锁套后拔出</a></li><li><a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>正交平面弹簧（Orthoplanar spring）：单件平面弹簧沿板法向平动、几乎不旋转 · 结构设计案例库</title>
+  <meta name="description" content="Howell 等提出的正交平面弹簧是一块单件平面弹簧：基体与平台由柔性支腿连接，平台沿板法向平动，各支腿产生的非轴向力基本上互相抵消，因而几乎不发生相对旋转。它可从板材冲压或激光切出来，和平行板簧直线导轨（那是面内/侧向板簧平行四边形）不是同一机构。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>正交平面弹簧（Orthoplanar spring）：单件平面弹簧沿板法向平动、几乎不旋转</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>正交平面弹簧（Orthoplanar spring）：单件平面弹簧沿板法向平动、几乎不旋转</h1>
+      <p class="lede">Howell 等提出的正交平面弹簧是一块单件平面弹簧：基体与平台由柔性支腿连接，平台沿板法向平动，各支腿产生的非轴向力基本上互相抵消，因而几乎不发生相对旋转。它可从板材冲压或激光切出来，和平行板簧直线导轨（那是面内/侧向板簧平行四边形）不是同一机构。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/orthoplanar-spring-figs3-4.jpg" alt="orthoplanar-spring-figs3-4.jpg"></figure>
+<p><em>图源：<a href="https://patents.google.com/patent/US6983924B2/en" target="_blank" rel="noopener noreferrer">US6983924B2, Howell et al., “Compliant, ortho-planar, linear motion spring”</a> 说明书附图 Sheet 2，Fig. 3a/3b 与 Fig. 4a/4b；Fig. 3 给出平面态与法向挠曲后的平台、基体和折线形柔性段，Fig. 4 给出单段弯曲的几何关系</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿板的法向看，从外围基体经过柔性支腿到中心（或内侧）平台</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>基体（base）</td><td>专利未指定必须采用的牌号</td><td>与平台位于同一初始平面；具体板厚来源未给出通用值</td><td>作为固定参考</td><td>US6983924B2 摘要与 Detailed Description</td></tr><tr><td>L2</td><td>柔性连接结构（支腿/柔性段）</td><td>弹性板材，与基体、平台常为一体</td><td>可含「必要柔性段」与「非必要柔性段」、中间平台</td><td>两端与基体、平台一体，可冲压或切割</td><td>同上；附图中的 flexible segments</td></tr><tr><td>L3</td><td>平台（platform）</td><td>同上</td><td>沿垂直于基体表面和平台表面的轴向相对基体平动</td><td>与支腿一体</td><td>摘要：movable linearly ... along an axial direction perpendicular to both a base surface and a platform surface</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  BASE[&quot;L1 平面基体&quot;] --&gt; LEGS[&quot;L2 对称布置的柔性支腿，可含中间平台&quot;]
+  LEGS --&gt; PLAT[&quot;L3 平台：沿板法向平动，非轴向力之和近似为零&quot;]
+</pre>
+<p>和库内已有构型的差别：</p>
+<ul><li>平行板簧直线导轨与双平行四边形是把板簧立起来做面内（或侧向）平动，并用对称构型抵消寄生横向位移；正交平面弹簧的运动方向是板的法向，整个机构可以做成很薄的一片。</li><li>商品柔性导向微位移台常用平行板簧或复合柔性导向，行程沿导轨方向，不是这种可冲压的单件「纸片弹簧」。</li><li>活铰链是绕一条薄壁的面外转动，不是法向平动弹簧。</li></ul>
+<p>西电刘艳等把四条梯形变截面支腿按十字交叉方式布置在中心板四周，称为 QTOPS，并给出刚度公式，用来做压电振动能量收集，是同一类机构的后续变体，不是再一种平行板簧导轨。</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>基体</td><td>1</td><td>固定参考</td><td>专利未限定牌号</td><td>US6983924B2</td></tr><tr><td>柔性支腿</td><td>专利给出多种实施例；西电基本型为 4 条梯形腿</td><td>弯曲提供法向刚度和行程，并使非轴向力抵消</td><td>同上</td><td>专利附图；刘艳等第 2.1 节</td></tr><tr><td>平台</td><td>1；有的实施例还有中间平台</td><td>输出法向位移</td><td>同上</td><td>专利摘要与 Fig. 3</td></tr><tr><td>阀用实施例中的阀口与封堵件</td><td>专利作为应用例</td><td>用弹簧把封堵件偏置在阀口相对位置</td><td>来源未给出</td><td>摘要与阀控制器附图说明</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>基本型按单件平面构型设计：</p>
+<ol><li>在同一平面内布置基体、平台和连接支腿，保证各支腿对法向运动对称。</li><li>由板材冲切或激光切割成一体（专利强调可做得非常紧凑，且挠曲两端之间没有相对旋转）。</li><li>把基体固定到机架或阀体，平台连接载荷或封堵件。</li></ol>
+<blockquote><p>西电样件的具体加工步骤来源未在已读正文完整展开，不编造。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：法向载荷作用在平台上，经各柔性支腿传到基体。专利指出，连接结构弯曲时会产生沿轴向的回复力，同时产生的非轴向力基本上互相抵消，从而保持平台相对基体的姿态。</li><li><strong>运动关系</strong>：平台相对基体沿法向做直线运动，在工作段内几乎不旋转。西电基本型把四条梯形腿看成交叉梁-质量模型，在 L1=L2=L 时给出刚度 K = 4 E t³ a / (A L³) 其中 t、a、L 分别为梯形腿厚度、根部宽度和长度，A 是由顶部宽度 b 与根宽 a 之比决定的修正系数（文中给出了 A 的近似式）。</li><li><strong>失效风险</strong>：行程过大时柔性段应力超限或发生塑性（推断，专利未给通用许用应力）。西电文指出，等长矩形腿并非应力和频率的最优；用不等长、变截面腿可提高有效应力、降低谐振频率，更适合能量收集。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>运动特征</td><td>平台沿垂直于基体和平台表面的轴向平动；非轴向力基本上互相抵消，两端之间没有相对旋转</td><td>US6983924B2 摘要</td></tr><tr><td>结构组成</td><td>基体、平台、以及连在二者之间的弹性柔性连接结构；可含中间平台与必要/非必要柔性段</td><td>同上；附图 Fig. 3</td></tr><tr><td>加工</td><td>可由板材制成，结构紧凑</td><td>摘要</td></tr><tr><td>QTOPS 刚度</td><td>K = 4Et³a/(A L³)；A 由 b/a 决定</td><td>刘艳等式 (1)(2)</td></tr><tr><td>QTOPS 布置</td><td>四条梯形腿绕中心板交叉（decussate）布置；腿可分为长 L1 的竖向一对和长 L2 的纵向一对</td><td>刘艳等第 2.1 节</td></tr><tr><td>专利具体板厚、腿宽、额定行程、寿命</td><td>来源未给出可作为通用产品规格的单一数值（专利以权利要求和多实施例为主）</td><td>US6983924B2</td></tr><tr><td>西电样件的具体尺寸与测得频率</td><td>全文中有样件与试验，若某一表的数值在摘录中无法可靠辨认则写来源该处未作为清晰数字引用，不估算</td><td>刘艳等后半部分试验节</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>单件、可平面加工，厚度方向占用很小，适合空间受限的法向复位或能量收集。</li><li>设计得当时平台主要做平动，减少不需要的旋转。</li><li>支腿形状（矩形、梯形、不等长等）还可以用来调刚度、应力和频率。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>法向行程仍受板厚、腿长和材料弹性范围限制，不能当成大行程直线导轨。</li><li>姿态保持依赖于支腿对称；不对称会带来寄生转动（推断，并与西电文对非对称腿的讨论一致）。</li><li>专利本身几乎不给出一套可直接下料的标准尺寸，需要按载荷自己计算或试验。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要「很薄的一片里做法向弹性位移、还不愿平台旋转」时，优先考虑对称布置的正交平面弹簧，而不是立起来的平行板簧。</li><li>改腿的截面和长度（如梯形、不等长）可以同时动刚度和应力分布，适合把弹簧兼作能量收集或传感器弹性体。</li><li>检查项：各支腿是否对法向运动对称；非轴向力是否对消；平面态与最大挠曲态会不会互相干涉。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移.html">平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移</a>：面内/侧向板簧平动，不是板法向的单件平面弹簧。</li><li><a href="../cases/商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨.html">商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨</a>：精密台产品，导向构型与本单件弹簧不同。</li><li><a href="../cases/层合弹出扭转铰（LET%20Joint）：薄板窄梁扭转提供面外转动.html">层合弹出扭转铰（LET Joint）：薄板窄梁扭转提供面外转动</a>：同样常从薄板切出，但输出的是转动而不是法向平动。</li><li><a href="../cases/活动铰链（Living%20Hinge）：一体成型的柔性铰链.html">活动铰链（Living Hinge）：一体成型的柔性铰链</a>：薄壁转动铰，不是弹簧平台。</li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://patents.google.com/patent/US6983924B2/en" target="_blank" rel="noopener noreferrer">US6983924B2, Howell, Thomson, Briscoe, Parise 等, “Compliant, ortho-planar, linear motion spring”</a>（授权日 2006-01-10，受让人 Brigham Young University；优先权 2000-04-26）</li><li>补充来源：<a href="https://www.mdpi.com/1996-1073/13/22/5919" target="_blank" rel="noopener noreferrer">Liu, Mo, Shang, Wang, Wang, Yang, “Quad-Trapezoidal-Leg Orthoplanar Spring with Piezoelectric Plate…,” Energies 2020, 13, 5919</a>（2020-11-13，西安电子科技大学等）</li><li>核实：2026-12-04 已下载专利 PDF 与西电全文，核对了基体-支腿-平台运动关系、QTOPS 刚度公式。BYU ScholarsArchive 上的 Parise/Howell 原文遇到验证码，未当作已打开来源。欧拉螺线正交平面弹簧（Machines 2024）已打开，因作者同属 BYU，只作同团队变体线索，不计入独立机构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>柔顺机构</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>阀用复位弹簧、压电振动能量收集器、紧凑法向位移弹簧</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>可从板材制成；具体牌号专利未限定。西电样件材料来源未在已打开正文中给出通用产品牌号</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>冲压或激光切割等平面加工（专利强调可由板材制成）；具体工艺依实施例</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>Google Patents</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://patents.google.com/patent/US6983924B2/en" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/US6983924B2/en</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://mdpi-res.com/d_attachment/energies/energies-13-05919/article_deploy/energies-13-05919-v2.pdf?version=1605500000" target="_blank" rel="noopener noreferrer">https://mdpi-res.com/d_attachment/energies/energies-13-05919/article_deploy/energies-13-05919-v2.pdf?version=1605500000</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已下载并打开 US6983924B2 专利 PDF 与 Google Patents 页；以及西安电子科技大学刘艳等 Energies 2020 年四梯形腿正交平面弹簧全文 PDF。BYU 学者库原文被 Cloudflare 拦截，改用同一发明的专利作为第一机构来源；西电论文为独立第二机构。MDPI 欧拉螺线正交平面弹簧全文已打开，但作者同属 BYU/Howell 团队，不计入第二机构。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">正交平面弹簧</span><span class="chip">orthoplanar</span><span class="chip">法向平动</span><span class="chip">单件柔顺机构</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移.html">平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移</a></li><li><a href="../cases/商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨.html">商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨</a></li><li><a href="../cases/层合弹出扭转铰（LET%20Joint）：薄板窄梁扭转提供面外转动.html">层合弹出扭转铰（LET Joint）：薄板窄梁扭转提供面外转动</a></li><li><a href="../cases/活动铰链（Living%20Hinge）：一体成型的柔性铰链.html">活动铰链（Living Hinge）：一体成型的柔性铰链</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

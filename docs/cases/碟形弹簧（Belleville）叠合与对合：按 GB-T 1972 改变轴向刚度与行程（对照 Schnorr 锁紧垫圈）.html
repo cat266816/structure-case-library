@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>碟形弹簧（Belleville）叠合与对合：按 GB-T 1972 改变轴向刚度与行程（对照 Schnorr 锁紧垫圈） · 结构设计案例库</title>
+  <meta name="description" content="碟形弹簧是锥形碟片做成的轴向弹性件，可同向叠合以增大载荷、相向对合以增大行程，也可两者复合；几何和特性按 GB/T 1972（对应 DIN 2093 体系）设计。它和 Schnorr 锯齿碟形锁紧垫圈不是同一零件：后者重点是锯齿咬合防松，不能把锁紧垫圈或 DIN 6796 碟形垫片的参数当成行程碟簧来用。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>碟形弹簧（Belleville）叠合与对合：按 GB-T 1972 改变轴向刚度与行程（对照 Schnorr 锁紧垫圈）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>碟形弹簧（Belleville）叠合与对合：按 GB-T 1972 改变轴向刚度与行程（对照 Schnorr 锁紧垫圈）</h1>
+      <p class="lede">碟形弹簧是锥形碟片做成的轴向弹性件，可同向叠合以增大载荷、相向对合以增大行程，也可两者复合；几何和特性按 GB/T 1972（对应 DIN 2093 体系）设计。它和 Schnorr 锯齿碟形锁紧垫圈不是同一零件：后者重点是锯齿咬合防松，不能把锁紧垫圈或 DIN 6796 碟形垫片的参数当成行程碟簧来用。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/belleville-disc-spring-jlcfa-section.jpg" alt="belleville-disc-spring-jlcfa-section.jpg"></figure>
+<p><em>图源：<a href="https://www.jlcfa.com/mcbook/11076-2.htm" target="_blank" rel="noopener noreferrer">嘉立创 FA 机械设计手册《碟簧（普通碟簧）的分类及系列》</a> 文中「单个碟簧及计算应力的截面位置」；（a）无支承面，（b）有支承面，标出外径 D、自由高度 H0、与压平行程相关的 h0，以及应力计算点</em></p>
+<figure><img src="../images/belleville-disc-spring-jlcfa-stacking.jpg" alt="belleville-disc-spring-jlcfa-stacking.jpg"></figure>
+<p><em>图源：<a href="https://www.jlcfa.com/mcbook/11081-2.htm" target="_blank" rel="noopener noreferrer">同一手册《组合碟形弹簧的计算公式》</a> 表 1 中的三类典型组合及其特性曲线示意：上为叠合（载荷变大、行程仍为单片），中为对合（行程相加、载荷仍为单片），下为叠合与对合组成的复合组合</em></p>
+<figure><img src="../images/belleville-disc-spring-bauer-stacks.jpg" alt="belleville-disc-spring-bauer-stacks.jpg"></figure>
+<p><em>图源：<a href="https://promshop.info/cataloguespdf/christian_bauer/3_theory_and_practice.pdf" target="_blank" rel="noopener noreferrer">Christian Bauer, Theory and Practice 第 2.6 节 Disc spring stacks</a> 图 8–10；交替（对合）、平行叠合以及「平行叠合组再对合」的载荷与行程公式。已裁去转载页页眉中的经销商联络信息</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<p>嘉立创 FA 手册（依据 GB/T 1972—2005）把普通碟形弹簧写成已标准化的锥形碟片：按厚度分为无支承面和有支承面；又按工艺分为 1、2、3 三类。类别 1：无支承面，t＜1.25 mm，冷冲成形，边缘倒圆角。类别 2：t＝1.25–6.0 mm，切削或精冲后再冷成形或热成形，边缘倒圆。类别 3：有支承面，t＞6.0–16.0 mm，冷成形或热成形并加工所有表面，边缘倒圆。第 3 类表中的厚度还给出减薄后的 t&#x27;。</p>
+<p>同一标准按 D/t 和 h0/t 分成 A、B、C 三个系列（计算用 E＝206000 MPa，μ＝0.3）：A 系列 D/t≈18、h0/t≈0.40；B 系列 D/t≈28、h0/t≈0.75；C 系列 D/t≈40、h0/t≈1.3。</p>
+<p>单片往往不能满足载荷或变形，所以要把若干同规格碟簧按不同方式组合。手册表 1 给出（P、f、H0 为单片的载荷、变形量和自由高度；t 为厚度）：</p>
+<ul><li>叠合组合（n 个同方向、同规格）：Pz＝nP，fz＝f，Hz＝H0+(n−1)δ（该表此处用 δ 表示厚度）</li><li>对合组合（i 个相向、同规格）：Pz＝P，fz＝if，Hz＝iH0</li><li>复合组合（叠合与对合一起用）：Pz＝nP，fz＝if，Hz＝i[H0+(n−1)t]</li></ul>
+<p>Christian Bauer 手册第 2.6 节用另一套符号给出相同关系：对合 i 片时 Fges＝F、Sges＝i·s、L0＝i·l0；平行叠合 n 片时 Fges＝n·F、Sges＝s、L0＝l0+(n−1)·t；由 n 片叠合组再对合成 i 组时，Fges＝n·F、Sges＝i·s、L0＝i·[l0+(n−1)·t]。两份手册一致。Bauer 还写明：上述公式未计入摩擦；对合层数 i＞1 时，摩擦会使各片变形分配越来越不均匀；h0/t＞1.3（或有支承面时的相应比值＞1.3）的碟簧尤其明显，不建议再拿去叠成柱。</p>
+<p>摩擦方面，嘉立创手册指出：叠合时摩擦力在接触面和承载边缘，加载使负荷偏大、卸载使负荷偏小；对合时各片变形量将依次递减。组合片数不宜过多，应尽量用较大直径、较少片数。手册表 2 给出摩擦因数范围，例如 A 系列锥面间 fM＝0.005–0.03，边缘 fR＝0.03–0.05。</p>
+<p>必须和库内 Schnorr 锯齿碟形锁紧垫圈区分：Schnorr 产品借用了碟簧的锥形，但截面和两侧锯齿是为螺栓防松设计的，试验和选型也不按 GB/T 1972 行程碟簧来做。Bauer 文本同样把 DIN 2093 碟簧与 DIN 6796 紧固用碟形垫圈分开列出。不能把锁紧垫圈的规格抄到本篇的 A/B/C 系列表上。</p>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿轴线，从支承座到加载端</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>单片碟簧</td><td>锥形碟片</td><td>按 GB/T 1972 选用；计算用 E＝206000 MPa，μ＝0.3</td><td>系列 A/B/C 的 D/t、h0/t 见上文</td><td>内、外缘承力</td><td>嘉立创手册分类页</td></tr><tr><td>叠合柱</td><td>n 片同向</td><td>同规格</td><td>自由高度 Hz＝H0+(n−1)t（或 δ）</td><td>导向心轴或外套对中</td><td>组合计算公式；Bauer 2.6</td></tr><tr><td>对合柱</td><td>i 片相向</td><td>同规格</td><td>Hz＝iH0</td><td>同上</td><td>同上</td></tr><tr><td>复合柱</td><td>i 组、每组 n 片</td><td>同规格</td><td>Hz＝i[H0+(n−1)t]</td><td>同上</td><td>同上</td></tr></tbody></table></div>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;按载荷和行程选 A/B/C 系列单片&quot;] --&gt; B{&quot;如何组合&quot;}
+  B --&gt;|要更大载荷| C[&quot;同向叠合 n 片：载荷约 n 倍，行程仍为单片&quot;]
+  B --&gt;|要更大行程| D[&quot;相向对合 i 片：行程约 i 倍，载荷仍为单片&quot;]
+  B --&gt;|两者都要| E[&quot;复合：Pz约 nP，fz约 if&quot;]
+  C --&gt; F[&quot;计入摩擦：加载偏硬、卸载偏软；片数不宜过多&quot;]
+  D --&gt; F
+  E --&gt; F
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>碟形弹簧片</td><td>按组合计算的 n、i</td><td>轴向储能</td><td>按标准选用</td><td>GB/T 1972—2005 手册页</td></tr><tr><td>导向件（心轴或套）</td><td>来源未强制规定件数</td><td>对中，减轻偏载</td><td>来源未给出</td><td>Bauer 提到对中布置</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按所需载荷、行程和空间，选定系列（A 偏刚、C 偏柔）和单片尺寸，再决定叠合、对合或复合。</li><li>有支承面与无支承面不可混用同一套未核对的尺寸表；第 3 类要用表中的 t&#x27;。</li><li>按选定方向叠放，并用导向结构对中。</li><li>不要用 Schnorr 锯齿锁紧垫圈或 DIN 6796 碟形垫片去替代按 GB/T 1972 或 DIN 2093 计算的行程碟簧柱。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：轴向载荷经碟片内、外缘进入锥壳，碟片被压扁，把轴向位移存成弯曲和薄膜应力。</li><li><strong>运动关系</strong>：工作中主要是轴向弹性变形；叠合面会有相对滑移并带来摩擦。</li><li><strong>失效风险</strong>：片数过多时冲击载荷在各片上递减，变形也不均匀（嘉立创手册）；h0/t 过大时更不适合再叠（Bauer）。具体疲劳寿命次数，来源未在已打开页给出通用数字，不编造。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>标准</td><td>手册采用 GB/T 1972—2005；Bauer 对应 DIN 2093</td><td>两手册</td></tr><tr><td>A/B/C 系列</td><td>D/t约 18/28/40，h0/t约 0.40/0.75/1.3</td><td>嘉立创分类页</td></tr><tr><td>计算用弹性常数</td><td>E＝206000 MPa，μ＝0.3</td><td>嘉立创分类页</td></tr><tr><td>叠合</td><td>Pz＝nP，fz＝f，Hz＝H0+(n−1)t</td><td>嘉立创；Bauer</td></tr><tr><td>对合</td><td>Pz＝P，fz＝if，Hz＝iH0</td><td>同上</td></tr><tr><td>复合</td><td>Pz＝nP，fz＝if，Hz＝i[H0+(n−1)t]</td><td>同上</td></tr><tr><td>类别与厚度</td><td>1：t＜1.25 mm 无支承面；2：1.25–6.0 mm；3：＞6.0–16.0 mm 有支承面</td><td>嘉立创分类页</td></tr><tr><td>与锁紧垫圈</td><td>不是 Schnorr 锯齿垫圈，也不是 DIN 6796 碟形垫片</td><td>对照 Bauer 分列；对照库内 Schnorr 篇</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>很小的轴向空间就能给出很大载荷；改变叠合或对合方式即可调刚度和行程，不必立刻改模具。</li><li>已有国家标准尺寸系列，便于选型。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>特性受摩擦影响，加载和卸载曲线不重合。</li><li>片数多了以后变形和冲击分配不均，不能靠无限制加片来凑行程、凑载荷。</li><li>和螺栓防松垫圈外形相近，容易用错。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先写清目标是「行程弹簧」还是「螺栓防松垫圈」，再选标准：GB/T 1972 或 DIN 2093 对前者，锯齿锁紧垫圈或 DIN 6796 对后者。</li><li>调载荷优先考虑叠合，调行程优先考虑对合，不要把两种公式用反。</li><li>组合设计要给摩擦留余量，并限制叠层数；需要精确总高时，有支承面片要用 t&#x27;。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/Schnorr%20锯齿碟形锁紧垫圈：锥面提供轴向弹性，两侧锯齿形成机械咬合.html">Schnorr 锯齿碟形锁紧垫圈：锥面提供轴向弹性，两侧锯齿形成机械咬合</a>：外形也是锥碟，但用途是保持螺栓预紧并靠锯齿咬合防松，不是按碟簧标准做行程弹簧，参数不能互抄。</li><li><a href="../cases/开口弹簧垫圈防松失效（反面案例）：压平后在横向振动中几乎无效.html">开口弹簧垫圈防松失效（反面案例）：压平后在横向振动中几乎无效</a>：开口垫圈也常被误当成弹垫万能，与碟簧柱不是同一零件。</li><li><a href="../cases/金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂.html">金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂</a>：螺旋压缩弹簧靠圈料扭转，行程和刚度特性与碟簧叠合完全不同。</li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.jlcfa.com/mcbook/11076-2.htm" target="_blank" rel="noopener noreferrer">嘉立创 FA 机械设计手册《碟簧（普通碟簧）的分类及系列》</a>（依据 GB/T 1972—2005。中文主来源。同手册续页：<a href="https://www.jlcfa.com/mcbook/11081-2.htm" target="_blank" rel="noopener noreferrer">组合碟形弹簧的计算公式</a>、<a href="https://www.jlcfa.com/mcbook/11079.htm" target="_blank" rel="noopener noreferrer">单片碟形弹簧的计算公式</a>。页面本身未另印手册出版年，打开日期 2026-12-04）</li><li>补充来源：<a href="https://promshop.info/cataloguespdf/christian_bauer/3_theory_and_practice.pdf" target="_blank" rel="noopener noreferrer">Christian Bauer, Theory and Practice，第 2.6 节 Disc spring stacks</a>（独立第二机构；DIN 2093 碟簧与 DIN 6796 紧固碟垫分列。配图已去掉转载页页眉中的经销商电话和邮箱）</li><li>核实：2026-12-04 打开上述手册页并下载 Bauer PDF。江苏三众公司页含联系电话与个人邮箱，正文不引用其联络信息，也不把它的未核对刚度区间抄进参数表。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>柔顺机构</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>需要大载荷、短行程轴向弹性的机械预紧、缓冲与补偿（按碟簧标准选用）</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>手册按 GB/T 1972—2005 给出 E＝206000 MPa、μ＝0.3 的计算用值；具体牌号以所选标准件为准</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>按厚度分 1、2、3 类：冷冲或冷/热成形，边缘倒圆；第 3 类有支承面并加工全部表面</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.jlcfa.com/mcbook/11076-2.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/11076-2.htm</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.jlcfa.com/mcbook/11081-2.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/11081-2.htm</a></li><li><a class="source-link" href="https://www.jlcfa.com/mcbook/11079.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/11079.htm</a></li><li><a class="source-link" href="https://promshop.info/cataloguespdf/christian_bauer/3_theory_and_practice.pdf" target="_blank" rel="noopener noreferrer">https://promshop.info/cataloguespdf/christian_bauer/3_theory_and_practice.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（打开嘉立创 FA 机械设计手册：GB/T 1972—2005 的无/有支承面、1–3 类工艺、A/B/C 系列 D/t 与 h0/t、叠合/对合/复合公式及摩擦说明；打开 Christian Bauer《Theory and Practice》第 2.6 节叠合公式，并明确区分 DIN 2093 碟簧与 DIN 6796 紧固用碟形垫圈。两机构相互独立。未把 Schnorr 锯齿锁紧垫圈的参数抄到碟簧上。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">碟形弹簧</span><span class="chip">Belleville</span><span class="chip">GB/T 1972</span><span class="chip">叠合</span><span class="chip">对合</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/Schnorr%20锯齿碟形锁紧垫圈：锥面提供轴向弹性，两侧锯齿形成机械咬合.html">Schnorr 锯齿碟形锁紧垫圈：锥面提供轴向弹性，两侧锯齿形成机械咬合</a></li><li><a href="../cases/开口弹簧垫圈防松失效（反面案例）：压平后在横向振动中几乎无效.html">开口弹簧垫圈防松失效（反面案例）：压平后在横向振动中几乎无效</a></li><li><a href="../cases/金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂.html">金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

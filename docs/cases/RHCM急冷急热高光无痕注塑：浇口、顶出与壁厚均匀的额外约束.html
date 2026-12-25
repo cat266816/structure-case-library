@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RHCM急冷急热高光无痕注塑：浇口、顶出与壁厚均匀的额外约束 · 结构设计案例库</title>
+  <meta name="description" content="RHCM（急冷急热/变模温）在充填前把型腔迅速加热到树脂热变形温度以上，保压后再急速冷却，用来消除熔接痕、流痕和浮纤并复制高光型腔；因此浇口更宜用带封针的热流道做分时进胶或开较大浇口，壁厚和筋更要防缩，高光 A 面上的任何顶针或浇口印都会被直接看见。本篇不重复普通侧浇口、潜伏浇口、点浇口的定义，也不再写「要不要喷涂」的成本比较。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>RHCM急冷急热高光无痕注塑：浇口、顶出与壁厚均匀的额外约束</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>RHCM急冷急热高光无痕注塑：浇口、顶出与壁厚均匀的额外约束</h1>
+      <p class="lede">RHCM（急冷急热/变模温）在充填前把型腔迅速加热到树脂热变形温度以上，保压后再急速冷却，用来消除熔接痕、流痕和浮纤并复制高光型腔；因此浇口更宜用带封针的热流道做分时进胶或开较大浇口，壁厚和筋更要防缩，高光 A 面上的任何顶针或浇口印都会被直接看见。本篇不重复普通侧浇口、潜伏浇口、点浇口的定义，也不再写「要不要喷涂」的成本比较。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/kenddg-rhcm-fiber-float.jpg" alt="kenddg-rhcm-fiber-float.jpg"></figure>
+<p><em>图源：<a href="https://kenddg.tw/rhcm-process/" target="_blank" rel="noopener noreferrer">Ken’s Blog《急冷急熱(RHCM)控制技術》</a>（已打开页面插图）；对照未使用与使用 RHCM 时，带孔外观面在孔缘的浮纤/熔合痕迹差异</em></p>
+<figure><img src="../images/kenddg-rhcm-process-flow.jpg" alt="kenddg-rhcm-process-flow.jpg"></figure>
+<p><em>图源：同上页产品对照图；未使用 RHCM 与使用 RHCM 的同一类穿孔外观件，用于说明变模温对表面品质的影响</em></p>
+<figure><img src="../images/kenddg-rhcm-mold-channels.jpg" alt="kenddg-rhcm-mold-channels.jpg"></figure>
+<p><em>图源：同上页模具插图；RHCM 模具需布置可靠的加热/冷却回路，并对型腔抛光和分型配合提出更高要求</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；CMPE 与 Kenddg 给出的加热温度区间并不完全相同，按来源分列，不折中。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿模具型腔法向，从高光 A 面（定模侧镜面）到塑件本体再到顶出侧</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件/特征</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外观 A 面）</td><td>复制型腔镜面的高光表面</td><td>高光用塑料（见材料）</td><td>来源未给出单独的「高光皮」厚度；型腔表面 CMPE 写一般为镜面 2 级或更高</td><td>一体注塑</td><td>CMPE「一、原理」第 2 点</td></tr><tr><td>L2</td><td>塑件主壁与筋、柱</td><td>同上</td><td>普通件筋厚不超过主壁 0.6 倍常可不显缩；CMPE 写高光件这样仍不够，须把筋做得更严，螺丝柱做火山口式斜顶。原文在「远远不够」之后写「减小到不超过主体胶位厚度的 1 倍」，与前句 0.6 倍在数字上不一致，本篇照录、不自行改写</td><td>一体</td><td>CMPE「九、对产品的要求」</td></tr><tr><td>L3（浇注系统）</td><td>热流道喷嘴（各带封针）与浇口</td><td>模具热流道</td><td>水加热模要把浇口开得大一些，并尽量缩短浇口的长、深、宽；优先单浇口，除非流动比超过极限</td><td>模具系统</td><td>CMPE「一、原理」第 3 点与「五、浇口设计」</td></tr><tr><td>L4（模具温度系统）</td><td>蒸气/热水或电热棒 + 冷却水路</td><td>模具钢材需耐抛光、耐热疲劳（Kenddg、CMPE 各有材料举例）</td><td>CMPE：水道孔径常用 5–6 mm，水道一侧离产品面一般 5–6 mm，平行水道中心距举例 15 mm；电热棒离产品面 5 mm 等。Kenddg：要在保证强度刚度的前提下布置加热冷却回路</td><td>模具结构</td><td>CMPE「三、水道」「八、电热棒」；Kenddg 5.2 节</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Heat[&quot;充填前：型腔快速升温&quot;] --&gt; Fill[&quot;熔体在高温型腔中充填、熔接痕易融合&quot;]
+  Fill --&gt; Pack[&quot;保压&quot;]
+  Pack --&gt; Cool[&quot;改通冷却水，型腔迅速降温&quot;]
+  Cool --&gt; Part[&quot;开模顶出：高光面已复制型腔，通常不再喷涂&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件/特征</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>高光塑件</td><td>1</td><td>外观件，CMPE 称可直接装机、不必再做表面处理</td><td>ABS 等，见上</td><td>CMPE；Kenddg</td></tr><tr><td>带封针的热流道喷嘴</td><td>多个（CMPE：热喷嘴较多，每个必须带封针并有独立气道）</td><td>分时进胶，控制甚至消除熔接痕</td><td>热流道系统</td><td>CMPE 原理第 3 点</td></tr><tr><td>加热/冷却回路</td><td>按模</td><td>实现急热急冷</td><td>不锈钢管等（CMPE 提到管件材料用不锈钢管）</td><td>CMPE；Kenddg</td></tr><tr><td>定模侧隔热板</td><td>常用</td><td>减少热量散失</td><td>来源未给出材料牌号；CMPE 还写镶芯与模框间单面约 1 mm 间隙及隔热材料</td><td>CMPE「一」与「四、隔热系统」</td></tr><tr><td>火山口式斜顶（螺丝柱处）</td><td>按柱</td><td>减肉防缩，又把顶出放在非高光面的功能结构上</td><td>模具侧斜顶</td><td>CMPE「九」</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>一体注塑，无塑件装配步骤。与本结构相关的成形逻辑：</p>
+<ol><li>闭模后先把型腔快速升温：Kenddg 写通入高温蒸气，瞬间升至 100–150℃（或更高）；CMPE 写工作时模温要求较高，一般为 80–130℃ 左右，定模侧常加隔热板。</li><li>在模腔表面高于树脂热变形温度（Kenddg 明确写到 HDT 以上）后注射充填，并在较高模温下保压，以消除熔接线、流痕和内应力（两家均写到）。</li><li>转入冷却：两家都写改用冷却水，使模具表面迅速降到 60–70℃（Kenddg 写或更低）。</li><li>开模顶出。CMPE 未单列「A 面禁止顶针」条文，但写高光件可直接装机、表面稍有缺陷就会被发现；结合已有「注塑顶针布置与顶白」篇的「避开外观面」，<strong>推断</strong>高光 A 面不应落顶针，顶出应转移到筋、柱或斜顶（CMPE 对螺丝柱要求火山口式斜顶）。</li><li>来源未给出具体顶出速度或保压数值。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：使用阶段就是普通壳体受力；本篇约束主要在成形收缩。筋、柱局部过厚会在高光面显缩，比普通件更不容错（CMPE 第九节）。</li><li><strong>运动关系</strong>：塑件相对模具只有顶出。模具本身则在每一模经历大幅度温度循环，Kenddg 强调材料易热疲劳、型腔可能龟裂。</li><li><strong>失效风险</strong>：浇口过小 → 短射、缩陷、熔接线，收缩也增大；浇口过大 → 浇口周围残余应力、变形或破裂，且去浇口困难（CMPE 第五节）。多浇口易产生熔接痕。水道离型面太远升温慢，太近伤强度（CMPE：一般 5–6 mm）。抛光不足或型腔腐蚀、积水则做不出高光（Kenddg 5.1）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>加热/冷却窗口</td><td>Kenddg：约 100–150℃（或更高）→ 60–70℃（或更低）。CMPE：约 80–130℃ → 60–70℃。两套不折中</td><td>Kenddg 第 2 节；CMPE「一、原理」</td></tr><tr><td>高光型腔</td><td>一般为镜面 2 级或更高；制品可直接装机</td><td>CMPE</td></tr><tr><td>浇口策略</td><td>热喷嘴须带封针，独立气道，电磁阀+时间继电器分时进胶。水加热模浇口要开得更大，并尽量缩短长、深、宽；最好单浇口</td><td>CMPE「一」第 3 点、「五」</td></tr><tr><td>产品筋与柱</td><td>普通件筋厚 ≤0.6 倍主壁往往不明显缩；高光件要求更严。螺丝柱须做火山口式斜顶。原文「不超过主体胶位厚度的 1 倍」与前句并存，不改写</td><td>CMPE「九」</td></tr><tr><td>适用材料</td><td>Kenddg：ABS、PS、PC、PMMA、PC/ABS 等，尤其含玻纤的增强料（为解决浮纤）。CMPE：ABS+PMMA、ABS+PC、PMMA、ASA；常用高光 ABS</td><td>Kenddg 第 6 节；CMPE「十」</td></tr><tr><td>水路/加热布置</td><td>水道孔径 5–6 mm，离产品面 5–6 mm，平行中心距举例 15 mm 等；电热棒直径装配相关尺寸 CMPE 有 4.92/5 mm 的配合说明</td><td>CMPE「三」「八」</td></tr><tr><td>顶针</td><td>来源未给出「A 面不得落顶针」的专门条文；由「直接装机、缺陷可见」<strong>推断</strong>顶针须避开高光面</td><td>推断；对照已有顶针篇</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>能显著减轻熔接痕、流痕和浮纤，复制高光型腔，后续往往不必再喷高光漆（Kenddg、CMPE 均写到这一效果，本篇不展开成本账）。</li><li>带封针的顺序阀浇口可以把熔接位置做成可控，甚至消除可见熔接痕。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>模具要承受周期性急热急冷，材料、抛光、水路和隔热都比普通模复杂，周期与模具成本上升。</li><li>对壁厚均匀、筋厚和柱的减肉比普通件更严，结构稍厚就会在 A 面显出来。</li><li>浇口和顶出的可放位置被高光面进一步压缩。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>立项用 RHCM 时，先在结构上把筋收薄、柱做火山口，再谈「免喷涂高光」；不要用普通件 0.6 倍筋厚的习惯直接出高光件。</li><li>外观面的熔接痕优先用带封针的顺序阀、单浇口或更大浇口去疏导，而不是只靠提高注射速度。</li><li>出图时把顶针、斜顶、浇口全部标在非 A 面，并给加热/冷却管路留出 CMPE 所说的离型面距离。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照「注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口…」：那篇讲三种常规浇口的痕迹和对面结构；本篇假定已理解那些类型，只写 RHCM/高光多出来的约束——热喷嘴带封针、分时进胶、水加热模宜加大浇口。</li><li>对照「注塑顶针布置与顶白」：通用规则已是避开外观面；高光件因为不再靠喷涂遮丑，这一条更硬。来源未写死禁止条文，本篇用「推断」标出。</li><li>对照「免喷涂材料 vs 喷涂」：那篇是成本与良率选择；本篇只写高光成形对结构的约束，不讨论要不要喷涂。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响.html">注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响</a></li><li><a href="../cases/注塑顶针布置与顶白：顶在筋柱刚性区，避开外观面并消除真空吸附.html">注塑顶针布置与顶白：顶在筋柱刚性区，避开外观面并消除真空吸附</a></li><li><a href="../cases/免喷涂材料%20vs%20喷涂：成本、良率与三条硬边界.html">免喷涂材料 vs 喷涂：成本、良率与三条硬边界</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.cmpe360.com/p/13228" target="_blank" rel="noopener noreferrer">【干货】高光无痕注塑模具设计要点和模具抛光保养</a>（2017-08-08，CMPE/艾邦转载，文末来源「注塑天下」；已打开「十一大要素」中原理、水道、浇口、产品要求等节。后半抛光工艺与会议广告未作为本篇参数来源）</li><li>补充：<a href="https://kenddg.tw/rhcm-process/" target="_blank" rel="noopener noreferrer">急冷急熱(RHCM)控制技術</a>（Ken’s Blog，已打开第 1–6 节及插图；文中另列的 Moldex3D 链接本次未打开，不引用其未核参数）</li><li>核实：2026-12-04 打开上述两页。hoorenwell 2632 本次打开失败，不引用。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>高光与变模温注塑</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>家电与消费电子高光外壳</li><li>需消除熔接痕或浮纤、希望少喷涂的外观件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>ABS、PS、PC、PMMA、PC/ABS 等（Kenddg）；常用高光料还有 ABS+PMMA、ABS+PC、ASA（CMPE/注塑天下）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>RHCM / 急冷急热 / 变模温高光注塑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.cmpe360.com/p/13228" target="_blank" rel="noopener noreferrer">https://www.cmpe360.com/p/13228</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://kenddg.tw/rhcm-process/" target="_blank" rel="noopener noreferrer">https://kenddg.tw/rhcm-process/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已打开 CMPE/艾邦 2017-08-08《高光无痕注塑模具设计要点和模具抛光保养》，文末标明来源「注塑天下」：模温约 80–130℃、保压后冷至 60–70℃、热喷嘴须带封针并可分时进胶、水加热模宜用较大浇口、高光件缩水更敏感、螺丝柱须做火山口式斜顶；已打开 Ken’s Blog《急冷急熱(RHCM)控制技術》：蒸气把模腔升至约 100–150℃（或更高），保压后冷至 60–70℃（或更低），以及模具材料、加热冷却回路与适用材料。未引用本次打开失败的 hoorenwell 页。对照已有浇口类型通论与顶针通论，本篇只写高光/RHCM 多出来的约束。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">RHCM</span><span class="chip">急冷急热</span><span class="chip">高光无痕</span><span class="chip">阀浇口</span><span class="chip">中文来源</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响.html">注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响</a></li><li><a href="../cases/注塑顶针布置与顶白：顶在筋柱刚性区，避开外观面并消除真空吸附.html">注塑顶针布置与顶白：顶在筋柱刚性区，避开外观面并消除真空吸附</a></li><li><a href="../cases/免喷涂材料%20vs%20喷涂：成本、良率与三条硬边界.html">免喷涂材料 vs 喷涂：成本、良率与三条硬边界</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

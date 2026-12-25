@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印孔内压溃筋：用局部压溃吸收过盈波动，让轴承或金属销稳定压入 · 结构设计案例库</title>
+  <meta name="description" content="圆柱压配要求直径过盈大约只有 0.05–0.10 mm，而打印机在同一直径上的波动可达 ±0.05–0.15 mm，同一文件可能一次松、一次把凸台撑裂。在打印孔壁上做几条窄而圆顶的压溃筋，让硬质轴承或金属销只压溃筋顶，过盈误差只小幅改变夹紧力，孔壁不再整圈受拉（KapyCAD）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>打印孔内压溃筋：用局部压溃吸收过盈波动，让轴承或金属销稳定压入</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>打印孔内压溃筋：用局部压溃吸收过盈波动，让轴承或金属销稳定压入</h1>
+      <p class="lede">圆柱压配要求直径过盈大约只有 0.05–0.10 mm，而打印机在同一直径上的波动可达 ±0.05–0.15 mm，同一文件可能一次松、一次把凸台撑裂。在打印孔壁上做几条窄而圆顶的压溃筋，让硬质轴承或金属销只压溃筋顶，过盈误差只小幅改变夹紧力，孔壁不再整圈受拉（KapyCAD）。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-crush-section.png" alt="t29a-crush-section.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/crush-ribs-and-compliant-pins" target="_blank" rel="noopener noreferrer">KapyCAD《Crush ribs and compliant pins》</a>。左图为轴承外圈与孔内压溃筋：筋间孔径为零点加 0.2 mm（直径），筋顶圆为零点减 0.3 mm；右图为轴向导入斜坡和底部让出的空间，压溃下来的材料堆在筋根。</em></p>
+<figure><img src="../images/t29a-crush-force.png" alt="t29a-crush-force.png"></figure>
+<p><em>图源：同上。同一打印波动下，光孔圆柱的保持力从 0 变到撑裂凸台，压溃筋和柔性销的力变化平缓。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿孔的径向，从孔外的打印壁到孔内的被压入件。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（孔外）</td><td>打印凸台或轴承座壁</td><td>打印塑料</td><td>磁铁或批头后方壁厚 ≥ 1.2 mm；轴承座 2–3 mm</td><td>与零件一体</td><td>KapyCAD 尺寸表</td></tr><tr><td>L2</td><td>孔内压溃筋</td><td>与孔壁一体</td><td>筋高出孔径 0.2–0.3 mm，起点 0.25 mm；根宽 0.8–1.2 mm</td><td>装配时筋顶被压溃</td><td>KapyCAD</td></tr><tr><td>L3（孔内）</td><td>轴承外圈、磁铁、钢销等硬质件</td><td>钢或来源未给出</td><td>以来源的试件零点为基准</td><td>筋顶局部塑性变形后夹持</td><td>KapyCAD、New Screwdriver</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  W[&quot;L1 打印孔壁&quot;] --&gt; R[&quot;L2 窄压溃筋，只有筋顶接触&quot;]
+  R --&gt; B[&quot;L3 轴承外圈或金属销&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>打印孔或凸台</td><td>1</td><td>提供孔和筋</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>压溃筋</td><td>直径约 10 mm 以内 3 条；10–25 mm 用 4–6 条；轴承座 6–8 条</td><td>被压溃后夹住硬质件</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>被压入件</td><td>1</td><td>轴承、磁铁、钢销、批头等</td><td>钢或来源未给出</td><td>KapyCAD、New Screwdriver</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>用最终材料和最终方向打印间隙试件，找到硬质件能手推进、无明显晃动的零点（KapyCAD）。</li><li>按零点确定筋间孔径和筋顶圆，并在入口做不小于 1 mm 的轴向导入斜坡。</li><li>将轴承或金属销沿轴向压入。筋顶先被导入斜坡逐渐压溃，被挤出的塑料留在筋根附近（KapyCAD 图）。</li><li>检查轴承是否还能自由转动。New Screwdriver 指出，筋的接触位置会使轴承中心落在一个小范围内，而不是精确落在孔心。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：压入力由硬质件传到各筋顶，筋顶局部屈服。孔壁只承受几个点载荷，而不是整圈环向拉伸（KapyCAD）。</li><li><strong>运动关系</strong>：装配后通常不再相对运动。轴承外圈被筋夹住，内圈仍转动（New Screwdriver 的用途是保持轴承转动顺滑）。</li><li><strong>失效风险</strong>：光孔过盈偏大时，凸台会沿一条直线裂开（KapyCAD 的压配页也讨论孔壁沿缝裂开）。压溃筋的代价是载荷只经小接触斑传递，且中心位置不完全确定（New Screwdriver）。若配合处需要精确对中，不宜只靠压溃筋（推断，依据 New Screwdriver 对精密机加工不适用的说明）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>光孔圆柱过盈</td><td>直径过盈 0.05–0.10 mm；打印机波动 ±0.05–0.15 mm</td><td>KapyCAD</td></tr><tr><td>筋间孔径</td><td>零点直径 + 0.2 mm，即每边 0.1 mm，避免孔壁直接接触</td><td>KapyCAD</td></tr><tr><td>筋顶圆</td><td>零点直径 − 0.2 至 − 0.4 mm，起点 − 0.3 mm</td><td>KapyCAD</td></tr><tr><td>筋高</td><td>0.2–0.3 mm，起点 0.25 mm</td><td>KapyCAD</td></tr><tr><td>根宽与筋顶</td><td>0.8–1.2 mm，圆顶</td><td>KapyCAD</td></tr><tr><td>筋数</td><td>约 10 mm 以内 3 条；10–25 mm 为 4–6 条；轴承座 6–8 条，均布</td><td>KapyCAD</td></tr><tr><td>导入斜坡</td><td>轴向至少 1 mm</td><td>KapyCAD</td></tr><tr><td>力的变化</td><td>多压溃 0.1 mm 时，力大约增加 20–35%，不会翻倍</td><td>KapyCAD</td></tr><tr><td>注塑压溃筋</td><td>常用于孔内过盈，例如磁铁孔；文中提到配合过盈约 0.01 英寸</td><td>RapidDirect 中文页</td></tr><tr><td>保持力数值</td><td>来源未给出具体牛顿值</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把打印尺寸波动变成筋顶的局部压溃，避免同一文件有时松、有时裂（KapyCAD、New Screwdriver）。</li><li>适合孔内装入不能改尺寸的硬质件，如轴承、磁铁、钢销（KapyCAD）。</li><li>可拆性：筋被压溃后不是弹性回复。来源把可反复拆装的方案另列为开槽柔性销（KapyCAD）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>接触面积小，不适合需要高精度定位的配合（New Screwdriver）。</li><li>轴承中心位置会随各筋被压溃的程度略有偏移（New Screwdriver）。</li><li>筋的尺寸是起点，不是标准；KapyCAD 写明打印筋没有统一标准，需要试件验证。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>打印孔要压入轴承或金属件时，先不要追求整圈精确过盈，可改用均布压溃筋。</li><li>尺寸从自己的试件零点起算，不要直接把名义孔径当打印后的孔径。</li><li>入口做斜坡，底部留出被挤出材料的空间。</li><li>需要反复拔出时，改看开槽柔性销，而不是一次性压溃的筋。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a> 相比：后者说明整圈过盈过大时孔壁被环向拉应力涨裂；本案例用局部压溃筋避开整圈受力。</li><li>与 <a href="../cases/FDM%20装配间隙：孔会打小，要把间隙加到孔径上（活动件至少%200.3%20mm%20只是起点）.html">FDM 装配间隙：孔会打小，要把间隙加到孔径上（活动件至少 0.3 mm 只是起点）</a> 相比：后者讨论活动间隙怎么加；本案例讨论过盈配合如何用可压溃的筋吸收误差。</li><li>与 <a href="../cases/3D%20打印件热熔铜螺母：孔径与拉拔力实测.html">3D 打印件热熔铜螺母：孔径与拉拔力实测</a> 相比：热熔螺母靠加热后塑料包住滚花；本案例不加热，靠筋顶被硬质件压溃。</li><li>与库内暂停打印预埋磁铁相比：预埋是打印中途放入并封住；本案例是打印完成后把磁铁或轴承压入带筋的孔。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a></li><li><a href="../cases/FDM%20装配间隙：孔会打小，要把间隙加到孔径上（活动件至少%200.3%20mm%20只是起点）.html">FDM 装配间隙：孔会打小，要把间隙加到孔径上（活动件至少 0.3 mm 只是起点）</a></li><li><a href="../cases/3D%20打印件热熔铜螺母：孔径与拉拔力实测.html">3D 打印件热熔铜螺母：孔径与拉拔力实测</a></li><li><a href="../cases/暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面.html">暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/crush-ribs-and-compliant-pins" target="_blank" rel="noopener noreferrer">KapyCAD《Crush ribs and compliant pins》</a>（英文，页面标注 Updated Nov 2026）。核对了过盈与波动范围、筋的尺寸表、筋数、导入斜坡和两张结构图。</li><li>交叉来源：<a href="https://newscrewdriver.com/2020/12/31/accommodate-3d-printer-variation-with-crush-ribs/" target="_blank" rel="noopener noreferrer">New Screwdriver《Accommodate 3D Printer Variation With Crush Ribs》</a>（英文，2020-12-31，Roger Cheng）。核对了 608/623 轴承孔、筋被钢圈挤开、接触斑小和中心位置不确定。</li><li>交叉来源：<a href="https://www.rapiddirect.com/zh-CN/blog/crush-ribs/" target="_blank" rel="noopener noreferrer">RapidDirect 中文《注塑成型中的压紧肋》</a>。核对了压溃筋来自注塑、用于孔内过盈和磁铁孔。该页讲注塑，不讲打印，只用来对照筋的作用。</li><li>独立性：KapyCAD、New Screwdriver、RapidDirect 为不同机构。Hackaday 报道的是 New Screwdriver 所引用的同一思路，未另算独立来源。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>压配</li><li>压溃筋</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>FDM 打印的轴承座（New Screwdriver 的 Sawppy rover 使用 608、623 轴承）</li><li>打印孔内压入的磁铁、钢销、六角批头（KapyCAD）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>打印塑料，来源举例 PLA、PETG（KapyCAD）</li><li>被压入件为轴承钢圈、磁铁或钢销（KapyCAD、New Screwdriver）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/crush-ribs-and-compliant-pins" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/crush-ribs-and-compliant-pins</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://newscrewdriver.com/2020/12/31/accommodate-3d-printer-variation-with-crush-ribs/" target="_blank" rel="noopener noreferrer">https://newscrewdriver.com/2020/12/31/accommodate-3d-printer-variation-with-crush-ribs/</a></li><li><a class="source-link" href="https://www.rapiddirect.com/zh-CN/blog/crush-ribs/" target="_blank" rel="noopener noreferrer">https://www.rapiddirect.com/zh-CN/blog/crush-ribs/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 核对本地保存的 KapyCAD、New Screwdriver 与 RapidDirect 中文页）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">压溃筋</span><span class="chip">压配</span><span class="chip">轴承座</span><span class="chip">过盈</span><span class="chip">打印公差</span><span class="chip">金属件</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a></li><li><a href="../cases/FDM%20装配间隙：孔会打小，要把间隙加到孔径上（活动件至少%200.3%20mm%20只是起点）.html">FDM 装配间隙：孔会打小，要把间隙加到孔径上（活动件至少 0.3 mm 只是起点）</a></li><li><a href="../cases/3D%20打印件热熔铜螺母：孔径与拉拔力实测.html">3D 打印件热熔铜螺母：孔径与拉拔力实测</a></li><li><a href="../cases/暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面.html">暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>同步带：带齿与带轮齿槽啮合，强力层保持节线长度不变 · 结构设计案例库</title>
+  <meta name="description" content="同步带的工作面有齿，与带轮齿槽啮合传递运动，并由抗拉强力层保持节线长度不变，因此不像平带或 V 带那样依赖摩擦，主从动轮可以保持同步。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>同步带：带齿与带轮齿槽啮合，强力层保持节线长度不变</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>同步带：带齿与带轮齿槽啮合，强力层保持节线长度不变</h1>
+      <p class="lede">同步带的工作面有齿，与带轮齿槽啮合传递运动，并由抗拉强力层保持节线长度不变，因此不像平带或 V 带那样依赖摩擦，主从动轮可以保持同步。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t31-belt-teeth.jpg" alt="t31-belt-teeth.jpg"></figure>
+<p><em>图源：<a href="http://www.gaigibelt.com/competitionDetail/id/583.html" target="_blank" rel="noopener noreferrer">盖奇《传动带(同步带、多楔带)的性能与失效》</a>。圆弧齿与梯形齿同步带剖面，标出绳芯、表面纤维和弹性复合物。</em></p>
+<figure><img src="../images/t31-belt-section.jpg" alt="t31-belt-section.jpg"></figure>
+<p><em>图源：<a href="https://zh.wikipedia.org/zh-hans/同步带" target="_blank" rel="noopener noreferrer">中文维基百科「同步带」</a>。同步带外观，内侧可见传动齿。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<h3>堆叠方案</h3>
+<p>方向：从带背到带齿。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（带背）</td><td>胶层</td><td>弹性复合物</td><td>来源未给出</td><td>把强力层粘在节线位置并保护抗拉材料</td><td>中文维基、盖奇</td></tr><tr><td>L2</td><td>强力层</td><td>经表面处理的玻璃纤维或聚芳酰胺纤维绳</td><td>来源未给出</td><td>螺旋缠绕在带体内</td><td>中文维基、盖奇</td></tr><tr><td>L3</td><td>带齿层</td><td>弹性复合物</td><td>齿根线大致处于节线位置</td><td>与带体结合</td><td>中文维基</td></tr><tr><td>L4（工作面）</td><td>包布层</td><td>聚酰胺纤维或其它纤维</td><td>来源未给出</td><td>包裹带齿，耐磨并防开裂</td><td>中文维基、盖奇</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<p>~~~mermaid flowchart TB A[&quot;胶层 / 带背&quot;] --&gt; B[&quot;强力层绳芯&quot;] B --&gt; C[&quot;带齿层&quot;] C --&gt; D[&quot;包布层，与带轮齿槽接触&quot;] ~~~</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>同步带</td><td>1</td><td>在两带轮之间啮合传力</td><td>橡胶类弹性复合物与纤维</td><td>中文维基</td></tr><tr><td>强力层</td><td>1 层绳芯</td><td>承受负载，保持节线长度</td><td>玻璃纤维或聚芳酰胺</td><td>中文维基</td></tr><tr><td>带齿</td><td>沿带长排列</td><td>与带轮齿槽啮合</td><td>弹性复合物，表面有纤维包布</td><td>盖奇</td></tr><tr><td>带轮</td><td>至少 2</td><td>提供齿槽</td><td>来源未给出</td><td>中文维基</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源没有给出安装步骤。以下按结构关系整理。</p></blockquote>
+<ol><li>确认带齿齿形与带轮齿槽相配，常见为圆弧齿或梯形齿。</li><li>将同步带套到主动轮和从动轮上，使带齿进入齿槽。</li><li>张紧到强力层能够保持节线长度。具体张力来源未给出统一数值。</li><li>检查带轮是否位移。盖奇把带轮位移和油蚀视为系统问题，而不只是胶带本身失效。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：主要依赖齿面正压力传递力，负载由抗拉强力层承受。</li><li><strong>运动关系</strong>：带与带轮之间没有相对滑动，主、从动轮保持同步。齿根线大致处于节线，弯曲时周节变化较小。</li><li><strong>失效风险</strong>：齿根断裂是常见失效。盖奇描述的一种机理是齿根表面纤维先疲劳断裂，随后弹性复合物断裂蔓延，带齿与绳芯界面脱离。绳芯张力过高、带背龟裂也会导致失效。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>速比</td><td>可达 10</td><td>中文维基</td></tr><tr><td>效率</td><td>可达 99.5%</td><td>中文维基</td></tr><tr><td>带速</td><td>可达 50 m/s</td><td>中文维基</td></tr><tr><td>齿形</td><td>梯形齿和圆弧齿；盖奇称梯形齿较老，大多数已被圆弧齿代替</td><td>中文维基、盖奇</td></tr><tr><td>强力层</td><td>玻璃纤维或聚芳酰胺纤维绳</td><td>中文维基</td></tr><tr><td>常见失效</td><td>齿根断裂是同步带普遍的失效状况；带轮位移和油蚀被归为系统问题，而不只是胶带本身失效</td><td>盖奇</td></tr><tr><td>带宽与节距</td><td>来源未给出本案例具体规格</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>啮合传动，没有平带那种依赖摩擦造成的滑动，平均传动关系更确定（中文维基）。</li><li>带轮尺寸和中心距可以较小，也可用于伺服定位（中文维基）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>带齿和绳芯会疲劳、磨损或脱层，不能等到严重失效才更换（盖奇）。</li><li>对带轮位移和油污染敏感（盖奇）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要同步而又希望用柔性件跨过中心距时，用带齿啮合，并让强力层落在节线附近。</li><li>检查齿根包布和绳芯界面，而不只看带背是否开裂。</li><li>圆弧齿与梯形齿不能默认互换，要与带轮齿槽一致。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/滚子链：内链节套筒与外链节销轴形成铰链，滚子活套在套筒外.html">滚子链：内链节套筒与外链节销轴形成铰链，滚子活套在套筒外</a> 相比：滚子链是金属链节铰接，滚子与链轮啮合；同步带是带齿柔性件，靠强力层保持节线。</li><li>与 <a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a> 相比：齿轮直接啮合，中心距受齿轮尺寸限制；同步带可以连接相距较远的两轴。</li><li>库内没有单独的同步带结构篇。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://zh.wikipedia.org/zh-hans/同步带" target="_blank" rel="noopener noreferrer">中文维基百科「同步带」</a>。2026-12-25 打开，核对啮合传动、四层结构、速比、效率和带速，以及配图。</li><li>交叉来源：<a href="http://www.gaigibelt.com/competitionDetail/id/583.html" target="_blank" rel="noopener noreferrer">盖奇同步带轮公司《传动带(同步带、多楔带)的性能与失效》</a>。2026-12-25 打开，核对圆弧齿与梯形齿、绳芯和表面纤维，以及齿根断裂等失效。</li><li>独立性：维基百科与盖奇同步带轮公司不是同一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>同步带传动</li><li>发动机凸轮轴同步带</li><li>伺服定位传动</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>强力层为玻璃纤维或聚芳酰胺纤维绳</li><li>齿面覆盖聚酰胺纤维或其它纤维</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>Wikipedia</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://zh.wikipedia.org/zh-hans/同步带" target="_blank" rel="noopener noreferrer">https://zh.wikipedia.org/zh-hans/同步带</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="http://www.gaigibelt.com/competitionDetail/id/583.html" target="_blank" rel="noopener noreferrer">http://www.gaigibelt.com/competitionDetail/id/583.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开中文维基同步带条目与盖奇同步带失效文章）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">同步带</span><span class="chip">圆弧齿</span><span class="chip">强力层</span><span class="chip">啮合传动</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿.html">渐开线直齿轮：用模数、压力角和侧隙定义一对可以啮合的轮齿</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

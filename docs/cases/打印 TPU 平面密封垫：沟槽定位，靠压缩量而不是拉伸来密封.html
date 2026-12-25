@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印 TPU 平面密封垫：沟槽定位，靠压缩量而不是拉伸来密封 · 结构设计案例库</title>
+  <meta name="description" content="打印 TPU 密封垫是夹在两个零件之间的柔性密封件，靠被压缩后填满接触面之间的小缝来密封，而不是靠拉伸。设计时在其中一个零件上开沟槽固定密封垫，压缩量以厚度的约 10–20% 为起点，并由硬止挡决定压缩后的厚度，避免密封效果取决于每颗螺钉拧多紧（3DX）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/05.html">密封与防护</a><span class="sep">/</span><span>打印 TPU 平面密封垫：沟槽定位，靠压缩量而不是拉伸来密封</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>打印 TPU 平面密封垫：沟槽定位，靠压缩量而不是拉伸来密封</h1>
+      <p class="lede">打印 TPU 密封垫是夹在两个零件之间的柔性密封件，靠被压缩后填满接触面之间的小缝来密封，而不是靠拉伸。设计时在其中一个零件上开沟槽固定密封垫，压缩量以厚度的约 10–20% 为起点，并由硬止挡决定压缩后的厚度，避免密封效果取决于每颗螺钉拧多紧（3DX）。</p>
+      <div class="meta-row"><span class="chip chip-05">密封与防护</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★<span class="off">☆☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-tpu-gasket-enclosure-frame.webp" alt="t29b-tpu-gasket-enclosure-frame.webp"></figure>
+<p><em>图源：<a href="https://3dx.info/3d-print-tpu-gaskets/" target="_blank" rel="noopener noreferrer">3DX《3D printing TPU gaskets: Shore hardness, groove and settings》</a>。打印的外壳框，其中一个框内嵌有黑色环形密封垫，旁边有柔性丝材。</em></p>
+<figure><img src="../images/t29b-tpu-gasket-applications.webp" alt="t29b-tpu-gasket-applications.webp"></figure>
+<p><em>图源：同上。多种颜色的环形和片状柔性密封垫，以及带密封的透明壳体。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿压紧方向，从上盖到下壳。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（上）</td><td>上盖或配合件，压紧密封垫</td><td>来源未给出</td><td>来源未给出</td><td>螺钉压紧</td><td>3DX</td></tr><tr><td>L2</td><td>TPU 密封垫：平面或环形</td><td>TPU 95A 或 85A</td><td>示例自由厚度 2.0 mm，压到 1.7 mm 为 15% 压缩</td><td>放入沟槽</td><td>3DX</td></tr><tr><td>L3（下）</td><td>下壳及沟槽：限制密封垫滑动，并在旁边留出变形空间</td><td>来源未给出</td><td>沟槽深度决定压缩量；示例 1.7 mm 深</td><td>—</td><td>3DX</td></tr><tr><td>—</td><td>硬止挡：两零件在沟槽周围接触，决定压缩后厚度</td><td>来源未给出</td><td>—</td><td>接触限位</td><td>3DX</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;L1 上盖&quot;] --&gt; B[&quot;L2 TPU 密封垫（被压缩）&quot;]
+  B --&gt; C[&quot;L3 下壳沟槽&quot;]
+  D[&quot;硬止挡：壳体接触面&quot;] -.限制压缩量.-&gt; B
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>TPU 密封垫</td><td>1</td><td>填满接触面间隙，防尘防溅</td><td>TPU</td><td>3DX</td></tr><tr><td>带沟槽的壳体</td><td>1</td><td>定位密封垫并提供压缩面</td><td>来源未给出</td><td>3DX</td></tr><tr><td>压紧螺钉</td><td>数量来源未给出</td><td>均匀压紧；间距过大会使盖在螺钉之间弯曲</td><td>来源未给出</td><td>3DX</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>在壳体上做出沟槽，深度按目标压缩量确定。</li><li>平放打印密封垫，宽度取线宽的整数倍，使切片只用壁线填充。</li><li>将密封垫放入沟槽，不要靠拉伸套上去（3DX 建议环形垫按沟槽路径尺寸制作）。</li><li>盖上上盖，均匀拧紧螺钉，直到硬止挡接触。</li><li>用水或实际工况测试；泄漏时先调整压缩量或壁线（3DX）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：螺钉夹紧力经上盖传到密封垫，密封垫被压缩并向侧面扩展，贴合密封面（3DX）。</li><li><strong>运动关系</strong>：静态密封。密封垫压缩时需要侧向空间，沟槽宽度应在旁边留出空隙（3DX）。</li><li><strong>失效风险</strong>：压缩永久变形随温度升高而增大，温暖环境中密封垫会更快失去压缩量（3DX）。盖在螺钉之间弯曲会局部泄漏（3DX）。打印层间可能留下泄漏路径（3DX）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>压缩量</td><td>打印 TPU 起点约 10–20%，且绝对值至少 0.2 mm；这是 3DX 的起点，不是公布的 TPU 标准值</td><td>3DX</td></tr><tr><td>硬度</td><td>95A 最容易打印；85A 或更软在较小夹紧力下密封，但更难送料</td><td>3DX</td></tr><tr><td>沟槽填充</td><td>橡胶密封建议填充沟槽 60–85%（75% 最佳），至少留 10% 空隙；同样思路可用于矩形打印垫</td><td>3DX 引 Parker</td></tr><tr><td>示例</td><td>2.0 mm 厚、3.0 mm 宽的垫，压入 1.7 mm 深沟槽，75% 填充时沟槽宽约 4.7 mm（3DX 标明为示例，未测试）</td><td>3DX</td></tr><tr><td>截面</td><td>圆截面平放打印需要支撑或悬垂，矩形或略倒角截面更容易；矩形垫内角加圆角</td><td>3DX</td></tr><tr><td>打印方向</td><td>平放打印，层线围绕密封垫并平行于密封面</td><td>3DX</td></tr><tr><td>打印密封面</td><td>3 mm 宽的平坦台面作为压缩面；密封面尽量贴平台打印</td><td>GreatLight 中文页</td></tr><tr><td>打印 O 形圈槽</td><td>1.5 mm 深、2.5 mm 宽的矩形槽容纳 2 mm 线径 O 形圈，压缩约 20%；槽宽打印时放大 0.1 mm</td><td>GreatLight 中文页</td></tr><tr><td>使用限制</td><td>适合防尘、防溅；不作为承压或食品接触的认证密封</td><td>3DX</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>可按外壳形状定制，不必使用标准尺寸密封圈（3DX）。</li><li>沟槽和硬止挡让压缩量可控（3DX）。</li><li>小批量修改快。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>层间可能渗漏（3DX）。</li><li>受热后压缩永久变形增大（3DX）。</li><li>不适合高压、高温或食品接触（3DX）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>打印密封垫按压缩设计，并用硬止挡限定压缩量。</li><li>沟槽宽度给密封垫侧向变形留空间。</li><li>密封垫宽度取线宽整数倍，避免内部填充缝。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a> 相比：该案例讨论标准 O 形圈的槽；本案例讨论打印 TPU 平面密封垫本身的硬度、截面、打印方向和沟槽配合。</li><li>与 <a href="../cases/FDM%20防水可闭合外壳：靠壁圈、接缝位置和密封面，而不是靠提高填充率.html">FDM 防水可闭合外壳：靠壁圈、接缝位置和密封面，而不是靠提高填充率</a> 相比：该案例讨论外壳壁、接缝和密封面；本案例聚焦单独打印的 TPU 密封垫及其压缩设计。</li><li>与 <a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a> 相比：该案例讨论永久变形失效；本案例只把它作为打印 TPU 垫的风险之一。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a></li><li><a href="../cases/FDM%20防水可闭合外壳：靠壁圈、接缝位置和密封面，而不是靠提高填充率.html">FDM 防水可闭合外壳：靠壁圈、接缝位置和密封面，而不是靠提高填充率</a></li><li><a href="../cases/TPU%20打印风琴波纹管：折纹开合实现轴向伸缩，折顶圆角避免应力集中.html">TPU 打印风琴波纹管：折纹开合实现轴向伸缩，折顶圆角避免应力集中</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://3dx.info/3d-print-tpu-gaskets/" target="_blank" rel="noopener noreferrer">3DX《3D printing TPU gaskets: Shore hardness, groove and settings》</a>（英文）。2026-12-25 打开，核对压缩量、沟槽、硬度、打印方向和配图。</li><li>交叉来源：<a href="https://glcncmachining.com/zh/how-to-make-3d-printed-parts-waterproof/" target="_blank" rel="noopener noreferrer">GreatLight《3D 打印件防水》中文页</a>（中文）。2026-12-25 打开，核对密封台面、打印密封槽尺寸和泄漏路径。</li><li>独立性：3DX 与 GreatLight 为不同机构。</li><li>中文主来源：本案例主来源为英文。未找到以打印 TPU 密封垫结构为主、且有可用配图的中文技术文章。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/05.html">05-密封与防护</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>打印密封垫</li><li>沟槽压缩密封</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>电子设备外壳盖的防尘防溅密封（3DX）</li><li>打印件密封面与密封槽（GreatLight 中文防水页）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>TPU，首次尝试 95A；夹紧力低时 85A（3DX）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印，平放打印，以壁线为主</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★<span class="off">☆☆</span></span> 3/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://3dx.info/3d-print-tpu-gaskets/" target="_blank" rel="noopener noreferrer">https://3dx.info/3d-print-tpu-gaskets/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://glcncmachining.com/zh/how-to-make-3d-printed-parts-waterproof/" target="_blank" rel="noopener noreferrer">https://glcncmachining.com/zh/how-to-make-3d-printed-parts-waterproof/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开 3DX 与 GreatLight 中文页核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">TPU</span><span class="chip">密封垫</span><span class="chip">沟槽</span><span class="chip">压缩量</span><span class="chip">外壳密封</span><span class="chip">压缩永久变形</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a></li><li><a href="../cases/FDM%20防水可闭合外壳：靠壁圈、接缝位置和密封面，而不是靠提高填充率.html">FDM 防水可闭合外壳：靠壁圈、接缝位置和密封面，而不是靠提高填充率</a></li><li><a href="../cases/TPU%20打印风琴波纹管：折纹开合实现轴向伸缩，折顶圆角避免应力集中.html">TPU 打印风琴波纹管：折纹开合实现轴向伸缩，折顶圆角避免应力集中</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

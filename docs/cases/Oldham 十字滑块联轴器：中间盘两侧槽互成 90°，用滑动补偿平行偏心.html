@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oldham 十字滑块联轴器：中间盘两侧槽互成 90°，用滑动补偿平行偏心 · 结构设计案例库</title>
+  <meta name="description" content="Oldham 十字滑块联轴器由两个轴套和一个中间滑块组成，滑块两侧的凸榫或槽互成 90°，轴心平行偏置时中间盘沿槽滑动，主动轴和从动轴仍保持相同角速度。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>Oldham 十字滑块联轴器：中间盘两侧槽互成 90°，用滑动补偿平行偏心</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>Oldham 十字滑块联轴器：中间盘两侧槽互成 90°，用滑动补偿平行偏心</h1>
+      <p class="lede">Oldham 十字滑块联轴器由两个轴套和一个中间滑块组成，滑块两侧的凸榫或槽互成 90°，轴心平行偏置时中间盘沿槽滑动，主动轴和从动轴仍保持相同角速度。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t31-oldham.jpg" alt="t31-oldham.jpg"></figure>
+<p><em>图源：<a href="https://www.newton.com.tw/wiki/滑塊聯軸器" target="_blank" rel="noopener noreferrer">牛顿百科「滑塊聯軸器」</a>。十字滑块联轴器外形，两端轴套夹着中间盘。</em></p>
+<figure><img src="../images/t31-oldham-motion.png" alt="t31-oldham-motion.png"></figure>
+<p><em>图源：<a href="https://www.3dmechanism.com/post/oldham-coupling-mechanism-explained" target="_blank" rel="noopener noreferrer">3D Mechanism《Oldham Coupling Explained》</a>。两端轴毂与中间盘的分解关系。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<h3>堆叠方案</h3>
+<p>方向：沿轴线从主动轴套到从动轴套。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>主动轴套，端面有径向槽或榫</td><td>可用 45 钢</td><td>来源未给出</td><td>固定在主动轴上</td><td>牛顿百科</td></tr><tr><td>L2</td><td>中间滑块，两侧接合方向互成 90°</td><td>工程塑料，或钢、耐磨合金</td><td>来源未给出</td><td>与两侧轴套组成移动副</td><td>牛顿百科、3D Mechanism</td></tr><tr><td>L3</td><td>从动轴套，槽向与主动侧垂直</td><td>可用 45 钢</td><td>来源未给出</td><td>固定在从动轴上</td><td>牛顿百科</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<p>~~~mermaid flowchart LR A[&quot;主动轴套&quot;] --&gt; B[&quot;中间盘一侧滑动副&quot;] B --&gt; C[&quot;中间盘另一侧滑动副，方向相差 90°&quot;] C --&gt; D[&quot;从动轴套&quot;] ~~~</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>轴套</td><td>2</td><td>分别连接输入轴和输出轴</td><td>45 钢，要求较低时可用 Q275</td><td>牛顿百科</td></tr><tr><td>中间滑块</td><td>1</td><td>传扭，并沿两个垂直方向滑动以补偿偏心</td><td>工程塑料或金属</td><td>牛顿百科</td></tr><tr><td>紧定件</td><td>来源未给出</td><td>把轴套固定到轴上</td><td>来源未给出</td><td>配图可见侧面螺钉孔，具体规格来源未给出</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源没有给出完整装配步骤。以下按结构关系反推。</p></blockquote>
+<ol><li>两个轴套分别装到主动轴和从动轴上。</li><li>中间滑块的一侧凸榫放入主动轴套的槽。</li><li>另一侧凸榫放入从动轴套的槽，两侧方向互成 90°。</li><li>需要润滑时，从中间盘的油孔注油（牛顿百科，针对金属滑块）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：主动轴套的槽推动中间盘，中间盘再推动从动轴套。转矩通过槽侧面传递。</li><li><strong>运动关系</strong>：半联轴器与中间盘组成移动副，不能相对转动，所以两轴角速度相等。轴心有平行偏移时，中间盘在两个槽内往复滑动。</li><li><strong>失效风险</strong>：有相对位移时，中间盘会产生离心力，增大动载荷和磨损。滑块磨损后可能失去零间隙。转速不宜过高。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>转速</td><td>一般用于转速 n＜250 r/min，轴的刚度较大且无剧烈冲击处</td><td>牛顿百科</td></tr><tr><td>槽向</td><td>中心滑块两边卡槽呈 90° 相对分布</td><td>牛顿百科</td></tr><tr><td>许用补偿量</td><td>一种滑块联轴器：轴向 Δx＝1～2 mm，径向 Δy≤0.2 mm，角向 Δα≤40′</td><td>牛顿百科，针对该标准所述滑块联轴器</td></tr><tr><td>公称扭矩</td><td>该标准滑块联轴器传递公称扭矩 16～500 N·m</td><td>牛顿百科</td></tr><tr><td>工作温度</td><td>−20～70°C</td><td>牛顿百科</td></tr><tr><td>等速</td><td>偏移由中间盘横向滑动吸收，输出转速与输入转速一致</td><td>3D Mechanism</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>能补偿两轴平行偏心，同时保持等角速度（3D Mechanism）。</li><li>零件少，中间滑块磨损后可以更换（牛顿百科）。</li><li>中心滑块与轴套可用微小压力吻合，使运转间隙很小（牛顿百科）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>只适合较低转速。偏心时中间盘的离心力会增加磨损。</li><li>方形十字滑块形式噪声大、效率低、磨损快，牛顿百科称一般尽量不选用。</li><li>径向补偿量较小，上述标准给出的径向许用补偿量不超过 0.2 mm。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>补偿平行偏心时，可用两个互相垂直的移动副，而不是靠弹性件弯曲。</li><li>中间盘是易损件，设计时应考虑更换。</li><li>有偏心的工况要限制转速，避免中间盘离心力过大。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙.html">波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙</a> 相比：波纹管靠薄壁弹性变形补偿偏差；Oldham 靠中间盘在垂直槽内滑动。</li><li>与 <a href="../cases/膜片（膜盘）式弹性联轴器：扭矩走膜片平面，两半轴毂夹住金属膜片组来补偿不对中.html">膜片（膜盘）式弹性联轴器：扭矩走膜片平面，两半轴毂夹住金属膜片组来补偿不对中</a> 相比：膜片联轴器靠膜片变形；本案例没有弹性膜片。</li><li>与 <a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a> 相比：十字轴万向节用于相交轴，单节有角速度波动；Oldham 用于平行偏心，并保持等角速度。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙.html">波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙</a></li><li><a href="../cases/膜片（膜盘）式弹性联轴器：扭矩走膜片平面，两半轴毂夹住金属膜片组来补偿不对中.html">膜片（膜盘）式弹性联轴器：扭矩走膜片平面，两半轴毂夹住金属膜片组来补偿不对中</a></li><li><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.newton.com.tw/wiki/滑塊聯軸器" target="_blank" rel="noopener noreferrer">牛顿百科「滑塊聯軸器」</a>。2026-12-25 打开，核对两轴套和中心滑块、90° 卡槽、转速 n＜250 r/min、补偿量和材料。</li><li>交叉来源：<a href="https://www.3dmechanism.com/post/oldham-coupling-mechanism-explained" target="_blank" rel="noopener noreferrer">3D Mechanism《Oldham Coupling: How It Works》</a>。2026-12-25 打开，核对中间盘两侧接合方向相差 90°、滑动补偿偏心以及等角速度。</li><li>独立性：牛顿百科与 3D Mechanism 不是同一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>联轴器</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>低速轴连接用十字滑块联轴器</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>中间滑块可为工程塑料或钢、耐磨合金</li><li>半联轴器可用 45 钢</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>工作表面可热处理以提高硬度</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>中文技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.newton.com.tw/wiki/滑塊聯軸器" target="_blank" rel="noopener noreferrer">https://www.newton.com.tw/wiki/滑塊聯軸器</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.3dmechanism.com/post/oldham-coupling-mechanism-explained" target="_blank" rel="noopener noreferrer">https://www.3dmechanism.com/post/oldham-coupling-mechanism-explained</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开牛顿百科滑块联轴器与 3D Mechanism 的 Oldham 说明）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">Oldham</span><span class="chip">十字滑块联轴器</span><span class="chip">平行不对中</span><span class="chip">滑动副</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙.html">波纹管联轴器：一体薄壁金属波纹管连接两端轴套，靠波纹弹性变形补偿轴偏差且零背隙</a></li><li><a href="../cases/膜片（膜盘）式弹性联轴器：扭矩走膜片平面，两半轴毂夹住金属膜片组来补偿不对中.html">膜片（膜盘）式弹性联轴器：扭矩走膜片平面，两半轴毂夹住金属膜片组来补偿不对中</a></li><li><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

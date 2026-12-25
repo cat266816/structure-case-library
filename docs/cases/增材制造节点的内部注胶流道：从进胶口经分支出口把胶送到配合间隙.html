@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>增材制造节点的内部注胶流道：从进胶口经分支出口把胶送到配合间隙 · 结构设计案例库</title>
+  <meta name="description" content="增材制造节点可以在内部做出进胶流道，再分成多个出口流道，把胶送到节点与相邻零件之间的配合间隙。这样不必先在粘接面上预涂胶再合拢。Springer 的试验把这种内部通道注胶与预涂胶比较，内部通道注胶的接头强度更高。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>增材制造节点的内部注胶流道：从进胶口经分支出口把胶送到配合间隙</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>增材制造节点的内部注胶流道：从进胶口经分支出口把胶送到配合间隙</h1>
+      <p class="lede">增材制造节点可以在内部做出进胶流道，再分成多个出口流道，把胶送到节点与相邻零件之间的配合间隙。这样不必先在粘接面上预涂胶再合拢。Springer 的试验把这种内部通道注胶与预涂胶比较，内部通道注胶的接头强度更高。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-adhesive-channels.png" alt="t29a-adhesive-channels.png"></figure>
+<p><em>图源：<a href="https://link.springer.com/article/10.1007/s40964-023-00430-x" target="_blank" rel="noopener noreferrer">Springer《Joining technology of additively manufactured components: effects on the bonding strength for the adhesive application through inner channels》</a>。右侧 IAM 方案为一个注胶点，内部通道直径 2 mm，通向胶层间隙的出口共 10 个，并有排气孔。</em></p>
+<figure><img src="../images/t29a-adhesive-feed.png" alt="t29a-adhesive-feed.png"></figure>
+<p><em>图源：<a href="https://patents.google.com/patent/US11441586B2/en" target="_blank" rel="noopener noreferrer">Google Patents US11441586B2</a> 图5。流体从端口 202 进入，经进给通道 203 分配到多个出口通道 205，再进入节点与相邻结构之间的间隙。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从外部注胶口，经节点内部，到粘接间隙。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外部）</td><td>注胶口</td><td>与节点一体</td><td>来源未给出孔径</td><td>连接注胶工具</td><td>US11441586B2</td></tr><tr><td>L2</td><td>进给通道</td><td>节点内部空腔</td><td>来源未给出直径</td><td>把胶送到分支</td><td>US11441586B2</td></tr><tr><td>L3</td><td>出口通道阵列</td><td>节点内部</td><td>Springer 内部通道直径 2 mm，出口 10 个</td><td>把胶分配到粘接面</td><td>US11441586B2、Springer</td></tr><tr><td>L4</td><td>粘接间隙</td><td>胶</td><td>Springer 名义间隙高度 0.1 mm</td><td>胶固化后连接两件</td><td>Springer</td></tr><tr><td>L5</td><td>相邻管或板</td><td>专利称管、板等；Springer 内件为铝棒</td><td>来源未给出统一尺寸</td><td>插入节点后注胶</td><td>US11441586B2、Springer</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  P[&quot;L1 注胶口&quot;] --&gt; F[&quot;L2 进给通道&quot;]
+  F --&gt; O[&quot;L3 多个出口通道&quot;]
+  O --&gt; G[&quot;L4 粘接间隙&quot;]
+  G --&gt; S[&quot;L5 相邻零件&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>增材制造节点</td><td>1</td><td>容纳插入件，并带内部注胶流道</td><td>增材制造材料</td><td>US11441586B2</td></tr><tr><td>插入的管或板</td><td>1</td><td>被粘接的相邻结构</td><td>来源未给出统一材料</td><td>US11441586B2</td></tr><tr><td>胶</td><td>注入量来源未给出</td><td>填满间隙并固化</td><td>来源未给出牌号</td><td>Springer</td></tr><tr><td>排气孔</td><td>Springer 图标有 venting holes</td><td>让间隙中的空气排出</td><td>—</td><td>Springer 图</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>打印带进胶口、进给通道和出口通道的节点，并清除内部粉末。Springer 指出内部通道需要机械激励后再吸除残粉。</li><li>将相邻零件插入或贴合到节点，形成粘接间隙。</li><li>从外部注胶口注入胶。胶经进给通道和出口进入间隙。</li><li>待胶从排气孔或间隙边缘出现后停止，并按胶的要求固化。具体固化时间来源未给出。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：接头受拉或受剪时，载荷经固化后的胶层在节点和相邻零件之间传递。内部流道的作用是让胶到达并铺满间隙，而不是由流道本身承力（推断，依据注胶用途）。</li><li><strong>运动关系</strong>：固化后无相对运动。</li><li><strong>失效风险</strong>：预涂胶再合拢容易造成涂胶缺陷，间隙不能完全充满（Springer）。通道若残留粉末，会阻碍胶流动（Springer 讨论清粉）。胶层若主要受剥离，强度会下降；库内粘接案例要求尽量让胶层受剪。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>流道组成</td><td>一个表面开口通向进给通道；另一表面有多个出口通道，出口与进给通道连通</td><td>US11441586B2</td></tr><tr><td>曲折路径</td><td>节点表面与相邻结构之间、以及节点内部，可用曲折路径调节流动</td><td>US11441586B2</td></tr><tr><td>试样尺寸</td><td>圆形搭接长度 30 mm，名义胶层间隙 0.1 mm</td><td>Springer</td></tr><tr><td>内部通道</td><td>直径 2 mm，10 个出口</td><td>Springer 图</td></tr><tr><td>对照结构</td><td>多点注入方案有 4 个注入点和表面半圆槽，槽宽 2.5 mm、深 0.4 mm</td><td>Springer</td></tr><tr><td>强度比较</td><td>内部通道注胶的断裂应力比多点注入高 10%，比预涂胶高 255%</td><td>Springer</td></tr><tr><td>粉末材料</td><td>AlSi10Mg，粒径 20–63 µm</td><td>Springer</td></tr><tr><td>专利流道直径</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>零件先对位再注胶，减少预涂后合拢造成的缺胶（Springer）。</li><li>多个出口有利于胶覆盖粘接面（Springer）。</li><li>内部通道适合增材制造，不必为刀具可达性让路（Springer 对 PBF-LB 的说明）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>内部通道需要清粉，否则残粉影响流动（Springer）。</li><li>注胶后流道内也会留胶，是否需要清理来源未给出。</li><li>这是节点粘接结构，不适合需要反复拆开的连接（推断）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>分体制造后再粘接时，可把注胶通道做进零件内部，从装配后的外侧注胶。</li><li>用多个出口分配胶，并设置排气。</li><li>粉末工艺要先确认通道能清粉。</li><li>接头仍应避免胶层受剥离。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂.html">粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂</a> 相比：后者讨论胶层受力方式；本案例讨论增材制造节点如何用内部流道把胶送到间隙。</li><li>与 <a href="../cases/暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面.html">暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面</a> 相比：预埋是打印过程中放入零件；本案例是打印完成后向内部通道注胶。</li><li>与 <a href="../cases/化学锚栓：清孔后注入锚固胶再植入螺杆，承载力主要靠粘结而非膨胀.html">化学锚栓：清孔后注入锚固胶再植入螺杆，承载力主要靠粘结而非膨胀</a> 相比：化学锚栓是孔内注胶后植入螺杆；本案例的流道是节点内部预先成形的分配通道。</li><li>与本轮「多材料互锁梁」相比：互锁梁是两种打印材料界面的机械咬合；本案例是两个已成形零件之间的后注胶连接。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂.html">粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂</a></li><li><a href="../cases/暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面.html">暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面</a></li><li><a href="../cases/化学锚栓：清孔后注入锚固胶再植入螺杆，承载力主要靠粘结而非膨胀.html">化学锚栓：清孔后注入锚固胶再植入螺杆，承载力主要靠粘结而非膨胀</a></li><li><a href="../cases/多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足.html">多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://patents.google.com/patent/US11441586B2/en" target="_blank" rel="noopener noreferrer">Google Patents US11441586B2</a>（英文，申请人 Divergent Technologies）。核对了进给通道、出口通道阵列、曲折路径和附图5。</li><li>交叉来源：<a href="https://link.springer.com/article/10.1007/s40964-023-00430-x" target="_blank" rel="noopener noreferrer">Springer Nature《Joining technology of additively manufactured components: effects on the bonding strength for the adhesive application through inner channels》</a>（英文）。核对了内部通道注胶、10 个出口、通道直径 2 mm、间隙 0.1 mm 和强度比较。</li><li>独立性：Divergent Technologies 的专利与 Springer 论文作者不是同一来源文本。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>粘接</li><li>内部流道</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>增材制造节点与管、板的连接（US11441586B2）</li><li>PBF-LB 金属件与铝棒的圆形搭接粘接试样（Springer）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>专利节点为增材制造材料，具体牌号来源未在摘要给出</li><li>Springer 试样外件为 PBF-LB AlSi10Mg，内件为铝圆棒</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>增材制造内部流道，装配后从外部注胶</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>Google Patents</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://patents.google.com/patent/US11441586B2/en" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/US11441586B2/en</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://link.springer.com/article/10.1007/s40964-023-00430-x" target="_blank" rel="noopener noreferrer">https://link.springer.com/article/10.1007/s40964-023-00430-x</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>部分核实（专利与论文依据本轮已下载文本和附图）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">注胶流道</span><span class="chip">粘接</span><span class="chip">增材制造</span><span class="chip">节点</span><span class="chip">出口</span><span class="chip">配合间隙</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂.html">粘接接头在剥离载荷下失效：应让胶层受剪，避免剥离和劈裂</a></li><li><a href="../cases/暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面.html">暂停打印预埋磁铁：在封槽前一层停下，磁铁必须低于即将打印的平面</a></li><li><a href="../cases/化学锚栓：清孔后注入锚固胶再植入螺杆，承载力主要靠粘结而非膨胀.html">化学锚栓：清孔后注入锚固胶再植入螺杆，承载力主要靠粘结而非膨胀</a></li><li><a href="../cases/多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足.html">多材料互锁梁：在软硬材料交界处生成跨界细梁，用机械咬合补足粘结不足</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>电镀塑件的挂钩位、尖角圆角与壁厚约束 · 结构设计案例库</title>
+  <meta name="description" content="塑胶件要水电镀时，图纸上就要留下可导电的挂钩位，并把锐角改成圆角、控制筋厚和盲孔，否则会出现漏镀、烧焦、镀层不均或挂具印在外观面上。本篇写的是塑件结构约束，不是不锈钢螺纹咬死，也不是氢脆。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>电镀塑件的挂钩位、尖角圆角与壁厚约束</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>电镀塑件的挂钩位、尖角圆角与壁厚约束</h1>
+      <p class="lede">塑胶件要水电镀时，图纸上就要留下可导电的挂钩位，并把锐角改成圆角、控制筋厚和盲孔，否则会出现漏镀、烧焦、镀层不均或挂具印在外观面上。本篇写的是塑件结构约束，不是不锈钢螺纹咬死，也不是氢脆。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/kidrd-plating-hook-position.png" alt="kidrd-plating-hook-position.png"></figure>
+<p><em>图源：<a href="https://www.kidrd.com/2026/10/16/%e7%94%b5%e9%95%80%e4%ba%a7%e5%93%81%e7%bb%93%e6%9e%84%e8%ae%be%e8%ae%a1%e5%bb%ba%e8%ae%ae%ef%bc%9a%e7%9b%b2%e5%ad%94%e3%80%81%e9%94%90%e8%a7%92%e3%80%81%e4%b8%8a%e6%8c%82%e4%bd%8d%e4%b8%8e%e6%a8%a1/" target="_blank" rel="noopener noreferrer">婴童用品研习社《电镀产品结构设计建议》</a>（2026-10-16，已打开）；建议 6：挂勾位以圆形为佳，外径 Φ19–23 mm、内径 Φ15–16 mm、厚 2 mm，并尽量利用侧进胶流道装挂</em></p>
+<figure><img src="../images/kidrd-plating-hook-ring.png" alt="kidrd-plating-hook-ring.png"></figure>
+<p><em>图源：同上「上挂位实例」；较理想的水口圈设计：内径 13 mm 以上，受力水口宽 3 mm、厚 2 mm</em></p>
+<figure><img src="../images/kidrd-plating-fillet.png" alt="kidrd-plating-fillet.png"></figure>
+<p><em>图源：同上建议 4；角位、边位、内外直角、谷位与凸凹字符应有 R 位，并留最少 1° 出模斜度，以减少利口、划伤和漏镀</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从待镀塑件外观面到挂具导电点</strong>（先是塑件几何，再是装挂导电路径）。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件/特征</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外观）</td><td>待镀表面（避免锐角、大平面中部下凹）</td><td>可电镀塑料</td><td>筋厚不可大于壁厚的 60%，否则缩水在电镀后更明显</td><td>一体注塑</td><td>研习社建议 1、3、5</td></tr><tr><td>L2</td><td>圆角与拔模</td><td>同上</td><td>应有 R 位（该文未给最小半径毫米值）；最少 1° 出模斜度。盲孔尽量改通孔，深度不超过直径 1.5 倍，直径尽量大于 4 mm，底部留 R</td><td>一体</td><td>研习社建议 2、4</td></tr><tr><td>L3</td><td>挂钩位 / 导电水口</td><td>与流道相连的工艺头，或单独开的上挂位</td><td>圆形挂勾：外径 Φ19–23 mm，内径 Φ15–16 mm，厚 2 mm；实例水口圈内径 13 mm 以上，受力水口宽 3 mm、厚 2 mm</td><td>注塑后挂在挂具导电钩上，电镀后剪掉</td><td>研习社建议 6；电镀网「上挂作用」</td></tr><tr><td>L4</td><td>挂具导电点</td><td>挂具（非塑件）</td><td>塑胶电镀的导电点数量比五金约多 30%；应放在低到中电流区，避开积水、盲孔和外观面</td><td>弹力适中的挂钩夹持</td><td>中国电镀网 2015 文</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Hook[&quot;L3 挂钩位/导电水口&quot;] --&gt; Rack[&quot;挂具导电钩&quot;]
+  Rack --&gt; Current[&quot;电流经化学镍层进入塑件&quot;]
+  Current --&gt; Face[&quot;L1 外观镀层&quot;]
+  Geom[&quot;L2 圆角、通孔、均匀壁&quot;] --&gt; Face
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件/特征</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>待镀塑件</td><td>1</td><td>提供外观面</td><td>可电镀塑料</td><td>两文</td></tr><tr><td>挂钩位或导电水口</td><td>至少 1，小件可做在流道上</td><td>把零件固定在挂具上并形成导电回路</td><td>与浇注系统一体，镀后切除</td><td>研习社；电镀网</td></tr><tr><td>外框/撑位</td><td>按模</td><td>保护、冲切定位，特殊产品还可挡电流，减轻锐角烧焦与高低电位色差</td><td>与水口框一体</td><td>研习社「九、外框」</td></tr><tr><td>挂具挂钩</td><td>工艺装备</td><td>弹力适中：过大变形，过小导电不良</td><td>来源未给出挂具材料</td><td>电镀网「上挂技巧」</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>按电镀流程，不是消费端装配：</p>
+<ol><li>注塑时就把挂钩位或侧进胶流道、外框设计进去；小产品尽量侧进胶，并把挂勾放在流道上，减少成品变形（研习社）。</li><li>将塑件（可连水口框）挂到挂具导电钩上，形成闭合回路（电镀网）。挂钩弹力要适中。</li><li>入槽电镀。尖角产品放在挂具中区，或用带辅助阴极的专用挂具；只有一端尖角时，尖角应对应挂具中区，以防毛刺或烧焦（电镀网）。</li><li>每槽后清洗挂具；已上镀的挂具要单独退镀，以免污染镀液（电镀网）。</li><li>镀后剪掉工艺水口/挂位。研习社建议产品底部尽量为平面，与产品相连的进胶口留 0.3 mm 直伸位，便于冲切；流道与产品间距建议 4 mm 以上，以防进胶处发黄、发蒙。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：装挂时挂钩弹力作用在挂位上；弹力过大则变形。使用阶段镀层附着在圆角过渡的塑件上，锐角处电流集中易烧焦、厚薄差大（研习社）。</li><li><strong>运动关系</strong>：电镀过程塑件相对挂具静止。大平面电流集中在周边、中部最弱，故设计上应做成曲面、中央略高于周边（研习社建议 5）。</li><li><strong>失效风险</strong>：盲孔过深难于水洗 → 漏镀、污染镀液。谷底直角无 R → 化学沉镍沉积不到（研习社 R 角实例）。挂点放在积水或盲孔 → 该点镀层薄或不上镀；放在外观面附近 → 击穿或异色（电镀网）。模穴过密、边框距产品侧面不足 7 mm → 发黄（研习社）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>筋厚</td><td>不可大于壁厚的 60%，否则易缩水，电镀后更明显</td><td>研习社建议 1</td></tr><tr><td>盲孔</td><td>尽量改通孔；深不超过直径 1.5 倍；直径尽量大于 4 mm；底部留 R</td><td>研习社建议 2</td></tr><tr><td>锐角与 R</td><td>避免锐角；角、边、内外直角、谷位与凸凹字符应有 R；最少 1° 拔模。该文未给出 R 的毫米下限</td><td>研习社建议 3、4</td></tr><tr><td>大平面</td><td>做成曲面，中央略高于周边，改善镀层均匀</td><td>研习社建议 5</td></tr><tr><td>圆形挂勾</td><td>外径 Φ19–23 mm，内径 Φ15–16 mm，厚 2 mm；实例水口圈内径 13 mm 以上，受力水口宽 3 mm、厚 2 mm</td><td>研习社建议 6 与实例</td></tr><tr><td>模穴与流道间距</td><td>小产品间距至少 7 mm；边框或料头与产品侧面一般 7 mm 以上；流道与产品建议 4 mm 以上</td><td>研习社建议 7–8</td></tr><tr><td>挂点布置</td><td>数量比五金约多 30%；不放积水/盲孔，不用打扁触点，放在低到中电流区，避开外观面</td><td>中国电镀网</td></tr><tr><td>尖角装挂</td><td>放挂具中区或用辅助阴极；单端尖角要对准中区</td><td>中国电镀网</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把挂位做在流道或可剪掉的工艺头上，成品外观面不必留挂钩疤。</li><li>圆角、通孔和均匀筋厚同时服务注塑和电镀，减少漏镀和烧焦。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>圆形挂勾和间距会占用模腔周边，小件若排太密会发黄，排太疏又降低挂具利用率（研习社）。</li><li>无法利用水口时要单独开上挂位；挖空水口又易变形。</li><li>挂点比五金更多，装挂和挂具维护更烦。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>出电镀件图时先问：电流从哪进、挂位镀后怎么切，能不能放在侧进胶流道上。</li><li>检查清单：筋厚是否超过 0.6 壁厚、有没有锐角和直角谷底、盲孔是否深于 1.5 倍直径、挂点是否靠近外观面或盲孔积水处。</li><li>尖角实在去不掉，至少留 R，并把该尖角放到挂具中区或加辅助阴极，而不是只改电镀参数。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照「不锈钢螺纹咬死（Galling）」和氢脆类篇章：那些是金属紧固件在装配或电镀氢渗下的失效；本篇是塑件为了镀得上、镀得匀而做的结构预留。</li><li>对照「免喷涂材料 vs 喷涂」：那篇比较要不要漆；本篇是已经决定水电镀时，挂钩、圆角和壁厚必须满足的结构条件。</li><li>对照已有均匀壁厚与加强筋比例篇：0.6 倍筋厚在这里还多了一层「缩水被镀层放大」的外观后果。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/免喷涂材料%20vs%20喷涂：成本、良率与三条硬边界.html">免喷涂材料 vs 喷涂：成本、良率与三条硬边界</a></li><li><a href="../cases/塑料件加强筋设计：厚度、高度与间距比例.html">塑料件加强筋设计：厚度、高度与间距比例</a></li><li>分类索引：<a href="../categories/07.html">材料与工艺</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.kidrd.com/2026/10/16/%e7%94%b5%e9%95%80%e4%ba%a7%e5%93%81%e7%bb%93%e6%9e%84%e8%ae%be%e8%ae%a1%e5%bb%ba%e8%ae%ae%ef%bc%9a%e7%9b%b2%e5%ad%94%e3%80%81%e9%94%90%e8%a7%92%e3%80%81%e4%b8%8a%e6%8c%82%e4%bd%8d%e4%b8%8e%e6%a8%a1/" target="_blank" rel="noopener noreferrer">电镀产品结构设计建议：盲孔、锐角、上挂位与模穴排布实例图解</a>（2026-10-16，婴童用品研习社；已打开八/九条建议及配图）</li><li>补充：<a href="https://www.zgdiandu.com.cn/tech/show-43767.html" target="_blank" rel="noopener noreferrer">塑胶电镀工艺：塑胶电镀上挂方式及技巧</a>（2015-07-06，中国电镀网，来源栏「网络」；已打开上挂作用、挂点分布与装挂技巧。页脚联络信息未写入正文）</li><li>核实：2026-12-04 打开上述两页。yidu77、suliaovip 本次失败，不引用。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>塑料电镀结构设计</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>需要水电镀的塑胶外观件</li><li>婴童与消费电子电镀装饰件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>以可电镀塑料为主（中国电镀网文讨论塑胶电镀；婴童用品研习社文以塑胶件电镀为主，未在该文限定单一牌号）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>注塑后水电镀</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.kidrd.com/2026/10/16/%e7%94%b5%e9%95%80%e4%ba%a7%e5%93%81%e7%bb%93%e6%9e%84%e8%ae%be%e8%ae%a1%e5%bb%ba%e8%ae%ae%ef%bc%9a%e7%9b%b2%e5%ad%94%e3%80%81%e9%94%90%e8%a7%92%e3%80%81%e4%b8%8a%e6%8c%82%e4%bd%8d%e4%b8%8e%e6%a8%a1/" target="_blank" rel="noopener noreferrer">https://www.kidrd.com/2026/10/16/%e7%94%b5%e9%95%80%e4%ba%a7%e5%93%81%e7%bb%93%e6%9e%84%e8%ae%be%e8%ae%a1%e5%bb%ba%e8%ae%ae%ef%bc%9a%e7%9b%b2%e5%ad%94%e3%80%81%e9%94%90%e8%a7%92%e3%80%81%e4%b8%8a%e6%8c%82%e4%bd%8d%e4%b8%8e%e6%a8%a1/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.zgdiandu.com.cn/tech/show-43767.html" target="_blank" rel="noopener noreferrer">https://www.zgdiandu.com.cn/tech/show-43767.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已打开婴童用品研习社 2026-10-16《电镀产品结构设计建议》：筋厚不可大于壁厚 60%、盲孔深不超过直径 1.5 倍且直径尽量大于 4 mm、避免锐角并留 R、最少 1° 拔模、圆形挂勾外径 Φ19–23 mm / 内径 Φ15–16 mm / 厚 2 mm、模穴间距等；已打开中国电镀网 2015-07-06《塑胶电镀上挂方式及技巧》（来源栏写「网络」）：挂点数量比五金约多 30%、挂点不得放在积水或盲孔、不要放在外观面、尖角件放挂具中区或用辅助阴极。yidu77、suliaovip 本次打开失败，不引用。本篇不是不锈钢螺纹咬死或氢脆。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">电镀塑件</span><span class="chip">挂钩位</span><span class="chip">圆角</span><span class="chip">盲孔</span><span class="chip">中文来源</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/免喷涂材料%20vs%20喷涂：成本、良率与三条硬边界.html">免喷涂材料 vs 喷涂：成本、良率与三条硬边界</a></li><li><a href="../cases/塑料件加强筋设计：厚度、高度与间距比例.html">塑料件加强筋设计：厚度、高度与间距比例</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

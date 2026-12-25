@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印锥面扭转锁：小半角锥面靠摩擦自锁，扭转后才能拔出 · 结构设计案例库</title>
+  <meta name="description" content="把外锥推入锥孔，并在推入时转一下，零件可以居中且无明显间隙。半角小于摩擦角时，直着拉仍被摩擦留住；扭转时摩擦转到切向，不再抵抗轴向脱出，于是可以拔出（KapyCAD）。这和鲁尔接头不同：鲁尔的 6% 锥面负责密封，保持靠螺纹与锁耳。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>打印锥面扭转锁：小半角锥面靠摩擦自锁，扭转后才能拔出</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>打印锥面扭转锁：小半角锥面靠摩擦自锁，扭转后才能拔出</h1>
+      <p class="lede">把外锥推入锥孔，并在推入时转一下，零件可以居中且无明显间隙。半角小于摩擦角时，直着拉仍被摩擦留住；扭转时摩擦转到切向，不再抵抗轴向脱出，于是可以拔出（KapyCAD）。这和鲁尔接头不同：鲁尔的 6% 锥面负责密封，保持靠螺纹与锁耳。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-cone-compare.png" alt="t29a-cone-compare.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/conical-twist-lock" target="_blank" rel="noopener noreferrer">KapyCAD《Conical twist lock》</a>。左图说明锥孔直径偏差会被小锥角放大成轴向位置变化；中图为直圆柱有间隙会晃；右图为锥角不同或不同轴时只在一圈上接触并摇摆。</em></p>
+<figure><img src="../images/t29a-cone-angle.png" alt="t29a-cone-angle.png"></figure>
+<p><em>图源：同上。细长锥竖直打印时层间台阶小；45° 定位锥的台阶更大；平躺打印时外锥有悬垂，锥孔顶部会下垂。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿锥轴，从锥孔外侧到外锥。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外侧）</td><td>锥孔座</td><td>打印塑料</td><td>锥角与外锥匹配；具体壁厚来源未给出</td><td>锥面接触产生法向压力</td><td>KapyCAD</td></tr><tr><td>L2（界面）</td><td>配合锥面</td><td>打印塑料对打印塑料</td><td>半角按用途选择，见参数表</td><td>摩擦自锁</td><td>KapyCAD</td></tr><tr><td>L3（内侧）</td><td>外锥</td><td>打印塑料</td><td>半角是锥面与轴线的夹角，不是顶角</td><td>推入并扭转后坐实</td><td>KapyCAD</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;L1 锥孔座&quot;] --&gt; B[&quot;L2 小半角配合锥面&quot;]
+  B --&gt; C[&quot;L3 外锥&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>外锥</td><td>1</td><td>插入并靠摩擦保持</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>锥孔</td><td>1</td><td>承接外锥并使其居中</td><td>打印塑料</td><td>KapyCAD</td></tr><tr><td>莫氏锥柄与锥孔</td><td>机床配合各 1</td><td>靠摩擦传递扭矩，便于拆卸</td><td>金属</td><td>中文维基百科</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按需要的保持力选择半角，并确认使用的是半角而不是包含角（KapyCAD）。</li><li>将外锥推入锥孔，同时扭转，使摩擦主要沿切向，便于坐实。</li><li>停止扭转后，轴向拉力由锥面摩擦抵抗。</li><li>拆卸时再次扭转并拔出。半角很小的锥可能需要扭转或轻敲（KapyCAD）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：锥面法向力分解出把外锥推出的轴向分量和摩擦。tan α &lt; μ 时摩擦占优，锥面自锁（KapyCAD）。</li><li><strong>运动关系</strong>：直拉被锁住；扭转改变摩擦方向后可以轴向分离。莫氏锥度杆与锥孔利用摩擦力传递扭矩，拆卸简便（中文维基百科）。</li><li><strong>失效风险</strong>：半角过大则自行脱出。涂脂或使用含 PTFE 的材料会降低摩擦，原本能自锁的锥可能滑出（KapyCAD）。锥角不一致时只在一圈接触，会摇摆。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>自锁条件</td><td>tan α &lt; μ，α 为半角</td><td>KapyCAD</td></tr><tr><td>打印塑料对自身</td><td>μ = 0.3–0.5，摩擦角 17–27°</td><td>KapyCAD</td></tr><tr><td>1.5–5°</td><td>自锁余量大，机床锥度在此范围</td><td>KapyCAD</td></tr><tr><td>5–10°</td><td>能保持，约 8–10° 时只保留一半推入力</td><td>KapyCAD</td></tr><tr><td>10–16°</td><td>干燥塑料之间仍可自锁，但保持力小</td><td>KapyCAD</td></tr><tr><td>17–30°</td><td>是否自锁取决于实际摩擦，来源建议避开</td><td>KapyCAD</td></tr><tr><td>≥ 30°</td><td>不能自锁，只能作为定位锥</td><td>KapyCAD</td></tr><tr><td>莫氏锥度</td><td>基准约 1:20，靠摩擦传递扭矩</td><td>中文维基百科</td></tr><tr><td>直径误差的轴向放大</td><td>图中 α = 3°、Δd = 0.1 mm 时，Δz = 0.95 mm</td><td>KapyCAD 图</td></tr><tr><td>打印保持力实测</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不用螺纹也能居中并保持。</li><li>扭转即可释放，适合快换附件（KapyCAD）。</li><li>小锥角把直径误差变成轴向位置变化，而不是径向间隙（KapyCAD 图）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>保持力对摩擦很敏感，油污会改变结果（KapyCAD）。</li><li>半角落在 17–30° 时结果不确定。</li><li>平躺打印会让锥面出现悬垂和下垂，影响接触（KapyCAD 方向图）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>写锥角时标明半角，避免把顶角当成半角。</li><li>需要自锁时把半角放在摩擦角以下，并按实际表面状态试配。</li><li>需要容易取下的定位时，用大角度定位锥，不要指望它保持。</li><li>与鲁尔接头区分：本案例的锥面本身负责保持，不另设锁耳。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a> 相比：鲁尔锥面负责密封，螺纹和锁耳负责保持；本案例用小半角锥面的摩擦同时居中和保持，扭转后释放。</li><li>与 <a href="../cases/打印卡口旋转锁：轴向插入后转过止挡，弹簧舌消除轴向间隙.html">打印卡口旋转锁：轴向插入后转过止挡，弹簧舌消除轴向间隙</a> 相比：卡口靠凸耳转到内唇下形成几何遮挡；本案例没有凸耳，靠锥面摩擦。</li><li>与 <a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a> 相比：圆柱过盈靠径向过盈；本案例靠锥面楔紧和摩擦。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a></li><li><a href="../cases/打印卡口旋转锁：轴向插入后转过止挡，弹簧舌消除轴向间隙.html">打印卡口旋转锁：轴向插入后转过止挡，弹簧舌消除轴向间隙</a></li><li><a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/conical-twist-lock" target="_blank" rel="noopener noreferrer">KapyCAD《Conical twist lock》</a>（英文，页面标注 Updated Nov 2026）。核对了自锁条件、摩擦范围、半角分区、扭转释放和打印方向图。</li><li>交叉来源：<a href="https://zh.wikipedia.org/wiki/莫氏锥度" target="_blank" rel="noopener noreferrer">中文维基百科《莫氏锥度》</a>。核对了莫氏锥度用于旋转体精密固定、锥柄与锥孔靠摩擦传递扭矩、基准约 1:20。</li><li>独立性：KapyCAD 与维基百科不是同一机构。维基百科不是打印专文，用来对照小锥度摩擦保持。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>锥面配合</li><li>扭转锁</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>可换头部的手柄、歧管上可换喷嘴、轴上附件（KapyCAD）</li><li>机床上靠摩擦传递扭矩的莫氏锥度配合（中文维基百科）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>打印 PLA 或 PETG（KapyCAD）</li><li>莫氏锥度为金属机加工配合（中文维基百科）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/conical-twist-lock" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/conical-twist-lock</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://zh.wikipedia.org/wiki/莫氏锥度" target="_blank" rel="noopener noreferrer">https://zh.wikipedia.org/wiki/莫氏锥度</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 核对本地保存的 KapyCAD 页面与中文维基百科莫氏锥度页）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">锥面</span><span class="chip">自锁</span><span class="chip">扭转释放</span><span class="chip">摩擦</span><span class="chip">莫氏锥度</span><span class="chip">快换</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/鲁尔锁定接头：6%25%20锥面负责密封，螺纹与锁耳只负责保持.html">鲁尔锁定接头：6% 锥面负责密封，螺纹与锁耳只负责保持</a></li><li><a href="../cases/打印卡口旋转锁：轴向插入后转过止挡，弹簧舌消除轴向间隙.html">打印卡口旋转锁：轴向插入后转过止挡，弹簧舌消除轴向间隙</a></li><li><a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

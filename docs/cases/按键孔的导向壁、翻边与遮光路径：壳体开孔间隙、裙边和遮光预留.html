@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>按键孔的导向壁、翻边与遮光路径：壳体开孔间隙、裙边和遮光预留 · 结构设计案例库</title>
+  <meta name="description" content="面板或侧壁上的按键孔不只是一个「挖空」：孔壁给键帽导向，孔缘的裙边/唇边盖住缝并挡住灯光，键与壳体之间要按表面处理留出单边间隙，需要背光时还要为遮光片预留高度。本篇不讨论硅胶键的荷重曲线，也不讨论微动开关内部。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>按键孔的导向壁、翻边与遮光路径：壳体开孔间隙、裙边和遮光预留</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>按键孔的导向壁、翻边与遮光路径：壳体开孔间隙、裙边和遮光预留</h1>
+      <p class="lede">面板或侧壁上的按键孔不只是一个「挖空」：孔壁给键帽导向，孔缘的裙边/唇边盖住缝并挡住灯光，键与壳体之间要按表面处理留出单边间隙，需要背光时还要为遮光片预留高度。本篇不讨论硅胶键的荷重曲线，也不讨论微动开关内部。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/yinbaoshan-button-to-housing-clearance.jpg" alt="yinbaoshan-button-to-housing-clearance.jpg"></figure>
+<p><em>图源：《电子类产品结构设计标准》1-9「按键的设计」（本轮打开的 PDF 第 34 页，页脚署名银宝山新技术中心）。上图 9-2：按钮与面板，标注凸出高度 D；普通按钮 D=1.20–1.40 mm，一般取 1.40 mm，弧面按钮最低点到面板 D 一般为 0.80–1.20 mm。下图为带间隙标注的按键区模型，文字要求键帽与机壳间隙做到 0.2 以防卡键，并规定相邻键间隙、香氛位（原文如此）和 R 角处的避让。同页还写：加遮光片时预留 0.15 mm 的 KEY 台</em></p>
+<figure><img src="../images/yinbaoshan-button-design-page.jpg" alt="yinbaoshan-button-design-page.jpg"></figure>
+<p><em>图源：同上标准第 33 页 9.1–9.2 节开头；给出相邻按键中心距（竖排 a≥9.0 mm，横排 b≥13.0 mm）、常用功能键最小尺寸 3.0×3.0 mm，以及按键与基体配合间隙图 9-1 的文字：按钮裙边尺寸 C≥0.75 mm，按钮与轻触开关间隙 B=0.20 mm，水晶按钮单边间隙 A=0.10–0.15 mm</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。两份标准的间隙并不完全相同，按来源分列。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从面板外观面穿过按键孔到达键帽裙边内侧，再向下到开关</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件/特征</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最外）</td><td>面板/壳体开孔壁</td><td>塑胶壳体</td><td>热设计网：侧键附近 housing 最好局部凹入 0.3 mm（方便按压）；银宝山新未给孔壁厚度</td><td>与壳体一体</td><td>热设计网第 22、24 条；银宝山新 9.2</td></tr><tr><td>L2</td><td>键帽露出段与孔的单边间隙</td><td>键帽（喷油、电镀、水晶效果等）</td><td>银宝山新：水晶按钮 A=0.10–0.15 mm；喷油 A=0.20–0.25 mm；表面电镀 A=0.15–0.20 mm；橡胶油比普通油厚 0.15 mm，间隙要在喷普通油的基础上单边再加 0.15 mm，即为 0.3–0.4 mm。千秋钮摆动向 0.25–0.30 mm，非摆动向 0.20–0.25 mm。热设计网：翻盖机导航键与壳体 0.15 mm、独立键 0.12 mm；直板机导航键 0.20 mm、独立键 0.15 mm；侧键与胶壳 0.10 mm；键与键之间 0.20 mm</td><td>键帽可动，由孔壁导向</td><td>银宝山新 9.2；热设计网第 10、11、20 条</td></tr><tr><td>L3</td><td>裙边 / 唇边（翻边）</td><td>与键帽一体</td><td>银宝山新：按钮裙边 C≥0.75 mm。热设计网：键盘唇边宽与厚度为 0.4×0.4 mm；数字键唇边外形与壳体避开 0.2 mm，导航键避开 0.3 mm；数字键唇边深度方向与壳体间隙 0.05 mm，导航键 0.10 mm</td><td>遮住孔缝，限制键帽脱出，并挡住侧向漏光（推断：来源把唇边/套环与防 ESD、防漏光放在侧键条款中，正面裙边的遮光作用来源未单独命名，见遮光条）</td><td>银宝山新 9.2 第 1 点；热设计网第 12、13、16 条</td></tr><tr><td>L4</td><td>遮光路径</td><td>遮光片，或侧键套环/唇边包住缝</td><td>银宝山新：键帽（+遮光片）+硅胶/TPU 时，要加遮光片则预留 0.15 mm 的 KEY 台。热设计网：sidekey 四周要设计唇边，或设计套环把 keypad 套在 sideswitch 或筋上，rubber 卷边包住唇边外缘，防止 ESD 通过</td><td>夹在键帽与壳体/支架之间</td><td>银宝山新 9.3.1.c；热设计网第 21 条</td></tr><tr><td>L5（最内，只作为边界）</td><td>轻触开关 / Dome / 硅胶 KEY 台</td><td>来源所述开关或硅胶，本篇不展开机构</td><td>银宝山新：按钮与轻触开关间隙 B=0.20 mm；普通按钮凸出面板 D=1.20–1.40 mm（一般 1.40 mm）</td><td>装在 PCB 或支架上</td><td>银宝山新 9.2；不是本篇的设计对象</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Face[&quot;L1 面板开孔壁（可局部凹入方便按压）&quot;] --&gt; Gap[&quot;L2 键与孔单边间隙\n按喷油/电镀/水晶分别取值&quot;]
+  Gap --&gt; Skirt[&quot;L3 裙边/唇边盖住孔缝&quot;]
+  Skirt --&gt; Shade[&quot;L4 遮光片或侧键套环\n预留 0.15 mm KEY 台&quot;]
+  Shade --&gt; Switch[&quot;L5 开关（机构细节见按键专篇）&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件/特征</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>壳体按键孔及孔壁</td><td>按键位</td><td>让键帽穿过并导向，限制晃动与卡键</td><td>塑胶壳体</td><td>两份标准的间隙条款</td></tr><tr><td>键帽</td><td>按键位</td><td>给手指操作面，并把裙边留在面板内侧</td><td>来源未统一给树脂</td><td>—</td></tr><tr><td>裙边/唇边</td><td>每键一圈（侧键可为连体裙边）</td><td>遮缝、防脱落、辅助遮光/防 ESD</td><td>与键帽一体</td><td>银宝山新 C≥0.75 mm；热设计网 0.4×0.4 mm</td></tr><tr><td>遮光片或套环</td><td>按背光需要</td><td>阻断孔缘漏光或侧缝放电通路</td><td>来源未给出遮光片材料</td><td>银宝山新 0.15 mm KEY 台；热设计网第 21 条</td></tr><tr><td>开关</td><td>按键位</td><td>提供行程终点的电信号；本篇只借用其与键帽的间隙</td><td>—</td><td>指向机构篇</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>按结构从内到外归纳（来源是设计标准，不是拆解视频）：</p>
+<ol><li>先装 PCB 与开关（或硅胶/Dome 组件）。</li><li>若有遮光片，按银宝山新预留的 0.15 mm KEY 台放入，再扣键帽。</li><li>键帽从面板外侧或内侧装入（来源未统一规定正装/反装），裙边停在面板内侧，孔壁引导上下运动。</li><li>侧键：热设计网要求四周有唇边或套环，rubber 卷边包住唇边外缘；两个独立侧键时，裙边和 rubber 宜做成连体，定位框尽可能做成整体，方便装配、减少晃动。</li><li>检查间隙：不得卡键，也不得缝大到漏光或进异物。来源未给漏光的光学测试值。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：指按力经键帽到开关；侧向力由孔壁和裙边承受。间隙太小会卡键（银宝山新下图写 0.2 以防卡键），间隙太大则晃动、手感差、易漏光。</li><li><strong>运动关系</strong>：键帽相对壳体沿按压方向运动。千秋钮还有摆动方向，该向间隙要更大（0.25–0.30 mm）。行程数值在银宝山新 9.3.1，属于键帽–支架系统，本篇只引用与壳体相关的部分。</li><li><strong>失效风险</strong>：喷油、橡胶油、电镀会吃掉间隙，必须按表面处理加大 A（银宝山新）。侧键凸出过多，热设计网写跌落会冲击坏内部 switch 或 dome（凸出 0.2–0.3 mm 用于 sideswitch，0.5–0.6 mm 用于 DOME）。孔边尖角、R 角避让不足会刮油或卡键（第 34 页模型注释）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>键–壳体单边间隙（银宝山新）</td><td>水晶 0.10–0.15 mm；喷油 0.20–0.25 mm；电镀 0.15–0.20 mm；橡胶油在普通油基础上再加 0.15 mm（0.3–0.4 mm）；千秋钮摆动向 0.25–0.30 mm，非摆动向 0.20–0.25 mm</td><td>9.2 节</td></tr><tr><td>键–壳体间隙（热设计网）</td><td>翻盖：导航键 0.15、独立键 0.12；直板：导航键 0.20、独立键 0.15；键与键 0.20；侧键 0.10（单位 mm，均为拔模后最小距离）</td><td>第 10、11、20 条</td></tr><tr><td>裙边 / 唇边</td><td>银宝山新裙边 C≥0.75 mm；热设计网唇边 0.4×0.4 mm，数字键与壳体避开 0.2、导航键 0.3，深度方向间隙 0.05 / 0.10 mm</td><td>两份标准，不可折中成一个「标准裙边」</td></tr><tr><td>凸出高度</td><td>普通按钮 D=1.20–1.40 mm（一般 1.40）；弧面按钮最低点 0.80–1.20 mm。侧键：sideswitch 凸出大面 0.2–0.3 mm，DOME 0.5–0.6 mm</td><td>银宝山新图 9-2；热设计网第 23 条</td></tr><tr><td>遮光预留</td><td>加遮光片时预留 0.15 mm KEY 台；侧键用唇边或套环包缝</td><td>银宝山新 9.3.1.c；热设计网第 21 条</td></tr><tr><td>壳体局部凹入</td><td>侧键附近 housing 局部凹入 0.3 mm 以上，方便手指按入</td><td>热设计网第 22、24 条</td></tr><tr><td>键间距（操作，不是孔壁）</td><td>竖排中心距 a≥9.0 mm，横排 b≥13.0 mm；常用功能键最小 3.0×3.0 mm</td><td>银宝山新 9.1</td></tr><tr><td>键间壳体筋</td><td>若键与键之间的壳体有筋相连，筋宽尽量 2.5 mm 以上，导航键周围要有筋以便做裙边</td><td>热设计网第 17 条</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把按键孔写成「导向壁 + 裙边 + 间隙 + 遮光位」四件套，出图时可以逐项打勾。</li><li>间隙按表面处理分级，避免喷完油或镀完才发现卡键。</li><li>遮光不必改硅胶键配方，先在壳体和裙边这一圈把光路挡住。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>两份标准的数值并不相同（例如独立键与壳体 0.12 mm 对 0.15–0.25 mm 量级），不能合成一张「通用表」，只能按项目选用并在图纸上写明依据。</li><li>裙边加大、凹入面板、加遮光片都会占厚度和模具侧抽空间，来源未给最小壁厚。</li><li>两份文本都是流传的结构设计标准汇编，不是某款量产机的实测报告。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>开孔图上同时标：单边间隙（含表面处理补偿）、裙边宽度、唇边与壳的避开量、遮光片高度。</li><li>喷橡胶油、电镀、水晶键不要套用同一间隙。</li><li>侧键优先做连体裙边和整体定位框，壳体在按压区局部凹入。</li><li>有背光的键，先留 0.15 mm KEY 台或等效遮光环，再去调硅胶键的灯窗。</li><li>硅胶荷重、导电粒、Dome 行程仍看库内按键机构篇。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照 <a href="../cases/硅胶导电按键：斜壁荷重、碳粒与排气槽.html">硅胶导电按键：斜壁荷重、碳粒与排气槽</a>：那篇写键本身；本篇只写壳体开孔周围，开关和硅胶只作为间隙的对侧。</li><li>对照 <a href="../cases/相机两段按键：上下金属动触点与分级力行程，不把两路电信号当两级手感.html">相机两段按键：上下金属动触点与分级力行程，不把两路电信号当两级手感</a> 等机构篇：不把行程设计搬进壳体开孔篇。</li><li>对照本轮导光柱篇：那是灯怎么传到出光孔；本篇是按键孔边缘怎么挡住不该出来的光。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/硅胶导电按键：斜壁荷重、碳粒与排气槽.html">硅胶导电按键：斜壁荷重、碳粒与排气槽</a></li><li><a href="../cases/导光柱在面板上的固定与防串光：卡扣或点胶安装，连接筋避开柱心连线.html">导光柱在面板上的固定与防串光：卡扣或点胶安装，连接筋避开柱心连线</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.resheji.com/xingyezixun/jishuwenzhang/shichangyingyong/zhinengshouji/2020-12-18/1770.html" target="_blank" rel="noopener noreferrer">手机结构设计标准</a>（热设计网，2020-12-18；文末写「本文来源：互联网」。2026-12-04 打开全文，核对「七、按键设计」中键与壳体间隙、唇边、侧键套环、壳体凹入和凸出高度等条款。）</li><li>补充来源：《电子类产品结构设计标准》1-9「按键的设计」（本轮打开的 PDF 第 33–35 页，页脚署名银宝山新技术中心，网络流传汇编）。2026-12-04 核对 9.1–9.3 间隙、裙边、凸出高度、遮光片 KEY 台，并渲染第 33–34 页配图。</li><li>核实：2026-12-04。两份汇编来自不同发布页和不同目录，未把同一 PDF 的镜像计为两家。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>开孔与按键配合</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>手机与消费电子面板按键孔</li><li>侧键开孔</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>塑胶面板/壳体（来源按消费电子塑胶件讨论）</li><li>键帽可为喷油、电镀、水晶效果等表面</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>注塑</li><li>装配</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.resheji.com/xingyezixun/jishuwenzhang/shichangyingyong/zhinengshouji/2020-12-18/1770.html" target="_blank" rel="noopener noreferrer">https://www.resheji.com/xingyezixun/jishuwenzhang/shichangyingyong/zhinengshouji/2020-12-18/1770.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.swcreo.com/wp-content/uploads/2025/03/%E7%94%B5%E5%AD%90%E7%B1%BB%E4%BA%A7%E5%93%81%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%A0%87%E5%87%86.pdf" target="_blank" rel="noopener noreferrer">https://www.swcreo.com/wp-content/uploads/2025/03/%E7%94%B5%E5%AD%90%E7%B1%BB%E4%BA%A7%E5%93%81%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%A0%87%E5%87%86.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已打开热设计网 2020-12-18《手机结构设计标准》「七、按键设计」：键与键、键与壳体的最小间隙，唇边 0.4×0.4 mm，侧键唇边或套环，壳体局部凹入 0.3 mm 等，文末标明来源为互联网转载；已打开《电子类产品结构设计标准》1-9「按键的设计」第 33–35 页：按钮裙边 C≥0.75 mm，与轻触开关间隙 B=0.20 mm，不同表面处理的单边间隙 A，按钮凸出高度 D，以及加遮光片时预留 0.15 mm 的 KEY 台。两份文本目录结构不同，分别由热设计网与银宝山新技术中心页脚署名发布。本篇只写壳体开孔周围的导向、翻边和遮光路径，不写硅胶键荷重或微动开关内部机构。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">按键孔</span><span class="chip">导向</span><span class="chip">裙边</span><span class="chip">翻边</span><span class="chip">遮光</span><span class="chip">中文来源</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/硅胶导电按键：斜壁荷重、碳粒与排气槽.html">硅胶导电按键：斜壁荷重、碳粒与排气槽</a></li><li><a href="../cases/导光柱在面板上的固定与防串光：卡扣或点胶安装，连接筋避开柱心连线.html">导光柱在面板上的固定与防串光：卡扣或点胶安装，连接筋避开柱心连线</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

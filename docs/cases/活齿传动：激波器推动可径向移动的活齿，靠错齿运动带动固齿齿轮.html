@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>活齿传动：激波器推动可径向移动的活齿，靠错齿运动带动固齿齿轮 · 结构设计案例库</title>
+  <meta name="description" content="活齿传动由激波器、活齿齿轮和固齿齿轮组成：激波器推动能在活齿架上往复移动的活齿，活齿与固齿齿数相差一个，靠错齿运动形成连续减速。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>活齿传动：激波器推动可径向移动的活齿，靠错齿运动带动固齿齿轮</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>活齿传动：激波器推动可径向移动的活齿，靠错齿运动带动固齿齿轮</h1>
+      <p class="lede">活齿传动由激波器、活齿齿轮和固齿齿轮组成：激波器推动能在活齿架上往复移动的活齿，活齿与固齿齿数相差一个，靠错齿运动形成连续减速。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t31-huo-patent.png" alt="t31-huo-patent.png"></figure>
+<p><em>图源：<a href="https://patents.google.com/patent/CN108087498B/zh" target="_blank" rel="noopener noreferrer">Google Patents CN108087498B《一种多齿同时啮合的活齿传动装置》</a>。专利附图中的活齿传动端面与剖面，标出固齿齿轮 G、活齿和激波器。</em></p>
+<figure><img src="../images/t31-huo-principle.gif" alt="t31-huo-principle.gif"></figure>
+<p><em>图源：<a href="https://www.jlcfa.com/mcbook/14566-2.htm" target="_blank" rel="noopener noreferrer">嘉立创FA机械设计手册《活齿传动工作原理》</a>。直线布置的活齿传动模型：激波器 J、活齿 Ha、活齿架 Hb 和固齿齿条 G。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<h3>堆叠方案</h3>
+<p>方向：由内向外，从激波器到固齿齿轮。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（中心）</td><td>激波器，由偏心圆或凸轮机构组成</td><td>来源未给出</td><td>专利给出偏心量范围，见参数表</td><td>输入转动</td><td>专利、嘉立创</td></tr><tr><td>L2</td><td>活齿齿轮：活齿盘及装在径向槽内的活齿</td><td>来源未给出</td><td>来源未给出</td><td>活齿可沿径向槽移动，可带滚套或不带滚套</td><td>专利</td></tr><tr><td>L3（最外）</td><td>固齿齿轮，内齿与活齿啮合</td><td>来源未给出</td><td>来源未给出</td><td>与活齿形成错齿啮合</td><td>专利、嘉立创</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<p>~~~mermaid flowchart LR J[&quot;激波器&quot;] --&gt; H[&quot;活齿齿轮上的径向活齿&quot;] H --&gt; G[&quot;固齿齿轮内齿&quot;] ~~~</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>激波器 J</td><td>1</td><td>周期性推动活齿</td><td>来源未给出</td><td>嘉立创、专利</td></tr><tr><td>活齿</td><td>一组</td><td>在活齿架或活齿盘上往复移动，并与固齿啮合</td><td>来源未给出</td><td>嘉立创、专利</td></tr><tr><td>活齿架 / 活齿盘</td><td>1</td><td>约束活齿的移动方向</td><td>来源未给出</td><td>嘉立创、专利</td></tr><tr><td>固齿齿轮 G</td><td>1</td><td>与活齿啮合，输出或固定</td><td>来源未给出</td><td>嘉立创、专利</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源没有逐步装配说明。以下按专利所述结构关系反推。</p></blockquote>
+<ol><li>激波器装在输入轴上。</li><li>活齿装入活齿盘的径向槽，可带滚套。</li><li>固齿齿轮套在活齿齿轮外侧，使内齿与活齿啮合。</li><li>专利写明活齿传动都是双排对置使用。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：激波器推动活齿，活齿齿头推动固齿齿廓。啮合点形成切向波，与固齿齿轮形成连续驱动（嘉立创）。</li><li><strong>运动关系</strong>：活齿齿数与固齿齿数不同，齿距不相等，啮合时发生错齿运动。直线模型中，凸轮板移动一个波长 L 时，活齿与固齿之间错动一个齿。三个基本构件任意固定其中一件，另外两件可互为主、从动件，也可形成差动（嘉立创）。</li><li><strong>失效风险</strong>：专利指出传统活齿传动的啮合发生在活齿齿轮轮体轮廓以外，固齿内齿较矮，同时啮合齿数不多，传力角不够理想。这是该专利要改进的问题，不是所有活齿减速器都已如此。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>齿数关系</td><td>设计时取 zg＝zh±1。活齿架固定时，“＋”表示激波器与固齿同向，“－”表示反向</td><td>嘉立创</td></tr><tr><td>专利齿数</td><td>当 Zh＝Zg±1，且固齿轮内齿轮廓为与活齿等速共轭的包络曲线时，可实现平稳减速或增速</td><td>专利</td></tr><tr><td>传统偏心量</td><td>专利称传统结构要求 e≤dg/4</td><td>专利</td></tr><tr><td>该专利偏心量</td><td>权利要求写 dg/4＜e＜dg，使固齿内齿尖能进入活齿齿轮轮体内的预留空间</td><td>专利</td></tr><tr><td>内齿高度</td><td>该专利称固齿内齿高度比未经径向扩展的同规格装置增高 30～50%</td><td>专利</td></tr><tr><td>同时啮合</td><td>该专利称实体样机可实现 30% 的轮齿同时啮合传力；双排对置时可使整个外齿圈中 60% 的轮齿同时啮合传力。这是该专利的说法</td><td>专利</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>错齿运动使啮合连续、重叠而交替进行，直线模型中不存在死点（嘉立创）。</li><li>专利称活齿传动已在通用减速器和精密机器人减速器领域被采用。</li><li>活齿可以伸缩，专利据此扩大啮合范围。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>传统结构同时啮合齿数受齿高和偏心量限制（专利背景）。</li><li>三个基本构件的固定方式会改变传动方向，设计时要先确定固定件。</li><li>手册正文摘录没有给出完整传动比算式，此处不补写。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>用可径向移动的活齿代替固定在轮体上的齿，让齿数差一个的固齿产生错齿运动。</li><li>先规定 zg 与 zh 相差 1，再按固定件判断同向或反向。</li><li>若要增加同时啮合齿数，需同时检查偏心量、内齿高度和活齿盘上的退让空间，不能只加高齿。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a> 相比：摆线针轮的摆线轮齿是固定在轮体上的；活齿传动的活齿可在活齿架上往复移动，靠错齿运动传动。</li><li>与 <a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a> 相比：谐波靠柔轮弹性变形；活齿是刚性活齿在槽内移动。</li><li>与 <a href="../cases/RV%20减速器：前级行星齿轮带动曲柄轴，后级摆线轮把自转交给输出盘.html">RV 减速器：前级行星齿轮带动曲柄轴，后级摆线轮把自转交给输出盘</a> 相比：RV 是行星前级加摆线后级；活齿没有摆线轮和针齿壳这一套输出方式。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></li><li><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.jlcfa.com/mcbook/14566-2.htm" target="_blank" rel="noopener noreferrer">嘉立创FA机械设计手册《活齿传动工作原理》</a>。2026-12-25 打开，核对三个基本构件、错齿运动、zg＝zh±1 和直线模型配图。</li><li>交叉来源：<a href="https://patents.google.com/patent/CN108087498B/zh" target="_blank" rel="noopener noreferrer">Google Patents CN108087498B</a>（申请日 2016-11-21，授权公告日 2021-06-11）。2026-12-25 打开，核对激波器、径向槽活齿、固齿内齿，以及该专利给出的偏心量和同时啮合比例。</li><li>独立性：嘉立创FA手册与该专利不是同一机构。格鲁夫活齿类型页与手册内容相近，未另计。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>齿轮/蜗杆传动</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>活齿减速器</li><li>精密机器人减速器</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.jlcfa.com/mcbook/14566-2.htm" target="_blank" rel="noopener noreferrer">https://www.jlcfa.com/mcbook/14566-2.htm</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://patents.google.com/patent/CN108087498B/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN108087498B/zh</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开嘉立创活齿传动工作原理页与 CN108087498B 专利页）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">活齿传动</span><span class="chip">激波器</span><span class="chip">错齿运动</span><span class="chip">固齿齿轮</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/摆线针轮减速：偏心转臂带动双摆线轮，W%20机构只取出自转.html">摆线针轮减速：偏心转臂带动双摆线轮，W 机构只取出自转</a></li><li><a href="../cases/谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿.html">谐波减速器：椭圆波发生器使柔轮相对刚轮每转退两齿</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

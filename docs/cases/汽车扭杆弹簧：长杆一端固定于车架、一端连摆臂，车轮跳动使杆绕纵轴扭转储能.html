@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汽车扭杆弹簧：长杆一端固定于车架、一端连摆臂，车轮跳动使杆绕纵轴扭转储能 · 结构设计案例库</title>
+  <meta name="description" content="汽车扭杆弹簧是一根弹簧钢长杆：一端固定在车架上，另一端固定在与车轮相连的悬架摆臂上。车轮上下跳动时，摆臂绕扭杆轴线摆动，杆件发生扭转弹性变形，用来缓冲路面冲击。它不是精密小转角的十字扭转柔性铰，也不是卡入灯具的螺旋扭簧。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>汽车扭杆弹簧：长杆一端固定于车架、一端连摆臂，车轮跳动使杆绕纵轴扭转储能</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>汽车扭杆弹簧：长杆一端固定于车架、一端连摆臂，车轮跳动使杆绕纵轴扭转储能</h1>
+      <p class="lede">汽车扭杆弹簧是一根弹簧钢长杆：一端固定在车架上，另一端固定在与车轮相连的悬架摆臂上。车轮上下跳动时，摆臂绕扭杆轴线摆动，杆件发生扭转弹性变形，用来缓冲路面冲击。它不是精密小转角的十字扭转柔性铰，也不是卡入灯具的螺旋扭簧。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/torsion-bar-spring-qiche-gouzao-schematic.jpg" alt="torsion-bar-spring-qiche-gouzao-schematic.jpg"></figure>
+<p><em>图源：<a href="https://share.qclt.com/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0_2/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0%E3%80%90%E4%B8%8B%E3%80%91/kcnr/kcnr22_02_02.htm" target="_blank" rel="noopener noreferrer">人民交通出版社、清华大学教育技术研究所《汽车构造（下册）》2006 年课件，「三、扭杆弹簧」</a>；车轮经摆臂与扭杆一端连接，扭杆另一端固定，车轮上下运动使杆扭转</em></p>
+<figure><img src="../images/torsion-bar-spring-zzuli-fig3-load.jpg" alt="torsion-bar-spring-zzuli-fig3-load.jpg"></figure>
+<p><em>图源：<a href="https://qgxb.zzuli.edu.cn/fileQGXB/journal/article/qgxb/2015/5-6/PDF/2013050615.pdf" target="_blank" rel="noopener noreferrer">邢艺文等，《汽车扭杆弹簧的有限元分析与优化设计》</a> 图 3「扭杆弹簧载荷及约束」；一端固定，另一端施加扭矩。正文写明：车轮上下跳动时，扭杆通过连接悬架上控制臂，以扭杆中心线为中心做旋转运动</em></p>
+<figure><img src="../images/torsion-bar-spring-zzuli-fig2-fem.jpg" alt="torsion-bar-spring-zzuli-fig2-fem.jpg"></figure>
+<p><em>图源：同上，图 2「扭杆弹簧有限元模型及网格划分」；建模时简化花键，按有效长度划分网格。图中长度标尺以毫米计</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<p>《汽车构造（下册）》写道：扭杆弹簧本身是一根由弹簧钢制成的杆。断面通常为圆形，少数为矩形或管形。两端形状可以做成花键、方形、六角形或带平面的圆柱形，以便一端固定在车架上，另一端固定在悬架的摆臂上；摆臂还与车轮相连。当车轮跳动时，摆臂绕着扭杆轴线摆动，使扭杆产生扭转弹性变形，从而保证车轮与车架的弹性联系。</p>
+<p>南京交通技师学院《图解底盘》用几乎同一套关系作了图解：扭杆一般用铬钒合金弹簧钢制成，一端固定在车架上，另一端上的摆臂与车轮相连。该页还给出断面常为圆形，少数是矩形或管形。</p>
+<p>邢艺文等人的论文从另一机构（南京工业大学，发表于郑州轻工业学院学报）把这条受力链写进有限元模型：扭杆弹簧作为储能元件；车轮上下跳动时，扭杆通过连接悬架上控制臂，以其中心线为中心旋转；一端固定，另一端受扭矩。论文针对双横臂扭杆弹簧悬架，在典型工况下提取载荷并转为扭矩，还提出空心杆形式，并用响应面法做全局单目标优化。摘要给出该文优化前后对比：最大等效应力降低 24%，总变形量降低 31%，质量降低 11%。这些百分比只属于该文的优化算例，不能当成所有扭杆的通用改善幅度。引言还称「其蓄能量是钢板弹簧的 3 倍」——这是该文的表述，不是本篇验算结果。</p>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿扭杆轴线，从车架固定端到摆臂/控制臂端，再连到车轮</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>车架端</td><td>固定支座</td><td>来源未给出</td><td>来源未给出</td><td>与扭杆端部的花键、方形、六角或带平面圆柱配合</td><td>《汽车构造》</td></tr><tr><td>扭杆</td><td>弹簧钢杆</td><td>弹簧钢；《图解底盘》写一般用铬钒合金弹簧钢</td><td>断面多为圆，少数矩形或管形；具体直径来源未作为通用规格给出</td><td>两端成形后分别固定</td><td>《汽车构造》；《图解底盘》</td></tr><tr><td>摆臂/控制臂端</td><td>悬架摆臂或上控制臂</td><td>来源未给出</td><td>来源未给出</td><td>固定在扭杆另一端，并与车轮相连</td><td>《汽车构造》；邢艺文等</td></tr><tr><td>车轮</td><td>车轮及转向节等</td><td>来源未给出</td><td>来源未给出</td><td>经摆臂/控制臂把跳动变成扭杆转角</td><td>同上</td></tr></tbody></table></div>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;车轮上下跳动&quot;] --&gt; B[&quot;摆臂或控制臂绕扭杆轴线摆动&quot;]
+  B --&gt; C[&quot;扭杆扭转储能&quot;]
+  C --&gt; D[&quot;冲击减小后杆件回弹，车轮回落&quot;]
+  E[&quot;车架固定端&quot;] --&gt; C
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>扭杆</td><td>通常每轮或每侧 1 根（来源未统一规定布置件数）</td><td>扭转储能</td><td>弹簧钢</td><td>《汽车构造》</td></tr><tr><td>固定端连接</td><td>1</td><td>把杆端固定到车架</td><td>来源未给出</td><td>《汽车构造》</td></tr><tr><td>摆臂或控制臂</td><td>1</td><td>把车轮位移变成扭杆转角</td><td>来源未给出</td><td>《汽车构造》；邢艺文等</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按端部形状（花键、方头、六角等）把扭杆一端装入车架固定座。</li><li>另一端装入摆臂或控制臂，再与车轮侧结构连接。</li><li>若采用有方向性的预扭转杆，必须按左右侧标记安装——教材和已打开的论文页没有写出「左/右不可装反」的原句，技术邻专题有「厂家施加预应力、扭杆有左边或右边标记」的说法；该点如采用，应单独核对，本篇不以教材口吻写死。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：路面冲击经车轮、摆臂变成扭矩，沿扭杆全长以扭转的形式储存，再反作用到车架固定端。</li><li><strong>运动关系</strong>：主要自由度是扭杆绕自身纵轴的弹性扭转；摆臂在垂直平面内摆动。它不像十字扭转柔性铰那样只提供精密小转角，也不像螺旋扭簧那样靠簧圈扭转卡入灯具。</li><li><strong>失效风险</strong>：论文对某算例做静力学分析后认为有必要优化（包括改为空心截面）；具体许用应力和原设计应力以该论文图表为准，不在这里另算。扭杆本身通常不提供阻尼和全部导向，需要与导向机构和减振器配合——《汽车构造》在「螺旋弹簧」段明确写了「必须另装减振器和导向机构」，扭杆段则强调它保证弹性联系。把「扭杆也不兼作完整导向」写成与螺旋弹簧同类的系统要求，属于由相邻段落作出的推断，应与具体悬架布置核对。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>基本布置</td><td>一端固定于车架，一端固定于摆臂，摆臂连车轮</td><td>《汽车构造》</td></tr><tr><td>断面</td><td>通常圆形，少数矩形或管形</td><td>《汽车构造》</td></tr><tr><td>端部形状</td><td>花键、方形、六角形或带平面的圆柱形</td><td>《汽车构造》</td></tr><tr><td>运动</td><td>摆臂绕扭杆轴线摆动，杆件扭转</td><td>《汽车构造》；邢艺文等图 3</td></tr><tr><td>论文优化结果</td><td>该文算例：最大等效应力降 24%，总变形量降 31%，质量降 11%；并提出空心杆</td><td>邢艺文等摘要</td></tr><tr><td>通用直径、刚度、预扭角度</td><td>来源未给出可作为所有车型通用的数值</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>沿车身纵向或横向占用的剖面较小，便于布置（论文引言也强调安装方便、可减小非簧载质量）。</li><li>结构本身是一根杆，不像多片钢板弹簧那样有许多片间夹和卷耳。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>主要只提供弹性，导向和减振通常要另想办法（需结合具体悬架）。</li><li>若施加了有方向的预应力，左右侧可能不能装反（仅在其他来源中见到，本篇不把它写成教材规定）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把「扭转储能的杆」和「把车轮位移变成转角的臂」分成两个零件：杆要容易固定、断面单纯，臂负责几何导向。</li><li>端部用花键或非圆截面传扭，比靠摩擦夹紧更容易给出明确的装配位置。</li><li>引用某篇论文的 24%、31%、11% 时，必须标明这是该优化算例，不是扭杆的行业通性。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/十字交叉簧片枢轴（Cross-spring%20pivot）：交叉位置对寄生位移的影响与%20C-Flex%20I-10%20实例.html">十字交叉簧片枢轴（Cross-spring pivot）：交叉位置对寄生位移的影响与 C-Flex I-10 实例</a>：十字簧片是精密小转角柔性铰，不是车用大能量扭杆。</li><li><a href="../cases/汽车钢板弹簧：多片不等长钢板叠合成近似等强度梁，中心螺栓定位、卷耳铰接车架.html">汽车钢板弹簧：多片不等长钢板叠合成近似等强度梁，中心螺栓定位、卷耳铰接车架</a>：板簧是叠合梁弯曲，扭杆是长杆扭转，不要写成同一机构。</li><li><a href="../cases/金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂.html">金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂</a>：螺旋弹簧是圈料扭转，布置和导向方式都与长扭杆不同。</li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://share.qclt.com/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0_2/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0%E3%80%90%E4%B8%8B%E3%80%91/kcnr/kcnr22_02_02.htm" target="_blank" rel="noopener noreferrer">人民交通出版社、清华大学教育技术研究所《汽车构造（下册）》课件，「三、扭杆弹簧」</a>（2006 年。中文主来源。同节「二、螺旋弹簧」配图不要误当作扭杆）</li><li>补充来源：<a href="https://qgxb.zzuli.edu.cn/fileQGXB/journal/article/qgxb/2015/5-6/PDF/2013050615.pdf" target="_blank" rel="noopener noreferrer">邢艺文、王东方、朱俊铖，《汽车扭杆弹簧的有限元分析与优化设计》</a>（《郑州轻工业学院学报（自然科学版）》2015 年 11 月，第 30 卷第 5/6 期。作者单位：南京工业大学机械与动力工程学院。独立第二机构）</li><li>对照来源：<a href="https://www.qclt.com/HTML/JIAOXUE/dipan/tujie/chapter2/html/tj1-04.htm" target="_blank" rel="noopener noreferrer">南京交通技师学院《图解底盘》扭杆弹簧段落</a></li><li>核实：2026-12-04 打开课件页并下载 PDF 与配图。未把十字扭转柔性铰或灯具螺旋扭簧写成同一结构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>柔顺机构</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>汽车独立悬架中的扭杆弹性元件（与控制臂或摆臂配合）</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>弹簧钢；教材写明断面常为圆形，少数为矩形或管形</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>杆端做成花键、方形、六角形或带平面的圆柱形，一端固定于车架，另一端固定于悬架摆臂</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://share.qclt.com/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0_2/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0%E3%80%90%E4%B8%8B%E3%80%91/kcnr/kcnr22_02_02.htm" target="_blank" rel="noopener noreferrer">https://share.qclt.com/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0_2/%E6%B1%BD%E8%BD%A6%E6%9E%84%E9%80%A0%E3%80%90%E4%B8%8B%E3%80%91/kcnr/kcnr22_02_02.htm</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://qgxb.zzuli.edu.cn/fileQGXB/journal/article/qgxb/2015/5-6/PDF/2013050615.pdf" target="_blank" rel="noopener noreferrer">https://qgxb.zzuli.edu.cn/fileQGXB/journal/article/qgxb/2015/5-6/PDF/2013050615.pdf</a></li><li><a class="source-link" href="https://www.qclt.com/HTML/JIAOXUE/dipan/tujie/chapter2/html/tj1-04.htm" target="_blank" rel="noopener noreferrer">https://www.qclt.com/HTML/JIAOXUE/dipan/tujie/chapter2/html/tj1-04.htm</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（打开《汽车构造（下册）》「三、扭杆弹簧」全文及结构图；打开邢艺文、王东方、朱俊铖《汽车扭杆弹簧的有限元分析与优化设计》，郑州轻工业学院学报 2015 年第 5/6 期，作者单位为南京工业大学：一端固定一端受扭、空心杆优化等；打开南京交通技师学院《图解底盘》扭杆段落作为同主题对照。未把十字扭转柔性铰或螺旋扭簧写成同一机构。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">扭杆弹簧</span><span class="chip">扭转弹簧</span><span class="chip">汽车悬架</span><span class="chip">摆臂</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/十字交叉簧片枢轴（Cross-spring%20pivot）：交叉位置对寄生位移的影响与%20C-Flex%20I-10%20实例.html">十字交叉簧片枢轴（Cross-spring pivot）：交叉位置对寄生位移的影响与 C-Flex I-10 实例</a></li><li><a href="../cases/汽车钢板弹簧：多片不等长钢板叠合成近似等强度梁，中心螺栓定位、卷耳铰接车架.html">汽车钢板弹簧：多片不等长钢板叠合成近似等强度梁，中心螺栓定位、卷耳铰接车架</a></li><li><a href="../cases/金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂.html">金属螺旋压缩弹簧疲劳断裂：最大切应力在簧圈内侧，裂纹多由此起裂</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

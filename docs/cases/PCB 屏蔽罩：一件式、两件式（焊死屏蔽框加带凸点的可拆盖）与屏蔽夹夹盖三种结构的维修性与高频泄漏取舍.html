@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PCB 屏蔽罩：一件式、两件式（焊死屏蔽框加带凸点的可拆盖）与屏蔽夹夹盖三种结构的维修性与高频泄漏取舍 · 结构设计案例库</title>
+  <meta name="description" content="PCB 屏蔽罩是罩在电路板局部元件上的金属罩，用来隔离电磁干扰。常见三种结构：一件式罩直接焊在 PCB 上，屏蔽完整但焊后不能打开；两件式由焊死在 PCB 上的屏蔽框和可拆的盖组成，盖上的凸点与框接触导通并防松；屏蔽夹是焊在 PCB 上的小弹片夹，把盖夹住，免拆焊、易维修，但夹子之间有缝，高频时可能泄漏（嘉鴻、工作狂人）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>PCB 屏蔽罩：一件式、两件式（焊死屏蔽框加带凸点的可拆盖）与屏蔽夹夹盖三种结构的维修性与高频泄漏取舍</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>PCB 屏蔽罩：一件式、两件式（焊死屏蔽框加带凸点的可拆盖）与屏蔽夹夹盖三种结构的维修性与高频泄漏取舍</h1>
+      <p class="lede">PCB 屏蔽罩是罩在电路板局部元件上的金属罩，用来隔离电磁干扰。常见三种结构：一件式罩直接焊在 PCB 上，屏蔽完整但焊后不能打开；两件式由焊死在 PCB 上的屏蔽框和可拆的盖组成，盖上的凸点与框接触导通并防松；屏蔽夹是焊在 PCB 上的小弹片夹，把盖夹住，免拆焊、易维修，但夹子之间有缝，高频时可能泄漏（嘉鴻、工作狂人）。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-18</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/a8-shield-jiahon-three-structures.jpg" alt="a8-shield-jiahon-three-structures.jpg"></figure>
+<p><em>图源：<a href="https://jiahon.com.tw/shielding-can-selection/" target="_blank" rel="noopener noreferrer">嘉鴻《屏蔽罩怎麼選？一件式、兩件式、屏蔽夾結構、材質與SMT接地取捨指南》</a> 图 1「三種屏蔽罩結構剖面與接地路徑比較（示意圖）」；左：一件式屏蔽罩焊在 PCB 上；中：两件式，固定屏蔽框加可拆卸屏蔽盖，盖上有接触凸点；右：屏蔽夹夹住可拆卸屏蔽罩，标出夹缝处的电磁泄漏风险</em></p>
+<figure><img src="../images/a8-shield-researchmfg-clip-gap.jpg" alt="a8-shield-researchmfg-clip-gap.jpg"></figure>
+<p><em>图源：<a href="https://www.researchmfg.com/2011/06/smt-shielding-can-clip/" target="_blank" rel="noopener noreferrer">工作狂人 ResearchMFG《介紹使用屏蔽夾來取代屏蔽框(SMT shielding can clip)》</a>；屏蔽罩装入屏蔽夹后的侧面照片，标注「屏蔽框與電路板間會留下一定的間隙」</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从上到下，从屏蔽盖顶面到 PCB</strong>。以两件式为主线，并列出另两种形式。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最上）</td><td>两件式屏蔽盖（Lid/cover）</td><td>不锈钢 SUS304（R-1/2H）（搜狐）</td><td>0.1～0.2 mm，尽量 0.15 mm（搜狐）</td><td>侧壁凸点卡入屏蔽框的通孔</td><td>搜狐；嘉鴻</td></tr><tr><td>L2</td><td>屏蔽框（frame）</td><td>洋白铜 C7521（搜狐建议）</td><td>折弯类尽量 0.20 mm，拉伸类必须 0.2 mm（搜狐）</td><td>SMT 焊接在 PCB 接地焊盘上</td><td>搜狐；嘉鴻</td></tr><tr><td>L3</td><td>PCB 表面接地焊盘与接地过孔</td><td>—</td><td>焊盘宽度 0.7～1.0 mm（搜狐）</td><td>—</td><td>搜狐；嘉鴻</td></tr><tr><td>变体 A</td><td>一件式屏蔽罩：五面金属罩，PCB 接地层作第六面</td><td>来源未给出</td><td>常用 0.20～0.30 mm（嘉鴻）</td><td>直接焊接在 PCB 上</td><td>嘉鴻</td></tr><tr><td>变体 B</td><td>屏蔽夹 + 可拆屏蔽罩</td><td>屏蔽夹常用铍铜（嘉鴻）</td><td>来源未给出</td><td>屏蔽夹 SMT 焊接，罩卡入夹中</td><td>嘉鴻；工作狂人</td></tr></tbody></table></div>
+<p>剖面示意（文字，非尺寸图）：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;L1 可拆屏蔽盖（侧壁凸点）&quot;] --&gt; B[&quot;L2 屏蔽框（侧壁通孔，与凸点扣合）&quot;]
+  B --&gt; C[&quot;L3 PCB 接地焊盘 → 接地过孔&quot;]
+  D[&quot;变体 A：一件式罩直接焊在 PCB&quot;] -.-&gt; C
+  E[&quot;变体 B：屏蔽夹夹住屏蔽罩&quot;] -.-&gt; C
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>屏蔽框</td><td>1（两件式）</td><td>焊在 PCB 上，承接屏蔽盖</td><td>洋白铜 C7521 等</td><td>搜狐；嘉鴻</td></tr><tr><td>屏蔽盖</td><td>1（两件式）</td><td>可拆，盖住元件，凸点与框导通</td><td>不锈钢 SUS304（搜狐）</td><td>搜狐；嘉鴻</td></tr><tr><td>一件式屏蔽罩</td><td>1（一件式）</td><td>焊后不可拆，屏蔽完整</td><td>来源未给出</td><td>嘉鴻</td></tr><tr><td>屏蔽夹</td><td>一般最少 4 个（工作狂人）</td><td>焊接在 PCB 上夹住屏蔽罩</td><td>铍铜（嘉鴻）</td><td>工作狂人；嘉鴻</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>按来源描述整理。</p></blockquote>
+<ol><li>两件式：屏蔽框随其他 SMT 零件回流焊焊接到 PCB 接地焊盘上（嘉鴻）。</li><li>需要时打开屏蔽盖检查、调试或返修，再把盖扣回框上，盖上凸点卡入框的通孔（搜狐、嘉鴻）。</li><li>一件式：屏蔽罩直接随 SMT 回流焊焊接，之后不能打开（嘉鴻）。</li><li>屏蔽夹：屏蔽夹先 SMT 焊接在 PCB 上，再把屏蔽罩装入夹中；工作狂人建议作业员从一个角落的两端先对位后组装。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：屏蔽盖受到振动或跌落冲击时，靠凸点与框通孔的扣合保持；屏蔽夹方案靠夹子的夹持力和夹子与 PCB 的焊接附着力保持（工作狂人）。</li><li><strong>运动关系</strong>：两件式盖和屏蔽夹夹持的罩可拆装，属于可拆连接；一件式罩焊死不可拆。</li><li><strong>失效风险</strong>：屏蔽框共面性差会造成空焊、漏焊（嘉鴻）；屏蔽夹之间是非连续点接触，夹缝在高频段可能成为泄漏路径（嘉鴻）；屏蔽夹方案罩与电路板之间会留下间隙，可能高达 0.2 mm（工作狂人）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>底部共面性</td><td>一般要求 ≤ 0.10 mm</td><td>嘉鴻</td></tr><tr><td>屏蔽框平面度</td><td>一般要求 0.10 mm 以下（工作狂人）</td><td>工作狂人</td></tr><tr><td>吸取平面</td><td>大尺寸罩体需预留直径 ≥ 6 mm 的平坦吸取区（嘉鴻）；搜狐：支架重心处预设计直径 5 mm 的吸盘区域</td><td>嘉鴻；搜狐</td></tr><tr><td>框与盖间隙</td><td>支架与盖子 X、Y 方向四周侧边间隙均 0.05 mm；Z 方向顶部预留 0.03～0.05 mm</td><td>搜狐</td></tr><tr><td>扣点</td><td>支架上装配通孔直径一般 Φ0.6；盖上凸点内侧壁直径 Φ0.70、凸出内侧壁高度 0.15 mm；单边至少一处扣点，每增加 5 mm 增加一处</td><td>搜狐</td></tr><tr><td>盖底距 PCB</td><td>屏蔽盖四周墙体最底面距 PCB 要有 0.5 mm，防止吃锡过多顶住盖</td><td>搜狐</td></tr><tr><td>屏蔽夹夹持力</td><td>每个夹子对屏蔽罩的夹持力约 1 kgf；一般最少 4 个夹子</td><td>工作狂人</td></tr><tr><td>屏蔽夹焊接附着力</td><td>每个夹子能承受的推力 5 kgf 以上</td><td>工作狂人</td></tr><tr><td>屏蔽夹间距</td><td>以手机为例，约 25 mm 摆放一个夹子</td><td>工作狂人</td></tr><tr><td>屏蔽夹吃锡厚度</td><td>最好 0.1 mm，太厚会使罩与电路板之间出现较大空隙</td><td>工作狂人</td></tr><tr><td>屏蔽夹间隙</td><td>罩与电路板之间的缝隙可能高达 0.2 mm</td><td>工作狂人</td></tr><tr><td>散热孔</td><td>搜狐：屏蔽盖散热孔直径 1 mm；嘉鴻：GHz 频段孔徑控制在 2 mm 以下多半安全</td><td>搜狐；嘉鴻</td></tr><tr><td>接地孔间距</td><td>小于目标波长的二十分之一（λ/20），例如 10 GHz 需 &lt; 1.5 mm</td><td>嘉鴻</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>一件式：成本较低，六面完整屏蔽（嘉鴻）。</li><li>两件式：盖可拆，便于除错、射频调校和返修，是量产常见折衷方案（嘉鴻）。</li><li>屏蔽夹：无需屏蔽框开模，夹子体积小不易变形，便于维修（工作狂人）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>一件式：焊后无法打开检查或返修（嘉鴻）。</li><li>两件式：需要两套以上冲压模具，屏蔽框平面度要求高、成本较高（工作狂人）。</li><li>屏蔽夹：接地通道较少且容易出现缝隙，高频屏蔽效果需留意；组装时需对位（工作狂人；嘉鴻）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>选型先问三件事：焊后是否需要打开、目标频率多高、是否随 SMT 回流焊（嘉鴻）。</li><li>需要维修或调试时选两件式或屏蔽夹；高频且不需打开时选一件式或焊死的框（嘉鴻）。</li><li>用屏蔽夹时，在弯角处布置夹子方便对位，并预留可改回屏蔽框的接地布线（工作狂人）。</li><li>屏蔽框共面性按 ≤ 0.10 mm 控制，顶面预留吸取平面（嘉鴻）。</li><li>屏蔽墙正下方不要布线或放过孔（嘉鴻）。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>与 <a href="../cases/EMI%20蜂窝波导通风板：孔径、深度与截止频率.html">EMI 蜂窝波导通风板：孔径、深度与截止频率</a>：蜂窝板是通风口上的波导截止结构，靠孔的尺寸和深度衰减电磁波；屏蔽罩是罩在 PCB 局部元件上的金属罩，靠连续金属面和接地隔离。</li><li>与 <a href="../cases/Steam%20Deck%20用户可更换%202230%20SSD：单面规格、屏蔽罩转移与固定螺钉.html">Steam Deck 用户可更换 2230 SSD：单面规格、屏蔽罩转移与固定螺钉</a>：该篇涉及拆装 SSD 时屏蔽罩的转移，是维修流程；本篇讲屏蔽罩本身的结构形式与固定方式。</li><li>与 <a href="../cases/外壳散热通风口与防雨百叶：开孔率、进出风与滴水路径.html">外壳散热通风口与防雨百叶：开孔率、进出风与滴水路径</a>：通风口关注气流与防水；屏蔽罩关注电磁屏蔽与可维修性，开孔受频率限制。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/EMI%20蜂窝波导通风板：孔径、深度与截止频率.html">EMI 蜂窝波导通风板：孔径、深度与截止频率</a></li><li><a href="../cases/Steam%20Deck%20用户可更换%202230%20SSD：单面规格、屏蔽罩转移与固定螺钉.html">Steam Deck 用户可更换 2230 SSD：单面规格、屏蔽罩转移与固定螺钉</a></li><li><a href="../cases/外壳散热通风口与防雨百叶：开孔率、进出风与滴水路径.html">外壳散热通风口与防雨百叶：开孔率、进出风与滴水路径</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://jiahon.com.tw/shielding-can-selection/" target="_blank" rel="noopener noreferrer">嘉鴻《屏蔽罩怎麼選？一件式、兩件式、屏蔽夾結構、材質與SMT接地取捨指南》</a>（中文，繁体）。2026-12-18 打开，核对三种结构的定义与取舍、盖上接地凸点、材料与厚度、共面性 ≤ 0.10 mm、吸取区 ≥ 6 mm、散热孔、接地孔间距 λ/20，并下载图 1。</li><li>交叉来源 1：<a href="https://www.researchmfg.com/2011/06/smt-shielding-can-clip/" target="_blank" rel="noopener noreferrer">工作狂人 ResearchMFG《介紹使用屏蔽夾來取代屏蔽框(SMT shielding can clip)》</a>（中文，发表 2011-06-14，更新 2023-03-13）。2026-12-18 打开，核对屏蔽框与屏蔽夹的对比、平面度 0.10 mm 以下、夹持力约 1 kgf、推力 5 kgf 以上、约 25 mm 一个夹子、吃锡厚度 0.1 mm、间隙高达 0.2 mm，并下载照片。</li><li>交叉来源 2：<a href="https://www.sohu.com/a/233155533_100121785" target="_blank" rel="noopener noreferrer">搜狐/一加一学院《产品结构设计·手机屏蔽罩设计规范》</a>（中文，2018-05-28）。2026-12-18 打开，核对两件式支架与盖子、材料、厚度、间隙、扣点尺寸、吸盘区域、散热孔等设计规范。</li><li>独立性：嘉鴻、工作狂人、一加一学院为 3 个不同机构。</li><li>排除线索：易百纳社区屏蔽罩文章标注「来自：EEworld」，视为转载，未作为独立来源；电子发烧友屏蔽盖文章本轮未作为引用依据。</li><li>核实日期：2026-12-18（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>PCB 安装与导槽</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>手机等无线通讯产品的电路板屏蔽（搜狐/一加一学院；工作狂人）</li><li>电路板上的板阶屏蔽罩（嘉鴻）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>洋白铜/镍白铜 C7521、镀锡钢带（马口铁）、不锈钢 SUS304（搜狐）；洋白铜、镀锡冷轧钢，屏蔽夹常用铍铜（嘉鴻）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>钣金冲压或拉伸成形；屏蔽框/一件式罩随 SMT 回流焊焊接在 PCB 上</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-18</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://jiahon.com.tw/shielding-can-selection/" target="_blank" rel="noopener noreferrer">https://jiahon.com.tw/shielding-can-selection/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.researchmfg.com/2011/06/smt-shielding-can-clip/" target="_blank" rel="noopener noreferrer">https://www.researchmfg.com/2011/06/smt-shielding-can-clip/</a></li><li><a class="source-link" href="https://www.sohu.com/a/233155533_100121785" target="_blank" rel="noopener noreferrer">https://www.sohu.com/a/233155533_100121785</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（嘉鴻、工作狂人 ResearchMFG、搜狐/一加一学院均于 2026-12-18 本轮打开核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">屏蔽罩</span><span class="chip">屏蔽框</span><span class="chip">屏蔽夹</span><span class="chip">EMI</span><span class="chip">SMT</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/EMI%20蜂窝波导通风板：孔径、深度与截止频率.html">EMI 蜂窝波导通风板：孔径、深度与截止频率</a></li><li><a href="../cases/Steam%20Deck%20用户可更换%202230%20SSD：单面规格、屏蔽罩转移与固定螺钉.html">Steam Deck 用户可更换 2230 SSD：单面规格、屏蔽罩转移与固定螺钉</a></li><li><a href="../cases/外壳散热通风口与防雨百叶：开孔率、进出风与滴水路径.html">外壳散热通风口与防雨百叶：开孔率、进出风与滴水路径</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

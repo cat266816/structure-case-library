@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>椭圆切口柔性铰链：椭圆轮廓与直圆、圆角直梁的几何差别 · 结构设计案例库</title>
+  <meta name="description" content="椭圆切口柔性铰链的切口轮廓是椭圆或椭圆弧，最薄厚度为 t，长/短轴比（以及椭圆弧的最大偏心角 φm）决定柔度和应力分布。直圆切口是 ε=1 或 a=b 且 φm=π/2 的特例；它也不同于两端加圆角的等厚直梁铰。本篇只讲这一几何差别和公式适用，不再写一篇通用切口教材。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/03.html">转轴与铰链</a><span class="sep">/</span><span>椭圆切口柔性铰链：椭圆轮廓与直圆、圆角直梁的几何差别</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>椭圆切口柔性铰链：椭圆轮廓与直圆、圆角直梁的几何差别</h1>
+      <p class="lede">椭圆切口柔性铰链的切口轮廓是椭圆或椭圆弧，最薄厚度为 t，长/短轴比（以及椭圆弧的最大偏心角 φm）决定柔度和应力分布。直圆切口是 ε=1 或 a=b 且 φm=π/2 的特例；它也不同于两端加圆角的等厚直梁铰。本篇只讲这一几何差别和公式适用，不再写一篇通用切口教材。</p>
+      <div class="meta-row"><span class="chip chip-03">转轴与铰链</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/elliptical-flexure-profiles.jpg" alt="elliptical-flexure-profiles.jpg"></figure>
+<p><em>图源：<a href="http://web.xidian.edu.cn/gmchen/files/20110919_162145.pdf" target="_blank" rel="noopener noreferrer">Chen, Shao, Huang, “A new generalized model for elliptical arc flexure hinges,” Rev. Sci. Instrum. 79, 095103 (2008)</a> 第 095103-2 页 FIG. 1；(a) 直圆切口（right-circular）；(b) 椭圆切口（半椭圆，φm=π/2）；(c) 圆弧切口（circular）；(d) 椭圆弧切口（0&lt;φm≤π/2）</em></p>
+<figure><img src="../images/biaxial-elliptical-flexure-geometry.jpg" alt="biaxial-elliptical-flexure-geometry.jpg"></figure>
+<p><em>图源：<a href="https://pubs.cstam.org.cn/article/id/em_557" target="_blank" rel="noopener noreferrer">曹锋、焦宗夏，《双轴椭圆柔性铰链的设计计算》，《工程力学》2007, 24(4)</a> 第 179 页图 3；双轴椭圆铰在互相垂直的两对平面上各被椭圆柱面切出切口，图中标出厚度与椭圆几何关系</em></p>
+<figure><img src="../images/biaxial-elliptical-flexure-load.jpg" alt="biaxial-elliptical-flexure-load.jpg"></figure>
+<p><em>图源：同上第 179 页图 1；双轴椭圆铰自由端的力和力矩（轴向、弯曲、扭转）及对应位移，用于建立柔度矩阵</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿铰链纵轴，从一侧刚体经过切口最薄处到另一侧刚体</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>左侧刚体（连接臂）</td><td>与铰链常为同一块弹性材料</td><td>宽度在陈贵敏算例中 w=10 mm</td><td>与切口一体</td><td>Chen 等 FIG. 3；算例参数见后文</td></tr><tr><td>L2</td><td>椭圆或椭圆弧切口（最薄处厚度 t）</td><td>同上</td><td>陈贵敏算例 t=1 mm，半长参数 c=5 mm；曹锋文按双轴椭圆切口定义 Ct、Cw、l 等，见表 1</td><td>由对称切口形成</td><td>Chen 等；曹锋、焦宗夏图 1–3</td></tr><tr><td>L3</td><td>右侧刚体</td><td>同上</td><td>同上</td><td>一体</td><td>同上</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  LEFT[&quot;L1 左侧刚体&quot;] --&gt; THIN[&quot;L2 椭圆/椭圆弧切口，最薄厚度 t&quot;]
+  THIN --&gt; RIGHT[&quot;L3 右侧刚体&quot;]
+</pre>
+<p>几何差别必须讲清：</p>
+<ul><li><strong>直圆切口</strong>：Chen 等 FIG. 1(a)，φm=π/2 且 a=b，切口由两个半径为 r 的半圆对切而成。库内已有专篇，本篇只把它当作椭圆族的特例。</li><li><strong>椭圆切口</strong>：FIG. 1(b)，φm=π/2，长、短半轴 a、b 不必相等。直圆是 a=b 的特例。</li><li><strong>圆弧切口（circular）</strong>：FIG. 1(c)，切口不是切到「半椭圆那么深」的直圆，圆心和包角不同。</li><li><strong>椭圆弧切口</strong>：FIG. 1(d)，0&lt;φm≤π/2，用最大偏心角 φm 把椭圆、直圆、圆弧放到同一套公式里。</li><li><strong>圆角直梁铰</strong>：中间是一段等厚直梁，两端加圆角 r，不是整段都按椭圆轮廓变化。不要把 r 和椭圆半轴混用。</li></ul>
+<p>双轴椭圆铰（曹锋、焦宗夏）是在长方体的上下、前后两对垂直于端面的对称平面上，分别用两对对称椭圆柱面切出切口，从而在两个弯曲方向都形成椭圆铰，并建立 6×6 柔度矩阵。</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>带椭圆/椭圆弧切口的一体铰</td><td>1（单轴）或按双轴对称切割</td><td>在预定轴上提供弯曲柔度，其他方向尽量刚</td><td>弹性金属；牌号来源未给出</td><td>Chen 等；曹锋、焦宗夏</td></tr><tr><td>两侧刚体/连接臂</td><td>与铰一体</td><td>传递力和运动</td><td>同上</td><td>同上</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>通常与两侧结构一体加工，没有单独「装铰链」的步骤：</p>
+<ol><li>选定切口族：直圆、椭圆（φm=π/2）还是更一般的椭圆弧（给出 φm）。</li><li>给定最薄厚度 t、特征长度（如 c 或椭圆半轴 a、b）和宽度 w。</li><li>按对应柔度公式或有限元校核转动柔度与应力；双轴场合还要校核两轴耦合。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：自由端的力与力矩（F、M）经变截面切口传到固定端。曹锋、焦宗夏用卡氏第二定理，把轴向应变能、弯曲应变能和扭转应变能相加，得到自由端位移与广义力之间的柔度矩阵。</li><li><strong>运动关系</strong>：主要输出是绕切口最薄处附近轴线的小转角。Chen 等指出：直圆铰运动最精密；椭圆铰在应力状态（从而疲劳）上更好；圆弧铰则介于其间。公式在 φm=π/2 时回到椭圆铰，a=b 时回到圆弧铰，二者同时成立时回到直圆铰。</li><li><strong>失效风险</strong>：最薄处应力集中；把直圆公式直接用到长/短轴比不是 1 的椭圆铰会错（推断，并与「不要混用公式」的主题一致）。曹锋、焦宗夏把解析解与 ANSYS 比较，相对误差在 6% 以内，并写实际应用中的相对误差也在 5% 以内。Chen 等与实验比较，误差在 7% 以内。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>轮廓参数</td><td>椭圆/椭圆弧用半轴 a、b 和最大偏心角 φm；直圆是 a=b 且 φm=π/2</td><td>Chen 等 FIG. 1 与第 I 节</td></tr><tr><td>选择倾向</td><td>直圆铰运动精度最好；椭圆铰应力/疲劳更好；圆弧铰是二者的折中</td><td>Chen 等第 I 节</td></tr><tr><td>陈贵敏算例</td><td>E=2.07×10^11 N/m²，G=8.1×10^10 N/m²，w=10 mm，t=1 mm，c=5 mm</td><td>Chen 等有限元/实验段</td></tr><tr><td>实验条件</td><td>激光与 PSD 距离 500 mm，力臂 25 mm；实验结果与解析解误差在 7% 以内</td><td>Chen 等实验段与 Table III 文字</td></tr><tr><td>双轴椭圆</td><td>两对互相垂直的椭圆柱面切口；柔度矩阵由能量法+卡氏第二定理导出</td><td>曹锋、焦宗夏第 1 节与图 1–3</td></tr><tr><td>双轴验证</td><td>四组参数（表 1）的解析解与 ANSYS 9.0 比较（表 2），相对误差在 6% 内；文称实际应用相对误差也在 5% 内</td><td>曹锋、焦宗夏表 2 及随后文字</td></tr><tr><td>表 1 的逐项尺寸</td><td>来源以表格给出 t、w、Ct、Cw、l 等，转写时若某格在文本提取中不能可靠辨认，不臆造该格数字</td><td>曹锋、焦宗夏表 1</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用少数几何参数就能在「更精密」和「应力更均匀」之间折中，并能把直圆、椭圆、椭圆弧放到同一套公式里。</li><li>可做成单轴或双轴，适合微动台、快反镜等需要两个弯曲方向的场合。</li><li>无间隙、无摩擦，适合精密小转角。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>转角能力仍远小于多级柔性枢轴或剖管铰，属于小转角切口铰家族。</li><li>公式有适用范围（小变形、特定积分假设）；超出后要以有限元或实验为准。</li><li>双轴切口的加工和尺寸控制比单轴直圆更难（推断）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>不要把「椭圆铰」写成「带点圆角的直圆铰」。先写清 a、b 和 φm，再选公式。</li><li>精度优先时更接近直圆；疲劳/应力优先时考虑椭圆或椭圆弧。</li><li>已有直圆或圆角直梁模型时，先检查能不能退回到椭圆族的特例，避免同一机构再套一套互不相通的经验公式。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/直圆切口柔性铰链（Right%20circular%20flexure%20hinge）：最薄处厚度%20t、切口半径%20R%20与公式适用范围.html">直圆切口柔性铰链（Right circular flexure hinge）：最薄处厚度 t、切口半径 R 与公式适用范围</a>：本篇中 a=b 且 φm=π/2 的特例，不是另一套机构。</li><li><a href="../cases/圆角直梁柔性铰链（Corner-filleted%20flexure%20hinge）：等厚直梁加两端圆角%20r，对照直圆切口铰.html">圆角直梁柔性铰链（Corner-filleted flexure hinge）：等厚直梁加两端圆角 r，对照直圆切口铰</a>：中间等厚直梁，与整段椭圆轮廓不同。</li><li><a href="../cases/卡特轮柔性铰链（Cartwheel%20flexure）：中心交叉梁转动副，对照切口短铰与十字簧片.html">卡特轮柔性铰链（Cartwheel flexure）：中心交叉梁转动副，对照切口短铰与十字簧片</a>：交叉长梁，转角更大，不是切口轮廓问题。</li><li><a href="../cases/压电驱动桥式柔性铰链位移放大机构：理想放大比与铰链柔度造成的折减.html">压电驱动桥式柔性铰链位移放大机构：理想放大比与铰链柔度造成的折减</a>：常把这类切口铰当作放大机构里的无间隙支点，但放大机构本身不是切口几何。</li><li>分类索引：<a href="../categories/03.html">转轴与铰链</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://pubs.cstam.org.cn/article/id/em_557" target="_blank" rel="noopener noreferrer">曹锋、焦宗夏，《双轴椭圆柔性铰链的设计计算》，《工程力学》2007, 24(4): 178–182</a>（2007-04-25，北京航空航天大学；PDF：https://pubs.cstam.org.cn/data/article/em/preview/pdf/em_557.pdf）</li><li>补充来源：<a href="http://web.xidian.edu.cn/gmchen/files/20110919_162145.pdf" target="_blank" rel="noopener noreferrer">Chen, Shao, Huang, “A new generalized model for elliptical arc flexure hinges,” Review of Scientific Instruments 79, 095103 (2008)</a>（2008-09-08，西安电子科技大学等；作者主页列出对应 PDF）</li><li>核实：2026-12-04 已打开上述两篇全文，核对了轮廓定义、特例关系、算例参数和误差范围。未打开的工程力学英文镜像、SciEngine 快反镜页和吴鹰飞《柔性铰链的设计计算》（以直圆为主）不作为本篇椭圆参数来源。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/03.html">03-转轴与铰链</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>活动铰链/柔性铰链</li><li>精密柔性铰链</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>精密指向与微动台柔性铰、双轴椭圆铰、快反镜支撑铰</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>按弹性体分析，陈贵敏等算例用 E=2.07×10^11 N/m²、G=8.1×10^10 N/m²；牌号来源未指定</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>由切口轮廓（椭圆/椭圆弧/直圆）决定的切割或加工，具体工艺来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://pubs.cstam.org.cn/article/id/em_557" target="_blank" rel="noopener noreferrer">https://pubs.cstam.org.cn/article/id/em_557</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="http://web.xidian.edu.cn/gmchen/files/20110919_162145.pdf" target="_blank" rel="noopener noreferrer">http://web.xidian.edu.cn/gmchen/files/20110919_162145.pdf</a></li><li><a class="source-link" href="https://web.xidian.edu.cn/gmchen/en/paper.html" target="_blank" rel="noopener noreferrer">https://web.xidian.edu.cn/gmchen/en/paper.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已下载并打开曹锋、焦宗夏《工程力学》2007 年双轴椭圆柔性铰链全文 PDF；以及陈贵敏、邵晓东、黄新波 RSI 2008 椭圆弧柔性铰通用模型全文 PDF，来自作者西安电子科技大学主页。两机构独立。engineeringmechanics.cn 与 SciEngine《红外与激光工程》页打不开或仅为空壳，未引用其参数。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">椭圆柔性铰链</span><span class="chip">椭圆弧</span><span class="chip">切口轮廓</span><span class="chip">柔度矩阵</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/直圆切口柔性铰链（Right%20circular%20flexure%20hinge）：最薄处厚度%20t、切口半径%20R%20与公式适用范围.html">直圆切口柔性铰链（Right circular flexure hinge）：最薄处厚度 t、切口半径 R 与公式适用范围</a></li><li><a href="../cases/圆角直梁柔性铰链（Corner-filleted%20flexure%20hinge）：等厚直梁加两端圆角%20r，对照直圆切口铰.html">圆角直梁柔性铰链（Corner-filleted flexure hinge）：等厚直梁加两端圆角 r，对照直圆切口铰</a></li><li><a href="../cases/卡特轮柔性铰链（Cartwheel%20flexure）：中心交叉梁转动副，对照切口短铰与十字簧片.html">卡特轮柔性铰链（Cartwheel flexure）：中心交叉梁转动副，对照切口短铰与十字簧片</a></li><li><a href="../cases/压电驱动桥式柔性铰链位移放大机构：理想放大比与铰链柔度造成的折减.html">压电驱动桥式柔性铰链位移放大机构：理想放大比与铰链柔度造成的折减</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

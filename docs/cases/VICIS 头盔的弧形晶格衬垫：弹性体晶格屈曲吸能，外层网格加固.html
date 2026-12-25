@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VICIS 头盔的弧形晶格衬垫：弹性体晶格屈曲吸能，外层网格加固 · 结构设计案例库</title>
+  <meta name="description" content="VICIS 与 Carbon 合作，把头盔内部衬垫做成可更换的 3D 打印晶格垫。晶格选用兼顾初始刚度和可控屈曲的几何，在冲击中通过杆件弯曲和单元屈曲吸收能量；为了在头盔曲面内保持规则晶格，外表面再加一层网格，既作支撑又增强结构并改善表面（南极熊）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/05.html">密封与防护</a><span class="sep">/</span><span>VICIS 头盔的弧形晶格衬垫：弹性体晶格屈曲吸能，外层网格加固</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>VICIS 头盔的弧形晶格衬垫：弹性体晶格屈曲吸能，外层网格加固</h1>
+      <p class="lede">VICIS 与 Carbon 合作，把头盔内部衬垫做成可更换的 3D 打印晶格垫。晶格选用兼顾初始刚度和可控屈曲的几何，在冲击中通过杆件弯曲和单元屈曲吸收能量；为了在头盔曲面内保持规则晶格，外表面再加一层网格，既作支撑又增强结构并改善表面（南极熊）。</p>
+      <div class="meta-row"><span class="chip chip-05">密封与防护</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-helmet-vicis-shell.webp" alt="t29b-helmet-vicis-shell.webp"></figure>
+<p><em>图源：<a href="https://www.nanjixiong.com/thread-175191-1-1.html" target="_blank" rel="noopener noreferrer">南极熊《VICIS联合Carbon推出NFL顶级3D打印头盔》</a>。VICIS 头盔外观。</em></p>
+<figure><img src="../images/t29b-helmet-lattice-pad-curved.webp" alt="t29b-helmet-lattice-pad-curved.webp"></figure>
+<p><em>图源：同上。弧形晶格垫，可见开放的杆件晶格和曲面外形。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从头盔外壳向头部。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外）</td><td>头盔外壳</td><td>来源未给出</td><td>来源未给出</td><td>—</td><td>南极熊图</td></tr><tr><td>L2</td><td>晶格垫外层网格：沿晶格外表面施加的第二层网格</td><td>EPU 45（推断与晶格同材）</td><td>来源未给出</td><td>与晶格一体打印</td><td>南极熊</td></tr><tr><td>L3</td><td>晶格主体：在曲面内填充的重复晶格</td><td>EPU 45</td><td>来源未给出杆径和胞元尺寸</td><td>一体打印</td><td>南极熊</td></tr><tr><td>L4（内）</td><td>贴合头部的一侧</td><td>来源未给出</td><td>按头部扫描定制，并提供多种贴合选择</td><td>来源未给出</td><td>南极熊</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart TB
+  A[&quot;L1 头盔外壳&quot;] --&gt; B[&quot;L2 外层网格&quot;]
+  B --&gt; C[&quot;L3 弹性体晶格&quot;]
+  C --&gt; D[&quot;L4 贴合头部一侧&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>模块化晶格衬垫</td><td>多个可更换垫，具体数量来源未给出</td><td>吸收冲击并贴合头部</td><td>EPU 45</td><td>南极熊、Carbon</td></tr><tr><td>头盔外壳</td><td>1</td><td>分散外部冲击</td><td>来源未给出</td><td>南极熊</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>来源没有给出装配步骤。以下为设计和制造流程。</p></blockquote>
+<ol><li>根据头盔内部曲面选择体积填充方式，使晶格在曲面上保持均匀（南极熊）。</li><li>评估多种晶格，选择兼顾初始刚度和可控屈曲的几何（南极熊）。</li><li>在晶格外表面加一层网格（南极熊）。</li><li>用头部扫描定制内部贴合（南极熊）。</li><li>打印后装入头盔。固定方式来源未给出。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：外部冲击经外壳传到晶格垫，晶格压缩变形后传到头部（推断）。</li><li><strong>运动关系</strong>：无机构运动；晶格杆件弯曲并屈曲。GreatLight 描述弹性体点阵吸能分为杆件弹性弯曲、单元局部屈曲、致密化三个阶段。</li><li><strong>失效风险</strong>：致密化后传递冲击而不是吸收冲击（GreatLight）。边缘受力时各向异性会改变失效模式（GreatLight）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>晶格选择</td><td>兼顾理想初始刚度和可控屈曲</td><td>南极熊</td></tr><tr><td>曲面填充</td><td>平面网格不足以贴合头部，采用体积填充保持复杂几何中的均匀性</td><td>南极熊</td></tr><tr><td>外层网格</td><td>规则晶格边缘暴露，需要额外支撑；外表面第二层网格起支撑作用，并改善结构完整性和表面</td><td>南极熊</td></tr><tr><td>材料</td><td>EPU 45，提高应变率敏感性，可降低密度并保持减震性能</td><td>南极熊</td></tr><tr><td>定制</td><td>头部扫描加多种贴合选择</td><td>南极熊</td></tr><tr><td>杆径参考</td><td>弹性体点阵杆径 0.3–0.5 mm 较可靠；低于 0.25 mm 可能失效；高于 0.8 mm 接近实心泡沫</td><td>GreatLight</td></tr><tr><td>本案例杆径、密度</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>晶格可按冲击需求调节初始刚度和屈曲（南极熊）。</li><li>开放结构更轻、更透气（南极熊）。</li><li>模块化衬垫可更换并按头部定制（Carbon）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>曲面填充后边缘暴露，需要额外外层网格（南极熊）。</li><li>打印时间长，大批量成本高于模压泡沫（GreatLight）。</li><li>来源未给出本案例的晶格尺寸参数。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>冲击衬垫先确定需要的初始刚度和屈曲平台，再选晶格几何。</li><li>曲面晶格外露边缘可用一层表面网格加固。</li><li>定制贴合与冲击性能分开考虑：扫描决定形状，晶格决定吸能。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/安全帽%20EPS%20与%20EPP%20缓冲内衬：珠粒模压与硬壳堆叠.html">安全帽 EPS 与 EPP 缓冲内衬：珠粒模压与硬壳堆叠</a> 相比：后者是珠粒模压泡沫；本案例是可设计的弹性体晶格衬垫。</li><li>与 <a href="../cases/纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能.html">纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能</a> 相比：后者靠杯状单元屈曲；本案例是打印晶格杆件网络，并针对头盔曲面填充。</li><li>与本轮分区刚度晶格弹性垫相比：本案例面向冲击吸能、曲面贴合和外层网格；弹性垫面向坐卧舒适与支撑分区。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/安全帽%20EPS%20与%20EPP%20缓冲内衬：珠粒模压与硬壳堆叠.html">安全帽 EPS 与 EPP 缓冲内衬：珠粒模压与硬壳堆叠</a></li><li><a href="../cases/纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能.html">纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能</a></li><li><a href="../cases/分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬.html">分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.nanjixiong.com/thread-175191-1-1.html" target="_blank" rel="noopener noreferrer">南极熊《VICIS联合Carbon推出NFL顶级3D打印头盔，集成减震弹性体材料和吸能晶格结构》</a>（中文，2025-05-12）。2026-12-25 打开，核对晶格选择、曲面填充、外层网格、EPU 45 和配图。</li><li>交叉来源 1：<a href="https://www.carbon3d.com/resources/case-study/vicis-and-carbon-combine-technologies-to-create-top-rated-helmets" target="_blank" rel="noopener noreferrer">Carbon《VICIS and Carbon combine technologies to create top-rated helmets》</a>（英文）。2026-12-25 打开，核对可更换晶格贴合垫和 MATRIX 系统。</li><li>交叉来源 2：<a href="https://glcncmachining.com/zh/bauer-hockey-uses-eos-digital-foam-3d-printing-technology-to-produce-hockey-helmet-liners/" target="_blank" rel="noopener noreferrer">GreatLight 数字泡沫中文页</a>（中文）。2026-12-25 打开，核对点阵吸能三阶段和杆径窗口。</li><li>独立性：南极熊为行业媒体；Carbon 为材料与设备方，与 VICIS 合作，和南极熊不是同一机构。GreatLight 为另一机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/05.html">05-密封与防护</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>冲击缓冲</li><li>弹性体晶格</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>VICIS ZERO2 MATRIX 橄榄球头盔衬垫（南极熊、Carbon）</li><li>数字泡沫头盔内衬（GreatLight 中文页）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>Carbon EPU 45 弹性体（南极熊）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>Carbon 光固化弹性体打印（南极熊）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.nanjixiong.com/thread-175191-1-1.html" target="_blank" rel="noopener noreferrer">https://www.nanjixiong.com/thread-175191-1-1.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.carbon3d.com/resources/case-study/vicis-and-carbon-combine-technologies-to-create-top-rated-helmets" target="_blank" rel="noopener noreferrer">https://www.carbon3d.com/resources/case-study/vicis-and-carbon-combine-technologies-to-create-top-rated-helmets</a></li><li><a class="source-link" href="https://glcncmachining.com/zh/bauer-hockey-uses-eos-digital-foam-3d-printing-technology-to-produce-hockey-helmet-liners/" target="_blank" rel="noopener noreferrer">https://glcncmachining.com/zh/bauer-hockey-uses-eos-digital-foam-3d-printing-technology-to-produce-hockey-helmet-liners/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开南极熊、Carbon 与 GreatLight 页面核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">头盔衬垫</span><span class="chip">晶格</span><span class="chip">吸能</span><span class="chip">弹性体</span><span class="chip">曲面填充</span><span class="chip">缓冲</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/安全帽%20EPS%20与%20EPP%20缓冲内衬：珠粒模压与硬壳堆叠.html">安全帽 EPS 与 EPP 缓冲内衬：珠粒模压与硬壳堆叠</a></li><li><a href="../cases/纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能.html">纸浆模塑缓冲衬垫：杯状与凸台单元屈曲吸能</a></li><li><a href="../cases/分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬.html">分区刚度晶格弹性垫：舒适区与支撑区靠胞元杆径和孔隙率区分软硬</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

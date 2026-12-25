@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEMS 折叠梁柔性导向：梳齿驱动悬挂行程方向柔、侧向刚 · 结构设计案例库</title>
+  <meta name="description" content="梳齿驱动器常用折叠梁做悬挂：行程方向（沿梳齿啮合方向）柔，侧向刚，从而抑制齿间吸合（side snap-over）；折叠结构还允许梁沿自身长度胀缩，减轻残余应力和轴向力导致的刚度变化。它不是宏观平行板簧导轨，也不是商品微位移台。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>MEMS 折叠梁柔性导向：梳齿驱动悬挂行程方向柔、侧向刚</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>MEMS 折叠梁柔性导向：梳齿驱动悬挂行程方向柔、侧向刚</h1>
+      <p class="lede">梳齿驱动器常用折叠梁做悬挂：行程方向（沿梳齿啮合方向）柔，侧向刚，从而抑制齿间吸合（side snap-over）；折叠结构还允许梁沿自身长度胀缩，减轻残余应力和轴向力导致的刚度变化。它不是宏观平行板簧导轨，也不是商品微位移台。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-高级">高级</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/folded-flexure-design.jpg" alt="folded-flexure-design.jpg"></figure>
+<p><em>图源：<a href="https://ris.utwente.nl/ws/files/6508177/comb-drive.pdf" target="_blank" rel="noopener noreferrer">Legtenberg, Groeneveld, Elwenspoek, “Comb-drive actuators for large displacements,” J. Micromech. Microeng. 6 (1996)</a> 第 322 页 Figure 4；折叠梁悬挂：梁在中部附近固支，外侧桁架（truss）把两段梁连起来，允许沿 x 胀缩；b 为梁宽，L 为梁段长度，运动方向为 y</em></p>
+<figure><img src="../images/crab-leg-and-folded-flexure.jpg" alt="crab-leg-and-folded-flexure.jpg"></figure>
+<p><em>图源：同上第 322 页 Figure 3 与 Figure 4；对照蟹腿梁（crab-leg）与折叠梁两种悬挂。折叠梁比两端固支直梁更适合大位移，因为它能释放轴向力</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>在微结构层平面内，从锚点经过折叠梁到可动梳齿（shuttle/rotor）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>锚点（anchor）</td><td>与结构层同材料</td><td>来源未给出通用锚点尺寸</td><td>锚固在衬底上，位于折叠梁中部附近</td><td>Legtenberg 等 Fig. 4 与 2.3 节</td></tr><tr><td>L2</td><td>折叠梁与桁架（folded beams + trusses）</td><td>同上</td><td>梁宽 b、梁段长 L、结构层厚 h；具体产品尺寸来源未给单一规格。文中另有两端固支梁算例：截面 5×2×1000 µm（h×b×2L）等，用于对比刚度比，不是折叠梁的额定尺寸</td><td>梁与桁架、锚点、动子一体刻蚀</td><td>2.3 节；2.1 节对比尺寸</td></tr><tr><td>L3</td><td>可动梳齿与静齿</td><td>同上</td><td>齿宽 b、间隙 d、重叠 y0、齿数 n 出现在静电力公式中</td><td>动齿在折叠梁悬挂上，静齿固定</td><td>第 3 节与 Fig. 6</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  ANC[&quot;L1 中部锚点&quot;] --&gt; FOLDED[&quot;L2 折叠梁 + 外侧桁架，y 向柔、x 向可胀缩&quot;]
+  FOLDED --&gt; SHUTTLE[&quot;L3 可动梳齿 / shuttle&quot;]
+  STAT[&quot;固定梳齿&quot;] -.静电啮合.-&gt; SHUTTLE
+</pre>
+<p>和库内已有构型的差别：</p>
+<ul><li>宏观平行板簧直线导轨是毫米到百毫米尺度的板簧平行四边形，用来做精密台直线导向；本篇是微米尺度梳齿驱动的悬挂，还要专门对付齿间侧向静电吸合。</li><li>商品柔性导向微位移台是宏观产品，不是 MEMS 梳齿。</li><li>正交平面弹簧是宏观/中观板法向平动弹簧，不是梳齿侧向悬挂。</li></ul>
+<p>CMU 折叠梁页补充了同一结构的残余应力观点：折叠梁两端可在各方向胀缩，一小段上的残余应力会被平均到整段梁长上，从而降低有效残余应力。</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>折叠梁（通常左右两组，每组含多段梁）</td><td>文中按对称折叠梁分析，具体根数随设计</td><td>提供 y 向柔度和 x 向侧向刚度，并释放轴向力</td><td>微加工结构层</td><td>Legtenberg 等 2.3 节</td></tr><tr><td>桁架（truss）</td><td>每组外侧至少 1</td><td>连接梁端，并被假定为刚性</td><td>同上</td><td>Fig. 4</td></tr><tr><td>锚点</td><td>中部一对或按设计</td><td>把悬挂连到衬底</td><td>同上</td><td>Fig. 4</td></tr><tr><td>动、静梳齿</td><td>齿数 n</td><td>产生沿 y 的静电力，同时存在侧向力</td><td>同上</td><td>第 3 节</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>MEMS 器件按微加工流程一体做出（来源未把完整工艺卡作为本篇重点）：</p>
+<ol><li>在结构层上同时定义折叠梁、桁架、锚点和梳齿。</li><li>释放可动结构，使折叠梁成为悬挂。</li><li>在动、静齿间加电压，沿 y 驱动。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：静电力沿啮合方向（y）驱动动子，由折叠梁的 ky 提供回复力。齿间还有侧向（x）静电力，要由 kx 抵抗，否则发生侧向失稳（side instability / snap-over）。</li><li><strong>运动关系</strong>：小变形、并假定桁架为刚体时，Legtenberg 等给出 kx = 2 E b h / L ky = 2 E h b³ / L³ 刚度比 kx/ky = (L/b)² 折叠梁能显著减小轴向力的发展，因而比两端固支梁更适合大位移。大位移时 x 向刚度会随 y 向位移下降，上式是零位移时的上限。侧向弹簧常数还可写成与侧向挠度有关的形式，例如 kx=200EI/(3L δx²)（大侧向挠度段，式 (23)）。</li><li><strong>失效风险</strong>：侧向吸合是主要失效模式。电压升高时侧向力与 V² 成正比，一旦超过 kx 提供的回复，齿就会吸到一起。制造误差导致齿间隙不对称会加剧横向力（清华大学耦合仿真文也指出偏移误差造成横向不稳定）。残余应力或大位移轴向力会改变刚度比。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>小变形刚度</td><td>kx=2Ebh/L，ky=2Ehb³/L³，kx/ky=(L/b)²</td><td>Legtenberg 等式 (11)–(13)</td></tr><tr><td>为什么用折叠梁</td><td>桁架允许梁沿 x 胀缩，显著减小轴向力，大位移时比固支梁更接近线性、刚度比更稳</td><td>2.3 节</td></tr><tr><td>静电力（沿 y）</td><td>Fel = (n ε0 b / d) V²；位移 y=(n ε0 b /(ky d)) V²</td><td>式 (25)(26)</td></tr><tr><td>侧向失稳</td><td>除 y 向力外，还有把动子拉向静齿的侧向力；kx 不足或间隙不对称时会吸合</td><td>3.1.2 节；清华文关于偏移误差的结论</td></tr><tr><td>残余应力</td><td>折叠使局部残余应力在梁长上平均，有效残余应力降低</td><td>CMU Folded-Flexure Design 页</td></tr><tr><td>具体齿数、间隙、电压、最大稳定行程</td><td>来源给出公式和部分算例，未写成可通用的一只商品器件规格</td><td>已打开来源</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用同一层结构同时得到「行程柔、侧向刚」，并释放残余应力和轴向力，是梳齿驱动的标准悬挂。</li><li>刚度比主要由 L/b 决定，设计参数清楚。</li><li>无摩擦、可批量微加工。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>大位移后侧向刚度下降，稳定行程仍受吸合限制。</li><li>对齿间隙对称性和加工误差敏感。</li><li>倾斜或嵌套折叠梁等改进（线索中的 JMM 2003 等）需要另文，本篇未能打开其全文，不编造改进幅度。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>设计梳齿悬挂时同时报 ky、kx 和 kx/ky，不要只报行程方向刚度。</li><li>检查项：最大电压下侧向力是否仍小于 kx；间隙是否对称；大位移后 kx 还够不够。</li><li>宏观平行板簧如果也要「行程柔、侧向刚」，可以借鉴折叠以释放轴向力，但尺度、力和失稳模式都不同，不能直接套 MEMS 公式。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移.html">平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移</a>：宏观直线导向，不是梳齿悬挂，也不处理齿间吸合。</li><li><a href="../cases/商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨.html">商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨</a>：宏观商品台。</li><li><a href="../cases/正交平面弹簧（Orthoplanar%20spring）：单件平面弹簧沿板法向平动、几乎不旋转.html">正交平面弹簧（Orthoplanar spring）：单件平面弹簧沿板法向平动、几乎不旋转</a>：法向平动弹簧，不是平面内梳齿导向。</li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://ris.utwente.nl/ws/files/6508177/comb-drive.pdf" target="_blank" rel="noopener noreferrer">Legtenberg, Groeneveld, Elwenspoek, “Comb-drive actuators for large displacements,” J. Micromech. Microeng. 6 (1996) 320–329</a>（特文特大学机构库 PDF）</li><li>补充来源：<a href="https://research.ece.cmu.edu/~mems/projects/flexures/folded.html" target="_blank" rel="noopener noreferrer">CMU MEMS Lab, “Folded-Flexure Design”</a>（1996-07-03 修订，卡内基梅隆大学）；以及已打开的 Fedder 1996 相关 PDF</li><li>核实：2026-12-04 已打开特文特全文与 CMU 页面，核对了折叠梁刚度公式、刚度比和侧向失稳讨论。清华《工程力学》2008 年耦合仿真全文已下载，用作梳齿侧向不稳定的补充，不替代折叠梁公式来源。Zhou/Dowd 倾斜折叠梁 JMM 2003 未能打开全文，未引用其实验数字。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>柔顺机构</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>静电梳齿驱动器、MEMS 谐振器与微位移执行器的悬挂</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>多晶硅等微加工结构层；具体牌号/薄膜参数来源未写成单一产品规格</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>表面微加工；折叠梁与梳齿通常同层刻蚀。具体工艺步骤来源未作为本篇重点展开</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>高级</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://ris.utwente.nl/ws/files/6508177/comb-drive.pdf" target="_blank" rel="noopener noreferrer">https://ris.utwente.nl/ws/files/6508177/comb-drive.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://research.ece.cmu.edu/~mems/projects/flexures/folded.html" target="_blank" rel="noopener noreferrer">https://research.ece.cmu.edu/~mems/projects/flexures/folded.html</a></li><li><a class="source-link" href="https://publications.ri.cmu.edu/storage/publications/pub_files/pub2/fedder_gary_1996_2/fedder_gary_1996_2.pdf" target="_blank" rel="noopener noreferrer">https://publications.ri.cmu.edu/storage/publications/pub_files/pub2/fedder_gary_1996_2/fedder_gary_1996_2.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已下载并打开特文特大学 Legtenberg、Groeneveld、Elwenspoek 关于梳齿驱动器的全文 PDF；以及卡内基梅隆大学 MEMS 实验室折叠梁设计页与 Fedder 1996 年相关 PDF。两机构独立。清华大学朱毅、郭丹《微梳齿驱动性能的耦合仿真研究》全文已打开，主要讨论齿间耦合与侧向不稳定性，折叠梁公式不如前两源完整，作补充不作为第二机构主依据。倾斜折叠梁 JMM 2003 页未能打开全文。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">折叠梁</span><span class="chip">梳齿驱动</span><span class="chip">侧向失稳</span><span class="chip">MEMS 悬挂</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移.html">平行板簧直线导轨与双平行四边形：对称构型抵消寄生横向位移</a></li><li><a href="../cases/商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨.html">商品柔性导向微位移台：无摩擦柔顺结构导向，行程与分辨率来自弹性导轨而不是滚动导轨</a></li><li><a href="../cases/正交平面弹簧（Orthoplanar%20spring）：单件平面弹簧沿板法向平动、几乎不旋转.html">正交平面弹簧（Orthoplanar spring）：单件平面弹簧沿板法向平动、几乎不旋转</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

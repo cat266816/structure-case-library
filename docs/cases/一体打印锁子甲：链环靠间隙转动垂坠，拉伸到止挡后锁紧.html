@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一体打印锁子甲：链环靠间隙转动垂坠，拉伸到止挡后锁紧 · 结构设计案例库</title>
+  <meta name="description" content="一体打印锁子甲由许多已经互相扣住的刚性链环组成，链环之间留有零点几毫米的空气间隙。弯曲时每个链环相对相邻链环转动，直到两侧面相碰，所以片材几乎不费力就能垂坠；拉伸时链环滑到相邻链环的止挡，自由行程用完后载荷由实体塑料传递，片材突然变硬（KapyCAD）。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>一体打印锁子甲：链环靠间隙转动垂坠，拉伸到止挡后锁紧</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>一体打印锁子甲：链环靠间隙转动垂坠，拉伸到止挡后锁紧</h1>
+      <p class="lede">一体打印锁子甲由许多已经互相扣住的刚性链环组成，链环之间留有零点几毫米的空气间隙。弯曲时每个链环相对相邻链环转动，直到两侧面相碰，所以片材几乎不费力就能垂坠；拉伸时链环滑到相邻链环的止挡，自由行程用完后载荷由实体塑料传递，片材突然变硬（KapyCAD）。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29b-chainmail-sheet-in-place.png" alt="t29b-chainmail-sheet-in-place.png"></figure>
+<p><em>图源：<a href="https://kapycad.com/en/academy/joints/chainmail-scale-armor" target="_blank" rel="noopener noreferrer">KapyCAD《3D printed chainmail: link design and gaps》</a>。一体打印的八边形链环片，一端抬起后垂下；标注侧隙、Z 向间隙和片高。</em></p>
+<figure><img src="../images/t29b-chainmail-rings-vs-scales.png" alt="t29b-chainmail-rings-vs-scales.png"></figure>
+<p><em>图源：同上。左侧为环形链环的块模型：相邻面闭合间隙 g 后停止转动，决定垂坠半径；右侧为鳞片：一个方向尾部抬起可垂坠，另一个方向尾部顶住而锁住。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：沿打印高度，从平台向上。KapyCAD 示例链环分两层高度。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（底）</td><td>低位杆：贴平台的四条直边和两条对角边</td><td>PLA 等</td><td>高 0.8 mm（0.20 mm 层高的 4 层）</td><td>与同一链环相连</td><td>KapyCAD</td></tr><tr><td>L2</td><td>空气间隙：低位杆顶面与跨越其上的桥之间</td><td>空气</td><td>一层加 0.2 mm，取整层；0.20 mm 层高时 0.4 mm，0.12 mm 层高时 0.36 mm</td><td>—</td><td>KapyCAD</td></tr><tr><td>L3（上）</td><td>桥：另外两条对角边，架在 1.6 × 1.6 mm 立柱上</td><td>同材</td><td>高 0.8 mm</td><td>两端落在立柱上</td><td>KapyCAD</td></tr><tr><td>—</td><td>相邻链环：一个交叉处在上方，另一个交叉处在下方</td><td>同材</td><td>节距 p = 10 mm</td><td>互相扣住，不粘连</td><td>KapyCAD</td></tr></tbody></table></div>
+<p>剖面示意（文字）：</p>
+<pre class="mermaid">
+flowchart TB
+  C[&quot;L3 桥（高 0.8 mm，从 1.2 到 2.0 mm）&quot;] --&gt; B[&quot;L2 空气间隙（0.8 到 1.2 mm）&quot;]
+  B --&gt; A[&quot;L1 低位杆（0 到 0.8 mm）&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>八边形链环</td><td>多个，取决于片材尺寸</td><td>互相扣住并允许相对转动</td><td>PLA 等</td><td>KapyCAD</td></tr><tr><td>链环之间的间隙</td><td>每个连接处</td><td>提供转动和滑动行程</td><td>空气</td><td>KapyCAD</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>设计每个链环都相同，并让同一链环抬起右上和左下两条对角边。</li><li>相邻链环在一个交叉处一上一下，在另一个交叉处相反，从而互相扣住。不要交替使用镜像链环，否则会碰撞或无法扣住（KapyCAD）。</li><li>一体打印，链环之间不放支撑。</li><li>从平台取下后，片材即可弯曲。创想云模型说明也要求小心取下，保持各部分相连。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：弯曲时链环转动消耗间隙，塑料本身几乎不弯曲；拉伸时链环相碰，载荷通过实体塑料传递（KapyCAD）。</li><li><strong>运动关系</strong>：每个连接有转动和有限滑动。拉伸方向的自由行程为 e，n 个连接串联时伸长 ΔL = n·e。鳞片结构一个方向垂坠，另一个方向锁住（KapyCAD）。南极熊汇总中也有一种锁子甲，一个方向弯曲很硬，另一个方向很软。</li><li><strong>失效风险</strong>：第一层象脚会使链环粘连，形成硬点；支撑会填满间隙（KapyCAD）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>链环</td><td>八边形框，直边方向 13.7 mm，对角方向 13.6 mm，杆宽 1.6 mm</td><td>KapyCAD</td></tr><tr><td>节距</td><td>p = 10 mm</td><td>KapyCAD</td></tr><tr><td>侧隙</td><td>PLA 约 0.35 mm；片材连接多，再加 0.05 mm</td><td>KapyCAD</td></tr><tr><td>拉伸行程</td><td>示例 e = 0.5 mm、p = 10 mm 时，锁紧前应变约 5%</td><td>KapyCAD</td></tr><tr><td>垂坠半径</td><td>示例 g = 1.0 mm、H = 2.0 mm、p = 10 mm 时，R ≈ 11 mm；实际更大</td><td>KapyCAD</td></tr><tr><td>桥跨</td><td>约 4.5 mm</td><td>KapyCAD</td></tr><tr><td>象脚</td><td>切片补偿，并在底部边缘倒角 0.5 mm × 45°</td><td>KapyCAD</td></tr><tr><td>片材整体尺寸</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>一次打印得到柔性片，无需逐个组装链环（KapyCAD）。</li><li>弯曲柔软、拉伸到止挡后变硬，行为由间隙和链环几何决定（KapyCAD）。</li><li>鳞片拓扑可做成单向刚度（KapyCAD）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>连接数量多，一处粘连就会出现硬点（KapyCAD）。</li><li>间隙受线宽和层高整倍数限制（KapyCAD）。</li><li>不适合用 TPU 打印（KapyCAD）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>用链环之间的间隙，而不是材料柔性，来获得柔性片。</li><li>用拉伸止挡位置控制片材能伸长多少。</li><li>需要单向柔性时，考虑鳞片而不是环形链环。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/FDM%20一体打印活动件（Print-in-Place）：XY%20每边%200.3%20mm、Z%20两整层的间隙规则.html">FDM 一体打印活动件（Print-in-Place）：XY 每边 0.3 mm、Z 两整层的间隙规则</a> 相比：该案例给出通用活动间隙规则；本案例讨论大量链环组成的片材如何靠间隙垂坠、靠止挡锁紧，以及环形与鳞片拓扑的差别。</li><li>与 <a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a> 相比：后者讨论分体接头公差，只顺带提到链甲；本案例是专门的一体打印柔性链环片。</li><li>与织物打印案例相比：织物打印靠布料弯曲；锁子甲靠刚性链环之间的间隙。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/FDM%20一体打印活动件（Print-in-Place）：XY%20每边%200.3%20mm、Z%20两整层的间隙规则.html">FDM 一体打印活动件（Print-in-Place）：XY 每边 0.3 mm、Z 两整层的间隙规则</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li><li><a href="../cases/织物上直接打印立体结构：塑料穿过织物孔隙与底层熔合，把织物夹在打印层之间.html">织物上直接打印立体结构：塑料穿过织物孔隙与底层熔合，把织物夹在打印层之间</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kapycad.com/en/academy/joints/chainmail-scale-armor" target="_blank" rel="noopener noreferrer">KapyCAD《3D printed chainmail: link design and gaps》</a>（英文）。2026-12-25 打开，核对垂坠与锁紧机理、链环尺寸、间隙、层叠和配图。</li><li>交叉来源：<a href="https://www.nanjixiong.com/thread-139988-1-1.html" target="_blank" rel="noopener noreferrer">南极熊《10款开源的3D打印柔性布料结构设计，可以制作自己的锁子甲》</a>（中文，2020-02-24）。2026-12-25 打开，核对多种一体打印锁子甲结构，以及单向软硬的描述。</li><li>独立性：KapyCAD 与南极熊为不同机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>一体打印柔性片</li><li>互锁链环</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>一体打印锁子甲 / 柔性织物片（KapyCAD）</li><li>开源锁子甲模型汇总（南极熊）</li><li>像素锁子甲垫（创想云模型页）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>PLA（KapyCAD）</li><li>PETG、ABS、ASA（KapyCAD）</li><li>不建议 TPU（KapyCAD）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 一体打印，链环之间留空气间隙，不用支撑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kapycad.com/en/academy/joints/chainmail-scale-armor" target="_blank" rel="noopener noreferrer">https://kapycad.com/en/academy/joints/chainmail-scale-armor</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.nanjixiong.com/thread-139988-1-1.html" target="_blank" rel="noopener noreferrer">https://www.nanjixiong.com/thread-139988-1-1.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 打开 KapyCAD 与南极熊页面核对）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">锁子甲</span><span class="chip">一体打印</span><span class="chip">链环</span><span class="chip">柔性片</span><span class="chip">间隙</span><span class="chip">鳞片</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/FDM%20一体打印活动件（Print-in-Place）：XY%20每边%200.3%20mm、Z%20两整层的间隙规则.html">FDM 一体打印活动件（Print-in-Place）：XY 每边 0.3 mm、Z 两整层的间隙规则</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li><li><a href="../cases/织物上直接打印立体结构：塑料穿过织物孔隙与底层熔合，把织物夹在打印层之间.html">织物上直接打印立体结构：塑料穿过织物孔隙与底层熔合，把织物夹在打印层之间</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

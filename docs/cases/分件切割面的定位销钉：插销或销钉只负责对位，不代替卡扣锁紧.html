@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>分件切割面的定位销钉：插销或销钉只负责对位，不代替卡扣锁紧 · 结构设计案例库</title>
+  <meta name="description" content="大模型切开后，平面对接在夹紧或涂胶时容易滑动。Bambu Studio 可在切割面添加插销、销钉或按扣，用来把分开的部分重新装配起来。本案例只讨论插销和销钉这类定位特征：它们让两半按同一位置合拢，本身不提供卡扣那样的弹性锁紧。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>分件切割面的定位销钉：插销或销钉只负责对位，不代替卡扣锁紧</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>分件切割面的定位销钉：插销或销钉只负责对位，不代替卡扣锁紧</h1>
+      <p class="lede">大模型切开后，平面对接在夹紧或涂胶时容易滑动。Bambu Studio 可在切割面添加插销、销钉或按扣，用来把分开的部分重新装配起来。本案例只讨论插销和销钉这类定位特征：它们让两半按同一位置合拢，本身不提供卡扣那样的弹性锁紧。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/t29a-dowel-options.jpg" alt="t29a-dowel-options.jpg"></figure>
+<p><em>图源：<a href="https://wiki.bambulab.com/zh/software/bambu-studio/cut-tool" target="_blank" rel="noopener noreferrer">Bambu Lab Wiki《切割工具》</a>。连接件面板的类型为插销、销钉、按扣；图中选中销钉，样式为棱柱，形状为圆，深度 3.00 mm，大小 2.50 mm，两侧间隙栏为 0.10 mm。</em></p>
+<figure><img src="../images/t29a-dowel-pin.png" alt="t29a-dowel-pin.png"></figure>
+<p><em>图源：同上。切开后的锥台上可见一根圆形销钉，形状下拉中有圆、三角形、正方形、六边形。</em></p>
+<figure><img src="../images/t29a-dowel-hi3d.jpg" alt="t29a-dowel-hi3d.jpg"></figure>
+<p><em>图源：<a href="https://www.hi3d.ai/zh/blog/hi3d-split-to-print-guide" target="_blank" rel="noopener noreferrer">Hi3D 分件打印指南</a>。分件界面列出 Ball Joint、Pin、Sunmao，组装松紧度为 0.04。此图只用来对照分件连接件里也有销钉选项，不把球形关节或榫卯作为本案例结构。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源给出的；来源没有的写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：垂直于切割面，从一侧零件到另一侧零件。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>切开后的零件 A</td><td>打印塑料</td><td>来源未给出</td><td>切割面贴合</td><td>Bambu Lab Wiki</td></tr><tr><td>L2</td><td>销钉或插销，以及对面的销孔</td><td>打印塑料，或另配木销、金属销</td><td>截图示例大小 2.50 mm、深度 3.00 mm</td><td>插入销孔，限制切割面内的滑动</td><td>Bambu Lab Wiki 截图、Sovol</td></tr><tr><td>L3</td><td>切开后的零件 B</td><td>打印塑料</td><td>来源未给出</td><td>与零件 A 对合</td><td>Bambu Lab Wiki</td></tr><tr><td>可选</td><td>胶粘剂</td><td>来源未给出具体胶种于本结构</td><td>来源未给出</td><td>销钉定位后由胶或其它紧固承担保持</td><td>Sovol、GreatLight</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;L1 零件 A 切割面&quot;] --&gt; P[&quot;L2 销钉或插销进入销孔&quot;]
+  P --&gt; B[&quot;L3 零件 B 切割面&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>分件 A、B</td><td>2</td><td>组成大于打印幅面的模型</td><td>打印塑料</td><td>Bambu Lab Wiki</td></tr><tr><td>销钉</td><td>来源未给出数量</td><td>对位</td><td>打印塑料</td><td>Bambu Lab Wiki</td></tr><tr><td>独立销钉</td><td>可选</td><td>两侧都做销孔，再插入单独的销</td><td>打印、木或金属</td><td>Sovol</td></tr><tr><td>胶</td><td>可选</td><td>粘合切割面</td><td>来源未给出</td><td>GreatLight</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>在切片软件中放置切割平面，把模型分成两部分（Bambu Lab Wiki）。</li><li>在切割面上添加连接件，类型选插销或销钉，不选按扣。设置样式、形状、深度、大小和间隙。</li><li>分别打印两半。独立销钉则可另外打印或使用木销、金属销（Sovol）。</li><li>将销钉插入对面销孔，使切割面对齐。</li><li>需要永久连接时再涂胶并夹紧。销钉在粘接前定位，并承担胶层的剪切（GreatLight）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：装配时销钉阻止两半沿切割面滑动。粘合后，剪切一部分由销钉承担（GreatLight）。</li><li><strong>运动关系</strong>：圆销可以限制平移，但不一定限制绕销轴的转动。Sovol 建议用方形或 D 形销防止圆形截面之间转动打滑。</li><li><strong>失效风险</strong>：只有平面涂胶时，夹紧过程中会滑动，接缝错位（Sovol）。间隙过小会装不进，过大则对位松（推断）。按扣是卡扣类连接，不在本案例范围内。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>连接件类型</td><td>插销、销钉、按扣</td><td>Bambu Lab Wiki</td></tr><tr><td>截图尺寸</td><td>销钉大小 2.50 mm，深度 3.00 mm，两侧栏显示 0.10 mm</td><td>Bambu Lab Wiki 截图</td></tr><tr><td>截面形状</td><td>圆、三角形、正方形、六边形</td><td>Bambu Lab Wiki 截图</td></tr><tr><td>防转</td><td>方形或 D 形销</td><td>Sovol</td></tr><tr><td>销孔</td><td>比销直径小 0.1–0.2 mm，形成轻压配；或打印后铰孔</td><td>GreatLight</td></tr><tr><td>间隙含义</td><td>给出间隙时要分清是总值还是每边值；常见写法 0.15–0.30 mm</td><td>Sovol</td></tr><tr><td>燕尾榫模式</td><td>Bambu Studio 另有燕尾榫切割，本案例不采用，避免与库内榫接重复</td><td>Bambu Lab Wiki</td></tr><tr><td>销钉强度</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>切开后能按原位置合拢，减少错缝后的打磨（Sovol）。</li><li>销钉可与胶配合：销钉抗剪切，胶负责结合（GreatLight）。</li><li>非圆截面可以同时防转（Sovol、Bambu 形状选项）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>直销通常不锁紧拔出方向，永久连接仍需胶或其它紧固（推断，依据定位用途）。</li><li>销孔和销的间隙要按打印机实测，来源给出的是起点。</li><li>切割面太薄时，销孔后方壁厚可能不够（推断）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>分件接缝先解决对位，再解决保持。定位销不要被当成卡扣。</li><li>长接缝用两个销，避免绕单销转动。</li><li>需要防转时改用方形、D 形或多边形销。</li><li>不要把本案例写成燕尾榫或按扣教程。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<ul><li>与 <a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a> 相比：榫接靠燕尾或骑马榫的几何互锁保持；本案例的销钉主要对位，保持常靠胶。</li><li>与 <a href="../cases/壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位.html">壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位</a> 相比：后者讨论壳体定位柱和长圆孔的过定位；本案例讨论切开模型的切割面销钉。</li><li>与 <a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a> 相比：后者比较互锁接头的工艺公差；本案例说明分件销钉的形状、防转和销孔配合。</li><li>与 <a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a> 相比：Bambu 的按扣属于卡扣，本案例不把它作为结构主体。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a></li><li><a href="../cases/壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位.html">壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li><li><a href="../cases/FDM%20装配间隙：孔会打小，要把间隙加到孔径上（活动件至少%200.3%20mm%20只是起点）.html">FDM 装配间隙：孔会打小，要把间隙加到孔径上（活动件至少 0.3 mm 只是起点）</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://wiki.bambulab.com/zh/software/bambu-studio/cut-tool" target="_blank" rel="noopener noreferrer">Bambu Lab Wiki《切割工具》</a>（中文）。核对了添加连接件、插销/销钉/按扣，以及截图中的尺寸和形状。</li><li>交叉来源：<a href="https://www.sovol3d.com/blogs/news/3d-printing-large-models-in-multiple-pieces-keys-glue-and-assembly-tips" target="_blank" rel="noopener noreferrer">Sovol《3D printing large models in multiple pieces》</a>（英文）。核对了圆柱定位销、独立销钉、方形或 D 形销防转，以及间隙总值与每边值的区别。</li><li>交叉来源：<a href="https://glcncmachining.com/zh/how-to-assemble-3d-printed-parts/" target="_blank" rel="noopener noreferrer">GreatLight《如何装配 3D 打印件：5 种可靠方法》</a>（中文）。核对了定位销在粘接前定位并承担剪切，销孔比销小 0.1–0.2 mm。</li><li>补充图源：<a href="https://www.hi3d.ai/zh/blog/hi3d-split-to-print-guide" target="_blank" rel="noopener noreferrer">Hi3D 分件打印指南</a>（中文）。只引用其连接件界面中的 Pin 选项和组装松紧度显示，不作为榫卯或球形关节案例。</li><li>独立性：Bambu Lab、Sovol、GreatLight、Hi3D 为不同机构。</li><li>核实日期：2026-12-25（北京时间）。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>定位销</li><li>分件装配</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>超过打印幅面后切开再粘合的模型（Bambu Studio 切割工具）</li><li>多件组装的道具和模型（Sovol、GreatLight）</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>打印塑料；销钉也可以是木销或金属销（Sovol）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 打印，切片软件在切割面添加连接件</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://wiki.bambulab.com/zh/software/bambu-studio/cut-tool" target="_blank" rel="noopener noreferrer">https://wiki.bambulab.com/zh/software/bambu-studio/cut-tool</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.sovol3d.com/blogs/news/3d-printing-large-models-in-multiple-pieces-keys-glue-and-assembly-tips" target="_blank" rel="noopener noreferrer">https://www.sovol3d.com/blogs/news/3d-printing-large-models-in-multiple-pieces-keys-glue-and-assembly-tips</a></li><li><a class="source-link" href="https://glcncmachining.com/zh/how-to-assemble-3d-printed-parts/" target="_blank" rel="noopener noreferrer">https://glcncmachining.com/zh/how-to-assemble-3d-printed-parts/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-25 核对本地保存的 Bambu Lab 中文切割工具页、Sovol 与 GreatLight 中文装配页）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">定位销</span><span class="chip">销钉</span><span class="chip">插销</span><span class="chip">分件</span><span class="chip">对位</span><span class="chip">切割面</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/3D%20打印榫接：用几何互锁代替螺钉（以%20Markforged%20Onyx%20T%20形骑马榫为例）.html">3D 打印榫接：用几何互锁代替螺钉（以 Markforged Onyx T 形骑马榫为例）</a></li><li><a href="../cases/壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位.html">壳体圆定位柱与长圆孔：一圆孔限制平移，一长圆孔吸收孔距误差、避免过定位</a></li><li><a href="../cases/3D%20打印互锁接头的工艺公差：FDM%20约%200.5%20mm，SLA%20与%20SLS%20约%200.2%20mm（对照榫接与活动间隙）.html">3D 打印互锁接头的工艺公差：FDM 约 0.5 mm，SLA 与 SLS 约 0.2 mm（对照榫接与活动间隙）</a></li><li><a href="../cases/FDM%20装配间隙：孔会打小，要把间隙加到孔径上（活动件至少%200.3%20mm%20只是起点）.html">FDM 装配间隙：孔会打小，要把间隙加到孔径上（活动件至少 0.3 mm 只是起点）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

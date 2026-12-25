@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>交叉筋节点减胶：掏空或斜切，避免交叉处缩痕与困气 · 结构设计案例库</title>
+  <meta name="description" content="多条加强筋十字相交时，交点会叠成一块局部厚肉，冷却慢、收缩大，容易在外观面缩痕、内部出真空泡，也会在最后充填处困气；能错开就错开，必须交叉时在节点斜切、减薄或改成圆筒状节点，把交点厚度压下去。本篇不重复单向筋的厚度/高度/间距通论，也不展开排气槽怎么开。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>交叉筋节点减胶：掏空或斜切，避免交叉处缩痕与困气</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>交叉筋节点减胶：掏空或斜切，避免交叉处缩痕与困气</h1>
+      <p class="lede">多条加强筋十字相交时，交点会叠成一块局部厚肉，冷却慢、收缩大，容易在外观面缩痕、内部出真空泡，也会在最后充填处困气；能错开就错开，必须交叉时在节点斜切、减薄或改成圆筒状节点，把交点厚度压下去。本篇不重复单向筋的厚度/高度/间距通论，也不展开排气槽怎么开。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/jishulink-rib-cross-node-chamfer.png" alt="jishulink-rib-cross-node-chamfer.png"></figure>
+<p><em>图源：<a href="https://www.jishulink.com/post/1859497" target="_blank" rel="noopener noreferrer">技术邻《塑胶的结构设计：加强筋篇（中）》</a>（结构攻城狮，已打开）插图；交叉或转角节点处用斜切、减薄等方式去掉堆料，避免「增厚」那种把交点留实的做法</em></p>
+<figure><img src="../images/jishulink-rib-grid-crossing-layouts.jpg" alt="jishulink-rib-grid-crossing-layouts.jpg"></figure>
+<p><em>图源：同上文插图，文中标注资料来源为 Custers Foundry Orientation Manual（Robinson Foundry, Alexander City, AL, 1989）；比较「差的 / 较好的 / 最好的」筋条交叉布置，以及蜂窝等截面形式，说明交叉数量和交点形状会影响局部堆积</em></p>
+<figure><img src="../images/kenddg-rib-cylinder-node-grid.jpg" alt="kenddg-rib-cylinder-node-grid.jpg"></figure>
+<p><em>图源：<a href="https://kenddg.tw/rib-design/" target="_blank" rel="noopener noreferrer">Ken’s Blog《塑膠件加強肋怎麼設計》</a> Figure 8（已打开）；在网格交叉处设置圆筒状节点，并可配合对角肋或放射状肋，改善十字交会处的肉厚</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。技术邻与 Kenddg 的筋根比例并不相同，按来源分列。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿壁厚方向，从外观面穿过主壁到达背面筋的交叉节点</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件/特征</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（外观面）</td><td>主壁外观面</td><td>热塑性塑料</td><td>主壁厚 T 或 s</td><td>一体注塑</td><td>两文</td></tr><tr><td>L2</td><td>主壁</td><td>同上</td><td>作为筋厚比例的基准</td><td>一体</td><td>技术邻；Kenddg</td></tr><tr><td>L3</td><td>单向筋段</td><td>同上</td><td>技术邻：根部厚度 B≤0.56T，根部圆角最好不大于 0.25 倍壁厚。Kenddg：热塑性筋根不宜超过约 0.75s，常用约 0.4–0.75 倍作参考；这些是筋本身的比例，细节见已有加强筋篇，本篇只把它们当作节点设计的输入</td><td>一体</td><td>技术邻总结；Kenddg 第 2 节与 FAQ</td></tr><tr><td>L4</td><td>交叉节点（减胶后）</td><td>同上</td><td>能错开则不错成十字。必须交叉时：斜切或减薄交点，或改成圆筒状节点；Kenddg 还给出框式多肋间距至少约 2.5s</td><td>一体</td><td>技术邻「多条加强筋交叉」条与插图；Kenddg 第 4–5 节、Figure 8</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Face[&quot;L1 外观面（缩痕出现在这里）&quot;] --&gt; Wall[&quot;L2 主壁&quot;]
+  Wall --&gt; Ribs[&quot;L3 筋臂（按壁厚比收薄）&quot;]
+  Ribs --&gt; Node[&quot;L4 交叉节点：错开 / 斜切减薄 / 圆筒节点&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件/特征</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>主壁</td><td>1（按件）</td><td>提供外观面与基准壁厚</td><td>热塑性塑料</td><td>两文</td></tr><tr><td>筋臂</td><td>多条</td><td>提高抗弯刚度</td><td>同上</td><td>两文</td></tr><tr><td>交叉节点处理</td><td>每处交叉一处</td><td>去掉或分散交点堆料</td><td>同上</td><td>技术邻插图；Kenddg Figure 8</td></tr><tr><td>圆筒状节点（可选）</td><td>按网格交点</td><td>把十字厚肉改成较易冷却、也利于刚度传递的节点</td><td>同上</td><td>Kenddg 第 5 节</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>一体注塑，无装配步骤。与节点相关的设计/成形逻辑：</p>
+<ol><li>先按已有加强筋篇和两文的筋根比例定筋臂厚度，不要指望在交叉点再加厚来补强度。</li><li>能错开布置的，优先错开，避免多条筋交会成十字（Kenddg 第 4 节：错开比单纯加数量更重要）。</li><li>必须交叉时，在交点做斜切或局部减薄（技术邻插图把「增厚」与「斜切 / 减薄」对照），或改成圆筒状节点，必要时再加对角肋或放射状肋（Kenddg）。</li><li>充填时交点仍是容易最后充满和困气的位置；排气做法见已有困气篇（筋交叉用镶件或排气顶针），本篇不展开槽深。</li><li>有条件时用模流看缩痕指数和交点卷气（技术邻文末建议）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：筋把弯曲载荷传到主壁；交点是刚度传递的枢纽。Kenddg 写如果把交点处理过头（本篇交叉细节让出刚度讨论，见井字筋篇与 Envalior「对角肋略微分开刚度下降」），会削弱整体刚度——因此减胶是去掉堆料，不是把节点挖断。</li><li><strong>运动关系</strong>：静态结构。成形时熔体沿筋流动，在十字口分流、汇合，容易滞气和竞流。</li><li><strong>失效风险</strong>：交点厚肉 → 外观缩痕、内部真空泡、局部冷却不均、外观面变形（Kenddg 第 4 节所列 a–d）。根部圆角过大等于变相加厚，技术邻因此限制圆角最好不大于 0.25T。外观要求不高的内部承力件，技术邻允许 B 大于 0.56T，但不能把这条用到外观面交叉点上。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>优先错开</td><td>加强筋应尽量错开，避免十字交叉</td><td>Kenddg 第 4 节、FAQ Q3</td></tr><tr><td>必须交叉时的几何</td><td>斜切或减薄节点；或采用圆筒状节点，并可加对角肋、放射状肋</td><td>技术邻交叉条与插图；Kenddg Figure 8</td></tr><tr><td>筋根（作为节点输入，不在本篇展开通论）</td><td>技术邻 B≤0.56T，圆角最好 ≤0.25 倍壁厚。Kenddg 热塑性筋根不宜超过约 0.75s</td><td>技术邻总结；Kenddg 第 2 节</td></tr><tr><td>框式筋间距</td><td>两肋间距至少约 2.5s</td><td>Kenddg Figure 6 段</td></tr><tr><td>不要靠外观补丁</td><td>若筋厚比例已不合理又改不了，技术邻提到可用造型降低缩痕可见性，但不好把控，慎用</td><td>技术邻第 4 条</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>错开或减胶后，交点冷却更接近主壁，从源头降低缩痕和真空泡。</li><li>圆筒节点可以在「必须保留网格」时折中强度与成型性。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>斜切、减薄会削弱交点刚度和模具加工的清角难度；要与井字筋篇的刚度目标一起看。</li><li>错开布置可能让某一方向的连续筋被打断，抗弯路径变弯。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>审图时专门搜「十字交叉」：能错开 1/2 间距就错开；错不开就在交点画斜切或圆筒，不要留实心十字。</li><li>节点减胶后复核筋根比例和圆角，避免减完臂、却在圆角处又堆回去。</li><li>交点仍要在模流里看缩痕和气穴，并把排气交给镶件或顶针，而不是只改注射速度。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照「塑料件加强筋设计：厚度、高度与间距比例」：那篇是单向筋的断面比例；本篇只处理筋与筋相交的那一个节点。</li><li>对照「注塑困气烧焦与排气槽」：那篇已写筋交叉可用镶件或排气顶针；本篇写的是先把交点肉厚降下来，排气细节指向该篇。</li><li>对照本轮「井字/网格加强筋」篇：网格相对单向筋的刚度和翘曲放到那篇；交叉点怎么挖，以本篇为准。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/塑料件加强筋设计：厚度、高度与间距比例.html">塑料件加强筋设计：厚度、高度与间距比例</a></li><li><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></li><li><a href="../cases/注塑缩痕：厚壁背面凹陷、减胶坑与保压边界.html">注塑缩痕：厚壁背面凹陷、减胶坑与保压边界</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.jishulink.com/post/1859497" target="_blank" rel="noopener noreferrer">塑胶的结构设计：加强筋篇（中）</a>（技术邻，结构攻城狮；已打开交叉处理条文、B≤0.56T 与圆角限制，以及斜切/减薄和交叉布置插图。其中交叉布置图注明转引 Custers Foundry Orientation Manual, 1989）</li><li>补充：<a href="https://kenddg.tw/rib-design/" target="_blank" rel="noopener noreferrer">塑膠件加強肋怎麼設計？一次看懂肋厚、肋高、間距與縮痕控制原則</a>（Ken’s Blog，已打开第 4–5 节、Figure 8 与 FAQ）</li><li>核实：2026-12-04 打开上述两页并保存插图。同系列上、下篇已打开作上下文，不计为新机构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>壁厚与加强筋</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>背面有交叉加强筋的注塑壳体与盖板</li><li>外观面不允许缩痕的消费电子与家电件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>热塑性塑料（技术邻给出不同材料筋厚与缩痕关系的参考表；Kenddg 以壁厚 s 为基准讨论热塑性筋）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>注塑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.jishulink.com/post/1859497" target="_blank" rel="noopener noreferrer">https://www.jishulink.com/post/1859497</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://kenddg.tw/rib-design/" target="_blank" rel="noopener noreferrer">https://kenddg.tw/rib-design/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已打开技术邻《塑胶的结构设计：加强筋篇（中）》结构攻城狮：多条筋交叉须防止材料局部堆积，文中给出斜切/减薄等节点处理图，以及 B≤0.56T、根部圆角最好不大于壁厚 0.25 等；已打开 Ken’s Blog《塑膠件加強肋怎麼設計》：应尽量错开避免十字交叉，若必须做网格可在交点设圆筒状节点，或加对角肋、放射状肋；两肋间距至少约 2.5s。对照已有加强筋比例篇与困气篇，本篇只写交叉节点。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">交叉筋</span><span class="chip">节点减胶</span><span class="chip">缩痕</span><span class="chip">斜切</span><span class="chip">中文来源</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/塑料件加强筋设计：厚度、高度与间距比例.html">塑料件加强筋设计：厚度、高度与间距比例</a></li><li><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></li><li><a href="../cases/注塑缩痕：厚壁背面凹陷、减胶坑与保压边界.html">注塑缩痕：厚壁背面凹陷、减胶坑与保压边界</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损 · 结构设计案例库</title>
+  <meta name="description" content="霍尔摇杆在操纵杆的运动件上（或与之联动的壳体里）放永磁体，用固定的霍尔芯片读磁场变化，得到杆的位置和方向。它不再依靠电阻式摇杆里那套触点刮擦来取样，因此磨损逻辑不同。回中仍然靠弹簧或万向机构，磁力本身不是用来把杆吸在中间。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损</h1>
+      <p class="lede">霍尔摇杆在操纵杆的运动件上（或与之联动的壳体里）放永磁体，用固定的霍尔芯片读磁场变化，得到杆的位置和方向。它不再依靠电阻式摇杆里那套触点刮擦来取样，因此磨损逻辑不同。回中仍然靠弹簧或万向机构，磁力本身不是用来把杆吸在中间。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★★<span class="off"></span></span>
+<span class="chip">2026-12-05</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/doit-hall-joystick.webp" alt="doit-hall-joystick.webp"></figure>
+<p><em>图源：<a href="https://doit-man.com/teardowns/bteam-specter-%E6%B2%9B%E5%BD%B1-%E7%84%A1%E7%B7%9A%E9%81%8A%E6%88%B2%E6%89%8B%E6%8A%8A-%E5%AE%8C%E6%95%B4%E6%8B%86%E8%A7%A3-anjimd" target="_blank" rel="noopener noreferrer">工具人 DOIT，《Bteam Specter 沛影无线游戏手把完整拆解》中的霍尔电磁摇杆步骤</a>；实物模块制造商标注为 HALLPI（霍尔派），可见摇杆模块外形</em></p>
+<figure><img src="../images/ti-zhcub24a-joystick-p3.png" alt="ti-zhcub24a-joystick-p3.png"></figure>
+<p><em>图源：<a href="https://www.ti.com.cn/cn/lit/ug/zhcub24a/zhcub24a.pdf" target="_blank" rel="noopener noreferrer">TI ZHCUB24A《采用霍尔效应传感器的游戏手柄和控制杆设计》第 3 页，图 2-1</a>；三种机械实现示意：方法 1、2 是球窝接头变体，磁体可放在接头的固定体或移动体中；方法 3 用一个固定体和两个移动件做两轴运动</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从摇杆顶部向下看一个轴的传感链（杆帽→万向机构→磁体→霍尔 IC）</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>摇杆杆体 / 球头</td><td>来源未给出</td><td>TI 写外形尺寸决定磁体大小与磁场等级，具体毫米数来源未给出</td><td>由玩家推动</td><td>TI；电子发烧友网</td></tr><tr><td>L2</td><td>万向或球窝导向</td><td>来源未给出</td><td>来源未给出转角范围</td><td>把两轴摆动约束在接头里</td><td>TI 图 2-1 方法 1、2</td></tr><tr><td>L3</td><td>永磁体</td><td>永磁体，TI 写通常只有钕磁铁能做得很小且磁场强，但温度漂移更大、成本更高；本拆解未给出牌号</td><td>来源未给出尺寸</td><td>可放在移动件或固定件上，只要与霍尔形成相对运动</td><td>TI 2.1；DOIT：对侧部件装着永磁体</td></tr><tr><td>L4</td><td>霍尔 IC 与电路板</td><td>霍尔芯片</td><td>来源未给出封装尺寸</td><td>固定在模块底部或手柄 PCB 上</td><td>DOIT：底部是霍尔 IC；电子发烧友网：霍尔元件 + 电路板</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  STICK[&quot;L1 杆体&quot;] --&gt; GIMBAL[&quot;L2 球窝 / 万向导向&quot;]
+  GIMBAL --&gt; MAG[&quot;L3 永磁体&quot;]
+  MAG --&gt; HALL[&quot;L4 霍尔 IC 读相对磁场&quot;]
+</pre>
+<p>电子发烧友网把通用结构写成：杆体、霍尔元件、磁体和电路板；相比电阻式摇杆，霍尔元件无接触，不易因摩擦磨损。DOIT 在 Specter 手柄里拆到的摇杆模块：制造商 HALLPI，底部用霍尔 IC，再加上「电位器（装上永磁体）」，霍尔 IC 和永磁体做相对运动后产生信号。也就是说，外壳还可能沿用电位器式模块的外形，但取样已经改成磁传感。TI 还提醒：除非霍尔传感器测量的是永磁体磁场，且磁体位于某个具有一定运动范围的移动体中（或与之相对），否则磁体可能会被放在手柄的固定部分而失去位置信息。</p>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>杆帽与杆体</td><td>1</td><td>输入姿态</td><td>来源未给出</td><td>电子发烧友网；TI</td></tr><tr><td>球窝或两轴活动件</td><td>1 套</td><td>把运动分解成两轴</td><td>来源未给出</td><td>TI 图 2-1</td></tr><tr><td>永磁体</td><td>每轴或每模块，数量视方案</td><td>产生随姿态变化的磁场</td><td>牌号来源未给出；TI 提到小尺寸时常用钕磁铁并指出代价</td><td>TI；DOIT</td></tr><tr><td>霍尔 IC</td><td>每轴至少 1，视方案</td><td>输出与磁场相关的电压或数字量</td><td>霍尔芯片</td><td>DOIT；TI</td></tr><tr><td>回中弹簧或弹性件</td><td>来源未给出是否都有、何种形式</td><td>松手回中</td><td>来源未给出</td><td>已打开页未展开弹簧参数，不编造</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>把霍尔 IC 固定在模块或主板的确定位置（DOIT：在模块底部）。</li><li>把永磁体装到与杆联动的运动件上（或按 TI 的另一种布置，放在与运动件相对的位置），保证全行程磁场都在传感器工作区。</li><li>组装球窝或两轴支架，避免磁体碰撞芯片，也避免杆的机械止挡被磁铁吸死。</li><li>校准中点和两轴行程。已打开页没有给出工厂校准步骤。</li></ol>
+<blockquote><p>上面按拆解所见和 TI 机械布置整理，不是某一款模组的官方装配手册。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：手指的力经杆体进入球窝或交叉轴，再由结构止挡和回中弹簧（如有）承受。霍尔芯片不参与传力。这和碳膜/电阻式摇杆在导电轨道上刮擦取样不同：电阻式的触点既在电信号路径上，也承受摩擦。</li><li><strong>运动关系</strong>：典型是两轴摆动。方法 3 用一个固定体加两个移动件来做两度运动（TI）。磁场随转角变化，同样存在非线性和温度漂移（TI 对小钕磁铁的提醒）。</li><li><strong>失效风险</strong>：电阻式的典型失效是轨道磨损、漂中；霍尔式改为磁铁脱落、粘磁屑、传感器饱和、邻轴磁场干扰和校准丢失。DOIT 同文还写到扳机可以改用霍尔线性（永磁体 + 霍尔 IC）或微动开关，说明同一手柄里可以混用，不能把整机都写成一种结构。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>传感方式</td><td>永磁体相对霍尔 IC 运动，无接触取样</td><td>DOIT；电子发烧友网；TI</td></tr><tr><td>与电阻式的差别</td><td>电阻式靠接触取样，霍尔无接触，强调寿命和稳定性</td><td>电子发烧友网</td></tr><tr><td>磁体布置</td><td>可在移动体或固定体，但必须与运动形成相对变化；小尺寸常用钕磁铁，代价是温度漂移和成本</td><td>TI 2.1</td></tr><tr><td>机械方案</td><td>球窝变体，或固定体 + 两移动件的两轴方案</td><td>TI 图 2-1</td></tr><tr><td>实物例子</td><td>Specter 手柄摇杆模块：HALLPI，底部霍尔 IC + 装永磁体的对侧部件</td><td>DOIT</td></tr><tr><td>转角、回中力、分辨率</td><td>来源未给出统一数值</td><td>已打开页</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>取样没有触点刮擦，适合高频摆动的手柄和遥控器。</li><li>可以输出连续位置，而不是只有几个电阻档位。</li><li>模块可以仍做成常见摇杆外形，便于装进现有手柄骨架（拆解所见）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>必须处理磁场非线性、温度漂移和邻轴干扰。</li><li>磁铁松脱或吸附铁屑会直接造成漂中或卡滞。</li><li>成本通常高于普通电阻式模块（已打开页未给差价，只作定性）。</li><li>回中和手感仍然要靠机械，霍尔解决不了松垮的球窝。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把「电阻式触点磨损」和「霍尔无接触传感」分开写；没有在来源里看到「碳膜」就不要补写材料名。</li><li>外观还叫电位器的模块，内部可能已经改成磁铁 + 霍尔，拆解时要以芯片和磁铁为准。</li><li>先定机械行程和磁体是在动件还是定件上，再选芯片量程，避免饱和或空行程。</li><li>和键盘磁轴一样：弹簧或杆的回中是一件事，磁场测量是另一件事。</li></ul>
+<h2>与库中相似案例对比</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例（霍尔摇杆）</th><th><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></th><th><a href="../cases/Cherry%20MX%20机械键盘轴：轴心、螺旋弹簧与金交叉触点.html">Cherry MX 机械键盘轴：轴心、螺旋弹簧与金交叉触点</a></th><th><a href="../cases/ALPS%20EC11%20旋转编码器：11%20mm%20金属轴增量脉冲与可选按压开关.html">ALPS EC11 旋转编码器：11 mm 金属轴增量脉冲与可选按压开关</a></th></tr></thead><tbody><tr><td>运动</td><td>两轴摆动</td><td>正交转动框的两轴摆动</td><td>单轴直线按压</td><td>旋转 + 可选按压</td></tr><tr><td>信号</td><td>磁体相对霍尔</td><td>该篇写导向与回中，本身不是霍尔方案</td><td>金交叉触点通断</td><td>增量脉冲触点或封装内光电/磁，视具体型号</td></tr><tr><td>磁力角色</td><td>只作传感目标</td><td>不依靠磁力回中</td><td>不用磁力</td><td>通常不作保持</td></tr><tr><td>主要磨损</td><td>球窝机械磨损；不是取样轨道</td><td>框和弹簧</td><td>触点与滑轨</td><td>旋转定位与触点（传统型）</td></tr><tr><td>何时用这篇</td><td>要写手柄霍尔摇杆传感</td><td>要写万向回中机构</td><td>要写传统机械轴触点</td><td>要写旋转编码器</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></li><li><a href="../cases/Cherry%20MX%20机械键盘轴：轴心、螺旋弹簧与金交叉触点.html">Cherry MX 机械键盘轴：轴心、螺旋弹簧与金交叉触点</a></li><li><a href="../cases/ALPS%20EC11%20旋转编码器：11%20mm%20金属轴增量脉冲与可选按压开关.html">ALPS EC11 旋转编码器：11 mm 金属轴增量脉冲与可选按压开关</a></li><li><a href="../cases/DualSense%20自适应扳机：电机%2B蜗杆的力反馈机构.html">DualSense 自适应扳机：电机+蜗杆的力反馈机构</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://doit-man.com/teardowns/bteam-specter-%E6%B2%9B%E5%BD%B1-%E7%84%A1%E7%B7%9A%E9%81%8A%E6%88%B2%E6%89%8B%E6%8A%8A-%E5%AE%8C%E6%95%B4%E6%8B%86%E8%A7%A3-anjimd" target="_blank" rel="noopener noreferrer">工具人 DOIT，Bteam Specter 沛影无线游戏手把完整拆解</a>（2026-12-05 打开。HALLPI 模块、底部霍尔 IC、对侧永磁体，以及原文「电位器（装上永磁体）」的表述）</li><li>交叉来源：<a href="https://www.ti.com.cn/cn/lit/ug/zhcub24a/zhcub24a.pdf" target="_blank" rel="noopener noreferrer">TI ZHCUB24A / SLYU064</a>（2023 年 6 月，2023 年 12 月修订。机械布置、磁体尺寸与钕磁铁代价、图 2-1）</li><li>补充：<a href="https://m.elecfans.com/article/2252629.html" target="_blank" rel="noopener noreferrer">电子发烧友网，《霍尔摇杆技术解析：精准操控的利器》</a>（来源标注霍尔微电子。通用结构及与电阻式摇杆的对比）</li><li>未采用：iFixit 页面几乎为空或被拦截；eefocus 验证码。</li><li>核实：未编造碳膜字样、转角和回中力。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>操纵机构</li><li>磁传感</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>游戏手柄与遥控器用霍尔摇杆</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>杆端或电位器壳体里的永磁体，牌号来源未给出；霍尔 IC；杆体与万向机构材料来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>DOIT 拆解所见：HALLPI 模块底部为霍尔 IC，对侧部件装着永磁体，二者相对运动产生信号；来源未给出注塑和充磁参数</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★★<span class="off"></span></span> 5/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-05</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://doit-man.com/teardowns/bteam-specter-%E6%B2%9B%E5%BD%B1-%E7%84%A1%E7%B7%9A%E9%81%8A%E6%88%B2%E6%89%8B%E6%8A%8A-%E5%AE%8C%E6%95%B4%E6%8B%86%E8%A7%A3-anjimd" target="_blank" rel="noopener noreferrer">https://doit-man.com/teardowns/bteam-specter-%E6%B2%9B%E5%BD%B1-%E7%84%A1%E7%B7%9A%E9%81%8A%E6%88%B2%E6%89%8B%E6%8A%8A-%E5%AE%8C%E6%95%B4%E6%8B%86%E8%A7%A3-anjimd</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.ti.com.cn/cn/lit/ug/zhcub24a/zhcub24a.pdf" target="_blank" rel="noopener noreferrer">https://www.ti.com.cn/cn/lit/ug/zhcub24a/zhcub24a.pdf</a></li><li><a class="source-link" href="https://m.elecfans.com/article/2252629.html" target="_blank" rel="noopener noreferrer">https://m.elecfans.com/article/2252629.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（2026-12-05 打开工具人 DOIT 对 Bteam Specter 的拆解、TI ZHCUB24A / SLYU064《采用霍尔效应传感器的游戏手柄和控制杆设计》（2023 年 6 月，2023 年 12 月修订），以及电子发烧友网转载的霍尔微电子原理短文。iFixit 与电子工程世界页面打开失败或验证码，不引用。已打开中文页对比的是「电阻式摇杆」的接触磨损，未出现「碳膜」二字，正文按电阻式触点来写，不补写未出现的材料名。DOIT 把装着永磁体的那一侧仍称作电位器壳体，本篇按原文转述并标明实际传感是霍尔 IC。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">霍尔摇杆</span><span class="chip">手柄</span><span class="chip">无接触传感</span><span class="chip">HALLPI</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></li><li><a href="../cases/Cherry%20MX%20机械键盘轴：轴心、螺旋弹簧与金交叉触点.html">Cherry MX 机械键盘轴：轴心、螺旋弹簧与金交叉触点</a></li><li><a href="../cases/ALPS%20EC11%20旋转编码器：11%20mm%20金属轴增量脉冲与可选按压开关.html">ALPS EC11 旋转编码器：11 mm 金属轴增量脉冲与可选按压开关</a></li><li><a href="../cases/DualSense%20自适应扳机：电机%2B蜗杆的力反馈机构.html">DualSense 自适应扳机：电机+蜗杆的力反馈机构</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>铭牌与标签区：可用平面、浅槽防呆和可更换标签的边缘处理 · 结构设计案例库</title>
+  <meta name="description" content="壳体上的铭牌位首先是一块够平、让开筋槽和活动件的可用平面；是否再做成浅槽，要看标签会不会更换、要不要防呆：手机结构标准把电池底标签做成 0.1 mm 深并带斜角防呆，客信的箱体文则提醒可更换铭牌不要在标签边缘做台阶或凹槽，以免残胶锁在缝里。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>铭牌与标签区：可用平面、浅槽防呆和可更换标签的边缘处理</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>铭牌与标签区：可用平面、浅槽防呆和可更换标签的边缘处理</h1>
+      <p class="lede">壳体上的铭牌位首先是一块够平、让开筋槽和活动件的可用平面；是否再做成浅槽，要看标签会不会更换、要不要防呆：手机结构标准把电池底标签做成 0.1 mm 深并带斜角防呆，客信的箱体文则提醒可更换铭牌不要在标签边缘做台阶或凹槽，以免残胶锁在缝里。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★<span class="off">☆☆</span></span>
+<span class="chip">2026-12-04</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/cocake-enclosure-nameplate-area.jpg" alt="cocake-enclosure-nameplate-area.jpg"></figure>
+<p><em>图源：客信新材料《箱体铭牌位与标签区：多大面积不挡结构》（2026-11-01）页内配图，本轮由站点资源下载后转为 JPEG。图为箱体铭牌区相关的车间装配场景（工作台上的箱体内衬与成摞箱壳），不是带尺寸的浅槽剖面。该文没有提供可另存的槽深剖视图，本篇不以示意图代替未给出的剖面</em></p>
+<h2>结构原理</h2>
+<p>标签区看起来只是「找一块平面贴上去」，但两份来源把它拆成两件不同的事：一块足够大、足够平、避开结构件的贴附面；以及——仅在需要防呆或需要把标签埋进轮廓时——很浅的凹槽。客信一文的对象是设备箱体铭牌和序列号条，强调可用面积和日后换标；热设计网转载的《手机结构设计标准》则在电池底和防拆标签上给出 0.1 mm 级的浅槽。两者都不是「标签必须沉槽」的同一条规则，本篇并列写出，不把 0.1 mm 套到箱体铭牌上，也不把箱体的 15 mm 边距套到手机电池标。</p>
+<h3>堆叠方案</h3>
+<div class="table-wrap"><table><thead><tr><th>层次</th><th>特征</th><th>材料/表面</th><th>尺寸（来源原数，不平均）</th><th>连接方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>铭牌或标签</td><td>压敏标签 / 铭牌</td><td>客信举例：90 mm × 60 mm 主铭牌 + 70 mm × 18 mm 序列号条（一只 500 mm 箱体的例子，不是通用规格）</td><td>胶贴</td><td>客信「可用面积怎么算」</td></tr><tr><td>L2</td><td>胶层</td><td>客信讨论丙烯酸泡棉胶、可移除压敏胶等；未规定唯一牌号</td><td>客信：带 0.8–1.2 mm 厚丙烯酸泡棉胶的标签可用来吸收拔模斜度；胶层压缩量写 20%–30%（超过 40% 挤胶，低于 15% 贴不牢）。标准未写胶厚</td><td>粘贴</td><td>客信「平面度与贴附工艺」</td></tr><tr><td>L3a</td><td>可用平面（箱体铭牌）</td><td>拔模斜度中断后的平面；避开筋槽与锁扣座</td><td>客信：每边 15 mm 边距；贴附区平面度不超过 0.3 mm/100 mm，局部凹陷不超过 0.5 mm。举例 500 mm × 350 mm × 210 mm 箱体，盖面扣掉筋槽、锁扣座和四角圆角后剩 180 mm × 95 mm</td><td>与壳体一体</td><td>客信</td></tr><tr><td>L3b</td><td>浅标签槽（手机电池底 / 防拆标）</td><td>壳体局部凹入</td><td>电池底标签位深 0.1 mm，槽带斜角防呆；防拆标签处壳体凹槽厚度 0.1 mm</td><td>一体注塑</td><td>热设计网标准第 20、13 条</td></tr><tr><td>L4</td><td>可更换时的边缘</td><td>不要在标签边缘做台阶或凹槽</td><td>客信：四周留 3–5 mm 净边，便于铲刀以 15°–20° 插入角揭标</td><td>设计预留</td><td>客信「更换是设计阶段就该留的余量」</td></tr></tbody></table></div>
+<p>剖面示意（两条路径并列，不是同一零件上的叠层）：</p>
+<pre class="mermaid">
+flowchart TB
+  subgraph BoxPath[&quot;箱体铭牌（客信）&quot;]
+    Nameplate[&quot;L1 铭牌 / 序列号条&quot;] --&gt; Adh[&quot;L2 胶层&quot;]
+    Adh --&gt; Plane[&quot;L3a 斜度中断的平面\n边距 15 mm，平面度 0.3 mm/100 mm\n边缘不要做台阶或凹槽&quot;]
+  end
+  subgraph PhonePath[&quot;电池底 / 防拆标（热设计网标准）&quot;]
+    Batt[&quot;电池标签或防拆标签&quot;] --&gt; Slot[&quot;L3b 深 0.1 mm 的标签位\n槽口斜角防呆&quot;]
+  end
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件/特征</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>铭牌 / 标签</td><td>按产品；客信例子为一项主铭牌加一条序列号</td><td>标识、溯源；电池标还用于防呆贴附</td><td>来源未统一规定基材</td><td>两家</td></tr><tr><td>贴附平面或浅槽</td><td>与标签对应</td><td>提供可贴、可对位的区域</td><td>壳体塑胶</td><td>两家</td></tr><tr><td>锁扣、加强筋、圆角过渡</td><td>按箱体结构</td><td>本身不是标签特征，但会吃掉可用面积并造成空鼓</td><td>与箱体一体</td><td>客信</td></tr><tr><td>换标预留边</td><td>标签四周</td><td>让铲刀插入、减少残胶锁在台阶缝里</td><td>—</td><td>客信</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>按客信一文的贴附工艺与热设计网标准的防呆槽归纳（不是拆解反推）：</p>
+<ol><li>在图纸上先标可用平面外形和圆角，再标筋槽、锁扣的避让，最后标平面度与边距（客信把这写成「三层标法」）。手机电池底则先按标准做出 0.1 mm 深、带斜角的标签位。</li><li>贴附前处理：客信写表面能不低于 38 mN/m，异丙醇擦拭后 30 min 内贴完，24 h 后达到约 90% 最终强度；环境低于 10 ℃ 时该文称初粘力下降 40%；湿度超过 70% 时擦拭后要等 5 min；冬季车间预热到 20–25 ℃；贴合后 24 h 内不要开合箱盖。这些是该文给出的施工指标，不是通用国标条文。</li><li>把标签贴在斜度中断的平面上，或选用该文所述的泡棉胶吸收斜度。客信写手工刮板压力 0.2–0.3 MPa（低于 0.15 MPa 胶不流动，高于 0.5 MPa 会把约 1.0 mm 泡棉压塌）。</li><li>若标签寿命短于箱体、需要更换：四周保留 3–5 mm 净边，边缘不做台阶或凹槽；同一设备再次换标时，铭牌坐标误差控制在 1 mm 内，以免叠在旧胶轮廓上形成 0.3 mm 台阶。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：标签靠胶层的剪切和剥离强度留在壳体上。客信指出，盖面外侧若有 4–6 mm 深的筋槽，铭牌压上去会空鼓；空鼓面积超过 15% 时，该文称胶层承不住，半年内会起边。锁扣开合时向外让位 8–12 mm，铭牌距锁扣中心至少 45 mm（该文还按箱长给出 45 / 38 / 30 mm 三档）；小于 30 mm 时，该文称每开合 1 000 次会在边缘磨出 0.2 mm 深的痕。这些数字都属于该文的箱体例子或该文给出的经验阈值，本篇照录，不改写成通用公式。</li><li><strong>运动关系</strong>：箱盖开合、锁扣行程是铭牌区要避开的运动；电池标槽的斜角是为了贴装防呆，来源没有写槽壁要承受使用中的力。</li><li><strong>失效风险</strong>：把标签贴到拔模斜面上——客信算过 500 mm 长、1°–2° 斜度时两端高差 8.7–17.5 mm，手压压不平。凹陷 0.3 mm 再叠加 1.5° 斜度，该文称 500 mm 面上实际间隙可到 0.9 mm。可更换标签若在边缘做了台阶或凹槽，残胶锁在缝里，该文称清除工时从 4 min 升到 15 min，还可能连带拉掉 0.1 mm 厚的表层。这与手机标准里「做 0.1 mm 标签槽」并不自动矛盾：后者针对电池底防呆、未必按「使用中多次换标并铲胶」来设计。选用哪一条，要先问标签会不会被铲下来更换。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>可用面积算法</td><td>取平面投影，减去筋槽与锁扣座投影，每边再留 15 mm 边距。该文称边距压到 12 mm 以下时，边缘翘起率从 5% 升到 22%</td><td>客信</td></tr><tr><td>举例箱体</td><td>500 mm × 350 mm × 210 mm；扣件后可用 180 mm × 95 mm；90×60 铭牌 + 70×18 序列号条约占可用区 39%</td><td>客信（单只产品例子）</td></tr><tr><td>贴附平面</td><td>只能贴在拔模斜度中断的平面上，或用 0.8–1.2 mm 厚丙烯酸泡棉胶吸收斜度</td><td>客信</td></tr><tr><td>平面度</td><td>贴附区内起伏不超过 0.3 mm/100 mm，局部凹陷不超过 0.5 mm</td><td>客信</td></tr><tr><td>与锁扣的距离</td><td>该文：箱长 500 mm 以上取 45 mm，350–500 mm 取 38 mm，350 mm 以下取 30 mm；不要压到 30 mm 以下</td><td>客信</td></tr><tr><td>可更换标签边缘</td><td>四周留 3–5 mm 净边，不要在标签边缘做台阶或凹槽</td><td>客信</td></tr><tr><td>电池底标签槽</td><td>留 0.1 mm 深的标签位，槽有斜角对标签防呆</td><td>热设计网标准第 20 条</td></tr><tr><td>防拆标签槽</td><td>boss 孔位置加防拆标签，壳体凹槽厚度 0.1 mm</td><td>热设计网标准第 13 条</td></tr><tr><td>二次贴附坐标</td><td>同一设备换标 2 次以上时，铭牌位误差控制在 1 mm 内</td><td>客信</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把「有没有一块能贴的平面」和「要不要做成浅槽」分开处理，避免一上来就在盖面挖一圈装饰性沉槽。</li><li>客信给出可上图的边距、平面度和换标净边；手机标准给出可直接画的 0.1 mm 槽深和斜角防呆。</li><li>明确可更换标签的边缘不要做台阶，减少残胶和表层被撕起。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>客信大量数字来自一只约 500 mm 箱体的测算和该文的经验阈值（39%、22%、8.7 mm 高差等），不能直接当作所有壳体的设计规范。</li><li>两家对「要不要凹槽」的指向不同：电池底用 0.1 mm 槽防呆，箱体可更换铭牌反而避免边缘凹槽。本篇只把分歧写清楚，不发明折中槽深。</li><li>配图只有该文的车间场景照片，没有槽深或平面度的剖面原图；0.1 mm 槽深以文字条款为准。</li><li>客信是材料供应商技术文，本轮不采用其页脚联系方式，也不把采购面积折算当作结构依据。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>先在拔模中断的平面上算出可用面积（减筋槽、锁扣、圆角，每边留 15 mm），再决定铭牌尺寸；面积不够时移筋或改内侧加筋，而不是把标签贴到斜面或筋槽上。</li><li>贴附区按 0.3 mm/100 mm 检查平面度。</li><li>电池仓或需要防呆的标签，可按手机标准做 0.1 mm 深、带斜角的浅槽。</li><li>预计要更换的铭牌，边缘留 3–5 mm 净边，不要沿标签轮廓做台阶或收口槽；「内嵌凹槽加胶」在该文里是残胶处理的一种工艺选项，不是默认要把铭牌嵌进深槽。</li><li>锁扣、把手行程要按该产品的让位来避让，不要把客信的 45 mm 直接抄到更小的消费电子壳体上而不经验证。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>本篇不是橡胶脚垫沉孔：脚垫沉孔要让垫露出并承受整机重量和剪切，标签区通常要求标面尽量服帖、不高出太多，并且可能要更换。</li><li>本篇也不是显示窗的镜片台阶或双面胶槽：显示窗台阶承托的是刚性镜片，胶在内外圈间隙里；铭牌是柔性或薄片标识贴在壳体表面。</li><li>未把本轮打不开的 icax 登录墙、或未核过的其他铭牌槽深写成来源；未写入供应商电话、邮箱。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/橡胶脚垫在壳体底的沉孔：3M%20Bumpon%20的对位作用与下盖沉入深度.html">橡胶脚垫在壳体底的沉孔：3M Bumpon 的对位作用与下盖沉入深度</a></li><li><a href="../cases/显示窗台阶、压框与胶槽：镜片由支承台阶承托，双面胶留在内外圈间隙里.html">显示窗台阶、压框与胶槽：镜片由支承台阶承托，双面胶留在内外圈间隙里</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：客信新材料，《箱体铭牌位与标签区：多大面积不挡结构》，2026-11-01，<a href="https://cocake.com/zh/news/case-label-area-and-nameplate/" target="_blank" rel="noopener noreferrer">https://cocake.com/zh/news/case-label-area-and-nameplate/</a>。2026-12-04 打开全文，核对可用面积算法、15 mm 边距、0.3 mm/100 mm 平面度、可更换标签的 3–5 mm 净边及「不要在标签边缘做台阶或凹槽」、以及文中 500 mm 箱体的举例数字。配图由该页 <code>case-label-area-and-nameplate.webp</code> 转 JPEG。未把页脚联系方式写入正文或来源表以外的任何位置（本条亦不抄录）。</li><li>补充来源：热设计网 2020-12-18《手机结构设计标准》<a href="https://www.resheji.com/xingyezixun/jishuwenzhang/shichangyingyong/zhinengshouji/2020-12-18/1770.html" target="_blank" rel="noopener noreferrer">https://www.resheji.com/xingyezixun/jishuwenzhang/shichangyingyong/zhinengshouji/2020-12-18/1770.html</a>（文末写「本文来源：互联网」）。2026-12-04 打开全文，核对「电池底要留 0.1 深的标签位，标签槽要有斜角对标签防呆」和「boss 孔位置要加防拆标签，壳体凹槽厚度 0.1」。该页同时被本组按键孔、显示窗篇引用，但本篇只用标签条款，不与银宝山新汇编重复计作标签主题的第二家——第二家是客信。</li><li>核实：2026-12-04。icax 页为登录墙，未引用。禁止 3dmox。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd>铭牌与标签贴装面</dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>设备箱体盖面或侧面的铭牌、序列号条</li><li>手机等产品的电池底标签位、防拆标签凹槽</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>注塑壳体</li><li>压敏标签 / 铭牌（客信文提到丙烯酸泡棉胶等贴法，不作为唯一指定胶型）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>注塑（平面或浅槽）</li><li>标签贴附</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★<span class="off">☆☆</span></span> 3/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-04</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://cocake.com/zh/news/case-label-area-and-nameplate/" target="_blank" rel="noopener noreferrer">https://cocake.com/zh/news/case-label-area-and-nameplate/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.resheji.com/xingyezixun/jishuwenzhang/shichangyingyong/zhinengshouji/2020-12-18/1770.html" target="_blank" rel="noopener noreferrer">https://www.resheji.com/xingyezixun/jishuwenzhang/shichangyingyong/zhinengshouji/2020-12-18/1770.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（已打开客信新材料 2026-11-01 文《箱体铭牌位与标签区：多大面积不挡结构》：铭牌区应落在拔模斜度中断的平面上，按平面投影减去筋槽、锁扣座、四角圆角并每边留 15 mm 边距计算可用面积；贴附区平面度不超过 0.3 mm/100 mm；可更换标签四周留 3–5 mm 净边，不要在标签边缘做台阶或凹槽；文中把「内嵌凹槽加胶」列为残胶处理的一种做法，并给出一只 500 mm 箱体的实测可用面积例子。已打开热设计网 2020-12-18《手机结构设计标准》：电池底要留 0.1 mm 深的标签位，标签槽要有斜角对标签防呆；boss 孔位置加防拆标签时壳体凹槽厚度 0.1 mm。文末标明来源为互联网转载。两页分属不同发布机构。本轮 icax 可打印页为登录墙，未当作已读；未把该文页脚电话、邮箱写入正文。）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">铭牌</span><span class="chip">标签槽</span><span class="chip">平面度</span><span class="chip">防呆</span><span class="chip">可更换标签</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/橡胶脚垫在壳体底的沉孔：3M%20Bumpon%20的对位作用与下盖沉入深度.html">橡胶脚垫在壳体底的沉孔：3M Bumpon 的对位作用与下盖沉入深度</a></li><li><a href="../cases/显示窗台阶、压框与胶槽：镜片由支承台阶承托，双面胶留在内外圈间隙里.html">显示窗台阶、压框与胶槽：镜片由支承台阶承托，双面胶留在内外圈间隙里</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>
