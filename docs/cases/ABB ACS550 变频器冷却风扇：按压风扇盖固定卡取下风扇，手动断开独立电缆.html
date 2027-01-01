@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABB ACS550 变频器冷却风扇：按压风扇盖固定卡取下风扇，手动断开独立电缆 · 结构设计案例库</title>
+  <meta name="description" content="ABB ACS550 R1–R4 的主冷却风扇由带固定卡的风扇盖保持，断电后按压固定卡抬起风扇盖，再断开风扇电缆，即可更换易损风扇并清洁散热器。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>ABB ACS550 变频器冷却风扇：按压风扇盖固定卡取下风扇，手动断开独立电缆</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>ABB ACS550 变频器冷却风扇：按压风扇盖固定卡取下风扇，手动断开独立电缆</h1>
+      <p class="lede">ABB ACS550 R1–R4 的主冷却风扇由带固定卡的风扇盖保持，断电后按压固定卡抬起风扇盖，再断开风扇电缆，即可更换易损风扇并清洁散热器。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b3-fan-abb.png" alt="r39-b3-fan-abb.png"></figure>
+<p><em>图源：<a href="https://dl.jcpeixun.com/download/%E5%8F%98%E9%A2%91%E5%99%A8/%E7%94%B5%E5%AD%90%E4%B9%A6/ABB%E5%8F%98%E9%A2%91%E5%99%A8ACS550%E8%AF%B4%E6%98%8E%E4%B9%A6(%E4%B8%AD%E6%96%87%E7%89%88" target="_blank" rel="noopener noreferrer">ABB</a>.pdf)；ACS550 中文手册主风扇更换页，上部为 R1–R4 卡扣式，下部为 R5、R6 螺栓式。</em></p>
+<figure><img src="../images/r39-b3-fan-jci.jpg" alt="r39-b3-fan-jci.jpg"></figure>
+<p><em>图源：<a href="https://docs.johnsoncontrols.com/chillers/api/khub/documents/Aecan6M9Fnh_XMXNTBLsEw/content" target="_blank" rel="noopener noreferrer">Johnson Controls</a>；Johnson Controls 维修资料中的 AYK550 风扇、连接器和散热器端风扇。</em></p>
+<p>版权提示：以上图片版权归原作者或原厂商所有，仅用于结构学习与研究。</p>
+<h2>结构原理</h2>
+<p>本篇主结构不是盲插：ACS550 和 Johnson Controls 所述 AYK550 都需要在抬起风扇后手动断开风扇电缆。ABB R5、R6 则使用螺栓固定，不能套用 R1–R4 的免工具步骤。</p>
+<h3>堆叠方案</h3>
+<p>从变频器顶部外侧的风扇盖，向内侧散热器及变频器本体排列（顶部位置见 Johnson Controls；ABB 中文手册以图示表示拆装）。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最外）</td><td>风扇盖或风扇格栅罩</td><td>塑料（Johnson Controls）</td><td>来源未给出</td><td>固定卡或释放拨杆保持在变频器上</td><td>ABB 第 124 页；Johnson Controls 第 3 页</td></tr><tr><td>L2</td><td>冷却风扇</td><td>来源未给出</td><td>来源未给出</td><td>Johnson Controls：风扇由保持卡固定在格栅罩内</td><td>Johnson Controls 第 5 页</td></tr><tr><td>L3</td><td>风扇电缆及连接器</td><td>来源未给出</td><td>来源未给出</td><td>风扇电缆插入变频器内部接口</td><td>ABB 第 124 页；Johnson Controls 第 4 页</td></tr><tr><td>L4（最内）</td><td>变频器顶部与散热器</td><td>来源未给出</td><td>来源未给出</td><td>支承风扇组件；风扇向散热器送风（推断）</td><td>ABB 第 123–124 页；Johnson Controls</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  L1[&quot;L1 风扇盖或风扇格栅罩&quot;]
+  L2[&quot;L2 冷却风扇&quot;]
+  L3[&quot;L3 风扇电缆及连接器&quot;]
+  L4[&quot;L4 变频器顶部与散热器&quot;]
+  L1 --&gt; L2 --&gt; L3 --&gt; L4
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>风扇盖 / 格栅罩</td><td>1 个（推断）</td><td>保护并保持风扇</td><td>塑料（Johnson Controls）</td><td>ABB 第 124 页；Johnson Controls 第 3 页</td></tr><tr><td>固定卡 / 释放拨杆</td><td>Johnson Controls 图示一侧释放拨杆；ABB 数量来源未给出</td><td>锁定风扇组件，按动后释放</td><td>来源未给出</td><td>ABB 第 124 页；Johnson Controls 图 4</td></tr><tr><td>主冷却风扇</td><td>每台所述小机型 1 个（推断）</td><td>冷却散热器</td><td>来源未给出</td><td>ABB 第 123–124 页</td></tr><tr><td>风扇在格栅内的保持卡</td><td>来源未给出</td><td>把风扇固定到格栅罩</td><td>来源未给出</td><td>Johnson Controls 第 5 页</td></tr><tr><td>风扇电缆及插头</td><td>1 组（推断）</td><td>为风扇供电</td><td>来源未给出</td><td>ABB 第 124 页；Johnson Controls</td></tr><tr><td>R5/R6 风扇固定螺栓</td><td>来源未给出</td><td>对照机型：以螺栓固定较大规格风扇</td><td>来源未给出</td><td>ABB 第 124 页</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>维护前阅读安全指南并断开功率电缆；Johnson Controls 要求断电并上锁挂牌。</li><li>若风扇与格栅罩已分离，先将同规格风扇装入格栅罩，注意不要损坏保持卡。</li><li>连接风扇电缆。</li><li>将风扇组件放到变频器上，使风扇盖固定卡复位锁住。</li><li>恢复功率电缆，确认运行。拆卸按相反顺序：按风扇盖固定卡并抬起，再断开风扇电缆。</li></ol>
+<blockquote><p>按拆解顺序反推；ABB 原文说明以相反顺序安装风扇。第 2 步依据 Johnson Controls。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：风扇运行时的振动经风扇和格栅罩传到固定卡，再传至变频器壳体（推断）。拆卸时手指压力使固定卡脱开，抬起力由风扇盖传到整个风扇组件。</li><li><strong>运动关系</strong>：风扇叶轮绕自身轴旋转。拆卸时风扇组件先转动或抬起离开壳体；Johnson Controls 描述格栅罩和风扇会转动并抬出，且不能拉得过远，以免损伤仍连接的导线。</li><li><strong>失效风险</strong>：风扇轴承噪声升高或散热器温度逐渐升高，是风扇损坏的前兆。抬出风扇时过拉会扯断电缆；拆换风扇时用力不当会损坏格栅罩内的保持卡。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>R1–R4 拆卸</td><td>断开功率电缆；按风扇盖固定卡并抬起；断开风扇电缆；反向安装；恢复功率电缆</td><td>ABB 第 124 页</td></tr><tr><td>R5–R6 拆卸</td><td>移除固定风扇的螺栓，其余步骤类似</td><td>ABB 第 124 页</td></tr><tr><td>维护间隔</td><td>主冷却风扇每五年更换一次</td><td>ABB 第 123 页</td></tr><tr><td>风扇寿命</td><td>额定温度和额定负载下约 60 000 小时；风扇温度每降低 10 °C，寿命增加一倍</td><td>ABB 第 123 页</td></tr><tr><td>备件</td><td>不要使用非 ABB 指定的备件</td><td>ABB 第 123 页</td></tr><tr><td>卡扣尺寸、材料牌号、解锁力</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>小规格机型拆风扇盖不需要拆主电路端子，也不需要拧风扇固定螺栓。</li><li>取下风扇后可同时清洁散热器。</li><li>风扇与格栅罩可一起取出，便于单独更换风扇。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>仍需单独拔插带线电缆，线长限制了取出距离。</li><li>必须断电维护，不是运行中热插拔。</li><li>较大的 R5、R6 机型仍使用螺栓固定。塑料保持卡反复拆装可能损坏（推断）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把易损风扇集成为带罩组件，并将释放卡布置在设备外侧可触及的位置。</li><li>带线风扇要标明先抬起、后拔插头，预留足够线长，避免抬起时拉断导线。</li><li>按机型区分卡扣式和螺钉式固定，维修手册分别给出步骤。</li><li>风扇位置同时作为清洁散热器的检修口。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p>与<a href="../cases/热插拔风扇模块：快拆手柄或凸轮把手与运行中更换.html">热插拔风扇模块：快拆手柄或凸轮把手与运行中更换</a>相比，服务器热插拔风扇随模块插入自动接通电源，并可在运行中更换；ACS550 需要断电，抬起风扇后还要手动拔电缆，结构更简单，适合允许停机维护的工业变频器。,与<a href="../cases/戴森%20TP02%20筒状滤网：同时按下两侧按钮提离环路放大器后更换.html">戴森 TP02 筒状滤网：同时按下两侧按钮提离环路放大器后更换</a>相比，戴森 TP02 同时按下两侧按钮提起环路放大器，才能接触滤网；ACS550 直接释放风扇盖即可取下风扇本身。两者都要求先断电，但戴森拆下的是覆盖件，ABB 拆下的就是待更换部件的承载组件。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/热插拔风扇模块：快拆手柄或凸轮把手与运行中更换.html">热插拔风扇模块：快拆手柄或凸轮把手与运行中更换</a></li><li><a href="../cases/戴森%20TP02%20筒状滤网：同时按下两侧按钮提离环路放大器后更换.html">戴森 TP02 筒状滤网：同时按下两侧按钮提离环路放大器后更换</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://dl.jcpeixun.com/download/%E5%8F%98%E9%A2%91%E5%99%A8/%E7%94%B5%E5%AD%90%E4%B9%A6/ABB%E5%8F%98%E9%A2%91%E5%99%A8ACS550%E8%AF%B4%E6%98%8E%E4%B9%A6(%E4%B8%AD%E6%96%87%E7%89%88" target="_blank" rel="noopener noreferrer">ABB 变频器 ACS550 说明书（中文版）</a>.pdf)（日期未给出，ABB）</li><li>补充来源：<ul><li><a href="https://docs.johnsoncontrols.com/chillers/api/khub/documents/Aecan6M9Fnh_XMXNTBLsEw/content" target="_blank" rel="noopener noreferrer">ABB AYK550 VFD Drive Not Responding Fault，SI0466</a>（日期未给出；文档标识 REV 622，Johnson Controls）</li></ul></li><li>核实：2027-01-01 打开上述页面核对。ABB ACS550 中文用户手册与 Johnson Controls 的 ABB AYK550 维修资料交叉核对了风扇盖释放、抬出风扇和断开独立风扇电缆的结构。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>可维修设计</li><li>模块化设计</li><li>快拆卡扣</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>ABB ACS550 变频器 R1–R4</li><li>ABB AYK550 变频器</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>塑料（Johnson Controls 所述风扇格栅罩）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://dl.jcpeixun.com/download/%E5%8F%98%E9%A2%91%E5%99%A8/%E7%94%B5%E5%AD%90%E4%B9%A6/ABB%E5%8F%98%E9%A2%91%E5%99%A8ACS550%E8%AF%B4%E6%98%8E%E4%B9%A6(%E4%B8%AD%E6%96%87%E7%89%88).pdf" target="_blank" rel="noopener noreferrer">https://dl.jcpeixun.com/download/%E5%8F%98%E9%A2%91%E5%99%A8/%E7%94%B5%E5%AD%90%E4%B9%A6/ABB%E5%8F%98%E9%A2%91%E5%99%A8ACS550%E8%AF%B4%E6%98%8E%E4%B9%A6(%E4%B8%AD%E6%96%87%E7%89%88).pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://docs.johnsoncontrols.com/chillers/api/khub/documents/Aecan6M9Fnh_XMXNTBLsEw/content" target="_blank" rel="noopener noreferrer">https://docs.johnsoncontrols.com/chillers/api/khub/documents/Aecan6M9Fnh_XMXNTBLsEw/content</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（ABB ACS550 中文用户手册与 Johnson Controls 的 ABB AYK550 维修资料交叉核对了风扇盖释放、抬出风扇和断开独立风扇电缆的结构）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">变频器</span><span class="chip">冷却风扇</span><span class="chip">卡扣</span><span class="chip">快拆</span><span class="chip">维护</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/热插拔风扇模块：快拆手柄或凸轮把手与运行中更换.html">热插拔风扇模块：快拆手柄或凸轮把手与运行中更换</a></li><li><a href="../cases/戴森%20TP02%20筒状滤网：同时按下两侧按钮提离环路放大器后更换.html">戴森 TP02 筒状滤网：同时按下两侧按钮提离环路放大器后更换</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

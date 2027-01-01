@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>橡胶臭氧龟裂：裂纹永远垂直于拉伸方向，松弛状态几乎不裂（对照户外塑料紫外老化） · 结构设计案例库</title>
+  <meta name="description" content="空气中微量臭氧会攻击橡胶分子链上的双键。橡胶在松弛状态几乎不裂，一旦被拉伸，表面就出现裂纹，而且裂纹方向永远垂直于拉伸方向。装配预拉伸过大，会让密封条在臭氧下缓慢开裂。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>橡胶臭氧龟裂：裂纹永远垂直于拉伸方向，松弛状态几乎不裂（对照户外塑料紫外老化）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>橡胶臭氧龟裂：裂纹永远垂直于拉伸方向，松弛状态几乎不裂（对照户外塑料紫外老化）</h1>
+      <p class="lede">空气中微量臭氧会攻击橡胶分子链上的双键。橡胶在松弛状态几乎不裂，一旦被拉伸，表面就出现裂纹，而且裂纹方向永远垂直于拉伸方向。装配预拉伸过大，会让密封条在臭氧下缓慢开裂。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/ozone-tube-wiki.jpg" alt="ozone-tube-wiki.jpg"></figure>
+<p><em>图源：Wikipedia「Ozone cracking」页面所引天然橡胶管臭氧龟裂照片。https://en.wikipedia.org/wiki/Ozone_cracking 。弯曲橡胶管外侧受拉，裂纹沿圆周方向，垂直于拉伸方向。</em></p>
+<figure><img src="../images/ozone-tire-wiki.jpg" alt="ozone-tire-wiki.jpg"></figure>
+<p><em>图源：同上，轮胎表面的臭氧龟裂。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏。迈科检测页面未提供可确认的龟裂结构图，故不采用其配图。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从暴露在空气中的橡胶外表面，向材料内部；裂纹从受拉表面开始</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（暴露面）</td><td>橡胶件外表面</td><td>二烯类橡胶更敏感</td><td>裂纹深度来源未给出统一值</td><td>暴露于含臭氧空气</td><td>TMC；Wikipedia</td></tr><tr><td>L2</td><td>受拉伸的橡胶截面</td><td>同上</td><td>TMC：装配后长期保持 15% 以上伸长是常见误判来源；建议工作伸长控制在 10% 以内</td><td>卡入沟槽或弯曲后保持应变</td><td>TMC 第三、四节</td></tr><tr><td>L3</td><td>配合沟槽或安装基体</td><td>来源未给出</td><td>沟槽尺寸来源未给出</td><td>约束密封条并造成预拉伸</td><td>TMC</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Air[&quot;空气中的微量臭氧&quot;] --&gt; Bond[&quot;攻击橡胶双键，生成臭氧化物&quot;]
+  Stretch[&quot;装配或弯曲造成的拉伸&quot;] --&gt; Open[&quot;表面分子链张开&quot;]
+  Bond --&gt; Open
+  Open --&gt; Crack[&quot;裂纹垂直于拉伸方向&quot;]
+  Crack --&gt; Grow[&quot;从暴露表面向内扩展&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>橡胶密封条、管或密封件</td><td>1</td><td>密封或输送；受臭氧和拉伸共同作用</td><td>天然橡胶、丁腈等</td><td>TMC；Wikipedia</td></tr><tr><td>安装沟槽</td><td>来源未给出</td><td>固定密封条，并可能施加预拉伸</td><td>来源未给出</td><td>TMC</td></tr><tr><td>防臭氧体系</td><td>配方组分</td><td>对苯二胺类防老剂和微晶蜡向表面迁移形成保护膜</td><td>防老剂、蜡</td><td>TMC</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>密封条卡入沟槽。TMC 指出，卡入后若长期保持较大伸长，臭氧会在持续应力下啃食表面。</li><li>建议把工作伸长控制在 10% 以内，必要时改截面或卡接方式。</li><li>对二烯类胶种的关键件，可评估耐臭氧涂层或改用 EPDM 等本征耐臭氧胶。</li><li>按 GB/T 7762 做静态臭氧预验证。TMC 写常用拉伸 20%，温度 40±2℃，臭氧浓度通常 50±5 pphm，暴露 72 h 或 96 h 后目测评级。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：拉伸使表面分子链取向张开。臭氧与双键反应生成臭氧化物；表面被拉伸时臭氧化物断裂，形成微裂纹并扩展。</li><li><strong>运动关系</strong>：静态臭氧龟裂不要求往复运动，但必须有拉伸应变。Wikipedia：临界应变很小；管子弯折时，裂纹绕圆周形成，垂直于应变轴。动态工况另有 GB/T 13642。</li><li><strong>失效位置</strong>：暴露表面，且在应变最大处。Wikipedia 的丁腈隔膜密封案例：尖角是应力集中处，裂纹从那里开始；该密封在约 1 ppm 臭氧痕迹下失效。</li><li><strong>失效风险</strong>：二烯类橡胶、装配预拉伸过大、防臭氧体系迁移不足、硫化不足。燃油管裂纹可从外表面长到内孔，造成泄漏。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>裂纹方向</td><td>永远垂直于拉伸方向</td><td>TMC；Wikipedia</td></tr><tr><td>应力条件</td><td>松弛状态几乎不裂，拉伸后才裂</td><td>TMC</td></tr><tr><td>敏感胶种</td><td>天然橡胶、聚丁二烯、丁苯、丁腈</td><td>Wikipedia；TMC</td></tr><tr><td>较耐臭氧</td><td>EPDM、氟橡胶、氯丁橡胶</td><td>Wikipedia；TMC</td></tr><tr><td>装配伸长</td><td>长期 15% 以上伸长被列为常见问题；建议控制在 10% 以内</td><td>TMC</td></tr><tr><td>试验</td><td>GB/T 7762 等同 ISO 1431-1；拉伸 20% 常用；40±2℃；50±5 pphm；72 h 或 96 h</td><td>TMC</td></tr><tr><td>结构对策</td><td>消除密封件上的很尖的角；过滤空气中的臭氧</td><td>Wikipedia 隔膜案例</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点（就识别而言）</strong></p>
+<ul><li>裂纹方向可作为判据：垂直于拉伸方向，有助于和紫外老化、盐雾区分。TMC 明确这样区分。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>常温拉力和电性能合格，仍可能在户外或车窗上开裂。</li><li>裂纹隐蔽在受拉表面，燃油管等安全件可能随后泄漏。</li><li>改用 EPDM 会改变耐油性等其他性能，来源未在本篇给出完整替换代价。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>橡胶件开裂先看裂纹是否垂直于拉伸方向，并测量装配伸长率。</li><li>密封条不要只按截面压缩设计，还要限制安装后的拉伸。</li><li>含双键的胶种用于户外、车窗或可能有臭氧的气路时，把臭氧试验和应力一起考虑。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始.html">户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始</a></th><th><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></th></tr></thead><tbody><tr><td>材料</td><td>橡胶，尤其二烯类</td><td>户外塑料</td><td>O 形圈橡胶</td></tr><tr><td>条件</td><td>臭氧加拉伸；裂纹垂直于拉伸</td><td>紫外光氧老化</td><td>长期压缩后弹性回复不足</td></tr><tr><td>取舍</td><td>本篇写臭氧龟裂</td><td>不重写紫外老化</td><td>不重写压缩永久变形</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始.html">户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始</a></li><li><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></li><li><a href="../cases/汽车门框泡管密封条：U%20形夹持骨架卡入钣金法兰，中空泡管受压密封.html">汽车门框泡管密封条：U 形夹持骨架卡入钣金法兰，中空泡管受压密封</a></li><li><a href="../cases/径向骨架油封：金属骨架、橡胶唇口与箍簧的旋转轴唇形密封.html">径向骨架油封：金属骨架、橡胶唇口与箍簧的旋转轴唇形密封</a></li><li>分类索引：<a href="../categories/07.html">材料与工艺</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.tmc-lab.com/chou-yang-lao-hua-ce-shi-bu-guo-xiang-jiao-jian-wei-shen-me/" target="_blank" rel="noopener noreferrer">TMC LAB 迈科检测《臭氧老化测试不过，橡胶件为什么会龟裂》</a>，2026-10-13。打开后核对双键机理、裂纹垂直于拉伸方向、GB/T 7762 条件、装配伸长和防护对策。</li><li>交叉来源：<a href="https://en.wikipedia.org/wiki/Ozone_cracking" target="_blank" rel="noopener noreferrer">Wikipedia, Ozone cracking</a>。打开后核对敏感胶种、裂纹垂直于应变轴、管子弯折时的周向裂纹，以及丁腈隔膜尖角处的臭氧裂纹。</li><li>独立性：迈科检测与 Wikipedia 为不同来源机构。</li><li>核实日期：2026-12-25。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>橡胶老化</li><li>臭氧龟裂</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>汽车门窗密封条</li><li>轮胎</li><li>橡胶管</li><li>橡胶密封件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>二烯类橡胶：天然橡胶、丁苯、丁腈较敏感</li><li>EPDM、硅橡胶、氟橡胶本征耐臭氧性较好</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>硫化；防臭氧蜡和防老剂需迁移到表面成膜</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.tmc-lab.com/chou-yang-lao-hua-ce-shi-bu-guo-xiang-jiao-jian-wei-shen-me/" target="_blank" rel="noopener noreferrer">https://www.tmc-lab.com/chou-yang-lao-hua-ce-shi-bu-guo-xiang-jiao-jian-wei-shen-me/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Ozone_cracking" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Ozone_cracking</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">臭氧龟裂</span><span class="chip">橡胶</span><span class="chip">拉伸应力</span><span class="chip">密封条</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始.html">户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始</a></li><li><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></li><li><a href="../cases/汽车门框泡管密封条：U%20形夹持骨架卡入钣金法兰，中空泡管受压密封.html">汽车门框泡管密封条：U 形夹持骨架卡入钣金法兰，中空泡管受压密封</a></li><li><a href="../cases/径向骨架油封：金属骨架、橡胶唇口与箍簧的旋转轴唇形密封.html">径向骨架油封：金属骨架、橡胶唇口与箍簧的旋转轴唇形密封</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

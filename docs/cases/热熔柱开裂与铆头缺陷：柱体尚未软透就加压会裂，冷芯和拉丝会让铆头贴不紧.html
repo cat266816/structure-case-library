@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>热熔柱开裂与铆头缺陷：柱体尚未软透就加压会裂，冷芯和拉丝会让铆头贴不紧 · 结构设计案例库</title>
+  <meta name="description" content="热熔柱要把伸出的塑料柱加热后压成铆头，才能把另一零件压住；柱体还没软透就加压会开裂，接触式加热只熔上端时中下部会留下冷芯，铆头回退时还可能拉丝、把铆头带起。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>热熔柱开裂与铆头缺陷：柱体尚未软透就加压会裂，冷芯和拉丝会让铆头贴不紧</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>热熔柱开裂与铆头缺陷：柱体尚未软透就加压会裂，冷芯和拉丝会让铆头贴不紧</h1>
+      <p class="lede">热熔柱要把伸出的塑料柱加热后压成铆头，才能把另一零件压住；柱体还没软透就加压会开裂，接触式加热只熔上端时中下部会留下冷芯，铆头回退时还可能拉丝、把铆头带起。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/heat-stake-defects.png" alt="heat-stake-defects.png"></figure>
+<p><em>图源：Haumann Group《Heat Staking Parameters and Defects》https://haumann-group.com/heat-staking-parameters-defects/ 。图中对照未成形铆头、开裂铆柱、烧痕、粘模、过量溢料和错位。</em></p>
+<figure><img src="../images/heat-stake-mushroom.png" alt="heat-stake-mushroom.png"></figure>
+<p><em>图源：上海莱丹《干货分享｜莱丹热风冷铆工艺》https://www.leisterchina.com/dongtai2/155.html 。蘑菇头铆接前后剖面，用于说明铆柱被压成铆头的结构，不是缺陷照片。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从被固定的基板，穿过塑料铆柱，到压成的铆头</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>下基板或被固定件</td><td>金属或非金属，来源未给出具体材料</td><td>来源未给出</td><td>被铆头压住</td><td>莱丹</td></tr><tr><td>L2</td><td>塑料铆柱根部</td><td>热塑性塑料</td><td>来源未给出本篇柱径</td><td>与塑料本体一体</td><td>莱丹</td></tr><tr><td>L3</td><td>铆柱中下部中心</td><td>热塑性塑料</td><td>接触式加热时可能来不及升温，存在冷芯</td><td>未充分软化</td><td>莱丹</td></tr><tr><td>L4</td><td>铆头</td><td>热塑性塑料</td><td>成型后压住基板</td><td>加热软化后冲压成型</td><td>莱丹；Haumann</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Head[&quot;铆头：压住被固定件&quot;] --&gt; Upper[&quot;铆柱上端：接触式加热先软化&quot;]
+  Upper --&gt; Core[&quot;中下部中心：可能留下冷芯&quot;]
+  Core --&gt; Base[&quot;铆柱根部：未软透就加压可能开裂或产生应力&quot;]
+  Base --&gt; Board[&quot;被固定的基板&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>塑料铆柱</td><td>每个连接点 1</td><td>加热后成型为铆头</td><td>热塑性塑料</td><td>莱丹</td></tr><tr><td>被固定件</td><td>1</td><td>被铆头压紧</td><td>塑料、金属或 PCB</td><td>莱丹</td></tr><tr><td>加热与冲压工具</td><td>1 套</td><td>使铆柱软化并成型</td><td>金属铆头或热风嘴加冷铆头</td><td>莱丹</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>铆柱穿过被固定件的孔。孔径规则见库内热铆柱几何篇，本篇不重复该几何公式。</li><li>加热铆柱。超声波铆接和电加热接触铆接主要从上端加热，再向下传导。</li><li>加压把软化的塑料压成铆头。若压力在柱体软化之前到达，可能开裂、屈曲或侧弯（Haumann）。</li><li>冷却后铆头定型。接触式热铆在铆头仍热时回退，可能把铆头带起，形成间隙甚至脱落（莱丹）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：成型力把软化塑料压成铆头。力过早作用在未软化的柱上，裂纹或根部应力会出现。使用中拉力或跌落作用在铆头与柱的连接上。</li><li><strong>运动关系</strong>：铆接过程中工具下压并回退；完成后铆头限制被固定件脱出。</li><li><strong>失效风险</strong>：铆头不完整、铆柱开裂、冷芯导致应力大或与基板贴合不紧，跌落或拉力测试中铆柱断裂或因压合不紧产生异响（莱丹）。外观平滑的铆头仍可能内部结合不足（Haumann）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>开裂时机</td><td>铆柱在所需区域软化之前被加载，容易开裂；错位、尖锐几何、成型应力和玻纤取向也会参与</td><td>Haumann</td></tr><tr><td>冷芯</td><td>超声波铆接和接触式热铆往往只使上端受热，中下部中心来不及熔化，存在冷芯</td><td>莱丹</td></tr><tr><td>拉丝与带起</td><td>接触式热铆完成后铆头仍处于高温，铆头回位可能把铆点带起，形成间隙，严重时脱落</td><td>莱丹</td></tr><tr><td>热风冷铆</td><td>热风使铆柱整体加热，随后用冷铆头冲压；莱丹称从加热到冲压控制在 2 秒以内，且不存在冷芯、不引起拉丝</td><td>莱丹。这是该厂商对其工艺的说明</td></tr><tr><td>铆头不完整</td><td>温度低、保压时间短、力不足、柱高不够或位移不足</td><td>Haumann</td></tr><tr><td>过量溢料</td><td>热量、力、位移或柱体积过大，会把塑料挤出预定铆头轮廓</td><td>Haumann</td></tr><tr><td>外观不足</td><td>平滑铆头仍可能隐藏内部结合不足、空洞或应力开裂，需要拉拔或剖切确认</td><td>Haumann</td></tr><tr><td>柱高</td><td>工艺不能造出原本没有成型出来的塑料体积，应先测量铆柱</td><td>Haumann</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不增加螺钉，利用塑料柱本身形成铆头</li><li>缺陷可以按开裂、冷芯、拉丝、铆头不足和溢料分开判断</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>接触式加热难以均匀软化柱体中下部</li><li>拉丝和回退带起会留下间隙</li><li>热量可能传到附近壁、筋和密封面，造成变形（Haumann）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>铆头看起来完整时，仍要做拉拔或剖切，检查冷芯和贴合间隙</li><li>开裂先看加压是否早于软化，以及柱体是否偏斜</li><li>对贴合和拉力要求高的 PCB 固定，莱丹认为接触式热铆的拉丝和间隙往往不适用，可评估整体加热后再冷压的工艺</li><li>与已有热铆几何篇区分：那两篇写柱径、壁厚和蘑菇头尺寸；本篇写开裂、冷芯和拉丝这些失效</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/热铆（热熔柱）：铆柱高度按体积守恒算，蘑菇头直径%202d.html">热铆（热熔柱）：铆柱高度按体积守恒算，蘑菇头直径 2d</a></th><th><a href="../cases/热铆柱几何：实心柱不超过3mm、空心壁厚0.75–2.0mm，被铆孔径按柱径1.1倍.html">热铆柱几何：实心柱不超过3mm、空心壁厚0.75–2.0mm，被铆孔径按柱径1.1倍</a></th></tr></thead><tbody><tr><td>对象</td><td>铆头开裂、冷芯、拉丝和贴合不良</td><td>铆柱高度与蘑菇头直径</td><td>实心柱、空心柱和孔径几何</td></tr><tr><td>关系</td><td>本篇</td><td>正面几何，不重写体积守恒</td><td>正面几何，不重写尺寸规则</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/热铆（热熔柱）：铆柱高度按体积守恒算，蘑菇头直径%202d.html">热铆（热熔柱）：铆柱高度按体积守恒算，蘑菇头直径 2d</a></li><li><a href="../cases/热铆柱几何：实心柱不超过3mm、空心壁厚0.75–2.0mm，被铆孔径按柱径1.1倍.html">热铆柱几何：实心柱不超过3mm、空心壁厚0.75–2.0mm，被铆孔径按柱径1.1倍</a></li><li><a href="../cases/塑料件超声波焊接：导熔线、焊筋与溢胶槽.html">塑料件超声波焊接：导熔线、焊筋与溢胶槽</a></li><li><a href="../cases/注塑螺丝柱（Boss%20柱）：壁厚比%200.6%20分水岭与自攻底孔公式.html">注塑螺丝柱（Boss 柱）：壁厚比 0.6 分水岭与自攻底孔公式</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.leisterchina.com/dongtai2/155.html" target="_blank" rel="noopener noreferrer">干货分享 | 莱丹热风冷铆工艺</a>（上海莱丹，2022-09-21）。2026-12-25 打开，核对超声波铆接和接触式热铆的冷芯、拉丝、铆头被带起，以及热风整体加热后冷铆的对比。配图为该页蘑菇头剖面。</li><li>第二独立机构：<a href="https://haumann-group.com/heat-staking-parameters-defects/" target="_blank" rel="noopener noreferrer">Heat Staking Parameters and Defects: Process Control Guide</a>（Haumann Group，2026-07-21）。2026-12-25 打开，核对未软化就加压导致开裂、铆头不完整、过量溢料，以及外观不能证明内部结合。配图为该页缺陷对照。</li><li>莱丹页面含厂商工艺宣传，冷芯和拉丝作为其对比接触式工艺的描述使用；未把宣传中的强度优势写成独立实测数据。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>热铆</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>塑料件与 PCB 的铆接固定</li><li>汽车电子与消费电子塑胶铆柱</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>热塑性塑料</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>热铆</li><li>超声波铆接</li><li>热风冷铆</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.leisterchina.com/dongtai2/155.html" target="_blank" rel="noopener noreferrer">https://www.leisterchina.com/dongtai2/155.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://haumann-group.com/heat-staking-parameters-defects/" target="_blank" rel="noopener noreferrer">https://haumann-group.com/heat-staking-parameters-defects/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">热熔柱</span><span class="chip">热铆</span><span class="chip">冷芯</span><span class="chip">拉丝</span><span class="chip">铆头开裂</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/热铆（热熔柱）：铆柱高度按体积守恒算，蘑菇头直径%202d.html">热铆（热熔柱）：铆柱高度按体积守恒算，蘑菇头直径 2d</a></li><li><a href="../cases/热铆柱几何：实心柱不超过3mm、空心壁厚0.75–2.0mm，被铆孔径按柱径1.1倍.html">热铆柱几何：实心柱不超过3mm、空心壁厚0.75–2.0mm，被铆孔径按柱径1.1倍</a></li><li><a href="../cases/塑料件超声波焊接：导熔线、焊筋与溢胶槽.html">塑料件超声波焊接：导熔线、焊筋与溢胶槽</a></li><li><a href="../cases/注塑螺丝柱（Boss%20柱）：壁厚比%200.6%20分水岭与自攻底孔公式.html">注塑螺丝柱（Boss 柱）：壁厚比 0.6 分水岭与自攻底孔公式</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

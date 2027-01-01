@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARRI 端面齿盘锁紧关节：中心螺钉轴向压紧两片径向齿盘，实现无回隙分度 · 结构设计案例库</title>
+  <meta name="description" content="ARRI 端面齿盘锁紧关节：中心螺钉轴向压紧两片径向齿盘，实现无回隙分度">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/03.html">转轴与铰链</a><span class="sep">/</span><span>ARRI 端面齿盘锁紧关节：中心螺钉轴向压紧两片径向齿盘，实现无回隙分度</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>ARRI 端面齿盘锁紧关节：中心螺钉轴向压紧两片径向齿盘，实现无回隙分度</h1>
+      <p class="lede"></p>
+      <div class="meta-row"><span class="chip chip-03">转轴与铰链</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <blockquote><p><strong>一句话概述</strong>：ARRI 端面齿关节用两片带径向齿的圆盘相啮合，中心螺钉沿轴向压紧后形成无回隙的刚性连接，松开并让齿面分离后即可改变角度。</p></blockquote>
+<h2>配图</h2>
+<figure><img src="../images/r35b-arri-rosette.jpg" alt="r35b-arri-rosette.jpg"></figure>
+<p><em>图源：<a href="https://kupogrip.com/kupo-arri-rossette-bolt-on-mount-m6/" target="_blank" rel="noopener noreferrer">Kupo：Arri Rosette Bolt-On Mount</a>；Kupo ARRI 齿盘正面，外圈分布径向端面齿，中心为 M6 螺纹孔。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源里给出的；来源没有就写「来源未给出」。不同厂商的参数各自独立，不合并为同一产品的额定值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿中心螺钉轴向</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>中心锁紧螺钉或手柄</td><td>来源未给出</td><td>标准 ARRI 齿盘中心为 M6 螺纹</td><td>穿过附件侧齿盘并拧入固定侧齿盘</td><td>Mediagear；Kupo</td></tr><tr><td>L2</td><td>附件侧齿盘</td><td>来源未给出</td><td>与固定侧齿盘相配</td><td>固定在手柄或支臂上</td><td>Mediagear</td></tr><tr><td>L3</td><td>固定侧端面齿盘</td><td>不锈钢和铝（Kupo）</td><td>外径 31.8 mm；60 齿；Kupo 产品高度 1.1 cm</td><td>通过背面螺钉安装到底座</td><td>Kupo</td></tr><tr><td>L4</td><td>摄影兔笼或底座</td><td>来源未给出</td><td>来源未给出</td><td>螺栓连接</td><td>Mediagear</td></tr></tbody></table></div>
+<h3>剖面示意</h3>
+<pre><code class="language-text">锁紧：  螺钉 ─→ [附件齿盘] ╲╱╲╱╲╱ [固定齿盘]
+                         齿面完全贴合，轴向压紧
+调节：  螺钉松开 [附件齿盘] ← → [固定齿盘]
+                         齿顶分离后相对转动</code></pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>固定侧齿盘</td><td>1</td><td>提供安装基准和端面齿</td><td>不锈钢、铝</td><td>Kupo</td></tr><tr><td>附件侧齿盘</td><td>1</td><td>与固定侧齿盘啮合传递转矩</td><td>来源未给出</td><td>Mediagear</td></tr><tr><td>中心螺钉</td><td>1</td><td>提供轴向压紧力</td><td>来源未给出</td><td>Mediagear</td></tr><tr><td>安装螺钉</td><td>来源未给出</td><td>把齿盘座固定到设备上</td><td>来源未给出</td><td>Kupo 产品图；Mediagear</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>用安装螺钉把固定侧齿盘固定到兔笼或其他底座上（Mediagear）。</li><li>让附件侧齿盘的径向齿与固定侧齿盘对正啮合，选择所需角度。</li><li>将中心螺钉穿过附件并拧入齿盘中心螺纹，拧紧至两齿盘贴合。</li><li>调节时松开中心螺钉或扳手，转到所需角度后再拧紧（Mediagear）。若齿尚未脱离，需先沿轴向稍微分开（推断）。</li><li>拍摄前检查中心螺钉是否紧固（Mediagear）。</li></ol>
+<h3>受力与运动</h3>
+<ul><li><strong>受力路径</strong>：附件上的转矩 → 附件侧齿盘 → 啮合齿面 → 固定侧齿盘 → 安装螺钉 → 底座。中心螺钉提供轴向预紧，齿形的斜面使两盘自动对中。</li><li><strong>自由度</strong>：锁紧时无相对自由度；松开并脱齿后可绕中心轴分度转动。</li><li><strong>自锁</strong>：Hirth 型端面齿采用对称锥形齿，施加轴向载荷即可消除回隙。转矩由齿面直接承受，而不是只靠摩擦力。</li><li><strong>分度</strong>：60 齿对应每 6° 一个位置。</li><li><strong>失效风险</strong>：整个关节依赖一颗中心螺钉；螺钉松动会导致齿面脱离或晃动（Mediagear；后半句为推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>ARRI 常用规格</td><td>外径 31.8 mm，60 齿，中心 M6 内螺纹</td><td>Kupo</td></tr><tr><td>分度角</td><td>6°</td><td>Mediagear</td></tr><tr><td>Kupo 产品</td><td>重量 0.03 kg；高度 1.1 cm；不锈钢和铝</td><td>Kupo</td></tr><tr><td>Hirth 齿形</td><td>对称锥形齿，齿形角有 60° 和 90°；齿分布在外圈环形区域</td><td>Wikipedia</td></tr><tr><td>齿盘额定转矩</td><td>来源未给出</td><td>上述来源</td></tr><tr><td>与中国专利的关系</td><td>CN221629318U 描述的是在两组阿莱齿盘之间加入离合器的改进装置，本篇仅作延伸参考</td><td>CN221629318U</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>啮合后回隙极小，能承受较大转矩</li><li>角度可重复定位</li><li>结构零件少，自动对中</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>只能按齿距分度调节</li><li>调节时需松开并重新锁紧</li><li>精密端面齿加工较复杂、成本较高（Wikipedia）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要承受大转矩又不允许滑移的调节关节，优先用端面齿代替摩擦片。</li><li>齿圈尽量布置在较大直径处，中心留孔给锁紧螺钉。</li><li>可在两齿盘间加弹簧，使松开螺钉时自动脱齿（推断）。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th>库内案例</th><th>库内案例的结构</th><th>取舍</th></tr></thead><tbody><tr><td>与摩擦铰链</td><td>端面齿形锁合，轴向松开后才能调角</td><td><a href="../cases/恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力%20%3E%20盖板力矩」选型.html">恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力 &gt; 盖板力矩」选型</a></td><td>靠卡簧过盈产生持续摩擦扭矩，可停在任意角度，超过扭矩会滑动</td><td>需要无级调节用摩擦铰链；需要定位准确、不滑移用端面齿</td></tr><tr><td>与凸轮分档铰链</td><td>锁紧和调角是两个明确分开的状态</td><td><a href="../cases/分档定位铰链：Southco%20C6%20与%20G6、Sugatsune%20预设角度卡位，不是连续扭力.html">分档定位铰链：Southco C6 与 G6、Sugatsune 预设角度卡位，不是连续扭力</a></td><td>弹簧使定位件进入凹槽，施加足够力矩可越过档位</td><td>分档铰链可不解锁直接转动；端面齿必须先松开轴向压紧</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力%20%3E%20盖板力矩」选型.html">恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力 &gt; 盖板力矩」选型</a></li><li><a href="../cases/分档定位铰链：Southco%20C6%20与%20G6、Sugatsune%20预设角度卡位，不是连续扭力.html">分档定位铰链：Southco C6 与 G6、Sugatsune 预设角度卡位，不是连续扭力</a></li><li><a href="../cases/摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球.html">摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球</a></li><li><a href="../cases/沙发靠背多档自复位铰链：弹簧压紧卡块逐齿锁止，转到末端缺口后脱离回位.html">沙发靠背多档自复位铰链：弹簧压紧卡块逐齿锁止，转到末端缺口后脱离回位</a></li><li>分类索引：<a href="../categories/03.html">转轴与铰链</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://kupogrip.com/kupo-arri-rossette-bolt-on-mount-m6/" target="_blank" rel="noopener noreferrer">Kupo KG035711 Arri Rosette Bolt-On Mount</a>。2027-01-01 打开，核实：ARRI 齿盘外径、齿数、中心螺纹和材料</li><li>补充来源：<a href="https://en.wikipedia.org/wiki/Hirth_joint" target="_blank" rel="noopener noreferrer">Wikipedia：Hirth joint</a>。2027-01-01 打开，核实：端面齿的几何、无回隙、自定心和制造特点</li><li>补充来源：<a href="https://mediagear.ee/nato-rail-vs-arri-rosette/" target="_blank" rel="noopener noreferrer">Mediagear：NATO Rail vs ARRI Rosette</a>。2027-01-01 打开，核实：中心螺钉锁紧、分度角和调节方法；其中规格数据引用 Kupo</li><li>配图下载地址：<ul><li>r35b-arri-rosette.jpg：<a href="https://cdn11.bigcommerce.com/s-it505z90ph/images/stencil/1000x1000/products/1421/413388/i26sstic5ijzbebenftz__50292.1700117642.jpg?c=1" target="_blank" rel="noopener noreferrer">原始图片</a></li></ul></li><li>配图已打开确认，下载文件经图片解码检查，尺寸与结构内容可用。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/03.html">03-转轴与铰链</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>分度锁紧铰链</li><li>端面齿铰链</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>摄影手柄</li><li>肩托支架</li><li>监视器支臂</li><li>机床分度台</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>不锈钢</li><li>铝</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>铣削</li><li>磨削</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://kupogrip.com/kupo-arri-rossette-bolt-on-mount-m6/" target="_blank" rel="noopener noreferrer">https://kupogrip.com/kupo-arri-rossette-bolt-on-mount-m6/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Hirth_joint" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Hirth_joint</a></li><li><a class="source-link" href="https://mediagear.ee/nato-rail-vs-arri-rosette/" target="_blank" rel="noopener noreferrer">https://mediagear.ee/nato-rail-vs-arri-rosette/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（双源交叉）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">ARRI</span><span class="chip">端面齿</span><span class="chip">Hirth</span><span class="chip">零回隙</span><span class="chip">分度锁紧</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力%20%3E%20盖板力矩」选型.html">恒扭力摩擦铰链：卡簧过盈产生扭力与「最低扭力 &gt; 盖板力矩」选型</a></li><li><a href="../cases/分档定位铰链：Southco%20C6%20与%20G6、Sugatsune%20预设角度卡位，不是连续扭力.html">分档定位铰链：Southco C6 与 G6、Sugatsune 预设角度卡位，不是连续扭力</a></li><li><a href="../cases/摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球.html">摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球</a></li><li><a href="../cases/沙发靠背多档自复位铰链：弹簧压紧卡块逐齿锁止，转到末端缺口后脱离回位.html">沙发靠背多档自复位铰链：弹簧压紧卡块逐齿锁止，转到末端缺口后脱离回位</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

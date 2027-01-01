@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>尼龙吸湿尺寸变化导致配合失效：干态与调湿态尺寸不同，图纸必须写明测量状态 · 结构设计案例库</title>
+  <meta name="description" content="尼龙刚出模是干态，吸湿后尺寸变大、韧性提高；出货时尺寸合格，到使用环境却可能因膨胀超差，卡扣在干态又可能偏脆，所以配合尺寸必须约定按干态还是调湿态判定。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>尼龙吸湿尺寸变化导致配合失效：干态与调湿态尺寸不同，图纸必须写明测量状态</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>尼龙吸湿尺寸变化导致配合失效：干态与调湿态尺寸不同，图纸必须写明测量状态</h1>
+      <p class="lede">尼龙刚出模是干态，吸湿后尺寸变大、韧性提高；出货时尺寸合格，到使用环境却可能因膨胀超差，卡扣在干态又可能偏脆，所以配合尺寸必须约定按干态还是调湿态判定。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/nylon-moisture-dimension.png" alt="nylon-moisture-dimension.png"></figure>
+<p><em>图源：东丽 AMILAN 物理特性页。图 38 为 CM1017（尼龙 6）角棒在不同环境下的尺寸变化，曲线包括 20℃ 水中、20℃ RH100%、20℃ RH65% 和 20℃ RH 0%。</em></p>
+<figure><img src="../images/nylon-conditioning-steps.webp" alt="nylon-conditioning-steps.webp"></figure>
+<p><em>图源：嘉鸿《尼龙注塑件吸湿与调湿》https://jiahon.com.tw/zh-cn/nylon-pa-molded-part-moisture-absorption-conditioning-dimension-toughness/ 。四步骤图解要求先约定尺寸按干态或调湿态判定。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从刚出模的干态零件，到吸湿后的配合面、卡扣和齿轮</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>刚出模干态</td><td>PA6、PA66</td><td>模具收缩后的尺寸</td><td>注塑成型</td><td>嘉鸿</td></tr><tr><td>L2</td><td>暴露于大气后的表层到内部</td><td>同上</td><td>吸湿速度随成型品形状变化</td><td>水分扩散进入</td><td>东丽</td></tr><tr><td>L3</td><td>配合面、卡扣、齿轮齿</td><td>同上</td><td>吸湿后尺寸微量变大</td><td>与对方零件配合</td><td>嘉鸿</td></tr><tr><td>L4</td><td>包装状态</td><td>—</td><td>干态出货用防潮袋、干燥剂</td><td>包装控制吸湿</td><td>嘉鸿</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Dry[&quot;刚出模干态：尺寸较小，韧性偏低&quot;] --&gt; Moist[&quot;吸收空气中水分&quot;]
+  Moist --&gt; Grow[&quot;尺寸变大&quot;]
+  Grow --&gt; Fit[&quot;配合、卡扣或齿轮间隙改变&quot;]
+  Spec[&quot;图纸未写测量状态&quot;] --&gt; Fit
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>尼龙结构件</td><td>1</td><td>卡扣、连接器外壳、固定扣、齿轮等</td><td>PA6、PA66 等</td><td>嘉鸿</td></tr><tr><td>对方配合件</td><td>1</td><td>与尼龙件形成间隙或扣合</td><td>来源未给出</td><td>推断：配合失效需要对方尺寸，来源未指定材料</td></tr><tr><td>防潮包装</td><td>按需</td><td>维持干态出货</td><td>铝箔袋、干燥剂、湿度指示卡</td><td>嘉鸿</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>尼龙件出模后接近干态。此时硬度与刚性较高，韧性偏低。</li><li>暴露于大气后吸湿，尺寸变大，韧性提高。</li><li>若图纸未规定测量状态，成型厂按出模后尺寸判定合格，客户在吸湿后测量就可能超差（嘉鸿）。</li><li>干态卡扣在干燥季节组装时更容易断裂；高冲击件与卡扣件宜先调湿再出货（嘉鸿）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：吸湿本身不是外加载荷，但尺寸变化会改变卡扣过盈、孔轴间隙和齿轮啮合间隙。推断：间隙被膨胀吃掉后，装配力或运动阻力上升。</li><li><strong>运动关系</strong>：齿轮、卡扣在使用中有相对运动或弹性变形；尺寸状态改变会改变这些配合。</li><li><strong>失效风险</strong>：到货尺寸超差；刚做好的卡扣偏脆易断。嘉鸿还指出，表面喷雾只增加表层吸湿，厚壁件内部仍偏干。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>平衡吸湿</td><td>嘉鸿：PA6 与 PA66 在 23 °C、50% RH 下平衡吸湿率约 2%～3%。东丽：23℃/60%RH 下尼龙 6 为 3.5%，尼龙 66 为 2.5%，尼龙 610 为 1.5%。条件不同，分列</td><td>嘉鸿；东丽</td></tr><tr><td>尺寸变化</td><td>吸水产生的尺寸增加比例为每 1% 吸水率约 0.2～0.3</td><td>东丽</td></tr><tr><td>形状影响</td><td>即使同一种尼龙，吸水速度也会因成型品形状变化</td><td>东丽</td></tr><tr><td>干态与调湿态</td><td>干态韧性较低，卡扣容易断裂；调湿态韧性提高，尺寸微量变大</td><td>嘉鸿</td></tr><tr><td>图纸约定</td><td>必须写明尺寸以干态或调湿态判定；若按调湿态，须载明调湿条件和测量温湿度</td><td>嘉鸿</td></tr><tr><td>玻纤增强</td><td>玻纤增强料吸湿量与尺寸变化较小，实际以牌号规格书为准</td><td>嘉鸿</td></tr><tr><td>出货策略</td><td>卡扣与高冲击件偏向先调湿；尺寸精度高、绝缘或后段要超声波焊接、印刷的零件偏向干态防潮出货</td><td>嘉鸿</td></tr><tr><td>残余应力</td><td>干燥环境中还可能因成型残余应力缓和而尺寸减小，与吸水膨胀重叠</td><td>东丽</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把“尺寸超差”还原成测量状态不一致，而不是单纯模具尺寸错误</li><li>调湿和防潮包装可以按零件功能分开选择</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>调湿需要时间和设备，调湿后必须重新测量尺寸并做组装试验</li><li>表面喷雾不能代替厚壁件的整体平衡</li><li>为韧性而调湿，可能使原本按干态验收的尺寸超出公差，需要模具端补偿（嘉鸿）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>尼龙卡扣、齿轮和连接器的图纸上写清干态或调湿态，以及测量环境</li><li>干态组装断裂和吸湿后尺寸变大要分开处理，不能用同一个出货状态同时满足</li><li>厚壁件不要只靠表面喷雾判断已经调湿</li><li>与紫外老化、ESC 区分：本篇是吸湿引起的尺寸和韧性变化，不是光氧老化或溶剂应力开裂</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始.html">户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始</a></th><th><a href="../cases/塑料环境应力开裂（ESC）：介质与应力共同作用，不是单纯过载.html">塑料环境应力开裂（ESC）：介质与应力共同作用，不是单纯过载</a></th></tr></thead><tbody><tr><td>对象</td><td>尼龙吸湿后的尺寸与韧性变化</td><td>紫外老化脆裂</td><td>介质加应力开裂</td></tr><tr><td>关系</td><td>本篇</td><td>都可能表现为变脆，但机制不同</td><td>不重写 ESC</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始.html">户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始</a></li><li><a href="../cases/塑料环境应力开裂（ESC）：介质与应力共同作用，不是单纯过载.html">塑料环境应力开裂（ESC）：介质与应力共同作用，不是单纯过载</a></li><li><a href="../cases/卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）.html">卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）</a></li><li><a href="../cases/注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧.html">注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧</a></li><li>分类索引：<a href="../categories/07.html">材料与工艺</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://jiahon.com.tw/zh-cn/nylon-pa-molded-part-moisture-absorption-conditioning-dimension-toughness/" target="_blank" rel="noopener noreferrer">尼龙注塑件吸湿与调湿：尺寸变化、韧性与包装</a>（嘉鸿）。2026-12-25 打开，核对干态与调湿态差异、图纸测量状态、调湿四步骤，以及卡扣干态易断、到货后尺寸变大超差。</li><li>第二独立机构：东丽 AMILAN「物理特性」。2026-12-25 打开保存页，核对吸水导致尺寸变化、各尼龙平衡吸水率，以及每 1% 吸水率尺寸增加约 0.2～0.3。页面 canonical 为 https://www.plastics.toray/zh/technical/amilan/tec_003.html。</li><li>配图：东丽尺寸变化曲线，以及嘉鸿调湿步骤图。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>尺寸与配合</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>尼龙卡扣</li><li>连接器外壳</li><li>线材固定扣</li><li>尼龙齿轮</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>PA6</li><li>PA66</li><li>玻纤增强尼龙</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>注塑</li><li>调湿</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://jiahon.com.tw/zh-cn/nylon-pa-molded-part-moisture-absorption-conditioning-dimension-toughness/" target="_blank" rel="noopener noreferrer">https://jiahon.com.tw/zh-cn/nylon-pa-molded-part-moisture-absorption-conditioning-dimension-toughness/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.plastics.toray/zh/technical/amilan/tec_003.html" target="_blank" rel="noopener noreferrer">https://www.plastics.toray/zh/technical/amilan/tec_003.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">尼龙</span><span class="chip">吸湿</span><span class="chip">调湿</span><span class="chip">尺寸变化</span><span class="chip">配合</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始.html">户外塑料紫外老化导致脆裂：光氧老化从暴露表面开始</a></li><li><a href="../cases/塑料环境应力开裂（ESC）：介质与应力共同作用，不是单纯过载.html">塑料环境应力开裂（ESC）：介质与应力共同作用，不是单纯过载</a></li><li><a href="../cases/卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）.html">卡扣根部圆角不足导致疲劳断裂：根部圆角至少应为臂厚的一半（对照卡扣三种基本形式）</a></li><li><a href="../cases/注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧.html">注塑件翘曲：壁厚不均与筋不对称使整件弯向冷却较慢的一侧</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CompactPCI 插箱助推助拔手柄：面板端部杠杆完成背板插拔并联动微动开关 · 结构设计案例库</title>
+  <meta name="description" content="CompactPCI 插板在前面板端部安装助推/助拔手柄，以杠杆帮助高针数背板连接器对接和分离，并用锁定机构和可选微动开关指示手柄状态。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>CompactPCI 插箱助推助拔手柄：面板端部杠杆完成背板插拔并联动微动开关</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>CompactPCI 插箱助推助拔手柄：面板端部杠杆完成背板插拔并联动微动开关</h1>
+      <p class="lede">CompactPCI 插板在前面板端部安装助推/助拔手柄，以杠杆帮助高针数背板连接器对接和分离，并用锁定机构和可选微动开关指示手柄状态。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b3-cpi-southco.png" alt="r39-b3-cpi-southco.png"></figure>
+<p><em>图源：<a href="https://media.southco.com/media/static/Literature/p7-cpi.zh.pdf" target="_blank" rel="noopener noreferrer">Southco</a>；P7 上、下助拔器的零件名称、材料和尺寸图；下助拔器示出微动开关定位突缘。</em></p>
+<p>版权提示：以上图片版权归原作者或原厂商所有，仅用于结构学习与研究。</p>
+<h2>结构原理</h2>
+<p>以下以 Southco P7 为主，Rittal / Ripac 作为独立对照。Southco 页面称其部件为助拔器咬紧装置；具体与插箱啮合面的几何细节以来源图为准。</p>
+<h3>堆叠方案</h3>
+<p>沿插板插入方向，从插箱前方的操作手柄向后方背板排列。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最外）</td><td>助拔器盖与按钮</td><td>盖：黑色 PC/ABS；按钮：红色 PC/ABS</td><td>图中标有 36 最大，单位 mm</td><td>按钮与手柄组成操作端</td><td>Southco 第 580 页</td></tr><tr><td>L2</td><td>助拔器底座、钳口与枢轴销</td><td>底座和钳口：锌合金镀镍；销钉：钢镀锌</td><td>总行程 6.3 mm；图示角度 35°</td><td>销钉铰接，底座连接前面板与 PCB</td><td>Southco 第 580–581 页</td></tr><tr><td>L3</td><td>前面板及固定螺钉</td><td>来源未给出</td><td>Southco 卡入式导套适用面板厚度 1.6–2.5 mm</td><td>M2.5 螺钉固定</td><td>Southco 第 581 页</td></tr><tr><td>L4</td><td>PCB 与可选微动开关</td><td>来源未给出</td><td>来源未给出</td><td>手柄连接 PCB；Rittal 手柄与 PCB 间可夹垫片，微动开关经线束接 PCB</td><td>Southco 第 580–581 页；Rittal</td></tr><tr><td>L5（最内）</td><td>插箱导轨与背板连接器</td><td>来源未给出</td><td>CompactPCI 连接器针距 2 mm</td><td>PCB 沿导轨插入，端部连接器与背板对接</td><td>Wikipedia；Rittal</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  L1[&quot;L1 助拔器盖与按钮&quot;]
+  L2[&quot;L2 助拔器底座、钳口与枢轴销&quot;]
+  L3[&quot;L3 前面板及固定螺钉&quot;]
+  L4[&quot;L4 PCB 与可选微动开关&quot;]
+  L5[&quot;L5 插箱导轨与背板连接器&quot;]
+  L1 --&gt; L2 --&gt; L3 --&gt; L4 --&gt; L5
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>助推/助拔手柄</td><td>图示分上助拔器和下助拔器；单板配置数量来源未给出</td><td>帮助插入和拔出插板</td><td>Southco：锌合金与 PC/ABS 等</td><td>Southco 第 580 页</td></tr><tr><td>按钮及咬紧装置</td><td>来源未给出</td><td>避免意外操作并控制锁定</td><td>按钮 PC/ABS</td><td>Southco 第 580 页</td></tr><tr><td>扭转弹簧</td><td>来源未给出</td><td>为手柄机构提供弹性复位（推断）</td><td>不锈钢</td><td>Southco 第 580 页</td></tr><tr><td>销钉和面板固定螺钉</td><td>来源未给出</td><td>构成转动连接并固定面板</td><td>钢，镀锌</td><td>Southco 第 580 页</td></tr><tr><td>微动开关组件</td><td>可选；集成式每手柄数量来源未给出</td><td>检测手柄状态，用于热插拔</td><td>来源未给出</td><td>Southco 第 580–581 页；Rittal</td></tr><tr><td>PCB 与手柄间垫片</td><td>Rittal 每只手柄附 1 片</td><td>调整 PCB 与手柄之间的间距</td><td>来源未给出</td><td>Rittal</td></tr><tr><td>多宽度联动销</td><td>Rittal 双倍及以上宽度使用，数量来源未给出</td><td>联动多个手柄</td><td>来源未给出</td><td>Rittal</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按面板准备图加工前面板孔位；Southco 注明所有面板准备公差为 ±0.1 mm。</li><li>将上、下助拔器安装到前面板，并把 PCB 固定到手柄上；Rittal 在需要时于 PCB 和手柄之间夹入垫片。</li><li>热插拔配置装入微动开关组件并连接 PCB。</li><li>手柄处于打开状态，将插板沿插箱导轨推入，直到手柄能够与插箱作用部位接合（推断）。</li><li>合上手柄，使背板连接器完成对接并锁定手柄。拆卸时先按按钮解锁，再反向打开手柄拔出插板。</li></ol>
+<blockquote><p>面板与手柄的工厂装配细节来源未完整给出；第 4–5 步按手柄功能及拆装逻辑反推，第 4 步中的具体接合过程为推断。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：手动操作力从手柄经枢轴传到插板，手柄另一侧以插箱为反力支承，形成杠杆增力，再由 PCB 传到背板连接器（推断）。锁定后，保持力经手柄和面板固定件传给插箱（推断）。</li><li><strong>运动关系</strong>：手柄绕销钉转动，带动插板沿导轨作短距离直线插拔。Southco 图示手柄角度 35°，总行程 6.3 mm。按钮在助拔器手柄转动之前脱离微动开关，使系统先收到状态变化。</li><li><strong>失效风险</strong>：导轨未对准或连接器偏斜时强行扳动手柄，可能弯折信号针；Wikipedia 指出 CompactPCI 插入新设备时信号针可能弯曲。手柄未完全锁定则微动开关状态不正确（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>标准</td><td>Rittal Ripac Type IV 符合 IEEE 1101.10 和 IEEE 1101.11</td><td>Rittal</td></tr><tr><td>手柄行程</td><td>35°；总行程 6.3 mm</td><td>Southco 第 580 页</td></tr><tr><td>材料</td><td>底座和钳口：锌合金镀镍；盖：黑色 PC/ABS；按钮：红色 PC/ABS；扭转弹簧：不锈钢</td><td>Southco 第 580 页</td></tr><tr><td>阻燃等级</td><td>UL94-VO（原文写法）</td><td>Southco 第 580 页</td></tr><tr><td>开关逻辑</td><td>Rittal 微动开关杠杆被压下表示手柄锁定，未压下表示解锁</td><td>Rittal</td></tr><tr><td>背板连接器</td><td>3U 板有 110 针 J1，可选 110 针 J2；针距 2 mm</td><td>Wikipedia</td></tr><tr><td>具体插拔力与杠杆比</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>杠杆帮助高针数连接器插拔，避免直接拉面板或线缆。</li><li>锁定按钮减少误操作，微动开关让解锁动作先于插板移动被检测到。</li><li>上下端手柄和可选开关可适配 3U、6U 等插板。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>手柄占用前面板端部空间，与前面板 I/O 存在取舍；Rittal 区分保留前面板 I/O 的 Type IV 和适合少 I/O 的 Telecom 手柄。</li><li>零件较多，需要与特定插箱导轨及面板孔位匹配。</li><li>不带微动开关的基础版本不能自行提供热插拔检测信号。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>对高针数连接器，可在模块两端设置对称助拔杠杆，降低插拔时的偏斜（推断）。</li><li>将检测开关布置成先触发、后移动，给控制系统留出处理时间。</li><li>同时核对面板厚度、PCB 间距和手柄行程，避免连接器行程与杠杆行程不匹配。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p>与<a href="../cases/热插拔服务器电源：释放闩锁加手柄抽出、盲插连接器对接.html">热插拔服务器电源：释放闩锁加手柄抽出、盲插连接器对接</a>相比，服务器电源的手柄主要用于手动拉出，闩锁只负责保持；CompactPCI 手柄本身就是助推和助拔的增力机构，更适合连接器插拔阻力大的多针插板。,与<a href="../cases/热插拔风扇模块：快拆手柄或凸轮把手与运行中更换.html">热插拔风扇模块：快拆手柄或凸轮把手与运行中更换</a>相比，部分服务器风扇也使用凸轮把手，但风扇更换强调运行中尽快恢复风道；CompactPCI 的标准手柄还把锁定状态与微动开关结合，用于告知背板系统插板即将抽出。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/热插拔服务器电源：释放闩锁加手柄抽出、盲插连接器对接.html">热插拔服务器电源：释放闩锁加手柄抽出、盲插连接器对接</a></li><li><a href="../cases/热插拔风扇模块：快拆手柄或凸轮把手与运行中更换.html">热插拔风扇模块：快拆手柄或凸轮把手与运行中更换</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://media.southco.com/media/static/Literature/p7-cpi.zh.pdf" target="_blank" rel="noopener noreferrer">P7 CompactPCI 助推/助拔装置</a>（日期未给出，Southco）</li><li>补充来源：<ul><li><a href="https://www.hep.ucl.ac.uk/~mp/ELECTRONICS/Rittal_Type-IV_OLD_PCB-handles.pdf" target="_blank" rel="noopener noreferrer">PCB Front Panels &amp; Injector/Extractor Handles</a>（日期未给出，Rittal / Ripac）</li><li><a href="https://en.wikipedia.org/wiki/CompactPCI" target="_blank" rel="noopener noreferrer">CompactPCI</a>（日期未给出，Wikipedia）</li></ul></li><li>核实：2027-01-01 打开上述页面核对。Southco 中文产品资料、Rittal Ripac 产品目录和 Wikipedia 交叉核对了 CompactPCI 助推助拔手柄、锁定及微动开关和背板连接器。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>模块化设计</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>CompactPCI 插箱</li><li>Eurocard 插板</li><li>工业控制机箱</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>锌合金</li><li>PC/ABS</li><li>不锈钢</li><li>镀锌钢</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>镀镍</li><li>镀锌</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://media.southco.com/media/static/Literature/p7-cpi.zh.pdf" target="_blank" rel="noopener noreferrer">https://media.southco.com/media/static/Literature/p7-cpi.zh.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.hep.ucl.ac.uk/~mp/ELECTRONICS/Rittal_Type-IV_OLD_PCB-handles.pdf" target="_blank" rel="noopener noreferrer">https://www.hep.ucl.ac.uk/~mp/ELECTRONICS/Rittal_Type-IV_OLD_PCB-handles.pdf</a></li><li><a class="source-link" href="https://en.wikipedia.org/wiki/CompactPCI" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/CompactPCI</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（Southco 中文产品资料、Rittal Ripac 产品目录和 Wikipedia 交叉核对了 CompactPCI 助推助拔手柄、锁定及微动开关和背板连接器）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">CompactPCI</span><span class="chip">助拔器</span><span class="chip">杠杆</span><span class="chip">微动开关</span><span class="chip">热插拔</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/热插拔服务器电源：释放闩锁加手柄抽出、盲插连接器对接.html">热插拔服务器电源：释放闩锁加手柄抽出、盲插连接器对接</a></li><li><a href="../cases/热插拔风扇模块：快拆手柄或凸轮把手与运行中更换.html">热插拔风扇模块：快拆手柄或凸轮把手与运行中更换</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

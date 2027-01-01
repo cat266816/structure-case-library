@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>嵌入式墙壁折叠衣帽钩：按压脱开凸扣后叉簧翻出挂钩，阻尼器控制翻出速度 · 结构设计案例库</title>
+  <meta name="description" content="墙内盒体中的挂钩平时与墙面齐平，按压后凸扣脱离扣座，转轴上的叉簧把挂钩翻出，同轴阻尼器使其缓慢展开。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/03.html">转轴与铰链</a><span class="sep">/</span><span>嵌入式墙壁折叠衣帽钩：按压脱开凸扣后叉簧翻出挂钩，阻尼器控制翻出速度</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>嵌入式墙壁折叠衣帽钩：按压脱开凸扣后叉簧翻出挂钩，阻尼器控制翻出速度</h1>
+      <p class="lede">墙内盒体中的挂钩平时与墙面齐平，按压后凸扣脱离扣座，转轴上的叉簧把挂钩翻出，同轴阻尼器使其缓慢展开。</p>
+      <div class="meta-row"><span class="chip chip-03">转轴与铰链</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r36a-wallhook-structure.png" alt="r36a-wallhook-structure.png"></figure>
+<p><em>图源：<a href="https://patentimages.storage.googleapis.com/aa/ed/0a/93d5533280afeb/CN2772372Y.pdf" target="_blank" rel="noopener noreferrer">CN2772372Y 嵌入式墙壁衣帽钩</a>；图1侧截面与图2正面，可见盒体1、挂钩2、转轴3、叉簧4、凸扣5、扣座6及阻尼器7</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源里给出的；来源没有就写「来源未给出」。不同机构的方案分别标注，不合并为同一产品的参数。</p></blockquote>
+<p>以下主要描述 CN2772372Y，零件后的编号对应其附图标记。</p>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从墙面向墙体内部</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>挂钩 2 的背面</td><td>来源未给出</td><td>来源未给出</td><td>收起时与盒体正面开口 8 相平齐</td><td>CN2772372Y</td></tr><tr><td>L2</td><td>凸扣 5 与扣座 6</td><td>来源未给出</td><td>来源未给出</td><td>凸扣设于挂钩上，扣座对应设于盒体上</td><td>CN2772372Y</td></tr><tr><td>L3</td><td>转轴 3</td><td>来源未给出</td><td>来源未给出</td><td>把挂钩连接到盒体</td><td>CN2772372Y</td></tr><tr><td>L4</td><td>叉簧 4 与阻尼器 7</td><td>来源未给出</td><td>来源未给出</td><td>均设置在转轴上；叉簧两端分别连接挂钩和盒体</td><td>CN2772372Y</td></tr><tr><td>L5</td><td>盒体 1</td><td>来源未给出</td><td>来源未给出</td><td>预埋或浇铸在墙体内，正面开口朝外</td><td>CN2772372Y</td></tr></tbody></table></div>
+<h3>剖面示意</h3>
+<pre class="mermaid">
+flowchart LR
+  A[&quot;墙体&quot;] --- B[&quot;盒体 1&quot;]
+  B --- C[&quot;转轴 3&quot;]
+  C --- D[&quot;挂钩 2&quot;]
+  C --- E[&quot;叉簧 4&quot;]
+  C --- F[&quot;阻尼器 7&quot;]
+  D --&gt;|&quot;凸扣 5&quot;| G[&quot;扣座 6&quot;]
+  G --- B
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>盒体 1</td><td>1</td><td>嵌入墙体，容纳挂钩</td><td>来源未给出</td><td>CN2772372Y</td></tr><tr><td>挂钩 2</td><td>1</td><td>翻出后悬挂物品，收起时背面封闭开口</td><td>来源未给出</td><td>CN2772372Y</td></tr><tr><td>转轴 3</td><td>1</td><td>提供翻转轴线</td><td>来源未给出</td><td>CN2772372Y</td></tr><tr><td>叉簧 4</td><td>1</td><td>解锁后驱动挂钩翻开</td><td>来源未给出</td><td>CN2772372Y</td></tr><tr><td>凸扣 5、扣座 6</td><td>各 1</td><td>保持收起状态，按压时脱离</td><td>来源未给出</td><td>CN2772372Y</td></tr><tr><td>阻尼器 7</td><td>1</td><td>使挂钩缓慢翻出</td><td>来源未给出</td><td>CN2772372Y</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>墙体浇铸时预埋盒体 1，使正面开口 8 朝外。</li><li>推断：把叉簧 4 和阻尼器 7 装到转轴 3 上，叉簧两端分别连接挂钩和盒体；专利未给出这一子装配的细节。</li><li>装修后期再将挂钩等部件装入盒体。</li><li>将挂钩按回盒体，使凸扣 5 与扣座 6 扣合。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：悬挂物的载荷经挂钩传到转轴 3，再由盒体 1 传到墙体。主专利没有说明展开位置的止挡细节。</li><li><strong>运动关系</strong>：挂钩绕转轴转动。收起状态下按压挂钩，凸扣脱离扣座，叉簧驱动翻开；用完手推回盒体重新扣合。</li><li><strong>承重止挡对照</strong>：CN211765552U 的动车组内嵌衣帽钩向下翻出时，钩体外表面抵住装饰盒下侧壁，由此限制展开；其扭簧方向相反，使用后自动把钩体收回。</li><li><strong>解锁对照</strong>：CN218509938U 使用独立按键，按键转动杠杆并推动滑动件，滑动件退出后挂钩靠重力或第三弹簧翻出。</li><li><strong>失效风险</strong>：推断：若展开止挡只依赖转轴，长期悬挂重物会使转轴或盒体变形；墙内预埋盒体后难以更改位置。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>安装方式</td><td>墙体浇铸时预埋盒体，装修后期安装挂钩</td><td>CN2772372Y</td></tr><tr><td>翻出角度、额定承重、弹簧力</td><td>来源未给出</td><td>CN2772372Y</td></tr><tr><td>对照方案的调节</td><td>CN211765552U 槽形安装支架底壁开长条孔，可使装饰盒上下调整</td><td>CN211765552U</td></tr><tr><td>材料</td><td>来源未给出</td><td>CN2772372Y</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>不使用时与墙面平齐，减少碰撞并保持装修完整</li><li>预埋盒体与后期装钩分开，便于配合装修</li><li>阻尼器避免挂钩突然弹出</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>需要在墙体施工阶段预埋</li><li>主专利对承重止挡和凸扣脱开细节描述较少</li><li>墙内机构维修空间有限（推断）</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>隐藏件的外表面可直接作为封闭面板</li><li>承重翻折件应设置独立的刚性止挡，不让弹簧承担悬挂载荷</li><li>可把安装基体和可更换的活动组件分阶段安装</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th>库内案例</th><th>库内案例的结构</th><th>取舍</th></tr></thead><tbody><tr><td>托盘式齐平翻板</td><td>挂钩由弹簧自动翻出，并带按压锁定</td><td><a href="../cases/托盘式齐平翻板铰链：埋入板厚的黄铜铰片与内藏钢弹簧片实现%2090°%20和%20180°%20定位.html">托盘式齐平翻板铰链：埋入板厚的黄铜铰片与内藏钢弹簧片实现 90° 和 180° 定位</a></td><td>埋入板厚的铰片用钢弹簧片实现 90° 和 180° 定位</td><td>翻板铰链适合较大面板；小挂钩可用盒体内单轴结构</td></tr><tr><td>固定墙面锚栓</td><td>提供可收纳的挂钩功能，预埋盒体承担载荷</td><td><a href="../cases/慧鱼%20HM%20金属空腔翻转锚：在板背张开金属臂承托，公制内螺纹可多次拆装.html">慧鱼 HM 金属空腔翻转锚：在板背张开金属臂承托，公制内螺纹可多次拆装</a></td><td>空腔墙背面张开支臂形成固定点</td><td>只需固定物体时用锚栓；需要平整外观时再增加翻折机构</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/托盘式齐平翻板铰链：埋入板厚的黄铜铰片与内藏钢弹簧片实现%2090°%20和%20180°%20定位.html">托盘式齐平翻板铰链：埋入板厚的黄铜铰片与内藏钢弹簧片实现 90° 和 180° 定位</a></li><li><a href="../cases/慧鱼%20HM%20金属空腔翻转锚：在板背张开金属臂承托，公制内螺纹可多次拆装.html">慧鱼 HM 金属空腔翻转锚：在板背张开金属臂承托，公制内螺纹可多次拆装</a></li><li><a href="../cases/汽车加油口盖按压开启：弹簧铰链提供弹开力，按压使锁销或滑块释放.html">汽车加油口盖按压开启：弹簧铰链提供弹开力，按压使锁销或滑块释放</a></li><li><a href="../cases/打印葫芦孔挂装：大孔套入螺钉头，下落后由窄槽唇边托住.html">打印葫芦孔挂装：大孔套入螺钉头，下落后由窄槽唇边托住</a></li><li>分类索引：<a href="../categories/03.html">转轴与铰链</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://patents.google.com/patent/CN2772372Y/zh" target="_blank" rel="noopener noreferrer">CN2772372Y 嵌入式墙壁衣帽钩</a>（2006-04-19，个人申请人）。2027-01-01 打开，核实：嵌入墙体的盒体、挂钩、叉簧、凸扣和阻尼器<ul><li>同一专利的附图文件（不另计为独立来源）：<a href="https://patentimages.storage.googleapis.com/aa/ed/0a/93d5533280afeb/CN2772372Y.pdf" target="_blank" rel="noopener noreferrer">CN2772372Y PDF</a></li></ul></li><li>补充来源：<a href="https://patents.google.com/patent/CN218509938U/zh" target="_blank" rel="noopener noreferrer">CN218509938U 一种可隐藏挂钩</a>（2023-02-21，Arrow Home Group Co ltd）。2027-01-01 打开，核实：按键经杠杆推动滑动件解锁隐藏挂钩的方案</li><li>补充来源：<a href="https://patents.google.com/patent/CN211765552U/zh" target="_blank" rel="noopener noreferrer">CN211765552U 一种动车组内嵌式衣帽钩</a>（2020-10-27，青岛罗美威奥新材料制造有限公司）。2027-01-01 打开，核实：另一隐藏衣帽钩展开后由装饰盒下侧壁承托钩体的承重方式</li><li>配图来源地址：<ul><li>r36a-wallhook-structure.png：<a href="https://patentimages.storage.googleapis.com/aa/ed/0a/93d5533280afeb/CN2772372Y.pdf" target="_blank" rel="noopener noreferrer">专利原始文件</a>，PDF 第 5 页附图，渲染后裁去页眉页脚及部分空白</li></ul></li><li>配图已打开确认，文件经图片解码检查，未检出 EXIF GPS 信息。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/03.html">03-转轴与铰链</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>弹簧铰链</li><li>隐形铰链</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>墙壁衣帽钩</li><li>室内隐藏挂钩</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>Google Patents</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://patents.google.com/patent/CN2772372Y/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN2772372Y/zh</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://patents.google.com/patent/CN218509938U/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN218509938U/zh</a></li><li><a class="source-link" href="https://patents.google.com/patent/CN211765552U/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN211765552U/zh</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（双源交叉；不同机构方案分别标注）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">隐藏挂钩</span><span class="chip">嵌入式</span><span class="chip">按压弹出</span><span class="chip">折叠</span><span class="chip">阻尼</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/托盘式齐平翻板铰链：埋入板厚的黄铜铰片与内藏钢弹簧片实现%2090°%20和%20180°%20定位.html">托盘式齐平翻板铰链：埋入板厚的黄铜铰片与内藏钢弹簧片实现 90° 和 180° 定位</a></li><li><a href="../cases/慧鱼%20HM%20金属空腔翻转锚：在板背张开金属臂承托，公制内螺纹可多次拆装.html">慧鱼 HM 金属空腔翻转锚：在板背张开金属臂承托，公制内螺纹可多次拆装</a></li><li><a href="../cases/汽车加油口盖按压开启：弹簧铰链提供弹开力，按压使锁销或滑块释放.html">汽车加油口盖按压开启：弹簧铰链提供弹开力，按压使锁销或滑块释放</a></li><li><a href="../cases/打印葫芦孔挂装：大孔套入螺钉头，下落后由窄槽唇边托住.html">打印葫芦孔挂装：大孔套入螺钉头，下落后由窄槽唇边托住</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

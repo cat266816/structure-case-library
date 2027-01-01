@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FDM 层间剥离：层间附着不足加上收缩，裂纹沿 Z 向层界面撕开 · 结构设计案例库</title>
+  <meta name="description" content="FDM 件在层间附着力不足且材料收缩明显时，会沿 Z 向层界面开裂；受力若沿 Z 向拉开层间，零件会在层与层之间分开，而不是在层内材料中断开。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/07.html">材料与工艺</a><span class="sep">/</span><span>FDM 层间剥离：层间附着不足加上收缩，裂纹沿 Z 向层界面撕开</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>FDM 层间剥离：层间附着不足加上收缩，裂纹沿 Z 向层界面撕开</h1>
+      <p class="lede">FDM 件在层间附着力不足且材料收缩明显时，会沿 Z 向层界面开裂；受力若沿 Z 向拉开层间，零件会在层与层之间分开，而不是在层内材料中断开。</p>
+      <div class="meta-row"><span class="chip chip-07">材料与工艺</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/fdm-interlayer-cracking.png" alt="fdm-interlayer-cracking.png"></figure>
+<p><em>图源：Bambu Lab Wiki《模型层间开裂》https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/interlayer-cracking 。两个打印件侧壁可见沿层线的水平开裂。</em></p>
+<figure><img src="../images/fdm-layer-separation.png" alt="fdm-layer-separation.png"></figure>
+<p><em>图源：Prusa Knowledge Base《Layer separation and splitting FDM》https://help.prusa3d.com/article/layer-separation-and-splitting-fdm_1806 。蓝色方块侧壁出现水平层间分离。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿打印 Z 向，从已冷却的下层到新挤出的上层</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>已沉积的下层</td><td>ABS、ASA、PC、PET-CF、PA6-CF 等</td><td>层高来源未给出</td><td>与更下层熔合</td><td>拓竹</td></tr><tr><td>L2</td><td>层间界面</td><td>同材料</td><td>附着不足时成为开裂面</td><td>靠沉积时的热量使下层局部再熔并结合</td><td>OzFDM</td></tr><tr><td>L3</td><td>新挤出的上层</td><td>同材料</td><td>来源未给出</td><td>热熔结合</td><td>拓竹；OzFDM</td></tr><tr><td>L4</td><td>外壁与拐角</td><td>同材料</td><td>创造家提到拐角处可能先开口，该页作旁证</td><td>外壳路径</td><td>拓竹图示为侧壁层间开裂</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  New[&quot;新挤出层&quot;] --&gt; Bond[&quot;层间界面：需要足够热量再熔结合&quot;]
+  Bond --&gt; Old[&quot;下层&quot;]
+  Shrink[&quot;冷却收缩&quot;] --&gt;|&quot;沿 Z 向拉开&quot;| Bond
+  Bond --&gt; Crack[&quot;层间水平裂纹&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>FDM 打印件</td><td>1</td><td>由逐层堆叠形成结构</td><td>收缩较明显的材料更常见</td><td>拓竹</td></tr><tr><td>层间结合面</td><td>每层之间</td><td>承担 Z 向连接</td><td>与耗材相同</td><td>OzFDM</td></tr><tr><td>打印方向</td><td>1</td><td>决定层界面相对工作载荷的方向</td><td>—</td><td>创造家：若工作时沿 Z 向受拉，应考虑调整方向。该建议为结构点</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>喷嘴逐层挤出。下层在下一层到达时若仍足够热，两层局部再熔并形成结合（OzFDM）。</li><li>若层间附着不足，且材料收缩明显，表面沿 Z 向出现开裂（拓竹）。</li><li>喷嘴轻微堵塞也可能使某一层挤不出，外观也像开裂，需要先排除（拓竹）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：冷却收缩在层间产生拉开趋势。工作载荷若垂直于层平面，直接考验层间结合。</li><li><strong>运动关系</strong>：打印过程中喷头相对平台运动；失效是层间分离，不是机构运动。</li><li><strong>失效风险</strong>：层间分开后零件失去沿 Z 向的强度。OzFDM 指出分层后的打印件可能看起来完整，但层间结合已被破坏。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>位置</td><td>打印件表面沿 Z 方向的层间开裂</td><td>拓竹</td></tr><tr><td>常见材料</td><td>ABS、ASA、PC、PET-CF、PA6-CF</td><td>拓竹</td></tr><tr><td>机理</td><td>层间附着力不足且材料收缩较明显</td><td>拓竹</td></tr><tr><td>结合条件</td><td>下层在下一层沉积时足够热，两层才能局部再熔</td><td>OzFDM</td></tr><tr><td>速度</td><td>以 ABS 为例，内墙速度可降低至 150 mm/s，外墙速度降低至 100 mm/s，使结合时间更充足</td><td>拓竹</td></tr><tr><td>风扇</td><td>降低部件冷却风扇的最大转速</td><td>拓竹</td></tr><tr><td>热床与仓温</td><td>热床温度适当调高 5–10 度；有仓温主动加热时仓温调高 5 度</td><td>拓竹</td></tr><tr><td>误判</td><td>喷嘴轻微堵塞导致某一层未挤出，外观也像开裂</td><td>拓竹</td></tr><tr><td>方向</td><td>零件工作时沿 Z 向受拉时，考虑改变打印方向，使载荷不沿层间拉开</td><td>创造家社区排查清单，作为结构补充</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把层间开裂和欠挤出缺层分开，避免只调温度</li><li>打印方向可以把薄弱的层界面从主拉伸方向上转开</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>降低速度、提高仓温会增加打印时间或设备要求</li><li>减少风扇可能影响悬垂和表面质量，来源未给出这项代价的数值</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>立着打印的卡扣、挂钩或壳体立壁，先看工作拉力是否沿 Z 向撕开层间</li><li>开裂若只在某一层，先查喷嘴堵塞造成的缺料，再判断层间结合</li><li>收缩大的材料要同时管层间温度和冷却速度</li><li>与 FDM 悬臂卡扣篇对照：那篇要求平躺打印让弯曲走层内；本篇写层间已经撕开的失效</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></th><th><a href="../cases/PETG%20石膏模退火：层间熔合使立打挂钩承载力大幅提高（对照%20PLA%20退火变脆）.html">PETG 石膏模退火：层间熔合使立打挂钩承载力大幅提高（对照 PLA 退火变脆）</a></th></tr></thead><tbody><tr><td>对象</td><td>层间附着不足导致的 Z 向开裂</td><td>卡扣打印方向与长厚比</td><td>退火改善层间熔合</td></tr><tr><td>关系</td><td>本篇</td><td>正面方向规则，本篇写失效形态</td><td>后处理改善层间，不是本篇主线</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/PETG%20石膏模退火：层间熔合使立打挂钩承载力大幅提高（对照%20PLA%20退火变脆）.html">PETG 石膏模退火：层间熔合使立打挂钩承载力大幅提高（对照 PLA 退火变脆）</a></li><li><a href="../cases/3D%20打印卡扣的工艺选择：FDM、SLA%20与%20SLS%20在公差和各向同性上的差别.html">3D 打印卡扣的工艺选择：FDM、SLA 与 SLS 在公差和各向同性上的差别</a></li><li><a href="../cases/FDM%20与复合材料活铰链：侧向剖面平铺%20XY，弯曲应力走层内（对照注塑活铰链）.html">FDM 与复合材料活铰链：侧向剖面平铺 XY，弯曲应力走层内（对照注塑活铰链）</a></li><li>分类索引：<a href="../categories/07.html">材料与工艺</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/interlayer-cracking" target="_blank" rel="noopener noreferrer">模型层间开裂</a>（Bambu Lab Wiki 中文）。2026-12-25 打开，核对层间附着力不足且收缩明显时沿 Z 向开裂、常见材料、喷嘴堵塞的相似外观，以及速度、风扇、热床和仓温调整。配图为该页层间开裂照片。</li><li>第二独立机构：<a href="https://ozfdm.com.au/blogs/knowledge-base/layer-separation-and-delamination-causes-and-fixes" target="_blank" rel="noopener noreferrer">Layer Separation and Delamination: Causes and Fixes</a>（OzFDM）。2026-12-25 打开，核对层间结合取决于沉积时下层是否足够热以局部再熔。</li><li>补充图：Prusa Knowledge Base 层分离页面已打开，配图显示方块侧壁水平分离。Prusa 正文提取较少，机理不以该页独有数字为依据。</li><li>创造家社区中文排查清单已打开，仅引用“工作时沿 Z 向受拉则考虑打印方向”这一结构建议。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/07.html">07-材料与工艺</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>FDM</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>FDM 打印结构件</li><li>ABS、ASA、PC 打印外壳</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>ABS</li><li>ASA</li><li>PC</li><li>PET-CF</li><li>PA6-CF</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>FDM 熔融沉积</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/interlayer-cracking" target="_blank" rel="noopener noreferrer">https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/interlayer-cracking</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://ozfdm.com.au/blogs/knowledge-base/layer-separation-and-delamination-causes-and-fixes" target="_blank" rel="noopener noreferrer">https://ozfdm.com.au/blogs/knowledge-base/layer-separation-and-delamination-causes-and-fixes</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">层间开裂</span><span class="chip">分层</span><span class="chip">Z 向</span><span class="chip">收缩</span><span class="chip">打印方向</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/FDM%20悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少%2010%20比%201.html">FDM 悬臂卡扣：平躺打印让弯曲走层内，臂长与臂厚之比至少 10 比 1</a></li><li><a href="../cases/PETG%20石膏模退火：层间熔合使立打挂钩承载力大幅提高（对照%20PLA%20退火变脆）.html">PETG 石膏模退火：层间熔合使立打挂钩承载力大幅提高（对照 PLA 退火变脆）</a></li><li><a href="../cases/3D%20打印卡扣的工艺选择：FDM、SLA%20与%20SLS%20在公差和各向同性上的差别.html">3D 打印卡扣的工艺选择：FDM、SLA 与 SLS 在公差和各向同性上的差别</a></li><li><a href="../cases/FDM%20与复合材料活铰链：侧向剖面平铺%20XY，弯曲应力走层内（对照注塑活铰链）.html">FDM 与复合材料活铰链：侧向剖面平铺 XY，弯曲应力走层内（对照注塑活铰链）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

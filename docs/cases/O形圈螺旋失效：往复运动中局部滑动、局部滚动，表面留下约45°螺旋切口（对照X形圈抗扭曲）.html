@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O形圈螺旋失效：往复运动中局部滑动、局部滚动，表面留下约45°螺旋切口（对照X形圈抗扭曲） · 结构设计案例库</title>
+  <meta name="description" content="往复动密封里的 O 形圈若圆周上有的区段在滑动、有的区段在滚动，整圈会被扭转；反复扭转后表面出现约 45° 的深螺旋切口并泄漏。这和压缩永久变形、挤出咬伤不是同一种失效。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/05.html">密封与防护</a><span class="sep">/</span><span>O形圈螺旋失效：往复运动中局部滑动、局部滚动，表面留下约45°螺旋切口（对照X形圈抗扭曲）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>O形圈螺旋失效：往复运动中局部滑动、局部滚动，表面留下约45°螺旋切口（对照X形圈抗扭曲）</h1>
+      <p class="lede">往复动密封里的 O 形圈若圆周上有的区段在滑动、有的区段在滚动，整圈会被扭转；反复扭转后表面出现约 45° 的深螺旋切口并泄漏。这和压缩永久变形、挤出咬伤不是同一种失效。</p>
+      <div class="meta-row"><span class="chip chip-05">密封与防护</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/oring-spiral-parker-fig10-3.jpg" alt="oring-spiral-parker-fig10-3.jpg"></figure>
+<p><em>图源：Parker《O-Ring Handbook》ORD 5700，爱荷华大学托管 PDF，Figure 10-3；扭转后的 O 形圈表面有螺旋痕迹或螺旋切口。https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf</em></p>
+<figure><img src="../images/oring-spiral-parker-fig5-16-17.jpg" alt="oring-spiral-parker-fig5-16-17.jpg"></figure>
+<p><em>图源：同上，Figure 5-16 表示液压压力作用在槽内较大面积上，帮助 O 形圈留在槽里而不滚动；Figure 5-17 列出 O 形圈、X 形圈、方形圈、三角圈，并注明这些断面都可能发生扭转或螺旋失效。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏。盛航公众号配图是产品图和宣传图，没有螺旋切口形貌，故不采用。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿活塞或活塞杆的径向，从滑动配合面到密封槽底</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（滑动面）</td><td>缸孔或活塞杆表面</td><td>金属</td><td>动态密封表面光洁度：AIR1707C 解读给出 0.25–0.50 μm；盛航对策写滑动面粗糙度 1.6s</td><td>相对 O 形圈往复滑动</td><td>Antpedia 对 AIR1707C 的螺旋失效对策；盛航「扭转」对策</td></tr><tr><td>L2</td><td>O 形圈</td><td>橡胶</td><td>断面为圆；内径与断面宽度之比 ID/W 被 Parker 列为影响因素，具体限值来源未给出</td><td>装在槽内，靠压缩量贴合</td><td>Parker §5.15、§10.1.1.3</td></tr><tr><td>L3（槽底）</td><td>密封槽</td><td>金属</td><td>槽内接触面积大于滑动侧接触面积</td><td>槽壁约束 O 形圈</td><td>Parker Figure 5-16</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Slide[&quot;滑动面：缸孔或杆&quot;] --&gt;|&quot;局部滑动&quot;| Ring[&quot;O形圈&quot;]
+  Ring --&gt;|&quot;另一区段滚动&quot;| Twist[&quot;整圈扭转&quot;]
+  Twist --&gt; Cut[&quot;约45°螺旋切口&quot;]
+  Groove[&quot;密封槽较大接触面积 + 液压压力&quot;] --&gt;|&quot;摩擦把圈按在槽内&quot;| Ring
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>O 形圈</td><td>1</td><td>在往复运动中隔开压力腔</td><td>橡胶</td><td>盛航；Parker</td></tr><tr><td>密封槽</td><td>1</td><td>容纳并约束 O 形圈</td><td>金属</td><td>Parker Figure 5-16</td></tr><tr><td>缸孔或活塞杆</td><td>1</td><td>与 O 形圈形成滑动密封面</td><td>金属</td><td>Parker</td></tr><tr><td>导向或挡圈（对策）</td><td>来源未给出数量</td><td>改善对中、限制挤出；T 形圈自带挡圈，可同时防螺旋失效</td><td>来源未给出</td><td>Parker 表 10-3；Antpedia 案例提到导向环</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>将 O 形圈装入密封槽。盛航把「安装时扭转」列为扭转失效的原因之一，要求安装时涂敷润滑脂并注意不要拧圈。</li><li>Parker 把安装时 O 形圈被夹住或滚转列为螺旋失效的条件之一。</li><li>装入缸孔或套上活塞杆后进入往复行程。正常情况下，O 形圈在行程的绝大部分时间里是滑动而不是滚动（Parker §5.15）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：液压压力从侧面进入槽，作用在 O 形圈靠槽的一侧。Parker Figure 5-16 说明：压力通过 O 形圈在槽内较大面积上产生的保持摩擦力，大于滑动面较小面积上的摩擦力，因此圈倾向于留在槽里滑动，而不是滚动。</li><li><strong>运动关系</strong>：活塞或杆相对密封圈往复。若圆周上一部分卡住、一部分仍在滑动，圈就一边滑一边滚，产生扭转。Parker §10.1.1.3：长行程液压活塞密封上常见，杆密封上较少；密封在直径上某一点「挂住」，同时滑动和滚动，循环后表面形成一系列深螺旋切口，通常约 45°。</li><li><strong>失效位置</strong>：切口在 O 形圈外表面，沿圆周呈螺旋。Parker 还写：真正的螺旋失效是密封被过度扭转但尚未断开，随后再承受较高压力；扭转的密封被压力挤向间隙处的尖角，该处应力升高，裂口可深入断面约一半；取出后圈恢复原状，裂口看起来像绕断面的紧密螺旋。</li><li><strong>失效风险</strong>：偏心、侧向载荷加宽间隙、表面粗糙度不均匀、润滑不足、材料过软、行程速度（通常过慢）、安装扭转。盛航另列运动速度太快、有偏心运动。两家对速度的表述不完全相同，分别照录，不合并成一个限值。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>形貌</td><td>约 45° 深螺旋切口</td><td>Parker §10.1.1.3；Antpedia 表「45度深螺旋切口」</td></tr><tr><td>机理</td><td>部分区段滑动、部分区段滚动，产生扭矩</td><td>Parker；Antpedia</td></tr><tr><td>表面</td><td>Antpedia：改善表面光洁度至 0.25–0.50 μm，并改善润滑。盛航：滑动面粗糙度为 1.6s</td><td>两处原文，单位体系不同，不换算</td></tr><tr><td>硬度与断面</td><td>换更硬的 O 形圈；长行程可用带挡圈的 T 形圈，Parker 写其专门用于防止螺旋失效</td><td>Parker 表 10-3</td></tr><tr><td>对中</td><td>检查缸孔失圆；消除偏心</td><td>Parker；盛航</td></tr><tr><td>案例间隙</td><td>Antpedia 转述的起落架案例：优化配合间隙至 0.05–0.08 mm，采用硬度 90 Shore A 的氟橡胶，增加导向环。该案例是挤压啃伤与螺旋失效复合，不是纯螺旋失效</td><td>Antpedia</td></tr><tr><td>断面形状</td><td>Parker Figure 5-17：O 形圈、X 形圈、方形圈、三角圈在条件具备时都可能扭转失效</td><td>Parker</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点（就这种密封本身）</strong></p>
+<ul><li>圆断面 O 形圈结构简单。Parker 指出，正常往复时它主要滑动，槽内压力产生的摩擦有助于阻止滚动。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>一旦局部卡住，圆断面容易被扭转，螺旋切口会破坏密封线。</li><li>Parker 写明 O 形圈通常要到完全失效才泄漏，螺旋损伤在失效前不一定被发现。</li><li>改用更硬材料或 T 形圈会改变摩擦、沟槽适配和成本，来源未给出定量代价。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>失效件先看切口方向：下游侧啃边、挤出是挤出咬伤；断面两侧压扁是压缩永久变形；绕表面的约 45° 螺旋切口才按螺旋失效查。</li><li>往复密封检查偏心、滑动面粗糙度是否均匀、润滑和安装是否把圈拧过。</li><li>长行程、易偏载时，评估更硬的胶料、导向和抗扭断面，而不是只加大压缩量。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></th><th><a href="../cases/O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效.html">O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效</a></th><th><a href="../cases/X%20形圈（Quad-Ring／星形圈）：四唇断面与抗扭曲槽形.html">X 形圈（Quad-Ring／星形圈）：四唇断面与抗扭曲槽形</a></th></tr></thead><tbody><tr><td>失效或结构</td><td>往复中局部滑、局部滚，螺旋切口</td><td>长期压缩后截面永久变扁</td><td>高压挤入间隙，或安装时被锐边切开</td><td>四唇断面，用于降低扭曲倾向</td></tr><tr><td>运动</td><td>往复动密封</td><td>静态或动态都可能</td><td>动态及压力脉动</td><td>动密封断面</td></tr><tr><td>关系</td><td>本篇只写螺旋扭转</td><td>不重写压缩永久变形</td><td>不重写挤出与切伤</td><td>正面对照：抗扭曲槽形</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></li><li><a href="../cases/O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效.html">O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效</a></li><li><a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a></li><li><a href="../cases/X%20形圈（Quad-Ring／星形圈）：四唇断面与抗扭曲槽形.html">X 形圈（Quad-Ring／星形圈）：四唇断面与抗扭曲槽形</a></li><li><a href="../cases/往复运动%20U%20形圈：唇口朝向压力侧的活塞杆唇形密封.html">往复运动 U 形圈：唇口朝向压力侧的活塞杆唇形密封</a></li><li>分类索引：<a href="../categories/05.html">密封与防护</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://mp.weixin.qq.com/s/A3uR7uIkqCWfxHRQOxeXnA" target="_blank" rel="noopener noreferrer">盛航企业公众号《动密封用O形圈 失效原因与对策》</a>。2026-12-25 打开页面，核对「扭转」现象：O 形圈扭转、变形、发生泄漏；原因包括运动速度太快、偏心运动、滑动面粗糙度不均匀、安装时扭转；对策包括改用唇型密封、消除偏心、注意安装并涂敷润滑脂。页面配图为产品与宣传图，未用作结构图。</li><li>交叉来源：<a href="https://www.antpedia.com/standard/1962966134-10.html" target="_blank" rel="noopener noreferrer">仪器信息网 Antpedia 对 SAE AIR1707C 的解读</a>。打开后核对螺旋失效：长行程活塞密封、动态杆密封；45 度深螺旋切口；滑动与滚动同时发生、偏载卡滞；对策为改善表面光洁度 0.25–0.50 μm 和润滑。该页是对标准的中文解读，不是 SAE 原文。</li><li>交叉来源：<a href="https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf" target="_blank" rel="noopener noreferrer">Parker O-Ring Handbook ORD 5700</a>（大学托管版本）。核对 §5.15 与 §10.1.1.3、表 10-3、Figure 5-16、5-17、10-3。Parker 官网此前无法直接打开，沿用该托管 PDF。</li><li>独立性：盛航、Antpedia/仪器信息网、Parker 为不同机构。盛航文末宣传图含联系电话，未写入本笔记。</li><li>核实日期：2026-12-25。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/05.html">05-密封与防护</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>O形圈</li><li>动密封</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>液压活塞密封</li><li>液压活塞杆密封</li><li>往复运动密封</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>橡胶O形圈（盛航未限定胶种；Parker 提到材料过软会促成螺旋失效）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>模压硫化（来源未给出具体工艺）</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>公众号</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://mp.weixin.qq.com/s/A3uR7uIkqCWfxHRQOxeXnA" target="_blank" rel="noopener noreferrer">https://mp.weixin.qq.com/s/A3uR7uIkqCWfxHRQOxeXnA</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.antpedia.com/standard/1962966134-10.html" target="_blank" rel="noopener noreferrer">https://www.antpedia.com/standard/1962966134-10.html</a></li><li><a class="source-link" href="https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf" target="_blank" rel="noopener noreferrer">https://chem.uiowa.edu/sites/chem.uiowa.edu/files/2024-03/ORD%205700%20Parker_O-Ring_Handbook.pdf</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">O形圈</span><span class="chip">螺旋失效</span><span class="chip">扭曲</span><span class="chip">往复密封</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）.html">O形圈压缩永久变形：截面被压成永久平底后失去密封力（对照密封槽设计五个数）</a></li><li><a href="../cases/O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效.html">O形圈挤出咬伤与安装锐边切伤：高压挤入间隙与装配时被锐边切开是两种失效</a></li><li><a href="../cases/O%20形圈密封槽设计：填充率、压缩率与挤出间隙的五个数.html">O 形圈密封槽设计：填充率、压缩率与挤出间隙的五个数</a></li><li><a href="../cases/X%20形圈（Quad-Ring／星形圈）：四唇断面与抗扭曲槽形.html">X 形圈（Quad-Ring／星形圈）：四唇断面与抗扭曲槽形</a></li><li><a href="../cases/往复运动%20U%20形圈：唇口朝向压力侧的活塞杆唇形密封.html">往复运动 U 形圈：唇口朝向压力侧的活塞杆唇形密封</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>主板 M.2 固态硬盘免工具快锁：旋转式与按压式卡扣固定 SSD 尾端 · 结构设计案例库</title>
+  <meta name="description" content="ASUS M.2 Q-Latch 用留在主板上的旋转卡扣或下压即锁的卡扣压住 M.2 SSD 尾端，替代容易丢失的微型固定螺钉；MSI 等厂商也提供类似的免工具卡扣。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>主板 M.2 固态硬盘免工具快锁：旋转式与按压式卡扣固定 SSD 尾端</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>主板 M.2 固态硬盘免工具快锁：旋转式与按压式卡扣固定 SSD 尾端</h1>
+      <p class="lede">ASUS M.2 Q-Latch 用留在主板上的旋转卡扣或下压即锁的卡扣压住 M.2 SSD 尾端，替代容易丢失的微型固定螺钉；MSI 等厂商也提供类似的免工具卡扣。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b2-asus-m2-qlatch-rotary.jpg" alt="r39-b2-asus-m2-qlatch-rotary.jpg"></figure>
+<p><em>图源：<a href="https://dlcdnets.asus.com/pub/ASUS/mb/13MANUAL/E_MB_Installation_Guide_EM_WEB.pdf" target="_blank" rel="noopener noreferrer">ASUS 安装手册</a>；第48页：700系列旋转式 Q-Latch，先将手柄转向远离插槽，插入 SSD 后顺时针锁定</em></p>
+<figure><img src="../images/r39-b2-asus-m2-qlatch-push.jpg" alt="r39-b2-asus-m2-qlatch-push.jpg"></figure>
+<p><em>图源：<a href="https://dlcdnets.asus.com/pub/ASUS/mb/13MANUAL/E_MB_Installation_Guide_EM_WEB.pdf" target="_blank" rel="noopener noreferrer">ASUS 安装手册</a>；第43页：800系列下压锁定式 Q-Latch；没有散热片时可额外加装螺丝</em></p>
+<blockquote><p>图片版权归原作者或原发布机构所有，仅作个人学习收藏。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从主板上方的散热片向下到主板 PCB；同时沿主板平面从 M.2 插槽指向 SSD 尾端。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最上）</td><td>M.2 散热片与导热垫</td><td>来源未给出</td><td>部分导热垫厚度1.25 mm（手册针对特定替换导热垫）</td><td>部分型号仍用螺丝固定；另一部分使用免工具 Q-Release</td><td>ASUS 手册 1.5节</td></tr><tr><td>L2</td><td>卡扣压持部</td><td>塑料（The Verge 描述初代）</td><td>来源未给出</td><td>旋转至 SSD 尾端上方，或在 SSD 下压时扣住尾端</td><td>ASUS 手册第43、48页；UNIKO</td></tr><tr><td>L3</td><td>M.2 SSD</td><td>来源未给出</td><td>2242、2260、2280、22110 等长度依槽位而定</td><td>一端金手指插入 M.2 连接器，另一端由卡扣固定</td><td>ASUS 手册 1.5节</td></tr><tr><td>L4</td><td>支撑橡胶垫及可选 M.2 背板</td><td>橡胶</td><td>来源未给出</td><td>单面 SSD 按说明加装橡胶垫；双面 SSD 按对应说明处理</td><td>ASUS 手册第42–47页</td></tr><tr><td>L5（最下）</td><td>主板及长度定位孔</td><td>来源未给出</td><td>来源未给出</td><td>按 SSD 长度把 Q-Latch 装到对应螺孔</td><td>ASUS 手册第42–48页</td></tr></tbody></table></div>
+<p>剖面示意（仅表示层次与连接关系，非按比例绘制）：</p>
+<pre class="mermaid">
+flowchart TB
+  L1[&quot;L1（最上） M.2 散热片与导热垫&quot;]
+  L2[&quot;L2 卡扣压持部&quot;]
+  L3[&quot;L3 M.2 SSD&quot;]
+  L4[&quot;L4 支撑橡胶垫及可选 M.2 背板&quot;]
+  L5[&quot;L5（最下） 主板及长度定位孔&quot;]
+  L1 --&gt; L2
+  L2 --&gt; L3
+  L3 --&gt; L4
+  L4 --&gt; L5
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>M.2 连接器</td><td>每个槽位1个</td><td>固定 SSD 前端并提供电气连接</td><td>来源未给出</td><td>ASUS 手册</td></tr><tr><td>旋转式 M.2 Q-Latch</td><td>每个对应槽位1个</td><td>转动手柄，使压持部覆盖 SSD 尾端</td><td>塑料</td><td>ASUS 手册第44–48页；The Verge</td></tr><tr><td>下压式 M.2 Q-Latch</td><td>每个对应槽位1个</td><td>SSD 下压后自动扣住</td><td>来源未给出</td><td>ASUS 手册第33、43页</td></tr><tr><td>M.2 支撑橡胶垫</td><td>按配置选用</td><td>支撑单面 SSD</td><td>橡胶</td><td>ASUS 手册</td></tr><tr><td>可选附加螺丝</td><td>1（部分800系列无散热片槽位）</td><td>装在下压式 Q-Latch 上作为额外固定</td><td>来源未给出</td><td>ASUS 手册第43页</td></tr><tr><td>MSI EZ M.2 Clip II</td><td>按槽位</td><td>MSI 的免工具 SSD 固定件；更换长度位置需用随附拆卸器</td><td>来源未给出</td><td>MSI 博客；MSI 中文 FAQ</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>关闭系统并断开电源（常规维护安全步骤，推断），按主板说明移除 M.2 散热片。</li><li>根据 SSD 长度选择定位孔，安装对应的 Q-Latch。700系列带背板的可移动 Q-Latch，拆下时逆时针旋转手柄，再推向 M.2 插槽取下。</li><li>按单面或双面 SSD 的要求安装或移除支撑橡胶垫，并确认 SSD 下方没有阻挡物。</li><li>旋转式：将手柄转到背向 M.2 插槽的位置，插入 SSD，再顺时针旋转 Q-Latch 将其固定。</li><li>下压式：插入 SSD 后向下压，直到被 Q-Latch 扣住。若该槽位没有 M.2 散热片，按手册可选装附带螺丝。</li><li>撕下导热垫保护膜，装回散热片。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：M.2 连接器的触点会使插入后的 SSD 保持向上翘起的趋势（The Verge 提到传统安装需克服弹簧张力）。下压 SSD 后，尾端卡扣的压持部阻挡 SSD 回弹，载荷经卡扣和定位孔传到主板（推断）。散热片通过导热垫向下压 SSD。</li><li><strong>运动关系</strong>：SSD 前端以连接器为支点，尾端上下摆动；锁定后静止。700系列卡扣绕垂直于主板的轴旋转；800系列下压式卡扣在 SSD 下压时让位并扣合（推断自手册图示）。</li><li><strong>失效风险</strong>：卡扣装错长度位置会导致 SSD 无法压平或尾端得不到支撑（推断）。单双面 SSD 使用错误的橡胶垫会影响贴合，因此手册分别规定。部分散热片仍需螺丝，所以整套更换未必完全免工具。塑料卡扣反复操作后可能磨损或断裂（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>旋转锁定方向</td><td>顺时针旋转锁定；安装前手柄指向远离插槽方向</td><td>ASUS 手册第46、48页</td></tr><tr><td>下压锁定</td><td>800系列：向下压 M.2 模块直到被 Q-Latch 固定</td><td>ASUS 手册第33、43页</td></tr><tr><td>初代操作</td><td>用拇指拨动塑料保持杆即可锁定</td><td>The Verge</td></tr><tr><td>MSI 改长度位置</td><td>用随附拆卸器拆除目标位置底板螺丝，并移动 EZ M.2 Clip II 螺柱</td><td>MSI 中文 FAQ</td></tr><tr><td>卡扣材料牌号、尺寸</td><td>来源未给出</td><td>上述来源</td></tr><tr><td>锁扣保持力、循环寿命</td><td>来源未给出</td><td>上述来源</td></tr><tr><td>被替代微型螺钉的具体规格</td><td>所打开来源仅称其为微小、易丢的螺钉，未给出具体规格</td><td>The Verge；MSI</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>日常拆装 SSD 不必拧动微型螺钉，降低掉螺丝的概率。</li><li>卡扣留在主板上，可用单手或拇指操作。</li><li>部分新型号下压即可锁定，进一步减少一个旋转动作。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>改变 SSD 长度时仍需移动卡扣，某些型号要借助工具。</li><li>免工具固定 SSD 不等于散热片也免工具。</li><li>无散热片的部分槽位，官方仍提供额外螺丝作为补充固定。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>用不可轻易脱离主板的常驻锁扣替代小于手指可操作尺寸的紧固件。</li><li>为不同模块长度设置多个定位孔，同时让锁扣在各孔位保持相同操作方式。</li><li>压持件要覆盖模块尾端缺口周边，并避开元件；锁定和解锁位置应有直观的手柄指向。</li><li>评估免工具程度时，要检查覆盖在目标零件上方的所有层级。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p><a href="../cases/Steam%20Deck%20用户可更换%202230%20SSD：单面规格、屏蔽罩转移与固定螺钉.html">Steam Deck 用户可更换 2230 SSD：单面规格、屏蔽罩转移与固定螺钉</a> 仍用一颗螺钉压住 SSD 尾端，并要求转移 ESD 屏蔽罩；空间受限于掌机内部，规格限定单面 2230。台式主板的 Q-Latch 有较大的操作空间，适合用旋转或下压卡扣，并支持多种长度。高振动或空间极紧凑的设备若改用免工具卡扣，需要另行验证保持力（推断）。</p>
+<p><a href="../cases/PCIe%20x16%20插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌.html">PCIe x16 插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌</a> 锁定的是垂直插入主板的扩展卡，卡扣位于插槽末端；M.2 则是先斜插、再压平，尾端锁扣主要抵抗板卡回弹。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/Steam%20Deck%20用户可更换%202230%20SSD：单面规格、屏蔽罩转移与固定螺钉.html">Steam Deck 用户可更换 2230 SSD：单面规格、屏蔽罩转移与固定螺钉</a></li><li><a href="../cases/PCIe%20x16%20插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌.html">PCIe x16 插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌</a></li><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://dlcdnets.asus.com/pub/ASUS/mb/13MANUAL/E_MB_Installation_Guide_EM_WEB.pdf" target="_blank" rel="noopener noreferrer">Motherboard Installation Guide（E27635，Revised Edition V9）</a>（2026-01，ASUS）</li><li>补充来源：<a href="https://www.theverge.com/2021/2/10/22276815/asus-m2-screw-q-latch-motherboard-z590-b560" target="_blank" rel="noopener noreferrer">Asus is killing off tiny easy-to-lose M.2 screws with this handy Q-Latch</a>（2021-02-11，The Verge）</li><li>补充来源：<a href="https://unikoshardware.com/2024/07/rog-gigabyte-ez-latch-m2-screwless.html" target="_blank" rel="noopener noreferrer">華碩與技嘉共同推動 M.2 SCREWLESS 免工具固定設計？</a>（2024-07-17，UNIKO&#x27;s Hardware）</li><li>补充来源：<a href="https://www.sohu.com/a/458648377_100177511" target="_blank" rel="noopener noreferrer">再也不用担心我的M.2螺丝丢啦！</a>（2021-04-02，搜狐（来源标注华硕之声））</li><li>补充来源：<a href="https://www.msi.com/blog/say-hello-to-msi-ez-diy-features-with-x870e-and-x870-motherboards-for-amd-ryzen-processors" target="_blank" rel="noopener noreferrer">Say Hello to MSI EZ DIY Features with X870E and X870 Motherboards for AMD Ryzen Processors</a>（2024-09-04，MSI）</li><li>补充来源：<a href="https://tw.msi.com/faq/10896" target="_blank" rel="noopener noreferrer">如何將EZ M.2 Clip II移動到其他M.2尺寸位置？</a>（2024-11-22，MSI）</li></ul>
+<ul><li>核实：2027-01-01 打开 ASUS 安装手册、The Verge、UNIKO、搜狐及 MSI 页面。ASUS 手册页码为 PDF 页序。</li><li>搜狐文章来源标注为华硕之声，计为 ASUS 一方信息；其角度表述不够直观，正文锁定方向以 ASUS 手册为准。</li><li>MSI 官方文字确认 EZ M.2 Clip II 可免工具安装，但未详细描述其具体运动，因此本篇以 ASUS 为主。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>模块化设计</li><li>可维修设计</li><li>卡扣</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>ASUS M.2 Q-Latch 主板</li><li>MSI EZ M.2 Clip II 主板</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>塑料（ASUS 旋转卡扣）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://dlcdnets.asus.com/pub/ASUS/mb/13MANUAL/E_MB_Installation_Guide_EM_WEB.pdf" target="_blank" rel="noopener noreferrer">https://dlcdnets.asus.com/pub/ASUS/mb/13MANUAL/E_MB_Installation_Guide_EM_WEB.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.theverge.com/2021/2/10/22276815/asus-m2-screw-q-latch-motherboard-z590-b560" target="_blank" rel="noopener noreferrer">https://www.theverge.com/2021/2/10/22276815/asus-m2-screw-q-latch-motherboard-z590-b560</a></li><li><a class="source-link" href="https://unikoshardware.com/2024/07/rog-gigabyte-ez-latch-m2-screwless.html" target="_blank" rel="noopener noreferrer">https://unikoshardware.com/2024/07/rog-gigabyte-ez-latch-m2-screwless.html</a></li><li><a class="source-link" href="https://www.sohu.com/a/458648377_100177511" target="_blank" rel="noopener noreferrer">https://www.sohu.com/a/458648377_100177511</a></li><li><a class="source-link" href="https://www.msi.com/blog/say-hello-to-msi-ez-diy-features-with-x870e-and-x870-motherboards-for-amd-ryzen-processors" target="_blank" rel="noopener noreferrer">https://www.msi.com/blog/say-hello-to-msi-ez-diy-features-with-x870e-and-x870-motherboards-for-amd-ryzen-processors</a></li><li><a class="source-link" href="https://tw.msi.com/faq/10896" target="_blank" rel="noopener noreferrer">https://tw.msi.com/faq/10896</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（ASUS 官方安装手册与 The Verge、UNIKO 中文报道交叉核实旋转锁止方式；MSI 资料仅用于补充说明同类方案）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">主板</span><span class="chip">M.2</span><span class="chip">SSD</span><span class="chip">免工具</span><span class="chip">卡扣</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/Steam%20Deck%20用户可更换%202230%20SSD：单面规格、屏蔽罩转移与固定螺钉.html">Steam Deck 用户可更换 2230 SSD：单面规格、屏蔽罩转移与固定螺钉</a></li><li><a href="../cases/PCIe%20x16%20插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌.html">PCIe x16 插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌</a></li><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

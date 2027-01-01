@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MNT Reform：统一公制螺钉机身与八节 18650 插装电池组 · 结构设计案例库</title>
+  <meta name="description" content="MNT Reform 以铣削铝合金主框承载各电路板，几乎全机使用 M2 十字螺钉固定，左右两个电池组容纳八节可单颗插拔的 18650 磷酸铁锂电芯。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>MNT Reform：统一公制螺钉机身与八节 18650 插装电池组</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>MNT Reform：统一公制螺钉机身与八节 18650 插装电池组</h1>
+      <p class="lede">MNT Reform 以铣削铝合金主框承载各电路板，几乎全机使用 M2 十字螺钉固定，左右两个电池组容纳八节可单颗插拔的 18650 磷酸铁锂电芯。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b1-mnt-internal.jpg" alt="r39-b1-mnt-internal.jpg"></figure>
+<p><em>图源：<a href="https://www.ifixit.com/Guide/MNT+Reform+Battery+Cells+Replacement/147326" target="_blank" rel="noopener noreferrer">iFixit MNT Reform 电池更换</a>；取下透明底板后，左右两组各四节 18650 电芯</em></p>
+<figure><img src="../images/r39-b1-mnt-cell-removal.jpg" alt="r39-b1-mnt-cell-removal.jpg"></figure>
+<p><em>图源：<a href="https://www.ifixit.com/Guide/MNT+Reform+Battery+Cells+Replacement/147326" target="_blank" rel="noopener noreferrer">iFixit MNT Reform 电池更换</a>；逐颗取出电芯</em></p>
+<figure><img src="../images/r39-b1-mnt-battery-pack.jpg" alt="r39-b1-mnt-battery-pack.jpg"></figure>
+<p><em>图源：<a href="https://mntre.com/documentation/reform-handbook/hardware.html" target="_blank" rel="noopener noreferrer">MNT Reform 操作手册</a>；电池组及其与主板连接的线缆接口示意</em></p>
+<blockquote><p>图片版权归原作者或原厂商所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从键盘顶面到底板</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>键盘框架与键盘</td><td>键盘框架为 6061 铝合金</td><td>来源未给出</td><td>键盘框架先插入前部四个卡舌，再用 6 颗黑色 M2x5 沉头螺钉固定</td><td>MNT 手册</td></tr><tr><td>L2</td><td>主框 Main Box</td><td>6061 铝合金，喷砂阳极氧化</td><td>来源未给出</td><td>所有 PCB 均以螺钉固定于主框</td><td>MNT 手册</td></tr><tr><td>L3</td><td>主板与左右电池组</td><td>电池为磷酸铁锂电芯及电池板</td><td>每组 4 节 18650</td><td>从主框底部螺钉固定；电池组经 Molex PicoLock 线连接主板</td><td>MNT 手册</td></tr><tr><td>L4</td><td>透明底板</td><td>亚克力</td><td>来源未给出</td><td>10 颗 M2x6 十字螺钉</td><td>MNT 手册；iFixit</td></tr></tbody></table></div>
+<p>剖面示意（仅表示层叠关系，非实际比例）：</p>
+<pre class="mermaid">
+flowchart TB
+  L1[&quot;L1 键盘框架与键盘&quot;]
+  L2[&quot;L2 主框 Main Box&quot;]
+  L3[&quot;L3 主板与左右电池组&quot;]
+  L4[&quot;L4 透明底板&quot;]
+  L1 --&gt; L2 --&gt; L3 --&gt; L4
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>主框</td><td>1</td><td>承载主板、键盘、电池组和铰链下半部</td><td>6061 铝合金</td><td>MNT 手册</td></tr><tr><td>电池组</td><td>2</td><td>每组容纳 4 节电芯</td><td>电池板及电池夹，具体材料来源未给出</td><td>MNT 手册</td></tr><tr><td>电芯</td><td>8</td><td>八节串联供电</td><td>18650 磷酸铁锂，标称 3.2 V</td><td>MNT 手册；iFixit</td></tr><tr><td>电池组固定螺钉</td><td>每组 4 颗 M2x4 盘头螺钉</td><td>固定电池组</td><td>来源未给出</td><td>MNT 手册</td></tr><tr><td>底板</td><td>1</td><td>封闭底部并可观察内部</td><td>透明亚克力</td><td>MNT 手册</td></tr><tr><td>接口盖</td><td>2</td><td>覆盖主框侧面开口，可更换以适配不同接口</td><td>新版为粉末涂装钢</td><td>MNT 手册</td></tr><tr><td>合盖磁铁</td><td>主框前缘 4 块条形磁铁及其对应磁铁</td><td>保持笔记本闭合</td><td>钕磁铁</td><td>MNT 手册</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>电池相关步骤按 iFixit 拆解顺序反推，其余依据 MNT 手册。内部操作前必须先取出全部电芯。</p>
+<ol><li>将主板从主框底部装入，用 4 颗 M2x4 盘头螺钉固定。</li><li>每组电池板用 4 颗 M2x4 盘头螺钉固定到主框，并通过 Molex PicoLock 线连接主板。</li><li>从顶部安装键盘：键盘框架前部四个卡舌先插入主框，再拧紧 6 颗 M2x5 螺钉。</li><li>按电池板丝印的正负极逐颗插入八节磷酸铁锂电芯。</li><li>确认没有线缆被压住后装上底板，拧紧 10 颗 M2x6 螺钉，不要过度拧紧。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：主框承受键盘、屏幕铰链和内部电路板的载荷；各模块通过螺钉把载荷传入主框。电芯由电池夹保持并实现电气接触（推断自电池夹结构）。</li><li><strong>运动关系</strong>：电芯逐颗插入或拔出；底板沿法向取下。键盘框架先以卡舌定位再落下固定。屏幕通过铰链开合，闭合时由磁铁保持。</li><li><strong>失效风险</strong>：电芯反接会损坏设备；用金属工具短接电池夹、机壳或相邻针脚会产生火花并烧毁走线；过度拧紧会损坏螺钉，Ars Technica 的评测机就有一颗键盘托架螺钉因过紧而断裂；早期亚克力或塑料接口盖较脆弱，新版已改为钢制。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>螺钉统一</td><td>除铰链上半部使用 M4x5 外，全机使用 M2 十字螺钉</td><td>MNT 手册</td></tr><tr><td>底板</td><td>10 颗 M2x6；iFixit 指南记为银色十字螺钉，手册记为沉头螺钉</td><td>MNT 手册；iFixit</td></tr><tr><td>电芯</td><td>8 × 18650 LiFePO4，3.2 V；单节充满 3.6 V 时总电压最高 28.8 V</td><td>MNT 手册</td></tr><tr><td>电池连接</td><td>左右两个相同电池组；八节串联</td><td>MNT 手册</td></tr><tr><td>连接方式</td><td>机身与模块主要通过螺钉和插接线缆装配；所查手册与拆解步骤未描述粘接固定</td><td>MNT 手册；iFixit</td></tr><tr><td>整机尺寸与重量</td><td>Ars Technica 评测的早期机型为 4.2 磅、厚 1.57 英寸</td><td>Ars Technica</td></tr><tr><td>电池保护</td><td>2022 年起配备受保护的电池板</td><td>MNT 手册</td></tr><tr><td>螺钉扭矩、电池夹接触力、壁厚</td><td>来源未给出</td><td>上述来源</td></tr><tr><td>壁厚、配合间隙及具体受力值</td><td>来源未给出（本文已列明的参数除外）</td><td>上述来源</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>统一的公制螺钉降低工具种类要求，便于反复拆装。</li><li>单颗电芯可独立更换，不必更换整个电池包。</li><li>设计资料公开，接口盖等部件可按需求更换。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>机身较厚重。</li><li>打开底板即可接触串联电池的裸露夹片，维修时有短路风险。</li><li>透明亚克力底板容易刮花和留下指纹。</li><li>早期版本长时间不接电源时，系统控制器会耗尽电池。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>在产品设计初期规定紧固件标准，尽量统一螺纹和驱动槽型。</li><li>以单一主框作为所有模块的安装基准，并区分顶面与底面的装配方向。</li><li>圆柱电芯座应清楚标注极性，并在可触及区域增加防短路保护（推断）。</li><li>对外露且易受力的薄片部件，优先选择耐冲击材料；本机接口盖由早期材料改为钢制可作参考。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p>与 <a href="../cases/Framework%20Laptop%2013%20主板整板更换：升级%20CPU%20即换带预装散热片的主板模块.html">Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块</a> 相比，Framework 以预装散热片的整块主板作为升级单元，成品更接近常规轻薄本；MNT Reform 进一步公开硬件设计，并把电池拆到单颗电芯，代价是厚度和重量。与 <a href="../cases/Framework%20Desktop%20免工具面板与标准件模块化.html">Framework Desktop 免工具面板与标准件模块化</a> 相比，Framework Desktop 用卡扣和手拧螺钉实现快速打开，MNT Reform 每次都要拧下 10 颗底板螺钉，但全机紧固件更统一。MNT 方案适合教学、开发和强调完全可修改的设备。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/Framework%20Laptop%2013%20主板整板更换：升级%20CPU%20即换带预装散热片的主板模块.html">Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块</a></li><li><a href="../cases/Framework%20Desktop%20免工具面板与标准件模块化.html">Framework Desktop 免工具面板与标准件模块化</a></li><li><a href="../cases/ThinkPad%20T480%20整张键盘作为可选服务%20CRU：两颗螺丝滑出后拔排线.html">ThinkPad T480 整张键盘作为可选服务 CRU：两颗螺丝滑出后拔排线</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://mntre.com/documentation/reform-handbook/hardware.html" target="_blank" rel="noopener noreferrer">Hardware — MNT Reform Operator Handbook, 4th Edition</a>（页面标注 2020–2026，MNT Research）</li><li>补充来源：<a href="https://shop.mntre.com/products/mnt-reform" target="_blank" rel="noopener noreferrer">MNT Reform Laptop</a>（日期未显示，MNT Research 商店）</li><li>补充来源：<a href="https://www.ifixit.com/Guide/MNT+Reform+Battery+Cells+Replacement/147326" target="_blank" rel="noopener noreferrer">MNT Reform Battery Cells Replacement</a>（创建于 2022-01-16，iFixit（社区贡献指南，作者 Neelfyn））</li><li>补充来源：<a href="https://arstechnica.com/gadgets/2022/01/review-mnt-reform-laptop-has-fully-open-hardware-and-software-for-better-or-worse/" target="_blank" rel="noopener noreferrer">Review: MNT Reform laptop has fully open hardware and software—for better or worse</a>（2022-01-31，Ars Technica）</li><li>补充来源：<a href="https://zh.ifixit.com/Device/MNT_Reform" target="_blank" rel="noopener noreferrer">MNT Reform 笔记本电脑维修帮助</a>（日期未显示，iFixit 中文）</li><li>核实：2027-01-01 实际打开上述页面核对结构、拆装步骤与配图。iFixit 上的 MNT 电池指南作者为 Neelfyn，不作为独立于 MNT 的核验机构；独立来源为 Ars Technica。不同年份版本的接口盖和电池板有所变化，已分别注明。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>模块化设计</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>开源笔记本电脑（MNT Reform）</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>6061 铝合金（喷砂阳极氧化）</li><li>透明亚克力（底板）</li><li>粉末涂装钢（新版接口盖）</li><li>磷酸铁锂（电池）</li><li>钕磁铁</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>CNC 铣削</li><li>喷砂</li><li>阳极氧化</li><li>螺钉装配</li><li>电池夹插装</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://mntre.com/documentation/reform-handbook/hardware.html" target="_blank" rel="noopener noreferrer">https://mntre.com/documentation/reform-handbook/hardware.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://shop.mntre.com/products/mnt-reform" target="_blank" rel="noopener noreferrer">https://shop.mntre.com/products/mnt-reform</a></li><li><a class="source-link" href="https://www.ifixit.com/Guide/MNT+Reform+Battery+Cells+Replacement/147326" target="_blank" rel="noopener noreferrer">https://www.ifixit.com/Guide/MNT+Reform+Battery+Cells+Replacement/147326</a></li><li><a class="source-link" href="https://arstechnica.com/gadgets/2022/01/review-mnt-reform-laptop-has-fully-open-hardware-and-software-for-better-or-worse/" target="_blank" rel="noopener noreferrer">https://arstechnica.com/gadgets/2022/01/review-mnt-reform-laptop-has-fully-open-hardware-and-software-for-better-or-worse/</a></li><li><a class="source-link" href="https://zh.ifixit.com/Device/MNT_Reform" target="_blank" rel="noopener noreferrer">https://zh.ifixit.com/Device/MNT_Reform</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（MNT 官方手册与商店核实机身材料、螺钉和电池组；Ars Technica 独立评测核实拆装体验与电池布局；iFixit 指南补充电池拆卸步骤）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">MNT Reform</span><span class="chip">开源硬件</span><span class="chip">模块化</span><span class="chip">18650</span><span class="chip">公制螺钉</span><span class="chip">笔记本</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/Framework%20Laptop%2013%20主板整板更换：升级%20CPU%20即换带预装散热片的主板模块.html">Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块</a></li><li><a href="../cases/Framework%20Desktop%20免工具面板与标准件模块化.html">Framework Desktop 免工具面板与标准件模块化</a></li><li><a href="../cases/ThinkPad%20T480%20整张键盘作为可选服务%20CRU：两颗螺丝滑出后拔排线.html">ThinkPad T480 整张键盘作为可选服务 CRU：两颗螺丝滑出后拔排线</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

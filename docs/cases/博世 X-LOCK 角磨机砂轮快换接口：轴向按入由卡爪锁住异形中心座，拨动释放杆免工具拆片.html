@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>博世 X-LOCK 角磨机砂轮快换接口：轴向按入由卡爪锁住异形中心座，拨动释放杆免工具拆片 · 结构设计案例库</title>
+  <meta name="description" content="博世 X-LOCK 让角磨机附件轴向压入机头，由内置卡爪扣住异形中心座并传扭，拆卸时拨动释放杆，省去法兰螺母和扳手。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>博世 X-LOCK 角磨机砂轮快换接口：轴向按入由卡爪锁住异形中心座，拨动释放杆免工具拆片</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>博世 X-LOCK 角磨机砂轮快换接口：轴向按入由卡爪锁住异形中心座，拨动释放杆免工具拆片</h1>
+      <p class="lede">博世 X-LOCK 让角磨机附件轴向压入机头，由内置卡爪扣住异形中心座并传扭，拆卸时拨动释放杆，省去法兰螺母和扳手。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r38-xlock-grinder-1.png" alt="r38-xlock-grinder-1.png"></figure>
+<p><em>图源：<a href="https://www.bosch-pt.com.cn/cn/zh/knowledge-innovation/x-lock/" target="_blank" rel="noopener noreferrer">博世专业：X-LOCK 角磨机快换系统</a>；博世 GWX 角磨机端面动画截图：可见主轴及机头接口。</em></p>
+<figure><img src="../images/r38-xlock-grinder-2.png" alt="r38-xlock-grinder-2.png"></figure>
+<p><em>图源：<a href="https://www.zhonghuantools.com/zh/insights/bosch-x-lock-125-mm-diamond-cutting-discs" target="_blank" rel="noopener noreferrer">中环工具：博世 X-LOCK 快换与 125 mm 混凝土金刚石切割片</a>；X-LOCK 金刚石切割片，中心为带异形轮廓的锁合座。</em></p>
+<h2>结构原理</h2>
+<p>X-LOCK 把锁紧件集成在角磨机主轴端。附件中心座对准接口后轴向压入，弹簧加载的卡爪扣住中心座，并以咔哒声提示。拆卸时操作机头上的释放杆，使卡爪退出。博世说明接口外形似字母 X，并采用防错编码避免定向附件装错。</p>
+<h3>堆叠方案</h3>
+<p>由工具侧向外侧附件方向：</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>角磨机主轴与 X 形接口</td><td>未注明</td><td>来源未给出</td><td>集成于角磨机机头</td><td>主来源</td></tr><tr><td>L2</td><td>内置锁爪</td><td>未注明</td><td>来源未给出</td><td>弹簧作用扣住附件；释放杆使其退出</td><td>补充来源 1；补充来源 2</td></tr><tr><td>L3</td><td>附件异形中心座</td><td>未注明</td><td>目录孔径字段示例 22.23 mm</td><td>压入后与锁爪啮合</td><td>补充来源 1</td></tr><tr><td>L4</td><td>切割片或砂轮片本体</td><td>示例金刚石片：钢基体，刀头激光焊接</td><td>115 mm 和 125 mm 直径</td><td>与中心座组成附件</td><td>主来源；补充来源 1</td></tr></tbody></table></div>
+<p>剖面/原理示意（实线表示相邻关系，虚线表示操作或锁定关系）：</p>
+<pre class="mermaid">
+flowchart LR
+  L1[&quot;L1 角磨机主轴与 X 形接口&quot;]
+  L2[&quot;L2 内置锁爪&quot;]
+  L3[&quot;L3 附件异形中心座&quot;]
+  L4[&quot;L4 切割片或砂轮片本体&quot;]
+  L1 --- L2
+  L2 --- L3
+  L3 --- L4
+  R[&quot;释放杆&quot;] -.-&gt;|&quot;拨动后退出&quot;| L2
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>X 形主轴接口</td><td>1</td><td>定位并驱动附件</td><td>未注明</td><td>主来源；补充来源 2</td></tr><tr><td>锁爪</td><td>2 枚（中环工具所述）</td><td>扣住附件中心座</td><td>未注明</td><td>补充来源 1</td></tr><tr><td>释放杆</td><td>1</td><td>使锁爪退出以拆下附件</td><td>未注明</td><td>补充来源 1；补充来源 2</td></tr><tr><td>X-LOCK 附件</td><td>每次 1 片（推断）</td><td>执行切割或打磨</td><td>随附件而定；金刚石片示例为钢基体</td><td>主来源；补充来源 1</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>更换前停止工具并切断电源或取下电池（推断，遵循一般电动工具维护要求）。</li><li>选择兼容的 X-LOCK 附件，确认定向附件的安装方向。</li><li>将附件中心座对准机头 X 形接口，轴向按入，直到听到咔哒声。</li><li>按机器说明检查中心座的就位状态。</li><li>拆卸时拨动机头释放杆，锁爪打开后取下附件。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：旋转扭矩由主轴经 X 形接口传至附件中心座及片体；附件向外脱出的力由锁爪传到主轴（传力路径中的方向关系为推断）。</li><li><strong>运动关系</strong>：附件沿主轴方向压入和取下；锁爪在锁定位置与释放位置之间运动。正常工作时附件随主轴旋转。</li><li><strong>失效风险</strong>：普通圆孔片缺少锁爪啮合结构，不能装入 X-LOCK 机头；若未压到底，锁爪可能未可靠啮合（推断）。博世说明其机械结构可防止使用中松脱，并称经过砂尘测试。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>安装反馈</td><td>听到咔哒声表示附件已安装</td><td>主来源</td></tr><tr><td>锁爪数量</td><td>2 枚</td><td>补充来源 1</td></tr><tr><td>支持砂轮直径</td><td>115 mm、125 mm</td><td>主来源 FAQ</td></tr><tr><td>更换速度</td><td>博世称比常规方案快五倍</td><td>主来源</td></tr><tr><td>兼容性</td><td>几乎所有 X-LOCK 附件可用于常规角磨机，螺纹连接型附件除外；旧常规附件不能装到 X-LOCK 机头</td><td>主来源 FAQ</td></tr><tr><td>防错</td><td>附件采用防错编码，避免定向附件装错</td><td>主来源</td></tr><tr><td>锁爪行程与弹簧力</td><td>来源未给出</td><td>各来源均未给出</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>更换附件无需法兰盘、螺母和扳手，减少易丢失的散件。</li><li>机头无螺母凸出，便于平面打磨。</li><li>防错编码降低定向附件装反的风险。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>必须使用带 X-LOCK 中心座的附件，旧附件不能反向兼容。</li><li>博世不提供 X-LOCK 转 M14 适配器，也不能把 GWS 改装成 GWX。</li><li>博世页面承认 X-LOCK 工具和附件价格略高。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把固定散件集成进主机，可减少维护时丢失螺母的问题。</li><li>轴向快换接口应同时设计传扭轮廓、轴向锁止和防错特征。</li><li>用声音反馈和可视就位检查双重确认安装完成。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照 <a href="../cases/Sony%20E%20卡口：三爪、18%20mm%20法兰距与锁销磨损.html">Sony E 卡口：三爪、18 mm 法兰距与锁销磨损</a>：Sony E 卡口靠三爪插入后旋转，再由弹簧锁销止转；X-LOCK 直接轴向压入即可锁定，动作更短，但需要主轴内置可退回的锁爪和专用附件。</li><li>对照 <a href="../cases/博世%20FlexiClick%20机头快换：插入夹持座后转动锁环至咔哒，轴向拉出约%205%20mm%20转到%2016%20个位置.html">博世 FlexiClick 机头快换：插入夹持座后转动锁环至咔哒，轴向拉出约 5 mm 转到 16 个位置</a>：博世 FlexiClick 更换的是整个机头，插入后转动锁环锁定；X-LOCK 直接锁住砂轮片中心，省去外部锁螺母，接口更专用。</li><li>对照 <a href="../cases/E3D%20Revo%20快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换.html">E3D Revo 快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换</a>：E3D Revo 喷嘴仍通过螺纹徒手拧换；X-LOCK 完全取消螺纹紧固，换片更快，代价是附件和主机必须采用同一专用接口。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/Sony%20E%20卡口：三爪、18%20mm%20法兰距与锁销磨损.html">Sony E 卡口：三爪、18 mm 法兰距与锁销磨损</a></li><li><a href="../cases/博世%20FlexiClick%20机头快换：插入夹持座后转动锁环至咔哒，轴向拉出约%205%20mm%20转到%2016%20个位置.html">博世 FlexiClick 机头快换：插入夹持座后转动锁环至咔哒，轴向拉出约 5 mm 转到 16 个位置</a></li><li><a href="../cases/E3D%20Revo%20快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换.html">E3D Revo 快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换</a></li><li><a href="../cases/镜头盖捏合卡扣：盖内弹簧把两侧插块向外顶入镜头内环槽，手指把插块推向中心后即可取下.html">镜头盖捏合卡扣：盖内弹簧把两侧插块向外顶入镜头内环槽，手指把插块推向中心后即可取下</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.bosch-pt.com.cn/cn/zh/knowledge-innovation/x-lock/" target="_blank" rel="noopener noreferrer">博世专业：X-LOCK 角磨机快换系统</a>（博世专业中国）</li><li>补充来源：<a href="https://www.zhonghuantools.com/zh/insights/bosch-x-lock-125-mm-diamond-cutting-discs" target="_blank" rel="noopener noreferrer">中环工具：博世 X-LOCK 快换与 125 mm 混凝土金刚石切割片</a>（中环工具）</li><li>补充来源：<a href="https://engineerfix.com/how-the-bosch-x-lock-grinder-system-works/" target="_blank" rel="noopener noreferrer">Engineer Fix：How the Bosch X-LOCK Grinder System Works</a>（Engineer Fix）</li><li>核实：2027-01-01 打开主来源，核对了X 形接口、卡爪夹紧、咔哒提示、防错编码、兼容性和适用砂轮尺寸</li><li>核实：2027-01-01 打开补充来源1，核对了两枚锁爪、释放杆、异形中心座及与普通法兰螺母式角磨机的兼容差异</li><li>核实：2027-01-01 打开补充来源2，核对了弹簧加载卡爪、压入安装以及拨动释放件使卡爪退回收缩的过程</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>用户可拆维护模块</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>博世 GWX 角磨机</li><li>X-LOCK 切割片、砂轮片及钢丝刷</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.bosch-pt.com.cn/cn/zh/knowledge-innovation/x-lock/" target="_blank" rel="noopener noreferrer">https://www.bosch-pt.com.cn/cn/zh/knowledge-innovation/x-lock/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.zhonghuantools.com/zh/insights/bosch-x-lock-125-mm-diamond-cutting-discs" target="_blank" rel="noopener noreferrer">https://www.zhonghuantools.com/zh/insights/bosch-x-lock-125-mm-diamond-cutting-discs</a></li><li><a class="source-link" href="https://engineerfix.com/how-the-bosch-x-lock-grinder-system-works/" target="_blank" rel="noopener noreferrer">https://engineerfix.com/how-the-bosch-x-lock-grinder-system-works/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">角磨机</span><span class="chip">快换</span><span class="chip">卡爪</span><span class="chip">防呆</span><span class="chip">免工具</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/Sony%20E%20卡口：三爪、18%20mm%20法兰距与锁销磨损.html">Sony E 卡口：三爪、18 mm 法兰距与锁销磨损</a></li><li><a href="../cases/博世%20FlexiClick%20机头快换：插入夹持座后转动锁环至咔哒，轴向拉出约%205%20mm%20转到%2016%20个位置.html">博世 FlexiClick 机头快换：插入夹持座后转动锁环至咔哒，轴向拉出约 5 mm 转到 16 个位置</a></li><li><a href="../cases/E3D%20Revo%20快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换.html">E3D Revo 快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换</a></li><li><a href="../cases/镜头盖捏合卡扣：盖内弹簧把两侧插块向外顶入镜头内环槽，手指把插块推向中心后即可取下.html">镜头盖捏合卡扣：盖内弹簧把两侧插块向外顶入镜头内环槽，手指把插块推向中心后即可取下</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

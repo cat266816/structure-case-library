@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>注塑短射：流动末端、深肋和薄壁先缺料，浇口宜从厚处走向薄处并核对流动长厚比 · 结构设计案例库</title>
+  <meta name="description" content="短射是熔体在填满型腔前就冻结或被困气挡住，成品在流动末端、深肋底部或薄壁处缺肉；结构上要避免从薄处进浇、控制流动长厚比，并给末端留出排气。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>注塑短射：流动末端、深肋和薄壁先缺料，浇口宜从厚处走向薄处并核对流动长厚比</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>注塑短射：流动末端、深肋和薄壁先缺料，浇口宜从厚处走向薄处并核对流动长厚比</h1>
+      <p class="lede">短射是熔体在填满型腔前就冻结或被困气挡住，成品在流动末端、深肋底部或薄壁处缺肉；结构上要避免从薄处进浇、控制流动长厚比，并给末端留出排气。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/short-shot-incomplete-housing.webp" alt="short-shot-incomplete-housing.webp"></figure>
+<p><em>图源：RapidDirect 短射说明页配图（研究阶段打开的补充图）。前景壳体侧壁与口沿缺料，轮廓不完整；后景为相对完整的壳体。</em></p>
+<figure><img src="../images/short-shot-mold-diagram.webp" alt="short-shot-mold-diagram.webp"></figure>
+<p><em>图源：ProleanTech《Common Injection Molding Short Shot Defects &amp; Prevention》。剖面示意熔体尚未到达型腔末端，零件末端标为 SHORT SHOT / INCOMPLETE PART。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从浇口进入型腔，沿流动方向到最后充填的末端</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件 / 部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（进浇）</td><td>浇口与流道</td><td>模具钢，来源未给出牌号</td><td>浇口横截面积过小会被列为填充不足原因</td><td>模具结构</td><td>台中精机工作室短射对策第三步；东丽填充不足对策</td></tr><tr><td>L2</td><td>厚壁主流区</td><td>热塑性塑料</td><td>一般塑胶件基础肉厚建议 1.5–3.0 mm，并尽量均匀渐变</td><td>与零件一体</td><td>台中精机工作室第四步</td></tr><tr><td>L3</td><td>薄壁、深肋、流动末端</td><td>与本体相同</td><td>截面约 1 mm 以下且 L/T 超过 150 时进入典型薄壁射出</td><td>一体成型</td><td>台中精机工作室第四步</td></tr><tr><td>L4（末端）</td><td>分型面排气、深肋底部</td><td>模具</td><td>排气深度见设计要点</td><td>模具排气</td><td>台中精机工作室第二步</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Gate[&quot;浇口：宜从厚处进浇&quot;] --&gt; Thick[&quot;厚壁区先被填满&quot;]
+  Thick --&gt; Thin[&quot;薄壁或深肋：阻力大、前沿易冻结&quot;]
+  Thin --&gt; End[&quot;流动末端缺料&quot;]
+  Air[&quot;末端或汇流处困气&quot;] --&gt;|&quot;反向阻力&quot;| End
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>注塑件本体</td><td>1</td><td>形成外壳、肋、卡扣等轮廓</td><td>热塑性塑料</td><td>台中精机工作室；嘉鸿七大缺陷</td></tr><tr><td>浇口与流道</td><td>1 套</td><td>把熔体送入型腔，决定压损和冻结时间</td><td>模具</td><td>台中精机工作室第三步</td></tr><tr><td>排气槽或排气镶件</td><td>来源未给出数量</td><td>让末端空气排出，避免气阻造成缺料</td><td>模具</td><td>台中精机工作室第二步</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>合模后熔体经流道、浇口进入型腔。熔体倾向先走阻力小的厚区，再回头填狭窄薄壁，来源称为迟滞效应。</li><li>充填到约 95%–98% 后切换保压。若根本填不满，就进不了保压，末端留下缺料。</li><li>成型后的短射件若卡扣或定位柱缺角，组装时无法定位或扣合失效（嘉鸿）。</li></ol>
+<blockquote><p>上列为成型过程，不是整机装配顺序。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：注射压力推动熔体克服流道、浇口和薄壁阻力。压力上限过低会限压，速度骤降。困气在流动末端、深肋底部或两股料流汇合处形成反向阻力。</li><li><strong>运动关系</strong>：成型过程中无零件相对运动；缺料发生在熔体前沿停止推进的位置。</li><li><strong>失效风险</strong>：末端轮廓残缺。嘉鸿指出短射会使卡扣、定位柱缺角，组装时找不到定位或扣合失效。锁模力过大可能压实分型面、封闭排气缝隙，造成困气缺料（鸿仁缺料排查，作为旁证，不单列为本篇主来源）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>缺料位置</td><td>流动最末端、深肋底部或两股料流汇合处，有时伴随微焦痕</td><td>台中精机工作室第二步</td></tr><tr><td>浇口位置</td><td>若从肉薄处进浇，高压阻消耗射压，后段难填实；应由肉厚处往肉薄处充填，让末端汇交于容易排气的位置</td><td>台中精机工作室第三步</td></tr><tr><td>浇口截面</td><td>小针点进浇压损远大于侧进浇或扇形进浇；浇口过窄会提早冻结</td><td>台中精机工作室第三步；东丽：浇口横截面积过小、成型品薄会导致填充不足</td></tr><tr><td>基础壁厚</td><td>一般塑胶件建议基础肉厚 1.5–3.0 mm，厚薄落差不宜过大</td><td>台中精机工作室第四步</td></tr><tr><td>流动长厚比</td><td>L/T = 最大流动长度 ÷ 截面平均壁厚；截面约 1 mm 以下且 L/T 超过 150 时，常规流道几乎必然面临短射风险</td><td>台中精机工作室第四步</td></tr><tr><td>排气深度</td><td>高流动低黏度材料如 PA、PP、PE 约 0.015–0.02 mm；ABS、PC、PMMA 约 0.03–0.05 mm；初次开模可从 0.02–0.03 mm 起，确认不足再精修</td><td>台中精机工作室第二步</td></tr><tr><td>困气验证</td><td>以 5 吨为级距逐步微降锁模力；若短射明显改善，说明排气槽数量或深度不足。降过头会出现溢料</td><td>台中精机工作室第二步</td></tr><tr><td>东丽的结构对策</td><td>加大浇口横截面积、增加成型品厚度，或为加强流动在模具侧加入加强筋</td><td>东丽 AMILAN「填充不足」</td></tr><tr><td>组装影响</td><td>卡扣、定位柱缺角，组装时找不到定位或扣合失效</td><td>嘉鸿七大缺陷表</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>把短射从“再加压力”改成可检查的结构问题：浇口方向、壁厚、L/T 和末端排气</li><li>降锁模力试验能区分困气缺料与其他缺料，避免盲目修模</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>提高模温、加快充填或加厚壁，会拉长周期或增加重量</li><li>排气开太深会转成飞边</li><li>结构被锁定的极薄件，来源提到高速机、真空排气或急冷急热模温，属于工艺补救，不能替代壁厚与浇口评审</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>评审浇口时先看它是否从薄壁进浇，以及末端是否落在能排气的位置</li><li>薄壁长流程件先算 L/T，不要等试模缺料再改肉厚</li><li>卡扣、定位柱若在流动末端，短射会直接变成装配失效，验收不能只看外观</li><li>与困气烧焦区分：烧焦是末端空气被压缩过热；短射是前沿停住、轮廓没填满。两者都可能出现在末端，但表现不同</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/薄壁电子外壳：壁厚区间与流长比%20L-t.html">薄壁电子外壳：壁厚区间与流长比 L-t</a></th><th><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></th></tr></thead><tbody><tr><td>对象</td><td>未填满的缺料失效</td><td>薄壁外壳的壁厚与流长比设计</td><td>末端困气被压缩后烧焦</td></tr><tr><td>失效点</td><td>流动末端、深肋、薄壁缺肉</td><td>以可成型壁厚和流长比为主</td><td>深肋或角落焦黄、黑点</td></tr><tr><td>关系</td><td>本篇写短射的位置、迟滞和结构对策</td><td>正面设计背景，不重写壁厚教材</td><td>同在末端排气，但缺陷是烧焦不是缺料</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/薄壁电子外壳：壁厚区间与流长比%20L-t.html">薄壁电子外壳：壁厚区间与流长比 L-t</a></li><li><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></li><li><a href="../cases/注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响.html">注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响</a></li><li><a href="../cases/注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度.html">注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.taichungbro.com/2023/10/28/mold-shortshot/" target="_blank" rel="noopener noreferrer">射出成型短射怎麼解決？參數調整、排氣深度與模具設計對策表</a>（台中精机工作室 / Taichungbro，2023-10-28）。2026-12-25 打开页面，核对短射定义、迟滞效应、厚处往薄处充填、排气深度、5 吨级距降锁模力试验、基础肉厚 1.5–3.0 mm，以及截面约 1 mm 以下且 L/T 超过 150 的薄壁风险。</li><li>第二独立机构：<a href="https://jiahon.com.tw/zh-cn/injection-molding-defects-sink-mark-flash-silver-streak-short-shot/" target="_blank" rel="noopener noreferrer">塑料注塑件七大缺陷判别与IQC验收</a>（嘉鸿）。2026-12-25 打开，核对短射为料没填满、薄肉区或肋条顶端没填满，以及卡扣、定位柱缺角导致组装定位或扣合失效。</li><li>第三独立机构：<a href="https://www.plastics.toray/zh/technical/amilan/tec_014.html" target="_blank" rel="noopener noreferrer">成行不良及其对策</a>（东丽 AMILAN）。2026-12-25 打开，核对填充不足指模具内未被充满，对策包括加大浇口横截面积、增加成型品厚度、为加强流动加入加强筋。</li><li>配图：RapidDirect 短射壳体照片与 ProleanTech 短射剖面示意图，均在本轮研究中打开并确认能显示缺料或短射示意，不是 logo。</li><li>未采用：华嵘短射页正文依赖脚本，可提取内容不足，不作为依据。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>注塑成型缺陷</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>注塑外壳</li><li>薄壁电子壳体</li><li>带深肋与卡扣的结构件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>热塑性塑料（来源举例含 PA、PP、PE、ABS、PC、PMMA）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>注塑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.taichungbro.com/2023/10/28/mold-shortshot/" target="_blank" rel="noopener noreferrer">https://www.taichungbro.com/2023/10/28/mold-shortshot/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://jiahon.com.tw/zh-cn/injection-molding-defects-sink-mark-flash-silver-streak-short-shot/" target="_blank" rel="noopener noreferrer">https://jiahon.com.tw/zh-cn/injection-molding-defects-sink-mark-flash-silver-streak-short-shot/</a></li><li><a class="source-link" href="https://www.plastics.toray/zh/technical/amilan/tec_014.html" target="_blank" rel="noopener noreferrer">https://www.plastics.toray/zh/technical/amilan/tec_014.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">短射</span><span class="chip">缺料</span><span class="chip">流动长厚比</span><span class="chip">排气</span><span class="chip">浇口</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/薄壁电子外壳：壁厚区间与流长比%20L-t.html">薄壁电子外壳：壁厚区间与流长比 L-t</a></li><li><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></li><li><a href="../cases/注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响.html">注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响</a></li><li><a href="../cases/注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度.html">注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

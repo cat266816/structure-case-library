@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AMD AM4 针脚式处理器零插拔力插座：抬起杠杆松开触点，垂直放入带针 CPU 后压下杠杆统一夹紧 · 结构设计案例库</title>
+  <meta name="description" content="AMD AM4 主板用侧置杠杆控制插座内的弹性触点，使带有大量针脚的处理器能垂直轻放，再由一次压杆动作同时夹紧全部针脚，方便更换处理器。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>AMD AM4 针脚式处理器零插拔力插座：抬起杠杆松开触点，垂直放入带针 CPU 后压下杠杆统一夹紧</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>AMD AM4 针脚式处理器零插拔力插座：抬起杠杆松开触点，垂直放入带针 CPU 后压下杠杆统一夹紧</h1>
+      <p class="lede">AMD AM4 主板用侧置杠杆控制插座内的弹性触点，使带有大量针脚的处理器能垂直轻放，再由一次压杆动作同时夹紧全部针脚，方便更换处理器。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r38-pga-zif-socket-1.png" alt="r38-pga-zif-socket-1.png"></figure>
+<p><em>图源：<a href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">华硕 ROG：如何在主板上安装CPU?</a>；华硕 AM4 图示：将插槽侧边杠杆抬起至与脚座呈 90°。</em></p>
+<figure><img src="../images/r38-pga-zif-socket-2.png" alt="r38-pga-zif-socket-2.png"></figure>
+<p><em>图源：<a href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">华硕 ROG：如何在主板上安装CPU?</a>；华硕 AM4 图示：处理器三角标志与插座对应标记对齐后垂直放入。</em></p>
+<h2>结构原理</h2>
+<p>普通插座在插入过程中就要克服大量弹性触点的夹持摩擦。ZIF 把“插入”和“建立接触压力”分成两个步骤：杠杆抬起时触点先张开，处理器针脚落入插孔；杠杆压回后，触点闭合夹住针脚。AM4 是华硕页面中单独列出的 PGA 型安装方式，不需要像 LGA 那样再合上一块 CPU 盖板。</p>
+<h3>堆叠方案</h3>
+<p>从上到下，由处理器到主板（接口上下关系为依据装配方向所作的示意）：</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>AM4 处理器及其底部针脚</td><td>未注明</td><td>来源未给出</td><td>三角标记对准后垂直落入插孔</td><td>主来源 AM4 步骤；补充来源</td></tr><tr><td>L2</td><td>ZIF 插座插孔与弹性触点</td><td>未注明</td><td>来源未给出</td><td>杠杆关闭后由触点夹紧针脚</td><td>补充来源首段</td></tr><tr><td>L3</td><td>主板</td><td>未注明</td><td>来源未给出</td><td>插座连接主板；具体固定工艺来源未给出</td><td>主来源</td></tr><tr><td>L4</td><td>侧置杠杆（位于插座旁）</td><td>未注明</td><td>来源未给出</td><td>外拨抬起解锁，按下锁紧</td><td>主来源 AM4 步骤</td></tr></tbody></table></div>
+<p>剖面/原理示意（实线表示相邻关系，虚线表示操作或锁定关系）：</p>
+<pre class="mermaid">
+flowchart LR
+  L1[&quot;L1 AM4 处理器及其底部针脚&quot;]
+  L2[&quot;L2 ZIF 插座插孔与弹性触点&quot;]
+  L3[&quot;L3 主板&quot;]
+  L4[&quot;L4 侧置杠杆（位于插座旁）&quot;]
+  L1 --- L2
+  L2 --- L3
+  L3 --- L4
+  A[&quot;侧置杠杆&quot;] -.-&gt;|&quot;抬起 90° 松开&quot;| L2
+  A -.-&gt;|&quot;按下锁紧&quot;| L2
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>AM4 处理器</td><td>1</td><td>底部针脚插入插座，传递电信号</td><td>未注明</td><td>主来源；补充来源</td></tr><tr><td>ZIF 插座</td><td>1</td><td>提供针脚导向插孔并容纳弹性触点</td><td>未注明</td><td>主来源；补充来源</td></tr><tr><td>弹性触点</td><td>来源未给出</td><td>张开时允许低阻力插入，闭合时夹持针脚</td><td>未注明</td><td>补充来源</td></tr><tr><td>插座杠杆</td><td>1</td><td>同时切换全部触点的松开与夹紧状态</td><td>未注明</td><td>主来源；补充来源</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>移除系统电源线，并确认处理器与主板插槽规格匹配。</li><li>将 AM4 插座杠杆向外拨，再抬起至与脚座呈 90°。</li><li>把处理器三角标记对准插座左下角的标记，垂直、平稳地放下处理器。</li><li>确认处理器就位后按下杠杆，处理器即被锁住。</li><li>更换时抬起杠杆，使触点松开后再取出处理器（按安装顺序反推）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：安装时几乎只需处理器自身重量即可插入；锁定后，弹性触点从侧向夹持各针脚并建立电气接触。针脚夹持力的数值来源未给出。</li><li><strong>运动关系</strong>：杠杆绕插座侧边转动，抬起和压下分别对应松开和夹紧；处理器在解锁状态下沿垂直方向放入或取出。杠杆到触点的具体传动尺寸来源未给出。</li><li><strong>失效风险</strong>：方向错误或未完全解锁时强行压入，可能弯折处理器针脚（推断）；华硕要求安装前核对插槽规格。ZIF 结构还需要为侧边杠杆预留额外主板面积。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>解锁角度</td><td>杠杆抬起至与脚座呈 90°</td><td>主来源 AM4 步骤 1</td></tr><tr><td>插入方向</td><td>垂直向下平稳放置</td><td>主来源 AM4 步骤 2；图 2</td></tr><tr><td>防呆</td><td>处理器三角标记与插座左下角标记同向对齐</td><td>主来源 AM4 步骤 2</td></tr><tr><td>接触时机</td><td>先插入，再由杠杆使触点闭合夹紧</td><td>补充来源首段</td></tr><tr><td>普通插座插入力对照</td><td>数百针脚的普通插座总插入力可达数百牛顿</td><td>补充来源</td></tr><tr><td>针脚间距、杠杆行程、单针接触力</td><td>来源未给出</td><td>主来源及补充来源均未给出</td></tr><tr><td>插座材料与制造工艺</td><td>来源未给出</td><td>主来源及补充来源均未给出</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>大量针脚可一次低阻力插入，降低插拔力和主板受力。</li><li>单个杠杆即可解锁并更换处理器，无需解焊。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>ZIF 插座通常比普通插座更贵，并占用更多主板面积。</li><li>针脚位于处理器上，取下后仍需保护处理器针脚（推断）。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>多触点连接可把插入动作与夹紧动作分离，避免累计插拔力过大。</li><li>解锁杆应设置明确的全开位置，并用单角标记提示安装方向。</li><li>设计维修接口时，应让用户能直观看到杠杆当前是否处于解锁状态。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照 <a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a>：FPC 翻盖连接器在排线插入后通过翻盖把排线压向端子；AM4 则用杠杆控制插座触点夹持二维针脚阵列。FPC 适合薄型柔性排线且可做成不同翻盖方向，PGA ZIF 需要更多平面空间容纳杠杆。</li><li>对照 <a href="../cases/PCIe%20x16%20插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌.html">PCIe x16 插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌</a>：PCIe 插槽在插入时直接形成接触，尾部卡扣只负责防止显卡脱出；AM4 在插入前主动松开触点，锁定动作才建立接触压力。前者零件和操作更直接，后者更适合大量脆弱针脚。</li><li>对照 <a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a>：SODIMM 需要斜插入槽后下压，由两侧卡扣保持板件；AM4 垂直放入即可，不能用下压处理器的方式代替杠杆锁紧。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li><li><a href="../cases/PCIe%20x16%20插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌.html">PCIe x16 插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌</a></li><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li><li><a href="../cases/Framework%20Laptop%2013%20主板整板更换：升级%20CPU%20即换带预装散热片的主板模块.html">Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">华硕 ROG：如何在主板上安装CPU?</a>（2024-10-29 更新，华硕）</li><li>补充来源：<a href="https://en.wikipedia.org/wiki/Zero_Insertion_Force" target="_blank" rel="noopener noreferrer">Wikipedia：Zero insertion force</a>（Wikipedia）</li><li>核实：2027-01-01 打开主来源，核对了Intel LGA、AM5 LGA 与 AM4 的防呆方向、开锁顺序和杠杆操作</li><li>核实：2027-01-01 打开补充来源1，核对了ZIF 插座先撑开弹性触点、放回杠杆后夹紧针脚的原理，以及普通插座的插入力和占用面积问题</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>用户可拆维护模块</li><li>模块化设计</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>AMD AM4 平台台式机处理器</li><li>支持 AM4 的电脑主板</li><li>PGA 针栅阵列芯片测试座</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">https://rog.asus.com.cn/support/faq/1047659/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Zero_Insertion_Force" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Zero_Insertion_Force</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">零插拔力</span><span class="chip">PGA</span><span class="chip">CPU</span><span class="chip">杠杆锁</span><span class="chip">可维修</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li><li><a href="../cases/PCIe%20x16%20插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌.html">PCIe x16 插槽尾部卡扣：显卡插入后尾端锁舌扣住，拔卡前按下或侧推锁舌</a></li><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li><li><a href="../cases/Framework%20Laptop%2013%20主板整板更换：升级%20CPU%20即换带预装散热片的主板模块.html">Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

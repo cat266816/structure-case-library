@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>连接器微动磨损：微米级往复滑动磨掉镀层，氧化物堆积使接触电阻升高 · 结构设计案例库</title>
+  <meta name="description" content="连接器端子看起来是固定接触，但振动和冷热循环会让接触面发生幅值很小的往复滑动。镀层被磨掉后，基材氧化，碎屑和氧化物堆在接触点上，接触电阻升高甚至开路。这是接触界面的微动磨损，不是端子被拔出。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>连接器微动磨损：微米级往复滑动磨掉镀层，氧化物堆积使接触电阻升高</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>连接器微动磨损：微米级往复滑动磨掉镀层，氧化物堆积使接触电阻升高</h1>
+      <p class="lede">连接器端子看起来是固定接触，但振动和冷热循环会让接触面发生幅值很小的往复滑动。镀层被磨掉后，基材氧化，碎屑和氧化物堆在接触点上，接触电阻升高甚至开路。这是接触界面的微动磨损，不是端子被拔出。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/fretting-oxide-model-sohu.jpg" alt="fretting-oxide-model-sohu.jpg"></figure>
+<p><em>图源：搜狐号转载华碧实验室《连接器微动磨损机理及测试方法研究》，2024-12-27。https://www.sohu.com/a/842466532_120184258 。上图为 1 N 载荷下接触凸起、微焊和氧化膜；下图为磨损后碎屑、氧化物颗粒和金属颗粒堆积。</em></p>
+<figure><img src="../images/fretting-connector-sohu.jpg" alt="fretting-connector-sohu.jpg"></figure>
+<p><em>图源：同上。线束连接器插头与插座的对插结构，端子在壳体内形成接触。</em></p>
+<figure><img src="../images/fretting-sem-sohu.jpg" alt="fretting-sem-sohu.jpg"></figure>
+<p><em>图源：同上。接触表面的扫描电镜形貌，可见磨痕和堆积物。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿接触法向，从一个端子的接触表面到对配端子的接触表面</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>端子接触表面及镀层</td><td>镀锡等</td><td>连接器世界网试验样品为低磷青铜镀锡 5 μm</td><td>靠端子弹性接触压力压紧</td><td>华碧；连接器世界网</td></tr><tr><td>L2（界面）</td><td>接触斑点、磨屑和氧化层</td><td>金属颗粒与氧化物</td><td>连接器世界网：高电阻区附近有 5 μm 氧化层</td><td>微动后堆积</td><td>连接器世界网图6</td></tr><tr><td>L3</td><td>对配端子接触表面</td><td>镀锡或其他镀层</td><td>来源未给出</td><td>插入后由壳体和锁扣保持</td><td>华碧</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Vib[&quot;振动或热膨胀差&quot;] --&gt; Slip[&quot;接触面微米级往复滑动&quot;]
+  Slip --&gt; Wear[&quot;磨掉表面镀层&quot;]
+  Wear --&gt; Oxide[&quot;基材氧化，碎屑堆积&quot;]
+  Oxide --&gt; R[&quot;接触电阻升高&quot;]
+  Force[&quot;足够的接触载荷&quot;] --&gt;|&quot;推迟微动损伤&quot;| Slip
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>插头端子</td><td>多针，具体数量来源未给出</td><td>提供弹性接触</td><td>铜合金及镀层</td><td>华碧配图</td></tr><tr><td>插座端子</td><td>与插头对应</td><td>对配导电</td><td>铜合金及镀层</td><td>华碧配图</td></tr><tr><td>连接器壳体</td><td>1 对</td><td>保持端子位置；壳体松动会增大相对位移</td><td>塑料，来源未给出牌号</td><td>推断：壳体固定端子，来源未单独给出壳体材料</td></tr><tr><td>锁扣</td><td>来源未给出</td><td>防止对配后脱开</td><td>来源未给出</td><td>配图可见壳体</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>端子插入壳体并锁住，再将对配连接器插合。端子靠自身弹性产生接触压力。</li><li>华碧指出，插入力减小会使接触界面更容易产生运动。连接器世界网也写：尺寸缩小、插入力减小后，苛刻条件下界面更容易运动并产生微振腐蚀。</li><li>使用中若有振动或温度循环，接触点发生微动。装配本身不产生损伤，损伤来自随后的微小相对滑动。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：法向接触载荷把两个端子压在一起，电流通过实际接触斑点。切向微动由振动、不同金属的热膨胀、压力松弛和通断电发热引起。</li><li><strong>运动关系</strong>：华碧写，普遍认为微动和不超过 125 微米幅值的滑动有关。往复运动磨掉表面处理层，暴露基材并氧化，形成硬而不导电的材料。滑动幅度足够低时，氧化物可能刮不掉，导致连接失效。</li><li><strong>失效位置</strong>：端子接触界面，而不是导线压接处。连接器世界网测到：氧化物沉积一侧电阻高，另一侧较低；高电阻区有约 5 μm 氧化层。</li><li><strong>失效风险</strong>：幅值较大、频率较低、接触载荷较小、镀锡层。华碧举例：10 N 接触载荷下接触电阻几乎不受影响，1 N 时波动很大并最终开路；较高载荷只是推迟，长期微动仍会导致表面层断裂。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>幅值</td><td>微动通常与不超过 125 微米的滑动有关</td><td>华碧</td></tr><tr><td>镀层</td><td>非贵金属电镀端子的主要失效机理之一；镀锡易生成氧化锡粉末</td><td>华碧；连接器世界网</td></tr><tr><td>接触载荷</td><td>增大接触载荷可抑制微动危害，但不能无限期消除</td><td>华碧第 4 点</td></tr><tr><td>结构</td><td>减少接触区应力集中、增大紧配合过盈、用阻尼减轻振动、改善润滑</td><td>华碧第 5 点</td></tr><tr><td>润滑</td><td>液体润滑剂不便时可用石墨和二硫化钼</td><td>华碧第 6 点</td></tr><tr><td>温度</td><td>镀锡样品在低于 60℃ 时，升温使失效周期减少；再升高后趋势相反，与锡层软化有关</td><td>华碧第 8 点</td></tr><tr><td>试验观察</td><td>50 μm 微振距离样品约 100 次循环后接触电阻开始增大</td><td>连接器世界网</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点（就镀锡端子本身）</strong></p>
+<ul><li>连接器世界网写：镀锡端子成本低，历来用于汽车连接器。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>镀锡界面容易因微动生成氧化物，接触电阻上升。</li><li>提高接触压力会增加插入力，与小型化、低插入力的趋势冲突。</li><li>润滑能减缓微动腐蚀，但液体润滑剂在许多接触件上难以保持。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>连接器间歇导通或电阻漂移，拆开看接触斑是否有黑色或粉末状氧化物，并检查是否有振动或温差。</li><li>不要只靠加大电流判断接触好坏；微动失效是接触电阻升高。</li><li>结构上优先限制端子相对位移：锁紧、提高接触压力、减少振动传递。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/汽车连接器的%20TPA%20与%20CPA%20二次锁：TPA%20防止端子回退，CPA%20在对配后锁住主锁（对照壳体一次锁与%20FPC%20翻盖锁）.html">汽车连接器的 TPA 与 CPA 二次锁：TPA 防止端子回退，CPA 在对配后锁住主锁（对照壳体一次锁与 FPC 翻盖锁）</a></th><th><a href="../cases/铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀.html">铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀</a></th></tr></thead><tbody><tr><td>问题</td><td>接触面微动后氧化物使电阻升高</td><td>端子回退和连接器脱开的锁止结构</td><td>异种金属在电解质中的电偶腐蚀</td></tr><tr><td>运动</td><td>微米级往复滑动</td><td>插拔和锁止</td><td>无此微动要求</td></tr><tr><td>取舍</td><td>本篇写接触微动磨损</td><td>正面锁止结构，可用来理解如何限制端子移动，但不是微动机理</td><td>腐蚀类型不同</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/汽车连接器的%20TPA%20与%20CPA%20二次锁：TPA%20防止端子回退，CPA%20在对配后锁住主锁（对照壳体一次锁与%20FPC%20翻盖锁）.html">汽车连接器的 TPA 与 CPA 二次锁：TPA 防止端子回退，CPA 在对配后锁住主锁（对照壳体一次锁与 FPC 翻盖锁）</a></li><li><a href="../cases/M12%20圆形防水连接器的多重密封路径：对插面密封圈、锁紧与电缆入口.html">M12 圆形防水连接器的多重密封路径：对插面密封圈、锁紧与电缆入口</a></li><li><a href="../cases/铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀.html">铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀</a></li><li><a href="../cases/鼠标微动开关（Omron%20D2FC）：杠杆、簧片翻转与触点.html">鼠标微动开关（Omron D2FC）：杠杆、簧片翻转与触点</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.sohu.com/a/842466532_120184258" target="_blank" rel="noopener noreferrer">搜狐转载华碧实验室《连接器微动磨损机理及测试方法研究》</a>，2024-12-27。打开后核对微动腐蚀定义、125 微米幅值、振动与热循环原因、幅值、载荷、结构和润滑影响。</li><li>交叉来源：<a href="https://conn.big-bit.com/news/402155.html" target="_blank" rel="noopener noreferrer">连接器世界网《镀锡接触件微振腐蚀磨痕接触电阻详细分析》</a>，2023-08-29。打开后核对镀锡端子因热循环或振动产生微振腐蚀、氧化锡粉末、约 100 次循环后电阻上升，以及高电阻区 5 μm 氧化层。</li><li>独立性：华碧实验室与连接器世界网所载研究为不同来源。搜狐是发布平台。</li><li>核实日期：2026-12-25。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>电连接器</li><li>微动磨损</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>汽车连接器</li><li>镀锡端子</li><li>电接触件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>镀锡端子</li><li>铜及镀层（华碧讨论金对锡、铜-铜、铝-镀锡铜）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>电镀</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.sohu.com/a/842466532_120184258" target="_blank" rel="noopener noreferrer">https://www.sohu.com/a/842466532_120184258</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://conn.big-bit.com/news/402155.html" target="_blank" rel="noopener noreferrer">https://conn.big-bit.com/news/402155.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">微动磨损</span><span class="chip">微动腐蚀</span><span class="chip">连接器</span><span class="chip">接触电阻</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/汽车连接器的%20TPA%20与%20CPA%20二次锁：TPA%20防止端子回退，CPA%20在对配后锁住主锁（对照壳体一次锁与%20FPC%20翻盖锁）.html">汽车连接器的 TPA 与 CPA 二次锁：TPA 防止端子回退，CPA 在对配后锁住主锁（对照壳体一次锁与 FPC 翻盖锁）</a></li><li><a href="../cases/M12%20圆形防水连接器的多重密封路径：对插面密封圈、锁紧与电缆入口.html">M12 圆形防水连接器的多重密封路径：对插面密封圈、锁紧与电缆入口</a></li><li><a href="../cases/铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀.html">铝壳体配不锈钢螺钉的电偶腐蚀：潮湿时铝作阳极被加速腐蚀</a></li><li><a href="../cases/鼠标微动开关（Omron%20D2FC）：杠杆、簧片翻转与触点.html">鼠标微动开关（Omron D2FC）：杠杆、簧片翻转与触点</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

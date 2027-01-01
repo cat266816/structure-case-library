@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>注塑银纹与料花：水汽、降解和裹气都会沿料流留下银丝，断面突变和浇口过小会把空气卷进表层 · 结构设计案例库</title>
+  <meta name="description" content="银纹又称银丝、料花，是沿料流方向的银白色丝状或雾状痕迹；除原料含水和热降解外，浇口过小、主流道锥角过大和壁厚突变也会把空气卷进表层，所以不能只靠烘料处理。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>注塑银纹与料花：水汽、降解和裹气都会沿料流留下银丝，断面突变和浇口过小会把空气卷进表层</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>注塑银纹与料花：水汽、降解和裹气都会沿料流留下银丝，断面突变和浇口过小会把空气卷进表层</h1>
+      <p class="lede">银纹又称银丝、料花，是沿料流方向的银白色丝状或雾状痕迹；除原料含水和热降解外，浇口过小、主流道锥角过大和壁厚突变也会把空气卷进表层，所以不能只靠烘料处理。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/silver-streak-panel.jpg" alt="silver-streak-panel.jpg"></figure>
+<p><em>图源：搜狐《一文了解注塑缺陷银丝》https://www.sohu.com/a/163786160_224490 。黑色面板上可见由中心向外延伸的银白色放射状痕迹，图中标注涉及浇口与热嘴。该图作外观对照，正文依据仍用鸿仁与中新华美。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从浇口沿料流方向到壁厚突变处、深筋底部和型腔死角</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>部位</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>主流道与浇口</td><td>模具</td><td>搜狐：主流道锥角大于 10 度可能夹气；4–6 度为宜。该数字未在鸿仁、中新华美中复述，仅作搜狐说法</td><td>模具浇注系统</td><td>搜狐银丝分类</td></tr><tr><td>L2</td><td>浇口附近表层</td><td>热塑性塑料</td><td>浇口过小会使熔体紊流或喷注，银丝以浇口为中心放射</td><td>一体成型</td><td>中新华美；搜狐</td></tr><tr><td>L3</td><td>壁厚突变之后</td><td>与本体相同</td><td>断面突变使熔体急剧膨胀或收缩，空气混入</td><td>一体成型</td><td>搜狐“结构银丝”</td></tr><tr><td>L4</td><td>深筋底部、型腔死角</td><td>与本体相同</td><td>来源未给出具体筋深</td><td>一体成型</td><td>鸿仁裹气型银纹</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Gate[&quot;浇口过小或锥角过大&quot;] --&gt; Flow[&quot;熔体夹带空气或挥发气体&quot;]
+  Flow --&gt; Step[&quot;壁厚突变、深筋、死角&quot;]
+  Step --&gt; Mark[&quot;表层沿料流被拉成银丝&quot;]
+  Moisture[&quot;原料水分或降解气&quot;] --&gt; Mark
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>注塑外观件</td><td>1</td><td>承受表面银丝，严重时强度下降</td><td>ABS、PC、PA 等</td><td>鸿仁</td></tr><tr><td>浇口与流道</td><td>1 套</td><td>控制进料剪切和是否裹气</td><td>模具</td><td>鸿仁；中新华美</td></tr><tr><td>排气槽、排气镶件</td><td>来源未给出数量</td><td>排出型腔空气，减少死角和深筋裹气</td><td>模具</td><td>鸿仁；中新华美</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>原料干燥后塑化注射。含水或挥发物在高温下汽化，气泡被熔体拉伸成银丝。</li><li>熔体经过浇口进入型腔。浇口过小、断面突变或排气不畅时，空气被卷入表层。</li><li>冷却后银丝留在表面。嘉鸿指出热降解严重时塑胶变脆、卡扣易断。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：注射压力推动熔体。浇口截面过小会提高局部剪切，形成紊流或喷注，使熔料与空气掺混。</li><li><strong>运动关系</strong>：无装配相对运动。银丝方向通常沿注射流动方向。</li><li><strong>失效风险</strong>：外观不良。鸿仁称银纹会使拉伸强度下降 10%–20%。嘉鸿区分水气银纹与热降解银纹，并指出热降解严重时卡扣易断。结构银丝在搜狐中被描述为主要影响外观，对强度和冲击影响不大；两类说法针对不同类型，不合并成一个强度结论。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>水汽型</td><td>雾状、丝状，从浇口扇形向外辐射，集中在流道末端和壁厚突变区；鸿仁称占比 70% 以上</td><td>鸿仁</td></tr><tr><td>降解型</td><td>细密无规律，常伴随黑点、焦痕，易脆裂</td><td>鸿仁；嘉鸿：银色至深褐色变色条纹</td></tr><tr><td>裹气型</td><td>连续丝状，沿料流延伸，集中在型腔死角、深筋底部</td><td>鸿仁</td></tr><tr><td>结构位置</td><td>工艺固定时，结构银丝的形状和位置也固定，多在断面突变之后，并常伴凹陷</td><td>搜狐</td></tr><tr><td>浇口</td><td>增大浇口，改用扇形、侧浇口，避免熔体直接喷射</td><td>鸿仁；中新华美：增大主流道、分流道和浇口</td></tr><tr><td>尖角</td><td>模具转角过于尖锐，料流剪切过大可造成银纹；应避免尖锐拐角</td><td>中新华美</td></tr><tr><td>排气</td><td>鸿仁：排气槽深度 0.02–0.05 mm，死角和深筋处增加排气镶件</td><td>鸿仁模具环节</td></tr><tr><td>干燥</td><td>鸿仁给出 PC 120℃×4h、PA 80℃×6h、ABS 80–90℃×3h，含水量≤0.01%。搜狐另写含水量必须控制在 0.03% 以下。两处阈值不同，分列不折中</td><td>鸿仁；搜狐</td></tr><tr><td>回料</td><td>水口料添加比例一般应低于 20%</td><td>中新华美；鸿仁亦写回收料比例≤20%</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>按银丝分布位置区分水汽、降解、裹气和结构突变，能决定是烘料、降温还是改浇口与壁厚过渡</li><li>结构对策直接落在浇口截面、尖角和深筋排气，不只是材料处理</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>外观无法单独判定银纹类型，嘉鸿要求先查干燥与含水率，再看料温和停留时间</li><li>加大浇口会增加浇口痕迹</li><li>降低注射速度以减少裹气，可能引出短射</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>银丝若固定出现在断面突变之后，先改厚薄过渡和该处排气，不要只加长烘料</li><li>浇口附近放射状银丝，优先检查浇口是否过小、是否形成喷射</li><li>深筋底部的连续银丝，按裹气处理，检查死角排气</li><li>与已有喷射纹区分：喷射纹是浇口冲入开阔型腔形成的蛇形流；银纹是气体被拉伸后留在表面的银白丝纹</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/注塑喷射纹（Jetting）：浇口冲入开阔型腔形成蛇形流.html">注塑喷射纹（Jetting）：浇口冲入开阔型腔形成蛇形流</a></th><th><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></th></tr></thead><tbody><tr><td>表面形态</td><td>沿料流的银白丝状、雾状痕迹</td><td>蛇形喷射流痕</td><td>焦黄或黑点</td></tr><tr><td>气体角色</td><td>水分、降解气或卷入的空气被拉伸成银丝</td><td>不以银丝为主</td><td>空气被压缩过热</td></tr><tr><td>关系</td><td>本篇</td><td>形态和成因不同，不重写喷射纹</td><td>都涉及排气，但缺陷表现不同</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/注塑喷射纹（Jetting）：浇口冲入开阔型腔形成蛇形流.html">注塑喷射纹（Jetting）：浇口冲入开阔型腔形成蛇形流</a></li><li><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></li><li><a href="../cases/注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度.html">注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度</a></li><li><a href="../cases/注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响.html">注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.hoorenwell.com/news/1435.html" target="_blank" rel="noopener noreferrer">注塑产品银纹怎么处理？实用解决方案汇总</a>（鸿仁模具，2026-04-14）。2026-12-25 打开，核对水汽型、降解型、裹气型的位置特征，浇口改扇形或侧浇口，以及排气槽深度 0.02–0.05 mm。</li><li>第二独立机构：<a href="https://www.qdzxhm.com.cn/articles/zhusuzhipinchansheng.html" target="_blank" rel="noopener noreferrer">注塑制品产生银纹的原因及解决方案</a>（青岛中新华美，2017-11-20）。2026-12-25 打开，核对银纹开口方向沿料流方向、浇口位置不佳或浇口太小、转角过尖、排气不足，以及回料比例一般低于 20%。</li><li>补充：<a href="https://jiahon.com.tw/zh-cn/injection-molding-defects-sink-mark-flash-silver-streak-short-shot/" target="_blank" rel="noopener noreferrer">塑料注塑件七大缺陷判别与IQC验收</a>（嘉鸿）。核对水气银纹与热降解银纹的区分，以及热降解严重时卡扣易断。</li><li>配图来自已打开的搜狐《一文了解注塑缺陷银丝》https://www.sohu.com/a/163786160_224490 ，图中可见面板上的放射状银白痕迹。搜狐为平台稿，不单独计为与中新华美之外的必需机构，但页面已打开。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>注塑成型缺陷</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>注塑外壳</li><li>深腔与深筋塑件</li><li>吸湿性工程塑料外观件</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>热塑性塑料（来源举例含 ABS、PC、PA）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>注塑</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.hoorenwell.com/news/1435.html" target="_blank" rel="noopener noreferrer">https://www.hoorenwell.com/news/1435.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.qdzxhm.com.cn/articles/zhusuzhipinchansheng.html" target="_blank" rel="noopener noreferrer">https://www.qdzxhm.com.cn/articles/zhusuzhipinchansheng.html</a></li><li><a class="source-link" href="https://jiahon.com.tw/zh-cn/injection-molding-defects-sink-mark-flash-silver-streak-short-shot/" target="_blank" rel="noopener noreferrer">https://jiahon.com.tw/zh-cn/injection-molding-defects-sink-mark-flash-silver-streak-short-shot/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">银纹</span><span class="chip">料花</span><span class="chip">银丝</span><span class="chip">浇口</span><span class="chip">断面突变</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/注塑喷射纹（Jetting）：浇口冲入开阔型腔形成蛇形流.html">注塑喷射纹（Jetting）：浇口冲入开阔型腔形成蛇形流</a></li><li><a href="../cases/注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针.html">注塑困气烧焦与排气槽：最后充填处开浅槽，筋交叉用镶件或排气顶针</a></li><li><a href="../cases/注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度.html">注塑均匀壁厚与厚薄渐变：相邻壁厚比与过渡段长度</a></li><li><a href="../cases/注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响.html">注塑浇口类型与位置：侧浇口、潜伏浇口与点浇口对痕迹和对面结构的影响</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

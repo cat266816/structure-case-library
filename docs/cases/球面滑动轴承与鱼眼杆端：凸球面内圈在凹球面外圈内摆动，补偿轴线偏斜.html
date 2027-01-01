@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>球面滑动轴承与鱼眼杆端：凸球面内圈在凹球面外圈内摆动，补偿轴线偏斜 · 结构设计案例库</title>
+  <meta name="description" content="球面滑动轴承与鱼眼杆端：凸球面内圈在凹球面外圈内摆动，补偿轴线偏斜">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/03.html">转轴与铰链</a><span class="sep">/</span><span>球面滑动轴承与鱼眼杆端：凸球面内圈在凹球面外圈内摆动，补偿轴线偏斜</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>球面滑动轴承与鱼眼杆端：凸球面内圈在凹球面外圈内摆动，补偿轴线偏斜</h1>
+      <p class="lede"></p>
+      <div class="meta-row"><span class="chip chip-03">转轴与铰链</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <blockquote><p><strong>一句话概述</strong>：球面滑动轴承用外表面为凸球面的内圈与凹球面外圈配合，使连杆在传递拉压载荷的同时还能适应转动和多方向偏摆。</p></blockquote>
+<h2>配图</h2>
+<figure><img src="../images/r35b-spherical-plain-bearing.jpg" alt="r35b-spherical-plain-bearing.jpg"></figure>
+<p><em>图源：<a href="https://www.lily-bearing.com/zh-cn/resources/blog/what-is-a-spherical-bearing" target="_blank" rel="noopener noreferrer">LILY Bearing：球面轴承解析</a>；关节轴承实物：内圈外表面为凸球面，嵌在外圈的凹球面内，内圈中央是安装轴用的通孔。</em></p>
+<figure><img src="../images/r35b-rod-end-bearing.jpg" alt="r35b-rod-end-bearing.jpg"></figure>
+<p><em>图源：<a href="https://en.wikipedia.org/wiki/Rod_end_bearing" target="_blank" rel="noopener noreferrer">Wikipedia：Rod end bearing</a>；内螺纹杆端关节轴承，环形杆端头部内装有可摆动的球面内圈。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节数字只写来源里给出的；来源没有就写「来源未给出」。不同厂商的参数各自独立，不合并为同一产品的额定值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿径向由外向内</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>轴承座或杆端壳体</td><td>来源未给出</td><td>来源未给出</td><td>关节轴承装入轴承座；杆端关节轴承压装于带杆部的壳体</td><td>LILY Bearing</td></tr><tr><td>L2</td><td>外圈</td><td>钢对钢型为钢；也可配 PTFE 复合衬层或粉末冶金青铜</td><td>来源未给出</td><td>内表面为凹球面</td><td>LILY Bearing</td></tr><tr><td>L3</td><td>滑动衬层（自润滑型）</td><td>PTFE 复合衬层</td><td>来源未给出</td><td>与球面结合</td><td>LILY Bearing</td></tr><tr><td>L4</td><td>内圈</td><td>钢对钢型为钢</td><td>来源未给出</td><td>外表面为凸球面，与外圈共球心</td><td>LILY Bearing</td></tr><tr><td>L5</td><td>销轴或螺栓</td><td>来源未给出</td><td>来源未给出</td><td>穿过内圈中心孔</td><td>Wikipedia</td></tr></tbody></table></div>
+<h3>剖面示意</h3>
+<pre class="mermaid">
+flowchart LR
+ A[&quot;销轴 / 螺栓&quot;] --- B[&quot;内圈凸球面&quot;]
+ B --- C[&quot;滑动界面：润滑脂或 PTFE 衬层&quot;]
+ C --- D[&quot;外圈凹球面&quot;]
+ D --- E[&quot;轴承座 / 螺纹杆端&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>内圈</td><td>1</td><td>连接轴，提供凸球滑动面</td><td>钢等</td><td>LILY Bearing</td></tr><tr><td>外圈</td><td>1</td><td>提供凹球支承面</td><td>钢等</td><td>LILY Bearing</td></tr><tr><td>自润滑衬层</td><td>视型号</td><td>免维护干摩擦</td><td>PTFE 复合衬层</td><td>LILY Bearing</td></tr><tr><td>杆端壳体</td><td>1（杆端型）</td><td>以螺纹连接连杆，可调节连杆长度</td><td>来源未给出</td><td>Wikipedia；LILY Bearing</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>按载荷方向选择径向型、角接触型、推力型或杆端型，并选择需润滑或自润滑结构（LILY Bearing）。</li><li>将关节轴承装入轴承座；杆端型产品的关节轴承压装在杆端壳体内（LILY Bearing）。压装的具体过盈量来源未给出。</li><li>杆端型通过内螺纹或外螺纹拧到连杆上，旋转杆端可调整连杆长度（Wikipedia）。</li><li>将螺栓或销轴穿过内圈，连接另一构件（Wikipedia）。</li><li>钢对钢型定期加注润滑脂；PTFE 衬层型可干运行（LILY Bearing）。</li></ol>
+<h3>受力与运动</h3>
+<ul><li><strong>受力路径</strong>：连杆 → 杆端壳体或轴承座 → 外圈 → 球面接触面 → 内圈 → 销轴。</li><li><strong>自由度</strong>：球面滑动副允许内圈绕自身轴线转动，并允许轴线向两侧倾斜；三个平移方向受球面约束（推断）。倾斜范围受内外圈边缘干涉限制。</li><li><strong>载荷</strong>：径向型主要承受径向载荷，角接触型可承受单向径向与轴向联合载荷，推力型承受轴向载荷。Wikipedia 指出，作为连杆端部使用的杆端轴承理想状态下只沿连杆传递力，不传弯矩。</li><li><strong>自锁与阻尼</strong>：普通关节轴承本身不锁紧，滑动摩擦仅为附带阻力（推断）。</li><li><strong>失效风险</strong>：润滑不足、衬层磨损会增大间隙；PTFE 型的承载和转速上限低于钢对钢型（LILY Bearing）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>偏斜角</td><td>LILY Bearing：部分径向关节轴承系列可达 10–15°，取决于尺寸和设计</td><td>LILY Bearing</td></tr><tr><td>滚动体</td><td>无滚动体、无保持架，内外圈直接滑动</td><td>LILY Bearing</td></tr><tr><td>摩擦副选择</td><td>钢对钢需定期润滑，静载和冲击承载最高；PTFE 免维护；粉末冶金青铜居中</td><td>LILY Bearing</td></tr><tr><td>长度调节</td><td>杆端螺纹通常留有余量，可调整连杆长度</td><td>Wikipedia</td></tr><tr><td>额定动载与静载</td><td>来源未给出具体型号数值</td><td>LILY Bearing；Wikipedia</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>能补偿制造误差、热膨胀和受力变形造成的不对中</li><li>单个紧凑零件即可承受较大的慢速摆动载荷</li><li>可选自润滑型，减少维护</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>滑动摩擦较大，不适合高速连续旋转（推断）</li><li>偏摆角度有限</li><li>衬层磨损后间隙增大</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>两支点难以保证同轴的连杆，一端改用关节轴承可避免卡滞。</li><li>需要调节连杆长度时，用螺纹杆端并在调好后锁定螺纹（锁定方式为推断）。</li><li>无法经常维护的位置优先选 PTFE 衬层，但要核对承载能力。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th>库内案例</th><th>库内案例的结构</th><th>取舍</th></tr></thead><tbody><tr><td>与单自由度销轴铰链</td><td>球面接触允许转动和多方向偏摆</td><td><a href="../cases/钢琴长合页：全长交替耳卷与通长销轴分散载荷.html">钢琴长合页：全长交替耳卷与通长销轴分散载荷</a></td><td>圆柱销与圆筒配合，只允许绕销轴转动；Wikipedia 也指出普通叉形接头要求构件严格对中</td><td>轴线能保证平行时用简单销轴；存在偏斜时用关节轴承</td></tr><tr><td>与十字轴万向节</td><td>主要传递拉压和径向载荷，不用于连续传递转矩</td><td><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></td><td>两个互相垂直的叉夹住十字轴，用于在有夹角的两轴之间连续传递转矩</td><td>需要连续传扭用万向节；只需传递连杆拉压力并允许摆动时用关节轴承</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/钢琴长合页：全长交替耳卷与通长销轴分散载荷.html">钢琴长合页：全长交替耳卷与通长销轴分散载荷</a></li><li><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></li><li><a href="../cases/摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球.html">摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球</a></li><li><a href="../cases/万向竹节软管球窝关节：空心塑料球头逐节卡入球窝，靠摩擦保持姿态并通冷却液.html">万向竹节软管球窝关节：空心塑料球头逐节卡入球窝，靠摩擦保持姿态并通冷却液</a></li><li>分类索引：<a href="../categories/03.html">转轴与铰链</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.lily-bearing.com/zh-cn/resources/blog/what-is-a-spherical-bearing" target="_blank" rel="noopener noreferrer">LILY Bearing：球面轴承解析</a>。2027-01-01 打开，核实：内外圈结构、材料、分类、偏斜角和应用</li><li>补充来源：<a href="https://en.wikipedia.org/wiki/Rod_end_bearing" target="_blank" rel="noopener noreferrer">Wikipedia：Rod end bearing</a>。2027-01-01 打开，核实：杆端关节轴承的组成、传力特点和螺纹长度调节</li><li>配图下载地址：<ul><li>r35b-spherical-plain-bearing.jpg：<a href="https://img4.lily-bearing.com/blog/media/328802797887819776.jpg?x-oss-process=image/resize,w_1200,m_lfit/format,webp/quality,q_80" target="_blank" rel="noopener noreferrer">原始图片</a></li><li>r35b-rod-end-bearing.jpg：<a href="https://upload.wikimedia.org/wikipedia/commons/4/49/Female_Heim_Joint.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled" target="_blank" rel="noopener noreferrer">原始图片</a></li></ul></li><li>配图已打开确认，下载文件经图片解码检查，尺寸与结构内容可用。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/03.html">03-转轴与铰链</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>球面铰链</li><li>关节轴承</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>车辆悬架与转向连杆</li><li>液压和气动缸杆端</li><li>工程机械</li><li>飞机操纵连杆</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>轴承钢</li><li>PTFE 复合衬层</li><li>粉末冶金青铜</li><li>钢</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>球面加工</li><li>压装</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.lily-bearing.com/zh-cn/resources/blog/what-is-a-spherical-bearing" target="_blank" rel="noopener noreferrer">https://www.lily-bearing.com/zh-cn/resources/blog/what-is-a-spherical-bearing</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Rod_end_bearing" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Rod_end_bearing</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（双源交叉）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">关节轴承</span><span class="chip">鱼眼轴承</span><span class="chip">球面副</span><span class="chip">自润滑</span><span class="chip">调心</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/钢琴长合页：全长交替耳卷与通长销轴分散载荷.html">钢琴长合页：全长交替耳卷与通长销轴分散载荷</a></li><li><a href="../cases/十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消.html">十字轴万向节：有夹角时从动轴角速度会周期性波动，常用双节抵消</a></li><li><a href="../cases/摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球.html">摄影球形云台：锁定与阻尼旋钮侧压锥形压缩环，使塑料轴承杯抱紧金属球</a></li><li><a href="../cases/万向竹节软管球窝关节：空心塑料球头逐节卡入球窝，靠摩擦保持姿态并通冷却液.html">万向竹节软管球窝关节：空心塑料球头逐节卡入球窝，靠摩擦保持姿态并通冷却液</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LGA 处理器独立加载机构：杠杆压下铰接盖板，将无针 CPU 压向主板上的弹性触点阵列 · 结构设计案例库</title>
+  <meta name="description" content="LGA 插座把弹性触点放在主板侧，用户低阻力地放下平整的处理器后，先合上盖板再压下杠杆，以法向压力同时接通整个触点阵列。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>LGA 处理器独立加载机构：杠杆压下铰接盖板，将无针 CPU 压向主板上的弹性触点阵列</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>LGA 处理器独立加载机构：杠杆压下铰接盖板，将无针 CPU 压向主板上的弹性触点阵列</h1>
+      <p class="lede">LGA 插座把弹性触点放在主板侧，用户低阻力地放下平整的处理器后，先合上盖板再压下杠杆，以法向压力同时接通整个触点阵列。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r38-lga-cpu-socket-1.png" alt="r38-lga-cpu-socket-1.png"></figure>
+<p><em>图源：<a href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">华硕 ROG：如何在主板上安装CPU?</a>；华硕 Intel 插槽开启图：先下压并向右移动杠杆释放，再抬起杠杆并打开盖板。</em></p>
+<figure><img src="../images/r38-lga-cpu-socket-2.png" alt="r38-lga-cpu-socket-2.png"></figure>
+<p><em>图源：<a href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">华硕 ROG：如何在主板上安装CPU?</a>；华硕 LGA 锁定图：处理器放入后先合盖，再压下杠杆，保护盖随后自动顶出。</em></p>
+<h2>结构原理</h2>
+<p>与处理器自带针脚的 PGA 不同，LGA 处理器底面是平面触点，弹簧触点位于插座上。处理器先靠凹口和插座凸口定位，随后独立加载机构（ILM）由杠杆或螺钉驱动压板，向整个封装施加法向力。华硕给出的 Intel 桌面插槽和 AM5 都采用盖板加杠杆的顺序。</p>
+<h3>堆叠方案</h3>
+<p>从上到下：</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>CPU 压盖（加载板）</td><td>不锈钢或锌合金保持框</td><td>来源未给出</td><td>铰接翻合，由杠杆锁住</td><td>主来源；补充来源 Mechanical specifications</td></tr><tr><td>L2</td><td>处理器封装</td><td>未注明</td><td>随平台而定，来源未给出单独封装厚度</td><td>凹口对准插座凸口，平面触点朝下</td><td>主来源；补充来源</td></tr><tr><td>L3</td><td>插座与弹性触点阵列</td><td>壳体 LCP 或 PPS；触点磷青铜或铍铜</td><td>LGA1700 约 45 × 37.5 mm；AM5 约 40 × 40 mm（插座尺寸）</td><td>压盖提供法向压力，使触点压接处理器</td><td>补充来源</td></tr><tr><td>L4</td><td>主板</td><td>未注明</td><td>来源未给出</td><td>插座 SMT 焊接到主板</td><td>补充来源</td></tr></tbody></table></div>
+<p>剖面/原理示意（实线表示相邻关系，虚线表示操作或锁定关系）：</p>
+<pre class="mermaid">
+flowchart LR
+  L1[&quot;L1 CPU 压盖（加载板）&quot;]
+  L2[&quot;L2 处理器封装&quot;]
+  L3[&quot;L3 插座与弹性触点阵列&quot;]
+  L4[&quot;L4 主板&quot;]
+  L1 --- L2
+  L2 --- L3
+  L3 --- L4
+  A[&quot;侧置杠杆&quot;] -.-&gt;|&quot;下压锁定&quot;| L1
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>加载盖板</td><td>1</td><td>向处理器封装施加压紧力</td><td>不锈钢或锌合金（保持框）</td><td>主来源；补充来源</td></tr><tr><td>锁定杠杆</td><td>1</td><td>释放或锁定盖板</td><td>未注明</td><td>主来源</td></tr><tr><td>LGA 处理器</td><td>1</td><td>底面平面触点与插座接触</td><td>未注明</td><td>主来源；补充来源</td></tr><tr><td>插座壳体</td><td>1</td><td>承载触点并提供防呆凸口</td><td>LCP 或 PPS</td><td>主来源；补充来源</td></tr><tr><td>弹性触点</td><td>LGA1700：1700；AM5：1718</td><td>提供接触压力和电气连接</td><td>磷青铜或铍铜，镀镍镀金</td><td>补充来源</td></tr><tr><td>插座保护盖</td><td>1</td><td>处理器不在位时保护插座触点，装好后自动顶出</td><td>未注明</td><td>主来源</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>移除系统电源，核对处理器与插槽规格。</li><li>下压插座侧边杠杆并向右移动，握住杠杆将其抬起。</li><li>打开 CPU 盖板。</li><li>对准三角标记，使处理器凹口对应插座凸口，垂直平稳放入；Intel 示例标记在左下角，AM5 示例标记在左上角。</li><li>先合上 CPU 盖板，再压下杠杆锁紧；保护盖会自动顶出。若不再安装处理器并需送修，应装回保护盖。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：杠杆将盖板锁住，盖板把处理器向下压向插座弹性触点；触点反力经处理器和盖板回到保持框，电流从处理器平面触点经弹性触点进入主板焊脚。</li><li><strong>运动关系</strong>：杠杆和盖板分别转动开启；处理器安装和取出均为垂直移动。锁定后处理器被盖板约束。</li><li><strong>失效风险</strong>：处理器未正确就位就压下杠杆会损坏处理器（华硕）；缺少保护盖时，裸露的主板侧触点容易受损（华硕要求送修时装回保护盖）。释放杠杆时应握住杠杆，避免其突然弹起。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>锁定顺序</td><td>先合上 CPU 盖板，再按压杠杆</td><td>主来源 Intel、AM5 步骤 4</td></tr><tr><td>触点数量</td><td>LGA1700：1700；AM5：1718；LGA4677：4677</td><td>补充来源 Contact specifications</td></tr><tr><td>插座高度</td><td>安装 ILM 时约 5–8 mm</td><td>补充来源 Mechanical specifications</td></tr><tr><td>插合寿命</td><td>至少 20 次（Intel 规格）；部分平台额定 50 次</td><td>补充来源 Mechanical specifications</td></tr><tr><td>兼容性</td><td>不同代际和厂商平台不能交叉兼容</td><td>补充来源</td></tr><tr><td>盖板总压紧力与杠杆角度</td><td>来源未给出</td><td>主来源及补充来源均未给出</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>处理器没有突出针脚，搬运和更换时较不易损坏处理器。</li><li>一次锁定即可让成百上千个触点保持接触压力。</li><li>易损触点转移到可更换的主板侧（补充来源）。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>主板插座触点裸露时需要保护盖。</li><li>盖板、保持框和杠杆增加了零件与高度。</li><li>不同平台插座不通用。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把易损的细小触点放在较便于更换或可加保护盖的一侧。</li><li>用机械顺序约束装配：先定位、再合盖、最后加压。</li><li>保护件可设计成在正式零件安装完成时自动脱离，作为安装到位的提示（推断）。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照 <a href="../cases/AMD%20散热器保持夹：两侧挂钩先扣住插座保持框凸耳，再扳动凸轮杠杆把散热器锁紧.html">AMD 散热器保持夹：两侧挂钩先扣住插座保持框凸耳，再扳动凸轮杠杆把散热器锁紧</a>：AMD 散热器保持夹先挂钩，再用凸轮杠杆压紧散热器，主要传递散热接触压力；LGA 盖板直接压紧处理器与插座之间的弹性电触点。两者都可用杠杆省力，但夹持对象和接触界面不同。</li><li>对照 <a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a>：FPC 连接器以小翻盖压住排线，结构紧凑；LGA 需要较大的盖板均布压到整个封装，锁定机构更大，但可同时处理密集的二维触点。</li><li>对照 <a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a>：SODIMM 斜插后下压，双侧卡扣只需保持内存条不脱出；LGA 的压板本身就是产生全部触点压力的部件，不能只在末端做简单止挡。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/AMD%20散热器保持夹：两侧挂钩先扣住插座保持框凸耳，再扳动凸轮杠杆把散热器锁紧.html">AMD 散热器保持夹：两侧挂钩先扣住插座保持框凸耳，再扳动凸轮杠杆把散热器锁紧</a></li><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li><li><a href="../cases/Framework%20Laptop%2013%20主板整板更换：升级%20CPU%20即换带预装散热片的主板模块.html">Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">华硕 ROG：如何在主板上安装CPU?</a>（2024-10-29 更新，华硕）</li><li>补充来源：<a href="https://connectorsupplier.com/what-is-an-lga-socket/" target="_blank" rel="noopener noreferrer">Connector Supplier：What is an LGA Socket?</a>（Connector Supplier）</li><li>核实：2027-01-01 打开主来源，核对了Intel LGA、AM5 LGA 与 AM4 的防呆方向、开锁顺序和杠杆操作</li><li>核实：2027-01-01 打开补充来源1，核对了LGA 触点位置、ILM 压板锁定方式、材料、典型尺寸和插合次数</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>模块化设计</li><li>用户可拆维护模块</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>Intel LGA1700、LGA1851 等台式机</li><li>AMD AM5 台式机</li><li>服务器处理器主板</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>插座壳体：LCP 或 PPS 增强塑料</li><li>保持框：不锈钢或锌合金</li><li>触点：磷青铜或铍铜，镀镍及镀金</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>表面贴装焊接（SMT）</li><li>保持框螺钉或推针固定</li><li>触点电镀</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://rog.asus.com.cn/support/faq/1047659/" target="_blank" rel="noopener noreferrer">https://rog.asus.com.cn/support/faq/1047659/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://connectorsupplier.com/what-is-an-lga-socket/" target="_blank" rel="noopener noreferrer">https://connectorsupplier.com/what-is-an-lga-socket/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">LGA</span><span class="chip">CPU</span><span class="chip">压板</span><span class="chip">杠杆</span><span class="chip">可维修</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/AMD%20散热器保持夹：两侧挂钩先扣住插座保持框凸耳，再扳动凸轮杠杆把散热器锁紧.html">AMD 散热器保持夹：两侧挂钩先扣住插座保持框凸耳，再扳动凸轮杠杆把散热器锁紧</a></li><li><a href="../cases/FPC%20翻盖锁扣连接器：IRISO%20三类锁与%20Hirose%20FH12%20前翻盖%20ZIF.html">FPC 翻盖锁扣连接器：IRISO 三类锁与 Hirose FH12 前翻盖 ZIF</a></li><li><a href="../cases/SODIMM%20双侧释放卡扣：斜插入槽后下压锁止（对照焊接%20LPDDR）.html">SODIMM 双侧释放卡扣：斜插入槽后下压锁止（对照焊接 LPDDR）</a></li><li><a href="../cases/Framework%20Laptop%2013%20主板整板更换：升级%20CPU%20即换带预装散热片的主板模块.html">Framework Laptop 13 主板整板更换：升级 CPU 即换带预装散热片的主板模块</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

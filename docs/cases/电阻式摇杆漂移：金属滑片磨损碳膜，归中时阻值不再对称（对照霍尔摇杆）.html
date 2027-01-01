@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>电阻式摇杆漂移：金属滑片磨损碳膜，归中时阻值不再对称（对照霍尔摇杆） · 结构设计案例库</title>
+  <meta name="description" content="电阻式摇杆用金属滑片在碳导电膜上滑动，把位置变成电压。滑片反复刮擦后，碳膜局部变薄、阻值升高，接触也变得不稳定。摇杆回到物理中位时，输出电压不再是中点，主机就把它读成方向输入。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>电阻式摇杆漂移：金属滑片磨损碳膜，归中时阻值不再对称（对照霍尔摇杆）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>电阻式摇杆漂移：金属滑片磨损碳膜，归中时阻值不再对称（对照霍尔摇杆）</h1>
+      <p class="lede">电阻式摇杆用金属滑片在碳导电膜上滑动，把位置变成电压。滑片反复刮擦后，碳膜局部变薄、阻值升高，接触也变得不稳定。摇杆回到物理中位时，输出电压不再是中点，主机就把它读成方向输入。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/joystick-wiper-film-geeky.jpg" alt="joystick-wiper-film-geeky.jpg"></figure>
+<p><em>图源：GEEKY Fab.《Why controllers drift: resistive-film wear and the ADC》，2026-06-10。https://geekyfab.com/en/entry/why-controllers-drift 。拆开的摇杆：中间是滑片 Wiper，右侧弧形区域是电阻膜 Resistive film，三只脚分别接到 GND、读取电压端和 5 V。</em></p>
+<figure><img src="../images/joystick-module-geeky.jpg" alt="joystick-module-geeky.jpg"></figure>
+<p><em>图源：同上。完整的双轴摇杆模块，两个正交方向各有一套电位器。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿一个检测轴，从电阻膜的一端经滑片接触点到另一端；机械上从摇杆轴传到滑片</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>摇杆轴及回中机构</td><td>来源未给出</td><td>来源未给出</td><td>推动滑片转动</td><td>模块外观；内部回中细节来源未给出</td></tr><tr><td>L2</td><td>金属滑片</td><td>金属</td><td>来源未给出</td><td>随摇杆在碳膜上滑动并保持接触</td><td>Geeky Fab；iFixForU</td></tr><tr><td>L3</td><td>弧形碳导电膜</td><td>碳膜</td><td>Geeky Fab 仿真示例用总阻值 10 kΩ，这是示例值，不是 Joy-Con 实测规格</td><td>固定在电位器基板上</td><td>Geeky Fab</td></tr><tr><td>L4</td><td>电位器引出脚</td><td>金属</td><td>三脚：两端电源和地，中间读滑片电压</td><td>焊在或插在电路上，来源未给出连接工艺</td><td>Geeky Fab 配图标注</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Stick[&quot;摇杆倾斜&quot;] --&gt; Wiper[&quot;金属滑片在碳膜上滑动&quot;]
+  Wiper --&gt; Divider[&quot;滑片两侧电阻 R1、R2 改变&quot;]
+  Divider --&gt; Vout[&quot;输出电压改变&quot;]
+  Vout --&gt; ADC[&quot;主机 ADC 读取位置&quot;]
+  Wear[&quot;碳膜被刮薄&quot;] --&gt; Asym[&quot;归中时 R1 与 R2 不再对称&quot;]
+  Asym --&gt; Drift[&quot;中位电压偏移，表现为漂移&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>摇杆模块</td><td>1</td><td>把两个正交方向的倾斜变成电信号</td><td>塑料壳体加电位器</td><td>Geeky Fab 模块照片</td></tr><tr><td>电位器电阻膜</td><td>每个检测轴 1 条</td><td>形成分压电阻</td><td>碳导电膜</td><td>iFixForU；Geeky Fab</td></tr><tr><td>滑片</td><td>每个检测轴 1</td><td>在电阻膜上取电压</td><td>金属</td><td>两来源</td></tr><tr><td>回中弹簧</td><td>来源未给出数量</td><td>松手后回到中位</td><td>来源未给出</td><td>来源未展开弹簧结构</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>滑片装在随摇杆转动的零件上，压在碳膜上。来源没有给出工厂装配步骤。</li><li>维修时，iFixForU 写：拆开 Joy-Con 需卸下四颗螺丝，取出旧摇杆模块并换上新模块，有经验的技术员约 20 到 30 分钟。这是维修更换顺序，不是原始装配工艺。</li><li>更换后的模块若仍是碳膜电位计，磨损机理不变。iFixForU 写，免费维修换上的新模块仍是同款碳膜设计，漂移可能复发。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：手指推动摇杆，滑片压在碳膜上并沿弧线滑动。接触压力的数值来源未给出。</li><li><strong>运动关系</strong>：摇杆倾斜改变滑片位置，从而改变滑片两侧电阻和输出电压。Geeky Fab 的健康示例：中位时 R1 = R2 = 5 kΩ，输出为电源电压的一半，示例中为 2.50 V。</li><li><strong>失效位置</strong>：滑片与碳膜的滑动接触区，尤其是经常停留和往复经过的中位附近。推断：中位附近使用最多，但来源没有给出磨损沿弧线的分布测量。</li><li><strong>失效风险</strong>：碳膜被刮薄后该处电阻升高，左右不再对称，中位输出偏离中心。滑片与碳膜接触变差时，接触电阻升高并波动。Geeky Fab 进一步说明：ADC 采样电容在很短时间内充电，接触电阻过高时充不到真实电压，读数也会偏移。健康接触电阻为几欧到几百欧，磨损后可为几千欧到几十千欧。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>传感方式</td><td>电位计，滑片位置对应阻值和电压</td><td>两来源</td></tr><tr><td>磨损对象</td><td>碳膜和滑片都会逐渐磨损</td><td>Geeky Fab</td></tr><tr><td>使用次数</td><td>iFixForU：几万次输入后碳膜逐渐磨薄甚至磨穿。Geeky Fab：数千或数万次</td><td>两来源</td></tr><tr><td>中位判断</td><td>健康中位两侧电阻对称；局部电阻升高后中位电压偏移</td><td>Geeky Fab</td></tr><tr><td>临时处理</td><td>压缩空气、接点清洁剂、重新校准、加大游戏死区，都不能修复已磨损的碳膜</td><td>iFixForU</td></tr><tr><td>更换</td><td>更换整个摇杆模块；OLED 模块与原版/Lite 略有不同</td><td>iFixForU</td></tr><tr><td>结构对策</td><td>霍尔效应摇杆用磁传感器替代碳膜电位计，没有物理接触，因此没有这种磨损</td><td>iFixForU</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点（就电阻式摇杆本身）</strong></p>
+<ul><li>结构直接：位置变成电阻分压，主机读取电压即可得到倾斜量。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>滑片与碳膜始终接触，磨损不可避免地改变中位读数。</li><li>清洁和校准只能暂时处理灰尘或轻微偏移，不能恢复磨掉的碳膜。</li><li>更换同结构模块后，同样的磨损仍可能再次出现。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>摇杆无操作却有方向输出时，区分灰尘、校准偏移和碳膜磨损。</li><li>需要长期反复操作的摇杆，评估非接触的霍尔检测，而不是只提高碳膜硬度。</li><li>接触电阻升高还会通过 ADC 采样时间影响读数，不只是分压比变化。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损.html">霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损</a></th><th><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></th></tr></thead><tbody><tr><td>检测</td><td>滑片接触碳膜，靠电阻分压</td><td>磁体与霍尔芯片，非接触</td><td>导向和回中机构</td></tr><tr><td>失效</td><td>碳膜磨损导致中位漂移</td><td>正面说明如何避免电阻触点磨损</td><td>不是电磨损</td></tr><tr><td>取舍</td><td>本篇写电阻式漂移的失效路径</td><td>作为结构对策对照</td><td>不重写万向导向正面结构</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损.html">霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损</a></li><li><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></li><li><a href="../cases/任天堂%20Switch%20Joy-Con%20滑轨连接.html">任天堂 Switch Joy-Con 滑轨连接</a></li><li><a href="../cases/鼠标微动开关（Omron%20D2FC）：杠杆、簧片翻转与触点.html">鼠标微动开关（Omron D2FC）：杠杆、簧片翻转与触点</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.ifixforu.com/zh/blog/why-joy-con-drift-happens" target="_blank" rel="noopener noreferrer">iFixForU《任天堂Switch手柄漂移为什么会发生？我们怎么修》</a>，2026-09-17。打开后核对电位计、金属滑片、弧形碳导电膜、磨损后中位接触不良，以及更换模块和霍尔效应手柄。</li><li>交叉来源：<a href="https://geekyfab.com/en/entry/why-controllers-drift" target="_blank" rel="noopener noreferrer">GEEKY Fab.《Why controllers drift: resistive-film wear and the ADC》</a>，2026-06-10。打开后核对滑片与电阻膜照片、中位对称分压、碳膜变薄使电阻升高，以及接触电阻和 ADC 采样。</li><li>独立性：iFixForU 与 GEEKY Fab. 为不同机构。</li><li>核实日期：2026-12-25。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>摇杆</li><li>电位器磨损</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>任天堂 Switch Joy-Con 摇杆</li><li>电阻式游戏手柄摇杆</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>碳导电膜</li><li>金属滑片</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>来源未给出</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.ifixforu.com/zh/blog/why-joy-con-drift-happens" target="_blank" rel="noopener noreferrer">https://www.ifixforu.com/zh/blog/why-joy-con-drift-happens</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://geekyfab.com/en/entry/why-controllers-drift" target="_blank" rel="noopener noreferrer">https://geekyfab.com/en/entry/why-controllers-drift</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">摇杆漂移</span><span class="chip">电位器</span><span class="chip">碳膜磨损</span><span class="chip">Joy-Con</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损.html">霍尔摇杆：轴端永磁体相对霍尔芯片运动，避免电阻式触点磨损</a></li><li><a href="../cases/拇指摇杆万向导向：正交转动框与中央弹簧回中.html">拇指摇杆万向导向：正交转动框与中央弹簧回中</a></li><li><a href="../cases/任天堂%20Switch%20Joy-Con%20滑轨连接.html">任天堂 Switch Joy-Con 滑轨连接</a></li><li><a href="../cases/鼠标微动开关（Omron%20D2FC）：杠杆、簧片翻转与触点.html">鼠标微动开关（Omron D2FC）：杠杆、簧片翻转与触点</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

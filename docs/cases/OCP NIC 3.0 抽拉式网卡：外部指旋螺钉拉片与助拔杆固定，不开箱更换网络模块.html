@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OCP NIC 3.0 抽拉式网卡：外部指旋螺钉拉片与助拔杆固定，不开箱更换网络模块 · 结构设计案例库</title>
+  <meta name="description" content="OCP NIC 3.0 网卡通过机箱外部的指旋螺钉加拉片或助拔杆固定，推进后端连接器与主板对接，使拉片式和助拔杆式网卡无需打开机箱即可更换。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>OCP NIC 3.0 抽拉式网卡：外部指旋螺钉拉片与助拔杆固定，不开箱更换网络模块</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>OCP NIC 3.0 抽拉式网卡：外部指旋螺钉拉片与助拔杆固定，不开箱更换网络模块</h1>
+      <p class="lede">OCP NIC 3.0 网卡通过机箱外部的指旋螺钉加拉片或助拔杆固定，推进后端连接器与主板对接，使拉片式和助拔杆式网卡无需打开机箱即可更换。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b3-ocp-latches.jpg" alt="r39-b3-ocp-latches.jpg"></figure>
+<p><em>图源：<a href="https://www.servethehome.com/ocp-nic-3-0-form-factors-quick-guide-intel-broadcom-nvidia-meta-inspur-dell-emc-hpe-lenovo-gigabyte-supermicro/" target="_blank" rel="noopener noreferrer">ServeTheHome</a>；SFF 与 TSFF 网卡的不同保持结构对照。</em></p>
+<figure><img src="../images/r39-b3-ocp-exploded.png" alt="r39-b3-ocp-exploded.png"></figure>
+<p><em>图源：<a href="https://www.opencompute.org/documents/ocp-nic-3-0-r1v00-20191219a-tn-no-cb-pdf" target="_blank" rel="noopener noreferrer">Open Compute Project</a>；规范图 13，拉片式、助拔杆式和内部锁式网卡的总成分解图。</em></p>
+<p>版权提示：以上图片版权归原作者或原厂商所有，仅用于结构学习与研究。</p>
+<h2>结构原理</h2>
+<p>超大规模应用中，这类网卡通常从服务器后部维护；联想 SR635 中文手册要求安装前断电。热插拔是主板厂商可选实现的功能，不能把所有 OCP NIC 3.0 都视为可带电前抽更换。</p>
+<h3>堆叠方案</h3>
+<p>沿插入方向，从机箱外侧的面板向机箱内部的主板连接器排列。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最外）</td><td>拉片或助拔杆</td><td>来源未给出</td><td>来源未给出</td><td>拉片组件连接面板；助拔杆以压铆螺母作旋转支点</td><td>OCP 2.4.2、2.4.7–2.4.8</td></tr><tr><td>L2</td><td>指旋螺钉或助拔杆锁</td><td>指旋螺钉：来源未给出</td><td>来源未给出</td><td>螺纹固定或锁住助拔杆位置</td><td>OCP 表 9；STH Retention</td></tr><tr><td>L3</td><td>面板及 EMI 弹片</td><td>来源未给出</td><td>SFF：76 mm × 115 mm × 11.50 mm（整卡）</td><td>面板组件包含 EMI 弹片及铆钉</td><td>OCP 2.4；STH</td></tr><tr><td>L4</td><td>网卡电路板及背面绝缘片</td><td>来源未给出</td><td>卡片深度 115 mm</td><td>绝缘片先装于 PBA 背面，面板组件再用螺钉固定到 PBA</td><td>OCP 2.3；STH</td></tr><tr><td>L5（最内）</td><td>卡端连接器与主板连接器</td><td>来源未给出</td><td>来源未给出</td><td>推入网卡使其与主板接口对接</td><td>Lenovo 安装步骤；OCP 图 12</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  L1[&quot;L1 拉片或助拔杆&quot;]
+  L2[&quot;L2 指旋螺钉或助拔杆锁&quot;]
+  L3[&quot;L3 面板及 EMI 弹片&quot;]
+  L4[&quot;L4 网卡电路板及背面绝缘片&quot;]
+  L5[&quot;L5 卡端连接器与主板连接器&quot;]
+  L1 --&gt; L2 --&gt; L3 --&gt; L4 --&gt; L5
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>面板</td><td>每种配置 1 片（推断）</td><td>承载对外网络接口和保持机构</td><td>来源未给出</td><td>OCP 表 9</td></tr><tr><td>指旋螺钉</td><td>拉片式使用；数量来源未给出</td><td>将拉片式网卡固定在机箱上</td><td>来源未给出</td><td>OCP 表 9 第 5 项；STH</td></tr><tr><td>拉片组件</td><td>拉片式使用；数量来源未给出</td><td>提供拔出网卡的手持部位</td><td>来源未给出</td><td>OCP 表 9 第 6A 项；STH</td></tr><tr><td>助拔杆、助拔杆锁、压铆螺母</td><td>来源未给出</td><td>锁定网卡，压铆螺母兼作垫圈和旋转支点</td><td>来源未给出</td><td>OCP 表 9；2.4.7、2.4.8</td></tr><tr><td>上下及侧面 EMI 弹片</td><td>来源未给出</td><td>面板周边电磁屏蔽</td><td>来源未给出</td><td>OCP 表 9</td></tr><tr><td>SMT 螺母</td><td>2 个</td><td>安装在 PBA 上，供面板组件固定</td><td>来源未给出</td><td>OCP 2.3</td></tr><tr><td>绝缘片</td><td>1 片（按配置选 15A 或 15B）</td><td>位于 PBA 次级侧</td><td>来源未给出</td><td>OCP 2.3、表 9</td></tr><tr><td>4C+ 连接器</td><td>W1 每卡 1 组</td><td>连接网卡与主板，提供数据及边带信号</td><td>来源未给出</td><td>STH Connector</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>在 PBA 上次级侧先安装绝缘片，PBA 上的 2 个 SMT 螺母通过回流焊安装。</li><li>将面板、EMI 弹片以及拉片或助拔杆组装成面板组件，再用螺钉把面板组件固定到 PBA。</li><li>按具体服务器要求断电并防静电；Lenovo SR635 要求断开所有服务器电源线。</li><li>从机箱外部开口推入网卡，直到与主板上的接口对接。</li><li>拉片式拧紧指旋螺钉；助拔杆式将杆转到锁定位置，由杆端锁保持。</li></ol>
+<blockquote><p>第 2 步的面板组件内部装配顺序来源未完整给出；其余依据 OCP 2.3 及 Lenovo 安装步骤。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：拔插网线时的拉力由网线接口传到网卡，再经指旋螺钉或锁定的助拔杆传到机箱，避免整卡被带出。插入力由操作者经面板传到网卡和后端连接器（推断）。</li><li><strong>运动关系</strong>：网卡沿插槽直线进出，末端与连接器盲插对接。指旋螺钉为旋转松紧；助拔杆绕压铆螺母转动，杆端锁保持其位置。</li><li><strong>失效风险</strong>：指旋螺钉未拧紧或助拔杆未锁好时，拔网线可能带出网卡（推断）。内部锁式需要打开机箱才能解锁。在不支持热插拔的服务器上带电操作不符合厂商维护要求。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>外形尺寸</td><td>SFF 76 × 115 × 11.50 mm；TSFF 76 × 115 × 14.20 mm；LFF 139 × 115 × 11.50 mm</td><td>STH</td></tr><tr><td>保持方式</td><td>SFF 拉片式、SFF 助拔杆式、SFF 内部锁式；LFF 使用长或短助拔杆</td><td>STH Retention；OCP 2.3</td></tr><tr><td>助拔杆枢轴</td><td>压铆螺母兼作垫圈和旋转固定点，有两种方案适配不同制造工艺</td><td>OCP 2.4.8</td></tr><tr><td>热插拔</td><td>主板厂商可选；Lenovo SR635 要求断电安装</td><td>OCP 3.10；Lenovo</td></tr><tr><td>禁布区</td><td>面板与电路板主侧之间的禁布区不允许信号引脚，接地通孔安装引脚应避开锁机构和 EMI 弹片</td><td>OCP 图 27 说明</td></tr><tr><td>插拔力、壁厚、材料</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>拉片式和助拔杆式可从机箱外部维护，无需像部分旧式夹层卡那样拆机。</li><li>同一类网卡可搭配不同保持机构，面板组件与电路板分组件设计。</li><li>独立锁止可防止拆网络线缆时把整张网卡拉出。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>外部拉片和助拔杆占用面板空间；内部锁式可稍微节省面板空间，但维护性较差。</li><li>拉片式需要拧动指旋螺钉，比单动作弹性锁多一个操作步骤。</li><li>能否带电更换取决于服务器，不能仅凭机械结构判断。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>设计外部可换扩展卡时，把保持件与外部线缆拔出力分开核算：以拔线缆时模块不脱出作为检查项。</li><li>优先把锁止和解锁操作集中在机箱外，同时检查锁件与 EMI 弹片、电路板元件之间的避让。</li><li>在维修标识中明确写出该机型是否允许热插拔。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p>与<a href="../cases/SFP%20光模块拉环热插拔：三角形锁台与笼子弹片锁止，掀拉环后轴向拔出.html">SFP 光模块拉环热插拔：三角形锁台与笼子弹片锁止，掀拉环后轴向拔出</a>相比，SFP 靠三角形锁台与笼子弹片锁止，掀起拉环即可解锁拔出，体积更小；OCP 拉片式把轴向保持交给独立指旋螺钉，拉片主要供施力，适合更换整张网卡。SFP 也常作为 OCP 网卡面板上的下一级可插拔模块。,与<a href="../cases/热插拔硬盘托架：前手柄锁止、托盘滑入并把接口盲插到背板.html">热插拔硬盘托架：前手柄锁止、托盘滑入并把接口盲插到背板</a>相比，硬盘托架先把硬盘装入托盘，再用前手柄锁止并滑向背板；OCP 网卡的面板直接固定在电路板上，不需要另配硬盘托盘。两者都适合不打开整机换模块，但热插拔条件都要以具体设备为准。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/SFP%20光模块拉环热插拔：三角形锁台与笼子弹片锁止，掀拉环后轴向拔出.html">SFP 光模块拉环热插拔：三角形锁台与笼子弹片锁止，掀拉环后轴向拔出</a></li><li><a href="../cases/热插拔硬盘托架：前手柄锁止、托盘滑入并把接口盲插到背板.html">热插拔硬盘托架：前手柄锁止、托盘滑入并把接口盲插到背板</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.opencompute.org/documents/ocp-nic-3-0-r1v00-20191219a-tn-no-cb-pdf" target="_blank" rel="noopener noreferrer">OCP NIC 3.0 Design Specification Version 1.00</a>（2019-12，Open Compute Project）</li><li>补充来源：<ul><li><a href="https://www.servethehome.com/ocp-nic-3-0-form-factors-quick-guide-intel-broadcom-nvidia-meta-inspur-dell-emc-hpe-lenovo-gigabyte-supermicro/" target="_blank" rel="noopener noreferrer">OCP NIC 3.0 Form Factors The Quick Guide</a>（2022-05-03 北京时间，ServeTheHome）</li><li><a href="https://pubs.lenovo.com/sr635/zh-CN/setup_install_the_ocp_adapter" target="_blank" rel="noopener noreferrer">安装 OCP 3.0 以太网适配器 | ThinkSystem SR635</a>（日期未给出，Lenovo）</li></ul></li><li>核实：2027-01-01 打开上述页面核对。OCP 规范、ServeTheHome 评测和 Lenovo 中文手册交叉核对了拉片式与助拔杆式结构及外部插装方式。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>模块化设计</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>服务器</li><li>OCP NIC 3.0 网络适配器</li><li>Lenovo ThinkSystem SR635</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>铆接</li><li>回流焊</li><li>压铆</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.opencompute.org/documents/ocp-nic-3-0-r1v00-20191219a-tn-no-cb-pdf" target="_blank" rel="noopener noreferrer">https://www.opencompute.org/documents/ocp-nic-3-0-r1v00-20191219a-tn-no-cb-pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.servethehome.com/ocp-nic-3-0-form-factors-quick-guide-intel-broadcom-nvidia-meta-inspur-dell-emc-hpe-lenovo-gigabyte-supermicro/" target="_blank" rel="noopener noreferrer">https://www.servethehome.com/ocp-nic-3-0-form-factors-quick-guide-intel-broadcom-nvidia-meta-inspur-dell-emc-hpe-lenovo-gigabyte-supermicro/</a></li><li><a class="source-link" href="https://pubs.lenovo.com/sr635/zh-CN/setup_install_the_ocp_adapter" target="_blank" rel="noopener noreferrer">https://pubs.lenovo.com/sr635/zh-CN/setup_install_the_ocp_adapter</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（OCP 规范、ServeTheHome 评测和 Lenovo 中文手册交叉核对了拉片式与助拔杆式结构及外部插装方式）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">OCP</span><span class="chip">网卡</span><span class="chip">指旋螺钉</span><span class="chip">助拔杆</span><span class="chip">模块化</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/SFP%20光模块拉环热插拔：三角形锁台与笼子弹片锁止，掀拉环后轴向拔出.html">SFP 光模块拉环热插拔：三角形锁台与笼子弹片锁止，掀拉环后轴向拔出</a></li><li><a href="../cases/热插拔硬盘托架：前手柄锁止、托盘滑入并把接口盲插到背板.html">热插拔硬盘托架：前手柄锁止、托盘滑入并把接口盲插到背板</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

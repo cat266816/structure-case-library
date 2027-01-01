@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>纽扣电池座：环形限位边框内侧凸缘卡住电池，正负极弹片同时顶住电池防止振动脱落 · 结构设计案例库</title>
+  <meta name="description" content="纽扣电池座用环形限位边框围住电池，边框内侧的凸缘把电池卡在收容槽里；正极弹片和负极弹片分别抵住电池两极，减少振动时脱落和接触不稳。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>纽扣电池座：环形限位边框内侧凸缘卡住电池，正负极弹片同时顶住电池防止振动脱落</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>纽扣电池座：环形限位边框内侧凸缘卡住电池，正负极弹片同时顶住电池防止振动脱落</h1>
+      <p class="lede">纽扣电池座用环形限位边框围住电池，边框内侧的凸缘把电池卡在收容槽里；正极弹片和负极弹片分别抵住电池两极，减少振动时脱落和接触不稳。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/coin-cell-holder-flanges.png" alt="coin-cell-holder-flanges.png"></figure>
+<p><em>图源：CN208368602U 说明书附图，Google Patents https://patents.google.com/patent/CN208368602U/zh 。图1为纽扣电池座，环形边框内侧可见凸缘，底部横梁上有弹片。</em></p>
+<figure><img src="../images/coin-cell-holder-frame.png" alt="coin-cell-holder-frame.png"></figure>
+<p><em>图源：CN208368602U 说明书附图图2。限位边框、横梁和取电池用的凹槽可见。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从电池上方，经边框凸缘，到电池，再到下方弹片和横梁</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>限位边框内侧凸缘</td><td>耐高温热塑性塑料</td><td>来源未给出</td><td>凸缘位于边框内侧，卡住电池</td><td>CN208368602U</td></tr><tr><td>L2</td><td>纽扣电池</td><td>来源未给出</td><td>来源未给出具体型号尺寸</td><td>卡在收容槽内</td><td>CN208368602U</td></tr><tr><td>L3</td><td>正极弹片与负极弹片</td><td>锡青铜，表面可镀金、锡或镍</td><td>来源未给出</td><td>分别抵靠电池正极和负极</td><td>CN208368602U</td></tr><tr><td>L4</td><td>横梁与电池基座</td><td>耐高温热塑性塑料</td><td>来源未给出</td><td>横梁固定在限位边框底面</td><td>CN208368602U</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart TB
+  Flange[&quot;边框内侧凸缘&quot;] --&gt; Cell[&quot;纽扣电池&quot;]
+  Cell --&gt; Pos[&quot;正极弹片抵住正极&quot;]
+  Cell --&gt; Neg[&quot;负极弹片抵住负极&quot;]
+  Pos --&gt; PCB[&quot;引脚穿出并焊接到电路板&quot;]
+  Neg --&gt; PCB
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>电池基座</td><td>1</td><td>限位边框与横梁围成收容槽</td><td>耐高温热塑性塑料注塑</td><td>CN208368602U</td></tr><tr><td>凸缘</td><td>若干</td><td>位于边框内侧，把电池卡在收容槽内</td><td>与基座一体（推断）</td><td>CN208368602U</td></tr><tr><td>正极端子</td><td>1</td><td>一对正极弹片伸入收容槽，正极引脚引出</td><td>锡青铜冲压</td><td>CN208368602U</td></tr><tr><td>负极端子</td><td>1</td><td>一对负极弹片折弯抵靠横梁并接触负极</td><td>锡青铜冲压</td><td>CN208368602U</td></tr><tr><td>取电池凹槽</td><td>一对</td><td>位于横梁两侧，便于用手或工具取出电池</td><td>塑料</td><td>CN208368602U</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>正极端子嵌入边框一端的正极插槽，负极端子嵌入横梁另一端的负极插槽。</li><li>电池座焊接到 PCB。横梁背面的凸柱用于标识方向，减少正负极装反。</li><li>将纽扣电池压入收容槽，内侧凸缘卡住电池边缘。</li><li>正极弹片和负极弹片分别抵住电池两极。正极弹片受压时可弯折进横梁上的避让孔。</li><li>取出时从边框两侧凹槽处用手指或工具撬出电池。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：振动或冲击使电池有离开收容槽的趋势时，内侧凸缘挡住电池边缘。弹片提供接触压力。</li><li><strong>运动关系</strong>：装入时电池越过凸缘，凸缘或边框发生弹性让位后回位（推断）。弹片受电池挤压而弯曲。</li><li><strong>失效风险</strong>：凸缘断裂或弹片疲劳后，振动下容易接触不稳或脱落。来源把现有电池座的问题写成振动时容易脱落。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>保持</td><td>限位边框边缘设若干凸缘，凸缘位于内侧，用于卡住纽扣电池</td><td>CN208368602U</td></tr><tr><td>基座材料</td><td>耐高温热塑性塑料注塑</td><td>CN208368602U</td></tr><tr><td>端子材料</td><td>高弹性锡青铜冲压，表面电镀金、锡、镍中的一种</td><td>CN208368602U</td></tr><tr><td>避让孔</td><td>横梁上的避让孔与正极弹片相对，弹片受压时弯折在孔内</td><td>CN208368602U</td></tr><tr><td>另一种保持</td><td>DigiKey 介绍的 Snap Dragon 用可拆的卡入式盖把电池锁在底座上，盖用聚丙烯，底座用 LCP</td><td>DigiKey</td></tr><tr><td>凸缘尺寸</td><td>来源未给出</td><td>专利未给出凸缘高度和过盈量</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>电池从上方压入即可被凸缘卡住，不必另加螺钉。</li><li>凸缘保持和弹片接触分开，机械保持不单靠触点摩擦。</li><li>两侧凹槽方便取出。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>凸缘过紧会让更换困难，过松则振动时保持不足（推断）。</li><li>开放式电池座仍可能被外力从凹槽撬出。</li><li>来源未给出保持力和插拔次数。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>圆片零件可在环形边框内侧做若干凸缘，压入后挡住边缘。</li><li>需要更换时，在边框上留对称凹槽作为取出入口。</li><li>弹性触点下方留避让孔，避免弹片被压死。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/大疆%20Mavic%20Mini%20智能飞行电池按压卡扣：听咔哒锁定后才能抽出.html">大疆 Mavic Mini 智能飞行电池按压卡扣：听咔哒锁定后才能抽出</a></th><th><a href="../cases/PCB%20卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝.html">PCB 卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝</a></th></tr></thead><tbody><tr><td>对象</td><td>纽扣电池座凸缘</td><td>飞行电池按压卡扣</td><td>隔离柱弹性叉</td></tr><tr><td>锁止</td><td>边框内侧凸缘卡住电池边缘</td><td>按压卡扣锁定电池包</td><td>弹性叉穿孔后回弹</td></tr><tr><td>取舍</td><td>本篇写电池座自身卡住纽扣电池</td><td>电池包卡扣是整包锁舌</td><td>隔离柱不是电池保持</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/大疆%20Mavic%20Mini%20智能飞行电池按压卡扣：听咔哒锁定后才能抽出.html">大疆 Mavic Mini 智能飞行电池按压卡扣：听咔哒锁定后才能抽出</a></li><li><a href="../cases/PCB%20卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝.html">PCB 卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝</a></li><li><a href="../cases/Fairphone%205%20卡扣后盖与免胶可换电池.html">Fairphone 5 卡扣后盖与免胶可换电池</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://patents.google.com/patent/CN208368602U/zh" target="_blank" rel="noopener noreferrer">CN208368602U 一种纽扣电池座</a>（深圳市美阳电子有限公司，授权公告日 2019-01-11）。2026-12-25 打开，核对限位边框、内侧凸缘、正负极弹片、取电池凹槽和材料，并打开附图确认凸缘位置。</li><li>第二独立机构：<a href="https://www.digikey.com/en/articles/how-to-select-a-coin-cell-battery-holder-for-maximum-shock-and-vibration" target="_blank" rel="noopener noreferrer">Selecting an Appropriate Coin Cell Battery Holder</a>（DigiKey，Art Pini，2021-10-20）。2026-12-25 打开，核对纽扣电池座需要在冲击振动下保持电池，以及 Snap Dragon 用卡入式盖锁住电池。该盖是另加的卡扣盖，不是本专利的一体凸缘，笔记中已分开写。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>电池座卡扣</li><li>纽扣电池保持</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>纽扣电池座</li><li>CR2032 一类纽扣电池</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>耐高温热塑性塑料基座</li><li>锡青铜端子</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>注塑</li><li>冲压</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>Google Patents</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://patents.google.com/patent/CN208368602U/zh" target="_blank" rel="noopener noreferrer">https://patents.google.com/patent/CN208368602U/zh</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.digikey.com/en/articles/how-to-select-a-coin-cell-battery-holder-for-maximum-shock-and-vibration" target="_blank" rel="noopener noreferrer">https://www.digikey.com/en/articles/how-to-select-a-coin-cell-battery-holder-for-maximum-shock-and-vibration</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">纽扣电池座</span><span class="chip">凸缘</span><span class="chip">限位边框</span><span class="chip">弹片</span><span class="chip">卡扣</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/大疆%20Mavic%20Mini%20智能飞行电池按压卡扣：听咔哒锁定后才能抽出.html">大疆 Mavic Mini 智能飞行电池按压卡扣：听咔哒锁定后才能抽出</a></li><li><a href="../cases/PCB%20卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝.html">PCB 卡扣式隔离柱：两端弹性叉穿入电路板与机箱孔后回弹锁住，无需螺丝</a></li><li><a href="../cases/Fairphone%205%20卡扣后盖与免胶可换电池.html">Fairphone 5 卡扣后盖与免胶可换电池</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

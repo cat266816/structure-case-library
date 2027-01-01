@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汽车雨刮 U 型钩快拆接口：适配器滑入金属弯钩后由卡榫锁定 · 结构设计案例库</title>
+  <meta name="description" content="汽车雨刮片通过可更换的适配器与雨刮臂末端的 U 型金属钩配合，滑动或压入后听到卡扣声即锁定，拆卸时释放卡榫并沿钩的方向退出，无需工具。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>汽车雨刮 U 型钩快拆接口：适配器滑入金属弯钩后由卡榫锁定</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>汽车雨刮 U 型钩快拆接口：适配器滑入金属弯钩后由卡榫锁定</h1>
+      <p class="lede">汽车雨刮片通过可更换的适配器与雨刮臂末端的 U 型金属钩配合，滑动或压入后听到卡扣声即锁定，拆卸时释放卡榫并沿钩的方向退出，无需工具。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b3-wiper-carbuff.jpg" alt="r39-b3-wiper-carbuff.jpg"></figure>
+<p><em>图源：<a href="https://www.carbuff.com.tw/carbuff01/car01-04-11a.html" target="_blank" rel="noopener noreferrer">CARBUFF 明泓实业</a>；金属雨刮臂末端的弯钩装入雨刮片适配器。</em></p>
+<figure><img src="../images/r39-b3-wiper-bosch.png" alt="r39-b3-wiper-bosch.png"></figure>
+<p><em>图源：<a href="https://www.bosch.co.jp/aa/special/wiper/installation/pdf/aerotwin--twin--installation--guide--type-b1.pdf" target="_blank" rel="noopener noreferrer">Bosch</a>；博世 Type A U 型钩雨刮的拆卸和安装图示。</em></p>
+<p>版权提示：以上图片版权归原作者或原厂商所有，仅用于结构学习与研究。</p>
+<h2>结构原理</h2>
+<p>本篇以 U 型钩（J-hook）为主。所打开的来源还展示了侧销等其他接口，但没有足够资料详细核实按钮式方孔锁窗结构，因此不把按钮式接口的细节混写入本案例。</p>
+<h3>堆叠方案</h3>
+<p>从远离挡风玻璃的雨刮臂一侧，向挡风玻璃方向排列。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最外）</td><td>适配器保护盖</td><td>来源未给出</td><td>来源未给出</td><td>博世神翼：打开保护盖安装，完成后合上；保护盖内有塑料弹簧片</td><td>汽车之家</td></tr><tr><td>L2</td><td>雨刮臂末端 U 型钩</td><td>金属</td><td>CARBUFF：常见小钩 9x3，少数大钩 9x4（原文未注明单位）</td><td>弯钩套入适配器</td><td>CARBUFF；博世</td></tr><tr><td>L3</td><td>适配器及卡榫</td><td>来源未给出</td><td>需与小钩或大钩匹配</td><td>适配器压入雨刮片中部，卡榫锁住雨刮臂</td><td>CARBUFF；博世</td></tr><tr><td>L4（最内）</td><td>雨刮片主体</td><td>来源未给出</td><td>来源未给出</td><td>与适配器连接，随雨刮臂在挡风玻璃上摆动</td><td>CARBUFF；汽车之家</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  L1[&quot;L1 适配器保护盖&quot;]
+  L2[&quot;L2 雨刮臂末端 U 型钩&quot;]
+  L3[&quot;L3 适配器及卡榫&quot;]
+  L4[&quot;L4 雨刮片主体&quot;]
+  L1 --&gt; L2 --&gt; L3 --&gt; L4
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>雨刮臂</td><td>每支雨刮 1 条（推断）</td><td>带动雨刮片并提供贴合压力</td><td>金属</td><td>汽车之家</td></tr><tr><td>适配器</td><td>每支雨刮 1 个</td><td>连接雨刮臂与雨刮片</td><td>来源未给出</td><td>CARBUFF；博世</td></tr><tr><td>锁定卡榫</td><td>来源未给出</td><td>限制雨刮臂沿退出方向滑出</td><td>来源未给出</td><td>CARBUFF；汽车之家</td></tr><tr><td>大小钩转接件</td><td>CARBUFF 软雨刷另附大钩接头</td><td>适配不同规格的 U 型钩</td><td>来源未给出</td><td>CARBUFF</td></tr><tr><td>保护盖</td><td>博世神翼有 1 个（推断）</td><td>覆盖连接部位</td><td>来源未给出</td><td>汽车之家</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>抬起雨刮臂。拆旧雨刮时按下卡榫，沿 U 型钩开口方向移动雨刮片，使其退出。</li><li>确认新雨刮片的适配器与车辆雨刮臂的钩型匹配；CARBUFF 更换大钩转接件时，将转接件对准雨刮片中央后下压装入。</li><li>将雨刮臂的 U 型钩对准适配器，注意钩口方向。</li><li>沿适配器移动雨刮片或雨刮臂，直到听到卡扣声；博世提示没有卡扣声的某些适配器需确认臂与适配器之间无间隙。</li><li>合上保护盖（如有），检查是否固定，再把雨刮放回挡风玻璃。</li></ol>
+<blockquote><p>以上依据来源中的安装步骤整理。</p></blockquote>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：雨刮臂的往复驱动力和压向玻璃的力经 U 型钩传到适配器，再传到雨刮片（推断）。沿雨刮臂方向试图脱出的力由锁定卡榫承受（推断）。</li><li><strong>运动关系</strong>：安装和拆卸时，雨刮片相对雨刮臂转动到特定角度，再沿钩的方向滑动。工作时雨刮片可绕适配器中部支点摆动以适应玻璃曲率（推断）。</li><li><strong>失效风险</strong>：卡榫未完全扣住或方向装反，会导致雨刮片松脱。拆下雨刮片后若雨刮臂回弹，可能打碎挡风玻璃。钩型规格不匹配时无法可靠安装。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>钩型规格</td><td>常见小钩 9x3，少数车款大钩 9x4；原文未注明单位</td><td>CARBUFF</td></tr><tr><td>锁定确认</td><td>安装时听到卡扣声；部分博世适配器无卡扣声，需检查贴合</td><td>CARBUFF；博世</td></tr><tr><td>博世拆卸</td><td>将雨刮片向外翻转，朝雨刮臂方向推动，使臂端 U 型钩脱离适配器；部分适配器带卡爪</td><td>博世 Type A</td></tr><tr><td>CARBUFF 硬骨雨刷拆卸</td><td>先移动雨刷，再按压卡榫，继续移动取出</td><td>CARBUFF 硬骨雨刷拆卸步骤</td></tr><tr><td>更换转接件</td><td>CARBUFF 大小钩转接件可从雨刮片上拆下互换，安装方向须正确</td><td>CARBUFF</td></tr><tr><td>材料牌号、卡扣力、壁厚</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用户徒手即可更换雨刮片。</li><li>通用 U 型钩适配范围广，更换转接件还可兼容不同钩尺寸。</li><li>卡扣声或贴合状态可用来确认安装到位。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>不同品牌和软硬骨雨刮的拆装方向不完全一致。</li><li>长期暴露在雨水、冰雪和紫外线下，卡榫可能老化（推断）。</li><li>必须核对钩型，误装后若未检查可能在行驶中脱落。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>将多种主机接口的差异集中到可更换适配器上，主体耗材保持通用。</li><li>锁定结构应提供可听或可触的到位反馈，并留出明确的解锁按压位置。</li><li>用不同的安装角度区分拆装状态和工作状态，降低工作中意外脱出的可能（推断）。</li><li>在说明书中警告拆下耗材后承载臂回弹的危险。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p>与<a href="../cases/家用缝纫机按入式压脚快换：压脚栓杆卡入支架卡口，按下后方按钮后脱落.html">家用缝纫机按入式压脚快换：压脚栓杆卡入支架卡口，按下后方按钮后脱落</a>相比，缝纫机压脚是把压脚栓杆卡入支架卡口，按下支架后方按钮后压脚脱落；雨刮 U 型钩则是主机侧的金属弯钩进入耗材侧适配器，沿钩向滑动解锁。雨刮接口还需要传递较大的往复载荷（推断）。,与<a href="../cases/博朗%20Series%209%20网膜刀头组%2094M：按下两侧松解按钮后整匣垂直取下.html">博朗 Series 9 网膜刀头组 94M：按下两侧松解按钮后整匣垂直取下</a>相比，博朗 94M 刀头按两侧松解按钮后整匣垂直取下，释放件位于主机上；U 型钩雨刮的卡榫位于可更换的雨刮适配器上，每次更换雨刮片也会更新锁扣（推断）。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/家用缝纫机按入式压脚快换：压脚栓杆卡入支架卡口，按下后方按钮后脱落.html">家用缝纫机按入式压脚快换：压脚栓杆卡入支架卡口，按下后方按钮后脱落</a></li><li><a href="../cases/博朗%20Series%209%20网膜刀头组%2094M：按下两侧松解按钮后整匣垂直取下.html">博朗 Series 9 网膜刀头组 94M：按下两侧松解按钮后整匣垂直取下</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.carbuff.com.tw/carbuff01/car01-04-11a.html" target="_blank" rel="noopener noreferrer">鉤式接頭(U型)雨刷安裝說明</a>（日期未给出，CARBUFF 明泓实业）</li><li>补充来源：<ul><li><a href="https://www.bosch.co.jp/aa/special/wiper/installation/pdf/aerotwin--twin--installation--guide--type-b1.pdf" target="_blank" rel="noopener noreferrer">輸入車用ワイパーブレード取り付け要領</a>（日期未给出，Bosch）</li><li><a href="http://club.autohome.com.cn/bbs/thread/eec859868305ec5d/80033921-1.html" target="_blank" rel="noopener noreferrer">【家家众测】博世神翼U型无骨雨刷安装及测评</a>（日期未给出，汽车之家用户测评）</li></ul></li><li>核实：2027-01-01 打开上述页面核对。CARBUFF 中文安装说明、博世安装指南和汽车之家博世雨刮测评交叉核对了 U 型钩雨刮臂与适配器的滑动安装、卡扣锁定和拆卸方式。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>快拆结构</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>汽车挡风玻璃雨刮</li><li>CARBUFF 软骨雨刷</li><li>博世无骨雨刷</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>金属雨刷臂</li><li>塑料保护盖（汽车之家所述）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.carbuff.com.tw/carbuff01/car01-04-11a.html" target="_blank" rel="noopener noreferrer">https://www.carbuff.com.tw/carbuff01/car01-04-11a.html</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.bosch.co.jp/aa/special/wiper/installation/pdf/aerotwin--twin--installation--guide--type-b1.pdf" target="_blank" rel="noopener noreferrer">https://www.bosch.co.jp/aa/special/wiper/installation/pdf/aerotwin--twin--installation--guide--type-b1.pdf</a></li><li><a class="source-link" href="http://club.autohome.com.cn/bbs/thread/eec859868305ec5d/80033921-1.html" target="_blank" rel="noopener noreferrer">http://club.autohome.com.cn/bbs/thread/eec859868305ec5d/80033921-1.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（CARBUFF 中文安装说明、博世安装指南和汽车之家博世雨刮测评交叉核对了 U 型钩雨刮臂与适配器的滑动安装、卡扣锁定和拆卸方式）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">雨刮</span><span class="chip">U型钩</span><span class="chip">J-Hook</span><span class="chip">快拆</span><span class="chip">卡榫</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/家用缝纫机按入式压脚快换：压脚栓杆卡入支架卡口，按下后方按钮后脱落.html">家用缝纫机按入式压脚快换：压脚栓杆卡入支架卡口，按下后方按钮后脱落</a></li><li><a href="../cases/博朗%20Series%209%20网膜刀头组%2094M：按下两侧松解按钮后整匣垂直取下.html">博朗 Series 9 网膜刀头组 94M：按下两侧松解按钮后整匣垂直取下</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

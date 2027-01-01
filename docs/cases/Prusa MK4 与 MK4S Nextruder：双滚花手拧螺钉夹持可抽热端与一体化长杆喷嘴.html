@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prusa MK4 与 MK4S Nextruder：双滚花手拧螺钉夹持可抽热端与一体化长杆喷嘴 · 结构设计案例库</title>
+  <meta name="description" content="Prusa Nextruder 用两颗手拧螺钉把带长杆喷嘴的热端组件夹在散热器中，松开后可整体抽出；上方由 10:1 行星齿轮挤出机送料，减少用户拆装喷嘴组合时的漏料风险。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>Prusa MK4 与 MK4S Nextruder：双滚花手拧螺钉夹持可抽热端与一体化长杆喷嘴</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>Prusa MK4 与 MK4S Nextruder：双滚花手拧螺钉夹持可抽热端与一体化长杆喷嘴</h1>
+      <p class="lede">Prusa Nextruder 用两颗手拧螺钉把带长杆喷嘴的热端组件夹在散热器中，松开后可整体抽出；上方由 10:1 行星齿轮挤出机送料，减少用户拆装喷嘴组合时的漏料风险。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b2-prusa-mk4s-remove-hotend.jpg" alt="r39-b2-prusa-mk4s-remove-hotend.jpg"></figure>
+<p><em>图源：<a href="https://help.prusa3d.com/guide/how-to-replace-the-prusa-nozzle-mk4s-mk3-9s_734750" target="_blank" rel="noopener noreferrer">Prusa Knowledge Base</a>；第9步：拧松两颗手拧螺钉后向下抽出热端组件</em></p>
+<figure><img src="../images/r39-b2-prusa-mk4s-insert-hotend.jpg" alt="r39-b2-prusa-mk4s-insert-hotend.jpg"></figure>
+<p><em>图源：<a href="https://help.prusa3d.com/guide/how-to-replace-the-prusa-nozzle-mk4s-mk3-9s_734750" target="_blank" rel="noopener noreferrer">Prusa Knowledge Base</a>；第13步：将热端管插入散热器并依次拧紧下、上手拧螺钉</em></p>
+<blockquote><p>图片版权归原作者或原发布机构所有，仅作个人学习收藏。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从上到下，由挤出机送料端到喷嘴出口。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最上）</td><td>行星齿轮挤出机</td><td>来源未给出</td><td>10:1；Tom&#x27;s Hardware 称驱动齿轮为35 mm</td><td>步进电机驱动行星齿轮和大型驱动轮，两个惰轮压住耗材</td><td>Tom&#x27;s Hardware；CNC Kitchen</td></tr><tr><td>L2</td><td>散热器</td><td>来源未给出</td><td>来源未给出</td><td>固定在打印头上；CNC Kitchen 称应变片位于散热器</td><td>Prusa 第13步；CNC Kitchen</td></tr><tr><td>L3</td><td>上下两颗手拧螺钉</td><td>来源未给出</td><td>来源未给出</td><td>拧入散热器侧部夹紧热端管；无需完全卸下</td><td>Prusa 第9、13步及图片</td></tr><tr><td>L4</td><td>一体化长杆喷嘴的上部管段</td><td>全金属</td><td>插入后散热器与喷嘴黄铜部分之间约2 mm 间隙</td><td>从散热器底部孔插入</td><td>Prusa 第13步；Tom&#x27;s Hardware</td></tr><tr><td>L5</td><td>加热块及加热器、热敏电阻线</td><td>来源未给出</td><td>来源未给出</td><td>喷嘴拧入加热块；线缆接至 LoveBoard</td><td>Prusa 第8、10、12、15步</td></tr><tr><td>L6（最下）</td><td>喷嘴出口及可选硅胶套</td><td>黄铜，或可选硬化钢；硅胶套</td><td>来源未给出</td><td>喷嘴以1.5 Nm 拧紧到加热块</td><td>Prusa 第12、17步</td></tr></tbody></table></div>
+<p>剖面示意（仅表示层次与连接关系，非按比例绘制）：</p>
+<pre class="mermaid">
+flowchart TB
+  L1[&quot;L1（最上） 行星齿轮挤出机&quot;]
+  L2[&quot;L2 散热器&quot;]
+  L3[&quot;L3 上下两颗手拧螺钉&quot;]
+  L4[&quot;L4 一体化长杆喷嘴的上部管段&quot;]
+  L5[&quot;L5 加热块及加热器、热敏电阻线&quot;]
+  L6[&quot;L6（最下） 喷嘴出口及可选硅胶套&quot;]
+  L1 --&gt;|&quot;向下送入耗材&quot;| L2
+  L2 --&gt;|&quot;安装&quot;| L3
+  L3 --&gt;|&quot;夹紧&quot;| L4
+  L4 --&gt;|&quot;螺纹连接&quot;| L5
+  L5 --&gt;|&quot;末端挤出&quot;| L6
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>手拧螺钉</td><td>2</td><td>将热端组件夹持在散热器中</td><td>来源未给出</td><td>Prusa 第9、13步</td></tr><tr><td>Prusa 一体化喷嘴</td><td>1</td><td>将热隔断长管与喷嘴合并为密封单元</td><td>黄铜；另有硬化钢选项</td><td>Tom&#x27;s Hardware；Prusa 第17步</td></tr><tr><td>加热块</td><td>1</td><td>加热喷嘴</td><td>来源未给出</td><td>Prusa 第10、12步</td></tr><tr><td>散热器</td><td>1</td><td>定位热端上部并冷却冷端</td><td>来源未给出</td><td>Prusa 第13步</td></tr><tr><td>行星齿轮组</td><td>1套</td><td>以10:1减速提高送料驱动能力</td><td>来源未给出</td><td>Tom&#x27;s Hardware；CNC Kitchen</td></tr><tr><td>惰轮</td><td>2</td><td>把耗材压向大型驱动齿轮</td><td>来源未给出</td><td>CNC Kitchen</td></tr><tr><td>硅胶保温套</td><td>可选1个</td><td>包覆加热块</td><td>硅胶</td><td>Prusa 第12步</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>依据 Prusa 官方安装步骤；前置拆卸步骤已包含在第1步中。</p></blockquote>
+<ol><li>先退料，按官方要求加热至250 °C清理残料，再冷却至室温、关机断电；断开加热器和热敏电阻线，松开两颗手拧螺钉，抽出旧热端。</li><li>在工作台上用13–16扳手夹住加热块，用7 mm扳手拆下旧喷嘴。也可使用自行打印的更换工具，让热端留在机上更换。</li><li>将新喷嘴完全拧入加热块，直到接触加热块表面，再用两把扳手以1.5 Nm拧紧，不要额外加力；按需装回硅胶套。</li><li>把热端管插入散热器底部孔并推到底，保持散热器与喷嘴黄铜部分约2 mm间隙。推入的同时拧紧下方手拧螺钉，再拧紧上方手拧螺钉，避免夹住线缆。</li><li>从下方检查热端方向，确认其位于 X 滑车上的缺口之间。将热敏电阻线和加热线依次放入线槽并接回 LoveBoard。</li><li>关闭风扇门和 LoveBoard 盖，在设置中更新喷嘴直径、材质等参数，并加热检查温度是否上升。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：挤出机的行星齿轮把电机扭矩放大后传给大驱动轮，两个惰轮提供压紧力，推动耗材向下进入热端。打印调平时，喷嘴接触热床的力经热端传到散热器上的测力结构（推断其传力路径；CNC Kitchen 说明应变片位于散热器）。热端由两颗手拧螺钉夹持，保持在散热器内。</li><li><strong>运动关系</strong>：运行时齿轮和惰轮转动，耗材向下移动，热端组件相对散热器静止。维护时手拧螺钉只需转动数圈，热端沿竖直方向从散热器抽出。喷嘴与加热块之间仍是螺纹旋转关系。</li><li><strong>失效风险</strong>：线缆被夹在螺钉和散热器之间会损坏；热端未插到底或方向不对会影响安装位置（Prusa）。断开连接器前未按锁扣会损坏连接器。喷嘴拧紧扭矩过大可能损伤部件（推断；官方要求不额外用力）。CNC Kitchen 提到耗材绕驱动轮会轻微弯曲，并提出对脆性耗材的疑问。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>手拧螺钉</td><td>2颗，分上下；松开数圈即可，不必完全取下</td><td>Prusa 第9、13步</td></tr><tr><td>喷嘴—加热块扭矩</td><td>1.5 Nm（13.3 lb-in）</td><td>Prusa 第12步</td></tr><tr><td>安装间隙</td><td>散热器与喷嘴黄铜部分之间约2 mm</td><td>Prusa 第13步</td></tr><tr><td>挤出减速比</td><td>10:1 行星齿轮</td><td>Tom&#x27;s Hardware；CNC Kitchen</td></tr><tr><td>清理温度</td><td>250 °C，至少等待5分钟；随后冷却至室温再拆</td><td>Prusa 第5–6步</td></tr><tr><td>手拧螺钉规格、夹紧力</td><td>来源未给出</td><td>上述来源</td></tr><tr><td>散热器壁厚</td><td>来源未给出</td><td>上述来源</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>一体化喷嘴减少了喷嘴与热隔断之间由用户装配形成的泄漏界面。</li><li>热端整体可快速抽出，手拧螺钉不用完全卸下。</li><li>可通过转接器继续使用传统 V6 喷嘴。</li><li>大型驱动齿轮增加与耗材的接触面积，减少打滑。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>只换喷嘴时，标准流程仍需断开加热和测温线，并用扳手按扭矩安装；并非完全免工具。</li><li>换喷嘴前需要加热清理并等待冷却。</li><li>只能连同热隔断一起更换喷嘴；Tom&#x27;s Hardware 记录当时一体化喷嘴售价为27.90美元。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把快拆界面设在冷端：用夹紧代替热端螺纹，可让整个组件直线抽出。</li><li>采用不需完全卸下的手拧螺钉，减少小零件丢失。</li><li>在装配说明中给出可见的定位基准，例如本例的约2 mm间隙和滑车缺口。</li><li>线槽布置在夹紧螺钉后方时，要在检查项中加入防止夹线。</li><li>若宣称免工具，应明确区分「拆整个热端」和「单独换喷嘴」两种操作。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p><a href="../cases/E3D%20Revo%20快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换.html">E3D Revo 快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换</a> 同样把喷嘴和热隔断集成为一个防漏单元，但 Revo 用户冷态下直接用手旋转更换喷嘴，加热核心留在原位。Prusa 的两颗手拧螺钉夹的是整个热端组件；单独更换喷嘴仍需扳手和1.5 Nm扭矩。频繁更换口径、希望操作最简单时，Revo 更直接；需要整体取出热端维护、或希望兼容传统 V6 喷嘴时，Prusa 方案更灵活。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/E3D%20Revo%20快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换.html">E3D Revo 快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换</a></li><li><a href="../cases/3D%20打印磁吸弹簧钢构建板：热床磁吸固定，取下弯曲脱件（对照橱柜磁吸门吸）.html">3D 打印磁吸弹簧钢构建板：热床磁吸固定，取下弯曲脱件（对照橱柜磁吸门吸）</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://help.prusa3d.com/guide/how-to-replace-the-prusa-nozzle-mk4s-mk3-9s_734750" target="_blank" rel="noopener noreferrer">How to replace the Prusa Nozzle (MK4S/MK3.9S)</a>（指南 PDF 版本日期2026-05-13，Prusa Research）</li><li>补充来源：<a href="https://help.prusa3d.com/article/changing-or-replacing-the-prusa-nozzle_734706" target="_blank" rel="noopener noreferrer">Changing or replacing the Prusa Nozzle</a>（访问于2027-01-01，Prusa Research）</li><li>补充来源：<a href="https://www.tomshardware.com/reviews/prusa-mk4" target="_blank" rel="noopener noreferrer">Prusa MK4 Review: Return of the King (Updated)</a>（2023-04-26，Tom&#x27;s Hardware）</li><li>补充来源：<a href="https://www.cnckitchen.com/blog/who-would-even-buy-a-new-prusa-mk4-in-2023" target="_blank" rel="noopener noreferrer">Who would even buy a new Prusa MK4 in 2023?</a>（2023-04-15，CNC Kitchen）</li></ul>
+<ul><li>核实：2027-01-01 打开 Prusa MK4S 官方指南及所链接的 PDF、Prusa 总说明、Tom&#x27;s Hardware 和 CNC Kitchen 评测。</li><li>结构澄清：官方流程中，两颗手拧螺钉松开后抽出的是整个热端组件；喷嘴本身仍需用扳手从加热块上拧下。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>模块化设计</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>Prusa Original MK4</li><li>Prusa Original MK4S</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>黄铜（喷嘴）</li><li>钢（可选硬化钢喷嘴）</li><li>硅胶（可选保温套）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://help.prusa3d.com/guide/how-to-replace-the-prusa-nozzle-mk4s-mk3-9s_734750" target="_blank" rel="noopener noreferrer">https://help.prusa3d.com/guide/how-to-replace-the-prusa-nozzle-mk4s-mk3-9s_734750</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://help.prusa3d.com/article/changing-or-replacing-the-prusa-nozzle_734706" target="_blank" rel="noopener noreferrer">https://help.prusa3d.com/article/changing-or-replacing-the-prusa-nozzle_734706</a></li><li><a class="source-link" href="https://www.tomshardware.com/reviews/prusa-mk4" target="_blank" rel="noopener noreferrer">https://www.tomshardware.com/reviews/prusa-mk4</a></li><li><a class="source-link" href="https://www.cnckitchen.com/blog/who-would-even-buy-a-new-prusa-mk4-in-2023" target="_blank" rel="noopener noreferrer">https://www.cnckitchen.com/blog/who-would-even-buy-a-new-prusa-mk4-in-2023</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（Prusa 官方更换指南与 Tom&#x27;s Hardware、CNC Kitchen 独立评测交叉核实一体化喷嘴和行星齿轮挤出结构）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">3D打印机</span><span class="chip">Nextruder</span><span class="chip">行星齿轮</span><span class="chip">手拧螺钉</span><span class="chip">热端</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/E3D%20Revo%20快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换.html">E3D Revo 快换喷嘴：喷嘴与热隔断压装成一件，冷态徒手拧换</a></li><li><a href="../cases/3D%20打印磁吸弹簧钢构建板：热床磁吸固定，取下弯曲脱件（对照橱柜磁吸门吸）.html">3D 打印磁吸弹簧钢构建板：热床磁吸固定，取下弯曲脱件（对照橱柜磁吸门吸）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

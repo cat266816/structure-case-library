@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DisplayPort 连接器锁扣：插头金属倒钩弹入插座凹槽，按下外壳释放按钮后经连动收回倒钩才能拔出 · 结构设计案例库</title>
+  <meta name="description" content="带锁的 DisplayPort 插头插入后，侧面金属倒钩弹进插座凹槽，防止振动或拉扯把线拔脱；拔出前要按外壳上的释放按钮，由连动把倒钩收回。不按按钮硬拉，可能把线扯断而插头留在插座里。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>DisplayPort 连接器锁扣：插头金属倒钩弹入插座凹槽，按下外壳释放按钮后经连动收回倒钩才能拔出</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>DisplayPort 连接器锁扣：插头金属倒钩弹入插座凹槽，按下外壳释放按钮后经连动收回倒钩才能拔出</h1>
+      <p class="lede">带锁的 DisplayPort 插头插入后，侧面金属倒钩弹进插座凹槽，防止振动或拉扯把线拔脱；拔出前要按外壳上的释放按钮，由连动把倒钩收回。不按按钮硬拉，可能把线扯断而插头留在插座里。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/displayport-plug-latch.jpg" alt="displayport-plug-latch.jpg"></figure>
+<p><em>图源：Wikimedia Commons DisplayPort 插头照片。插头金属壳两侧可见锁扣相关的开口和钩形特征，外壳顶部有按钮。</em></p>
+<figure><img src="../images/displayport-plug-release-button.jpg" alt="displayport-plug-release-button.jpg"></figure>
+<p><em>图源：T客邦文章配图 https://www.techbang.com/posts/132584-broken-dp-cable-stuck-in-gpu-slot 。DisplayPort 插头外壳顶部的释放按钮。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从插头外侧到插座：释放按钮 — 连动 — 金属倒钩 — 插座凹槽。</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>插头外壳上的释放按钮</td><td>来源未给出</td><td>来源未给出</td><td>按下后带动连动</td><td>T客邦</td></tr><tr><td>L2</td><td>插头金属壳及倒钩</td><td>金属倒钩</td><td>来源未给出</td><td>插入后弹入插座凹槽</td><td>T客邦</td></tr><tr><td>L3</td><td>插座及固定凹槽</td><td>来源未给出</td><td>来源未给出</td><td>凹槽挡住倒钩</td><td>T客邦</td></tr><tr><td>L4</td><td>20 针接触</td><td>来源未给出</td><td>全尺寸为 20 针</td><td>电连接，不承担机械锁</td><td>zh-zong</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Insert[&quot;插头插入&quot;] --&gt; Hook[&quot;金属倒钩弹入插座凹槽&quot;]
+  Hook --&gt; Hold[&quot;拉扯时倒钩挡住插头&quot;]
+  Button[&quot;按下释放按钮&quot;] --&gt; Link[&quot;连动压回倒钩&quot;]
+  Link --&gt; Out[&quot;沿轴线拔出&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>释放按钮</td><td>1</td><td>解锁时按下</td><td>来源未给出</td><td>T客邦</td></tr><tr><td>金属倒钩</td><td>两侧或单侧</td><td>勾住插座凹槽</td><td>金属</td><td>T客邦</td></tr><tr><td>连动件</td><td>来源未给出数量</td><td>把按钮动作传到倒钩</td><td>来源未给出</td><td>T客邦</td></tr><tr><td>插座凹槽</td><td>来源未给出</td><td>容纳倒钩</td><td>来源未给出</td><td>T客邦</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>将插头插入插座。倒钩在插入过程中让开，到位后弹入凹槽（T客邦）。</li><li>拔出时先按释放按钮，连动将倒钩压平收回，再向外抽出（T客邦）。</li><li>zh-zong：锁扣是可选的；按下释放片后才能干净退出，锁扣仍咬合时直拉会使插头和端口受力。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：线缆被拉时，力经插头传到倒钩，再由插座凹槽承担，因此插头不容易脱出。</li><li><strong>运动关系</strong>：倒钩在插入和按下按钮时收进或弹出；按钮通过连动驱动倒钩。</li><li><strong>失效风险</strong>：未按按钮硬拉，可能扯断线缆而插头留在插座内（T客邦）。按钮连动损坏，或机箱挡板错位，即使按下按钮倒钩也可能收不回（T客邦）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>锁扣目的</td><td>防止振动或线材拉扯导致意外脱落</td><td>T客邦；zh-zong</td></tr><tr><td>倒钩</td><td>插入后两侧或单侧金属小倒钩自动弹出，勾住插槽内凹槽</td><td>T客邦</td></tr><tr><td>解锁</td><td>按释放按钮，经连动把倒钩压平收回</td><td>T客邦</td></tr><tr><td>可选性</td><td>锁扣是可选配置</td><td>zh-zong</td></tr><tr><td>针数</td><td>全尺寸 DisplayPort 为 20 针</td><td>zh-zong</td></tr><tr><td>保持力</td><td>来源未给出</td><td>—</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>锁住后不易因振动或拉扯脱落</li><li>按下按钮即可按正常方式拔出</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>使用者若按 HDMI、USB 的习惯直拉，可能损坏线缆</li><li>连动或安装错位会使按钮按了也解不开</li><li>锁扣并非所有 DP 插头都有</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要防意外脱落的插头，可把锁钩和外部按钮分开，用连动收回锁钩</li><li>外壳上应能看出需要按按钮，减少误拉</li><li>检查插座周围挡板是否挡住倒钩回程</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照%20SODIMM%20双侧释放卡扣）.html">RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣）</a></th></tr></thead><tbody><tr><td>解锁</td><td>外壳按钮经连动收回金属倒钩</td><td>直接按下插头上的塑料弹片</td></tr><tr><td>锁紧件</td><td>金属倒钩进入插座凹槽</td><td>一体塑料弹片</td></tr><tr><td>关系</td><td>本篇写按钮连动金属钩</td><td>已写网线塑料弹片</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照%20SODIMM%20双侧释放卡扣）.html">RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣）</a></li><li><a href="../cases/推拉自锁圆形连接器：推入后锁闩自动卡住，必须拉外套筒才能拔出.html">推拉自锁圆形连接器：推入后锁闩自动卡住，必须拉外套筒才能拔出</a></li><li><a href="../cases/连接器微动磨损：微米级往复滑动磨掉镀层，氧化物堆积使接触电阻升高.html">连接器微动磨损：微米级往复滑动磨掉镀层，氧化物堆积使接触电阻升高</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.techbang.com/posts/132584-broken-dp-cable-stuck-in-gpu-slot" target="_blank" rel="noopener noreferrer">拔DP線別再硬拉！玩家慘遇「殼斷頭留」硬體災情，教你如何安全處理卡死接頭</a>（T客邦，2026-08-29，文内来源标注 cnBeta）。2026-12-25 打开，核对金属倒钩、释放按钮、连动和硬拉扯断的情况。</li><li>第二独立机构：<a href="https://zh-zong.com/displayport-connector-guide/" target="_blank" rel="noopener noreferrer">DisplayPort Connector Guide: Pins, Latch, and Mini DP</a>（zh-zong）。打开核对锁扣可选、外壳小片卡入端口缺口、按下释放片后退出，以及 20 针。</li><li>配图已打开确认：DP 插头及顶部释放按钮、金属壳上的锁扣特征。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>卡扣</li><li>可拆连接</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>DisplayPort 视频线</li><li>显卡与显示器接口</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.techbang.com/posts/132584-broken-dp-cable-stuck-in-gpu-slot" target="_blank" rel="noopener noreferrer">https://www.techbang.com/posts/132584-broken-dp-cable-stuck-in-gpu-slot</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://zh-zong.com/displayport-connector-guide/" target="_blank" rel="noopener noreferrer">https://zh-zong.com/displayport-connector-guide/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">DisplayPort</span><span class="chip">锁扣</span><span class="chip">释放按钮</span><span class="chip">连接器</span><span class="chip">卡扣</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照%20SODIMM%20双侧释放卡扣）.html">RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣）</a></li><li><a href="../cases/推拉自锁圆形连接器：推入后锁闩自动卡住，必须拉外套筒才能拔出.html">推拉自锁圆形连接器：推入后锁闩自动卡住，必须拉外套筒才能拔出</a></li><li><a href="../cases/连接器微动磨损：微米级往复滑动磨掉镀层，氧化物堆积使接触电阻升高.html">连接器微动磨损：微米级往复滑动磨掉镀层，氧化物堆积使接触电阻升高</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

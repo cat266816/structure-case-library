@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>谷歌 Pixel 9 Pro：中板分隔的前后双入口可维修架构 · 结构设计案例库</title>
+  <meta name="description" content="Pixel 9 Pro 让屏幕从正面、后盖从背面分别打开，更换屏幕不必拆除后盖和电池，更换电池也从背面进入而不必先拆屏幕。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/06.html">拆解与可维修</a><span class="sep">/</span><span>谷歌 Pixel 9 Pro：中板分隔的前后双入口可维修架构</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>谷歌 Pixel 9 Pro：中板分隔的前后双入口可维修架构</h1>
+      <p class="lede">Pixel 9 Pro 让屏幕从正面、后盖从背面分别打开，更换屏幕不必拆除后盖和电池，更换电池也从背面进入而不必先拆屏幕。</p>
+      <div class="meta-row"><span class="chip chip-06">拆解与可维修</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b1-pixel-screen.jpg" alt="r39-b1-pixel-screen.jpg"></figure>
+<p><em>图源：<a href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Screen+Replacement/176109" target="_blank" rel="noopener noreferrer">iFixit Pixel 9 Pro 屏幕更换</a>；屏幕从正面翻开，右下角附近保留屏幕排线</em></p>
+<figure><img src="../images/r39-b1-pixel-front-midplate.jpg" alt="r39-b1-pixel-front-midplate.jpg"></figure>
+<p><em>图源：<a href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Screen+Replacement/176109" target="_blank" rel="noopener noreferrer">iFixit Pixel 9 Pro 屏幕更换</a>；移除屏幕后的正面中板，红色标示周边胶路</em></p>
+<figure><img src="../images/r39-b1-pixel-rear.jpg" alt="r39-b1-pixel-rear.jpg"></figure>
+<p><em>图源：<a href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Rear+Cover+Replacement/175802" target="_blank" rel="noopener noreferrer">iFixit Pixel 9 Pro 后盖更换</a>；从背面取下后盖后露出的电池与主板区域</em></p>
+<blockquote><p>图片版权归原作者或原厂商所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从手机正面到背面</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>屏幕及其背面塑料框架</td><td>Gorilla Glass Victus 2；背面框架为塑料</td><td>来源未给出</td><td>周边粘胶固定；排线用压接连接器和支架固定</td><td>iFixit；Google Fi</td></tr><tr><td>L2</td><td>屏幕周边粘胶与金属弹簧触点</td><td>来源未给出</td><td>来源未给出</td><td>沿框架周边布置</td><td>iFixit</td></tr><tr><td>L3</td><td>中框与中板</td><td>机身框架为铝合金；中板具体材料来源未给出</td><td>来源未给出</td><td>承力结构，正面装屏幕，背面布置其他组件</td><td>Google Fi；9to5Google</td></tr><tr><td>L4</td><td>电池、主板、无线充电组件</td><td>来源未给出</td><td>无线充电组件螺钉：4 颗 5.4 mm + 1 颗 1.5 mm</td><td>电池粘接；无线充电组件用 5 颗 3IP 螺钉</td><td>iFixit</td></tr><tr><td>L5</td><td>后盖</td><td>Gorilla Glass Victus 2 磨砂玻璃</td><td>来源未给出</td><td>周边粘胶；右侧排线连接机身</td><td>iFixit；Google Fi</td></tr></tbody></table></div>
+<p>剖面示意（仅表示层叠关系，非实际比例）：</p>
+<pre class="mermaid">
+flowchart TB
+  L1[&quot;L1 屏幕及其背面塑料框架&quot;]
+  L2[&quot;L2 屏幕周边粘胶与金属弹簧触点&quot;]
+  L3[&quot;L3 中框与中板&quot;]
+  L4[&quot;L4 电池、主板、无线充电组件&quot;]
+  L5[&quot;L5 后盖&quot;]
+  L1 --&gt; L2 --&gt; L3 --&gt; L4 --&gt; L5
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>屏幕总成</td><td>1</td><td>显示与触控</td><td>玻璃、塑料背框</td><td>iFixit</td></tr><tr><td>屏幕排线支架</td><td>1</td><td>压住屏幕压接连接器</td><td>来源未给出</td><td>iFixit</td></tr><tr><td>中框/中板</td><td>1</td><td>承力并分隔前后两条维修路径</td><td>框架为铝合金</td><td>9to5Google；Google Fi</td></tr><tr><td>后盖</td><td>1</td><td>背面外观与防护，通过排线连接</td><td>Gorilla Glass Victus 2</td><td>iFixit；Google Fi</td></tr><tr><td>无线充电组件</td><td>1</td><td>无线充电，并遮挡后盖连接器区域</td><td>来源未给出</td><td>iFixit</td></tr><tr><td>电池</td><td>1</td><td>供电</td><td>锂离子电池</td><td>iFixit</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>屏幕复装依据 iFixit 屏幕指南；背面复装按后盖与电池拆解顺序反推。</p>
+<ol><li>正面：清除旧屏幕胶并贴上新胶。将屏幕显示面向下放在机身右侧，对准压接连接器，先压一侧再压另一侧。</li><li>把屏幕排线支架下边缘钩入缺口，再按下上边缘使其卡合。</li><li>将屏幕翻回框架，沿周边用力按压固定。</li><li>背面（若进行过电池维修）：清除旧胶，贴新电池胶并把电池压入凹槽，再按反序装回主板、连接线、无线充电组件。无线充电组件下沿左上方有弹簧触点，安装时避免损伤。</li><li>接回后盖排线，使用新的后盖粘胶固定后盖。各螺钉须装回原位置。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：正面和背面的外部载荷分别通过周边粘胶传到中框；中板把屏幕与背面内部组件分开，并提高结构刚性（9to5Google 对 Pro XL 的描述）。</li><li><strong>运动关系</strong>：屏幕和后盖分离胶层后，都向右侧翻开，分别受屏幕排线和后盖排线约束；断开连接器后完全取下。正常使用时无相对运动。两条路径在拆卸入口上互不依赖，但 iFixit 的 Pixel 9 Pro 电池更换仍需从背面拆除主板等多个部件。</li><li><strong>失效风险</strong>：插入撬片超过 3 mm 会损伤内部部件或屏幕周边弹簧触点；屏幕背面非常脆弱；电池拉片可能断裂，需要加热或其他方式继续拆卸；任何维修都可能降低防水性能。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>拆解入口</td><td>正面换屏；背面换电池及多数内部组件</td><td>iFixit</td></tr><tr><td>撬片插入深度</td><td>前后两侧均不得超过 3 mm</td><td>iFixit</td></tr><tr><td>后盖相关螺钉</td><td>无线充电组件：5 颗 Torx Plus 3IP，其中 4 颗 5.4 mm、1 颗 1.5 mm；1.5 mm 螺钉不带磁性</td><td>iFixit</td></tr><tr><td>防护等级</td><td>IP68</td><td>Google Fi</td></tr><tr><td>中板结构</td><td>Pro XL 拆解显示中板中央有较大开口，覆盖散热部件；USB-C 与 SIM 位于独立子板</td><td>9to5Google；Yahoo Tech</td></tr><tr><td>上代对比</td><td>Pixel 6–8 Pro 需先拆屏幕才能接触其他部件</td><td>9to5Google</td></tr><tr><td>粘胶宽度、中板厚度、粘接强度</td><td>来源未给出</td><td>上述来源</td></tr><tr><td>壁厚、配合间隙及具体受力值</td><td>来源未给出（本文已列明的参数除外）</td><td>上述来源</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>换屏步骤短，只需从正面分离屏幕并断开一个连接器。</li><li>电池可从背面维修，不必为了换电池拆下完好的屏幕。</li><li>中板同时承担结构加强作用。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>前后两面都使用粘胶，复装需要更换粘胶并影响防水。</li><li>Pixel 9 Pro 更换电池仍需拆除主板等较多背面部件，电池胶也较难分离。</li><li>屏幕本身较脆弱，拆卸时容易受损。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>规划双面维修时，让每个高频更换件的连接器都能从其对应入口直接够到。</li><li>在屏幕周边设置明确的分离界面，本例要求撬片插到屏幕背面塑料框架之下。</li><li>为不同长度螺钉记录原位，或减少螺钉种类。</li><li>双入口只解决入口问题，还应继续检查入口之后到目标部件之间的依赖链，例如本例电池仍受主板遮挡。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p>与 <a href="../cases/苹果%20iPhone%2014%20双面可开：中框承力与前后两道密封.html">苹果 iPhone 14 双面可开：中框承力与前后两道密封</a> 相比，两者都以中框分隔前后维修路径；iPhone 14 前后开启共用充电口两侧的两颗五星螺钉，Pixel 9 Pro 的前后盖则主要靠周边粘胶。与 <a href="../cases/HMD%20Skyline%20螺杆凸轮顶开后盖与塑料衬膜取电池.html">HMD Skyline 螺杆凸轮顶开后盖与塑料衬膜取电池</a> 相比，Skyline 从背面开启，并在背面卸下螺钉释放屏幕，Pixel 9 Pro 的屏幕直接从正面拆下。Pixel 方案适合需要 IP68 且保留玻璃外观的旗舰机；若更看重反复拆装，螺钉固定屏幕的方案更省去换胶步骤（推断）。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/苹果%20iPhone%2014%20双面可开：中框承力与前后两道密封.html">苹果 iPhone 14 双面可开：中框承力与前后两道密封</a></li><li><a href="../cases/HMD%20Skyline%20螺杆凸轮顶开后盖与塑料衬膜取电池.html">HMD Skyline 螺杆凸轮顶开后盖与塑料衬膜取电池</a></li><li><a href="../cases/Fairphone%206%20螺丝模块化（屏、电池、摄像头、USB-C）.html">Fairphone 6 螺丝模块化（屏、电池、摄像头、USB-C）</a></li><li>分类索引：<a href="../categories/06.html">拆解与可维修</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Screen+Replacement/176109" target="_blank" rel="noopener noreferrer">Google Pixel 9 Pro Screen Replacement</a>（创建于 2024-08-21，iFixit）</li><li>补充来源：<a href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Rear+Cover+Replacement/175802" target="_blank" rel="noopener noreferrer">Google Pixel 9 Pro Rear Cover Replacement</a>（创建于 2024-08-13，iFixit）</li><li>补充来源：<a href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Battery+Replacement/176343" target="_blank" rel="noopener noreferrer">Google Pixel 9 Pro Battery Replacement</a>（创建于 2024-08-27，iFixit）</li><li>补充来源：<a href="https://fi.google.com/about/phones/pixel-9-pro-specs" target="_blank" rel="noopener noreferrer">Google Pixel 9 Pro/XL Tech Specs &amp; Features</a>（日期未显示，Google Fi）</li><li>补充来源：<a href="https://9to5google.com/2024/08/27/pixel-9-pro-teardown/" target="_blank" rel="noopener noreferrer">Pixel 9 Pro teardown: Dual-entry design aids durability</a>（2024-08-27，9to5Google）</li><li>补充来源：<a href="https://hk.news.yahoo.com/google-pixel-9-pro-xl-ifixit-teardown-120346356.html" target="_blank" rel="noopener noreferrer">Pixel 9 Pro XL 拆解讓人看到 Google 這次在散熱、結構強度、易修程度上所做的努力</a>（2024-08-28，Yahoo Tech）</li><li>核实：2027-01-01 实际打开上述页面核对结构、拆装步骤与配图。9to5Google 与 Yahoo Tech 的拆解对象是 Pixel 9 Pro XL，相关中板细节仅作同系列参考；Pixel 9 Pro 本身的拆装步骤以 iFixit 对应指南为准。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/06.html">06-拆解与可维修</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>模块化设计</li><li>可维修设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>智能手机（Google Pixel 9 Pro）</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>Gorilla Glass Victus 2（前后玻璃）</li><li>铝合金（机身框架，铝材为 100% 再生铝）</li><li>塑料（屏幕背面框架）</li><li>粘胶</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>周边粘接</li><li>螺钉固定</li><li>按压式连接器</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>iFixit</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Screen+Replacement/176109" target="_blank" rel="noopener noreferrer">https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Screen+Replacement/176109</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Rear+Cover+Replacement/175802" target="_blank" rel="noopener noreferrer">https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Rear+Cover+Replacement/175802</a></li><li><a class="source-link" href="https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Battery+Replacement/176343" target="_blank" rel="noopener noreferrer">https://www.ifixit.com/Guide/Google+Pixel+9+Pro+Battery+Replacement/176343</a></li><li><a class="source-link" href="https://fi.google.com/about/phones/pixel-9-pro-specs" target="_blank" rel="noopener noreferrer">https://fi.google.com/about/phones/pixel-9-pro-specs</a></li><li><a class="source-link" href="https://9to5google.com/2024/08/27/pixel-9-pro-teardown/" target="_blank" rel="noopener noreferrer">https://9to5google.com/2024/08/27/pixel-9-pro-teardown/</a></li><li><a class="source-link" href="https://hk.news.yahoo.com/google-pixel-9-pro-xl-ifixit-teardown-120346356.html" target="_blank" rel="noopener noreferrer">https://hk.news.yahoo.com/google-pixel-9-pro-xl-ifixit-teardown-120346356.html</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（iFixit 的 Pixel 9 Pro 三份指南核实前后独立拆装路径；Google Fi 官方规格核实材料与防护；9to5Google 与中文 Yahoo Tech 报道的同系列 Pro XL 拆解补充中板结构）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">Pixel</span><span class="chip">双入口</span><span class="chip">中框</span><span class="chip">屏幕</span><span class="chip">电池</span><span class="chip">可维修</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/苹果%20iPhone%2014%20双面可开：中框承力与前后两道密封.html">苹果 iPhone 14 双面可开：中框承力与前后两道密封</a></li><li><a href="../cases/HMD%20Skyline%20螺杆凸轮顶开后盖与塑料衬膜取电池.html">HMD Skyline 螺杆凸轮顶开后盖与塑料衬膜取电池</a></li><li><a href="../cases/Fairphone%206%20螺丝模块化（屏、电池、摄像头、USB-C）.html">Fairphone 6 螺丝模块化（屏、电池、摄像头、USB-C）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

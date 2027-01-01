@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CMF Phone 1：外露四螺钉可换背壳与旋钮附件接口 · 结构设计案例库</title>
+  <meta name="description" content="CMF Phone 1 用四颗外露不锈钢螺钉固定可更换塑料背壳，另设一个可旋出的圆形附件盖，露出安装挂绳、支架等配件的接口。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>CMF Phone 1：外露四螺钉可换背壳与旋钮附件接口</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>CMF Phone 1：外露四螺钉可换背壳与旋钮附件接口</h1>
+      <p class="lede">CMF Phone 1 用四颗外露不锈钢螺钉固定可更换塑料背壳，另设一个可旋出的圆形附件盖，露出安装挂绳、支架等配件的接口。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r39-b1-cmf-screw.jpg" alt="r39-b1-cmf-screw.jpg"></figure>
+<p><em>图源：<a href="https://beebom.com/how-change-cmf-phone-1-back-cover" target="_blank" rel="noopener noreferrer">Beebom</a>；用随附工具拧下背壳外露螺钉</em></p>
+<figure><img src="../images/r39-b1-cmf-accessory-point.jpg" alt="r39-b1-cmf-accessory-point.jpg"></figure>
+<p><em>图源：<a href="https://beebom.com/how-change-cmf-phone-1-back-cover" target="_blank" rel="noopener noreferrer">Beebom</a>；逆时针旋出圆形附件盖</em></p>
+<figure><img src="../images/r39-b1-cmf-back-removed.jpg" alt="r39-b1-cmf-back-removed.jpg"></figure>
+<p><em>图源：<a href="https://beebom.com/how-change-cmf-phone-1-back-cover" target="_blank" rel="noopener noreferrer">Beebom</a>；分离后的机身、背壳、附件盖和 SIM 卡托</em></p>
+<blockquote><p>图片版权归原作者或原厂商所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从手机背面外侧向内到机身</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>外露螺钉与圆形附件盖（或配件）</td><td>不锈钢螺钉；塑料附件盖</td><td>来源未给出</td><td>螺纹固定；配件可叠装在背壳外</td><td>GSMArena；HardwareZone</td></tr><tr><td>L2</td><td>可更换背壳（连同侧边）</td><td>塑料；蓝、橙款带人造皮革层；摄像头岛有金属加强</td><td>来源未给出</td><td>四颗螺钉固定，无背壳粘胶拆卸步骤</td><td>GSMArena</td></tr><tr><td>L3</td><td>电池保护层</td><td>薄塑料层</td><td>来源未给出</td><td>覆盖在电池上，可揭开</td><td>GSMArena 拆解</td></tr><tr><td>L4</td><td>内部盖板及主板、电池</td><td>来源未给出</td><td>来源未给出</td><td>内部另有 12 颗十字螺钉及防拆贴纸</td><td>GSMArena 拆解</td></tr></tbody></table></div>
+<p>剖面示意（仅表示层叠关系，非实际比例）：</p>
+<pre class="mermaid">
+flowchart TB
+  L1[&quot;L1 外露螺钉与圆形附件盖（或配件）&quot;]
+  L2[&quot;L2 可更换背壳（连同侧边）&quot;]
+  L3[&quot;L3 电池保护层&quot;]
+  L4[&quot;L4 内部盖板及主板、电池&quot;]
+  L1 --&gt; L2 --&gt; L3 --&gt; L4
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>可更换背壳</td><td>1</td><td>外观装饰并包覆侧边；上部承载摄像头镜片盖和天线</td><td>塑料</td><td>GSMArena</td></tr><tr><td>背壳螺钉</td><td>4</td><td>固定背壳；螺钉孔也可用于安装配件</td><td>不锈钢</td><td>GSMArena；4Gamers</td></tr><tr><td>圆形附件盖</td><td>1</td><td>平时封闭配件安装点，旋下后可装挂绳或支架</td><td>塑料</td><td>GSMArena；Beebom</td></tr><tr><td>SIM 卡托</td><td>1</td><td>承载 SIM 卡；拆背壳前必须取出</td><td>来源未给出</td><td>Beebom</td></tr><tr><td>螺丝刀兼取卡针工具</td><td>随包装提供</td><td>拧螺钉并取出 SIM 卡托</td><td>来源未给出</td><td>Beebom；4Gamers</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<p>按 Beebom 的安装说明编写，并参考其拆卸顺序补充定位步骤。</p>
+<ol><li>将新背壳对准机身背面放平。</li><li>放入四颗背壳螺钉，顺时针拧紧；不要过度拧紧。</li><li>把圆形附件盖顺时针拧回，或在该位置安装挂绳、支架等配件。</li><li>插入 SIM 卡托。Beebom 说明插入卡托与装回附件盖之间没有固定先后。</li><li>若叠装卡包等配件，按配件说明使用配件随附的较长螺钉（HardwareZone）。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：背壳承受的握持和跌落载荷经四颗螺钉传到内部机身；配件载荷集中作用于附件点及其螺纹（推断）。配件叠装会增加夹紧厚度，因此需要更长的螺钉。</li><li><strong>运动关系</strong>：螺钉和附件盖绕螺纹轴线旋转：逆时针松开，顺时针锁紧。取下前先拆除螺钉、附件盖和 SIM 卡托，再按压附件盖下标有「PUSH HERE TO RELEASE」的圆窝，使背壳脱离。装好后各件无相对运动。</li><li><strong>失效风险</strong>：未取 SIM 卡托就强行拆背壳会损坏部件；螺钉较小且不带磁性，容易丢失；外露螺钉槽容易积聚污物；过度拧紧时螺丝刀可能滑脱划伤表面。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>固定方式</td><td>4 颗外露平头不锈钢螺钉 + 1 个较大的附件旋钮（Accessory Point）</td><td>GSMArena；GSMArena 拆解</td></tr><tr><td>附件旋钮位置</td><td>从背面看位于右下方（Beebom、4Gamers 均写作右下角）；本身不连接电子元件</td><td>Beebom；4Gamers；GSMArena</td></tr><tr><td>附件孔</td><td>附件盖下是比背壳螺钉孔更深、更大的螺孔；具体螺纹规格来源未给出</td><td>4Gamers</td></tr><tr><td>防护等级</td><td>IP52</td><td>GSMArena；4Gamers</td></tr><tr><td>更换耗时</td><td>Beebom 实测更换背壳约 5–7 分钟</td><td>Beebom</td></tr><tr><td>自制背壳</td><td>Nothing 发布了可供 3D 打印背壳的文件</td><td>Beebom 3D 打印报道</td></tr><tr><td>螺钉规格与扭矩</td><td>来源未给出</td><td>上述来源</td></tr><tr><td>壁厚、配合间隙及具体受力值</td><td>来源未给出（本文已列明的参数除外）</td><td>上述来源</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>用户不用加热即可更换外观背壳，后部和侧边受损时可单独换壳。</li><li>同一个附件接口支持挂绳、支架等配件，四颗螺钉孔也能复用为配件安装点。</li><li>把紧固件直接作为工业风外观元素。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>防护仅为 IP52。</li><li>可换背壳不等于整机易修：电池仍在内部多层结构之下，附件点下方还有一颗隐藏螺钉。</li><li>螺钉无防脱设计，拆装繁于卡扣或磁吸外壳。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把外观换壳与内部维修分成两层：外层给用户快速更换，内层继续限制普通用户接触电池。</li><li>在隐蔽位置设置按压释放点并印上操作提示，减少撬壳工具需求。</li><li>设计叠装配件时同步定义螺钉长度系列，避免螺纹啮合不足或顶底。</li><li>检查侧边包覆式外壳与 SIM 卡托的干涉，并在拆卸提示中标明先后顺序。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<p>与 <a href="../cases/Fairphone%206%20螺丝模块化（屏、电池、摄像头、USB-C）.html">Fairphone 6 螺丝模块化（屏、电池、摄像头、USB-C）</a> 相比，CMF Phone 1 的螺钉主要服务于外观定制和配件扩展，内部电池、接口并未按用户可换模块设计；Fairphone 6 则把螺钉模块化延伸到屏幕、电池和 USB-C。与 <a href="../cases/PS5%20免工具侧板与%20DualSense%20隐藏螺丝.html">PS5 免工具侧板与 DualSense 隐藏螺丝</a> 相比，PS5 追求免工具和隐藏紧固件，CMF 则把螺钉暴露成设计语言。前者适合隐藏紧固、保持外观完整的产品，后者适合希望让用户感知并可反复操作的定制外壳。</p>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/Fairphone%206%20螺丝模块化（屏、电池、摄像头、USB-C）.html">Fairphone 6 螺丝模块化（屏、电池、摄像头、USB-C）</a></li><li><a href="../cases/PS5%20免工具侧板与%20DualSense%20隐藏螺丝.html">PS5 免工具侧板与 DualSense 隐藏螺丝</a></li><li><a href="../cases/Fairphone%205%20卡扣后盖与免胶可换电池.html">Fairphone 5 卡扣后盖与免胶可换电池</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://beebom.com/how-change-cmf-phone-1-back-cover" target="_blank" rel="noopener noreferrer">How to Open and Change CMF Phone 1 Back Cover</a>（2024-07-08，更新于 2024-08-15，Beebom）</li><li>补充来源：<a href="https://www.gsmarena.com/nothing_cmf_phone_1-review-2719p2.php" target="_blank" rel="noopener noreferrer">CMF Phone 1 by Nothing review: Design, build quality, handling</a>（日期未显示，GSMArena）</li><li>补充来源：<a href="https://www.hardwarezone.com.sg/mobile/smartphones/review-nothing-cmf-phone-1-singapore-price-specs-modular-affordable-android-phone" target="_blank" rel="noopener noreferrer">CMF Nothing Phone 1 review: Screwing around with a &#x27;modular&#x27; phone</a>（日期未显示，HardwareZone）</li><li>补充来源：<a href="https://www.4gamers.com.tw/news/detail/65815/nothing-subbrand-cmf-launch-cmf-phone-1" target="_blank" rel="noopener noreferrer">可換式模組化背蓋設計，Nothing子品牌CMF推CMF Phone 1中階手機</a>（日期未显示，4Gamers）</li><li>补充来源：<a href="https://www.gsmarena.com/cmf_phone_1_teardown_reveals_its_not_so_easy_to_repair-news-63717.php" target="_blank" rel="noopener noreferrer">CMF Phone 1 teardown reveals it’s not so easy to repair</a>（2024-07-15，GSMArena）</li><li>补充来源：<a href="https://beebom.com/cmf-phone-1-3d-print-files-released/" target="_blank" rel="noopener noreferrer">Nothing Open-Sources CMF Phone 1&#x27;s Back Cover for 3D Printing &amp; I&#x27;m Excited</a>（2024-07-10，Beebom）</li><li>核实：2027-01-01 实际打开上述页面核对结构、拆装步骤与配图。GSMArena 拆解报道转述 PBKreviews 的拆解视频，内部螺钉数量以此转述为准；修正了「附件旋钮位于左下角」的说法，实际来源记录为背面右下角。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>可更换外壳</li><li>模块化设计</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>智能手机（CMF Phone 1）</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>塑料（背壳及机身）</li><li>人造皮革（部分背壳表层）</li><li>不锈钢（外露螺钉）</li><li>金属（摄像头岛加强件，具体材质来源未给出）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>螺钉固定</li><li>螺纹附件连接</li><li>3D 打印（用户自制背壳）</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>其他</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://beebom.com/how-change-cmf-phone-1-back-cover" target="_blank" rel="noopener noreferrer">https://beebom.com/how-change-cmf-phone-1-back-cover</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://www.gsmarena.com/nothing_cmf_phone_1-review-2719p2.php" target="_blank" rel="noopener noreferrer">https://www.gsmarena.com/nothing_cmf_phone_1-review-2719p2.php</a></li><li><a class="source-link" href="https://www.hardwarezone.com.sg/mobile/smartphones/review-nothing-cmf-phone-1-singapore-price-specs-modular-affordable-android-phone" target="_blank" rel="noopener noreferrer">https://www.hardwarezone.com.sg/mobile/smartphones/review-nothing-cmf-phone-1-singapore-price-specs-modular-affordable-android-phone</a></li><li><a class="source-link" href="https://www.4gamers.com.tw/news/detail/65815/nothing-subbrand-cmf-launch-cmf-phone-1" target="_blank" rel="noopener noreferrer">https://www.4gamers.com.tw/news/detail/65815/nothing-subbrand-cmf-launch-cmf-phone-1</a></li><li><a class="source-link" href="https://www.gsmarena.com/cmf_phone_1_teardown_reveals_its_not_so_easy_to_repair-news-63717.php" target="_blank" rel="noopener noreferrer">https://www.gsmarena.com/cmf_phone_1_teardown_reveals_its_not_so_easy_to_repair-news-63717.php</a></li><li><a class="source-link" href="https://beebom.com/cmf-phone-1-3d-print-files-released/" target="_blank" rel="noopener noreferrer">https://beebom.com/cmf-phone-1-3d-print-files-released/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实（Beebom 的换壳实录、GSMArena 评测与拆解报道、HardwareZone 评测及中文 4Gamers 交叉核实四螺钉、附件旋钮和内部维修边界）</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">可换背壳</span><span class="chip">外露螺钉</span><span class="chip">附件接口</span><span class="chip">个性化</span><span class="chip">CMF</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/Fairphone%206%20螺丝模块化（屏、电池、摄像头、USB-C）.html">Fairphone 6 螺丝模块化（屏、电池、摄像头、USB-C）</a></li><li><a href="../cases/PS5%20免工具侧板与%20DualSense%20隐藏螺丝.html">PS5 免工具侧板与 DualSense 隐藏螺丝</a></li><li><a href="../cases/Fairphone%205%20卡扣后盖与免胶可换电池.html">Fairphone 5 卡扣后盖与免胶可换电池</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

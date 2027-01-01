@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shimano SPD 自行车自锁脚踏：鞋底锁片压入弹簧固定器，脚后跟外转解锁 · 结构设计案例库</title>
+  <meta name="description" content="Shimano SPD 把锁片用螺钉固定在鞋底，骑行者将锁片斜向下压入脚踏固定器即可锁住，停车时转动脚后跟释放，正常踩踏时不会自动脱开。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/04.html">机构与运动</a><span class="sep">/</span><span>Shimano SPD 自行车自锁脚踏：鞋底锁片压入弹簧固定器，脚后跟外转解锁</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>Shimano SPD 自行车自锁脚踏：鞋底锁片压入弹簧固定器，脚后跟外转解锁</h1>
+      <p class="lede">Shimano SPD 把锁片用螺钉固定在鞋底，骑行者将锁片斜向下压入脚踏固定器即可锁住，停车时转动脚后跟释放，正常踩踏时不会自动脱开。</p>
+      <div class="meta-row"><span class="chip chip-04">机构与运动</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r38-clipless-pedal-1.jpg" alt="r38-clipless-pedal-1.jpg"></figure>
+<p><em>图源：<a href="https://en.wikipedia.org/wiki/Clipless_pedal" target="_blank" rel="noopener noreferrer">Bicycle pedal（Clipless pedals）</a>；Shimano SPD PD-M520 脚踏实物，可见踏板体两端的锁片固定结构及中部区域。</em></p>
+<figure><img src="../images/r38-clipless-pedal-2.jpg" alt="r38-clipless-pedal-2.jpg"></figure>
+<p><em>图源：<a href="https://en.wikipedia.org/wiki/Clipless_pedal" target="_blank" rel="noopener noreferrer">Bicycle pedal（Clipless pedals）</a>；SPD 锁鞋鞋底，锁片安装在鞋底凹槽内。</em></p>
+<blockquote><p>图片版权归原作者或原发布机构所有，仅作个人学习收藏。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：从上到下，由鞋内 → 鞋底 → 锁片 → 脚踏固定器 → 脚踏轴 → 曲柄。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（上）</td><td>鞋垫与锁片螺母</td><td>来源未给出</td><td>锁片螺母位于椭圆形孔上</td><td>部分鞋款需拆下鞋垫放置螺母</td><td>Shimano 安装锁片</td></tr><tr><td>L2</td><td>鞋底、锁片连接器与 SPD 锁片</td><td>来源未给出</td><td>锁片前后调节范围 20 mm；左右调节范围 5 mm</td><td>锁片安装螺钉锁紧，扭矩 5–6 N·m</td><td>Shimano 安装锁片、调节锁片位置</td></tr><tr><td>L3</td><td>脚踏固定器与弹簧板</td><td>来源未给出</td><td>来源未给出</td><td>弹簧保持固定器闭合，后侧调节螺钉改变弹簧力</td><td>Shimano 固定器的弹簧张力调节</td></tr><tr><td>L4（下）</td><td>脚踏轴与曲柄</td><td>来源未给出</td><td>曲柄安装扭矩 35–55 N·m</td><td>右脚踏右旋螺纹，左脚踏左旋螺纹</td><td>Shimano 安装到曲柄上</td></tr></tbody></table></div>
+<pre class="mermaid">
+flowchart TB
+ A[&quot;鞋内锁片螺母&quot;] --&gt; B[&quot;鞋底&quot;]
+ B --&gt; C[&quot;锁片连接器与 SPD 锁片&quot;]
+ C --&gt; D[&quot;脚踏固定器：前后夹持&quot;]
+ D --&gt; E[&quot;弹簧板与后侧调节螺钉&quot;]
+ D --&gt; F[&quot;脚踏轴&quot;]
+ F --&gt; G[&quot;曲柄&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>SPD 锁片、锁片连接器、锁片螺母和安装螺钉</td><td>每只鞋 1 组（推断）；手册未单列数量</td><td>把鞋与脚踏连接起来</td><td>来源未给出</td><td>Shimano 安装锁片</td></tr><tr><td>脚踏固定器</td><td>该手册所述每只脚踏的数量来源未给出</td><td>夹住锁片</td><td>来源未给出</td><td>Shimano</td></tr><tr><td>弹簧板与调节螺钉</td><td>该手册称两个脚踏共计两个调节位置</td><td>设定嵌入和释放所需力度；该手册所述为三级弹簧力</td><td>来源未给出</td><td>Shimano 固定器的弹簧张力调节</td></tr><tr><td>脚踏轴</td><td>每只脚踏 1 根（推断）</td><td>连接曲柄并允许脚踏转动</td><td>来源未给出</td><td>Shimano 安装到曲柄上</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>视鞋款取下锁片安装区域的橡胶垫，拆下鞋垫，把锁片螺母放到椭圆形孔上。</li><li>依次将锁片和锁片连接器放到鞋底，锁片三角形部分朝向鞋头，用螺钉暂时固定。</li><li>反复嵌入和释放以确定最佳位置，再用 4 mm 六角扳手以 5–6 N·m 锁紧；需要时安装防水密封件。</li><li>用 15 mm 扳手把左右脚踏分别装到曲柄，扭矩 35–55 N·m。</li><li>调节两侧固定器的弹簧张力并使其一致；骑行前练习嵌入和释放。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：向下踩踏时，鞋底和锁片把压力传给脚踏体和脚踏轴；单释放模式锁片不能靠向上提拉松开，拉力经锁片传给固定器。锁片到脚踏轴的具体传力细节为（推断）。</li><li><strong>运动关系</strong>：锁片以一定角度向下压入固定器；SM-SH51/SH52 仅在脚后跟向外移动时释放，SM-SH55/SH56 可多方向扭动释放，也能向上松开。脚在触发释放前可有少量转动，即浮动量。</li><li><strong>失效风险</strong>：锁片磨损会使释放变难或释放力明显下降；泥土和异物也会影响装脱。弹簧力过弱可能意外解脱。SPD 不会在骑行者摔倒时自动释放。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>锁片临时安装与最终锁紧扭矩</td><td>临时安装 2.5 N·m；最终 5–6 N·m</td><td>Shimano 安装锁片、调节锁片位置</td></tr><tr><td>锁片调节范围</td><td>前后 20 mm；左右 5 mm</td><td>Shimano 如何调节锁片位置</td></tr><tr><td>曲柄安装</td><td>15 mm 扳手，35–55 N·m；左脚踏为左旋螺纹</td><td>Shimano 安装到曲柄上</td></tr><tr><td>弹簧调节</td><td>后侧调节螺钉；该手册所述每转一次切换一档，共三级；指示到最强或最弱时停止</td><td>Shimano 固定器的弹簧张力调节</td></tr><tr><td>释放模式</td><td>单释放：脚后跟向外；多释放：任意方向扭动，也可向上松开</td><td>Shimano 锁片类型及其使用</td></tr><tr><td>弹簧材料、弹簧刚度及具体释放扭矩</td><td>来源未给出</td><td>Shimano；Wikipedia</td></tr></tbody></table></div>
+<blockquote><p>来源没有给出的参数一律写「来源未给出」，不估算、不编造。</p></blockquote>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>双手不操作，踩下即可锁住，转动脚部即可释放。</li><li>锁定后可向上提拉脚踏（单释放锁片）。</li><li>弹簧力可按骑行条件调节，锁片磨损后可单独更换。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>必须使用匹配的锁鞋和锁片，普通鞋不能锁定。</li><li>摔倒时不保证自动释放，需要练习。</li><li>锁片是易损件，需要清理泥污并定期检查。</li><li>内部固定器的详细几何和材料未在 Shimano 使用手册中公开。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>把正常使用载荷方向与释放动作方向分开：上下踩踏保持锁定，绕接近垂直轴的扭转才释放。</li><li>设置可调预紧和可见指示，便于两侧保持一致。</li><li>用不同形状的配对件提供不同释放模式，而不必更换整个主体（单释放与多释放锁片）。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li>对照 <a href="../cases/汽车安全带带扣：锁钩卡入锁舌孔，按钮解锁后顶出弹簧弹出锁舌.html">汽车安全带带扣：锁钩卡入锁舌孔，按钮解锁后顶出弹簧弹出锁舌</a>：安全带带扣靠直线插入、按钮抬起锁钩来释放，解锁需要手按按钮；SPD 由脚部扭转完成释放，骑行中双手可以留在车把上。</li><li>对照 <a href="../cases/拖车球头耦合器：球窝套入牵引球后，锁闩楔住球颈防止脱出.html">拖车球头耦合器：球窝套入牵引球后，锁闩楔住球颈防止脱出</a>：拖车球头耦合器套入球头后由锁闩楔住球颈，主要承受牵引力，需手动打开锁闩；SPD 允许小角度浮动，并在达到设定扭转时主动释放。</li><li>对照 <a href="../cases/电动工具电池包：滑轨插入与按压锁舌（得伟拆解）.html">电动工具电池包：滑轨插入与按压锁舌（得伟拆解）</a>：电动工具电池包沿滑轨插入后由锁舌保持，拆卸时按压锁舌；SPD 是向下压入、扭转脱开，入锁路径更适合脚部盲操作（推断）。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/汽车安全带带扣：锁钩卡入锁舌孔，按钮解锁后顶出弹簧弹出锁舌.html">汽车安全带带扣：锁钩卡入锁舌孔，按钮解锁后顶出弹簧弹出锁舌</a></li><li><a href="../cases/拖车球头耦合器：球窝套入牵引球后，锁闩楔住球颈防止脱出.html">拖车球头耦合器：球窝套入牵引球后，锁闩楔住球颈防止脱出</a></li><li><a href="../cases/电动工具电池包：滑轨插入与按压锁舌（得伟拆解）.html">电动工具电池包：滑轨插入与按压锁舌（得伟拆解）</a></li><li><a href="../cases/DIN%20导轨卡装模块（IEC%2060715%20TH35）：卡钩挂住%2035%20mm%20顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚.html">DIN 导轨卡装模块（IEC 60715 TH35）：卡钩挂住 35 mm 顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚</a></li><li>分类索引：<a href="../categories/04.html">机构与运动</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://si.shimano.com/zh-CN/pdfs/si/41N0G/SI-41N0G-002-CHI.pdf" target="_blank" rel="noopener noreferrer">Shimano SI-41N0G-002 脚踏 SPD 中文说明</a>（Shimano）<ul><li>2027-01-01 打开核实：锁片类型、嵌入与释放方式、锁片安装及调节范围、曲柄安装、固定器后侧弹簧张力调节和保养要求</li></ul></li><li>补充来源：<a href="https://en.wikipedia.org/wiki/Clipless_pedal" target="_blank" rel="noopener noreferrer">Bicycle pedal（Clipless pedals）</a>（Wikipedia）<ul><li>2027-01-01 打开核实：无锁片夹带式脚踏的定义、踩下锁紧、脚后跟向外扭转解锁及浮动量的说明，并取得 SPD 脚踏和锁鞋照片</li></ul></li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/04.html">04-机构与运动</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>锁扣与快拆</li><li>弹簧与缓冲</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>山地自行车</li><li>通勤与多功能自行车</li><li>SPD 锁鞋</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>未注明（Shimano 手册未写明锁片和固定器材料）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>螺钉安装</li><li>弹簧预紧调节</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://si.shimano.com/zh-CN/pdfs/si/41N0G/SI-41N0G-002-CHI.pdf" target="_blank" rel="noopener noreferrer">https://si.shimano.com/zh-CN/pdfs/si/41N0G/SI-41N0G-002-CHI.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/Clipless_pedal" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Clipless_pedal</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">自锁脚踏</span><span class="chip">SPD</span><span class="chip">锁片</span><span class="chip">扭转释放</span><span class="chip">弹簧调节</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/汽车安全带带扣：锁钩卡入锁舌孔，按钮解锁后顶出弹簧弹出锁舌.html">汽车安全带带扣：锁钩卡入锁舌孔，按钮解锁后顶出弹簧弹出锁舌</a></li><li><a href="../cases/拖车球头耦合器：球窝套入牵引球后，锁闩楔住球颈防止脱出.html">拖车球头耦合器：球窝套入牵引球后，锁闩楔住球颈防止脱出</a></li><li><a href="../cases/电动工具电池包：滑轨插入与按压锁舌（得伟拆解）.html">电动工具电池包：滑轨插入与按压锁舌（得伟拆解）</a></li><li><a href="../cases/DIN%20导轨卡装模块（IEC%2060715%20TH35）：卡钩挂住%2035%20mm%20顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚.html">DIN 导轨卡装模块（IEC 60715 TH35）：卡钩挂住 35 mm 顶帽轨，弹簧卡脚锁紧，拆时拨开卡脚</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

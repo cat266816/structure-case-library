@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>设备外壳嵌入式齐平拍合锁（Southco M1-2F）：推门使双侧锁滑块自动扣住门框，提起凹入闸板解锁 · 结构设计案例库</title>
+  <meta name="description" content="Southco M1-2F 埋入式门锁的面板与门板表面齐平，关闭门板时锁定滑块自动扣住门框，开启时提起凹槽内的闸板收回滑块，减少外壳外凸部件。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/01.html">壳体与外观件</a><span class="sep">/</span><span>设备外壳嵌入式齐平拍合锁（Southco M1-2F）：推门使双侧锁滑块自动扣住门框，提起凹入闸板解锁</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>设备外壳嵌入式齐平拍合锁（Southco M1-2F）：推门使双侧锁滑块自动扣住门框，提起凹入闸板解锁</h1>
+      <p class="lede">Southco M1-2F 埋入式门锁的面板与门板表面齐平，关闭门板时锁定滑块自动扣住门框，开启时提起凹槽内的闸板收回滑块，减少外壳外凸部件。</p>
+      <div class="meta-row"><span class="chip chip-01">壳体与外观件</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2027-01-01</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/r38-flush-slam-latch-1.png" alt="r38-flush-slam-latch-1.png"></figure>
+<p><em>图源：<a href="https://media.southco.com/media/static/Literature/m1-2f.zh.pdf" target="_blank" rel="noopener noreferrer">Southco M1 按压式门锁中文手册</a>（第 242 页）；正面、侧面和安装视图，以及开孔和左、右侧锁定位置。</em></p>
+<figure><img src="../images/r38-flush-slam-latch-2.jpg" alt="r38-flush-slam-latch-2.jpg"></figure>
+<p><em>图源：<a href="https://products.dirak.com/en/products/latches/282-9601.00-00000-slam-latch/" target="_blank" rel="noopener noreferrer">DIRAK 282-9601 拍合锁产品页</a>；DIRAK 同类不锈钢齐平拍合锁，背面可见锁舌。</em></p>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。标有「（推断）」的内容为依据结构作出的工程判断。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>按「门外侧 → 门板 → 门内侧（从外到内）」排列。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（最外）</td><td>锁套面板与闸板、钥匙锁</td><td>PC/ABS，黑色</td><td>正面 42 × 92 mm；凸出门板表面的高度 5 mm</td><td>单孔嵌入门板</td><td>Southco 中文手册</td></tr><tr><td>L2</td><td>门板</td><td>未注明</td><td>1.2–3.2 mm；开孔 37±0.3 × 84.5±0.3 mm</td><td>门锁从外侧装入</td><td>同上</td></tr><tr><td>L3</td><td>锁定滑块（左、右）</td><td>玻纤增强尼龙，黑色</td><td>本体总深度 24 mm</td><td>来源未给出；横向伸出到门框后方</td><td>同上</td></tr><tr><td>L4（最内）</td><td>固定支架与自攻螺钉</td><td>支架为玻纤增强尼龙，黑色</td><td>自攻螺钉 M4.2 × 1.4</td><td>支架在门板背面用自攻螺钉固定</td><td>同上</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+ A[&quot;外侧：锁套面板与闸板&quot;] --&gt; B[&quot;门板开孔 37 × 84.5 mm&quot;]
+ B --&gt; C[&quot;锁体及左、右锁定滑块&quot;]
+ C --&gt; D[&quot;背面固定支架与自攻螺钉&quot;]
+ C --&gt; E[&quot;门框：锁滑块扣住门框边缘&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>锁套</td><td>1</td><td>容纳内部机构并形成齐平外观</td><td>PC/ABS，黑色</td><td>Southco 中文手册</td></tr><tr><td>闸板</td><td>1</td><td>拉起后使锁滑块缩回</td><td>PC/ABS，黑色</td><td>同上</td></tr><tr><td>锁定滑块</td><td>按型号为单侧或双侧</td><td>扣住门框；M1-2F-2-25 为双侧锁定</td><td>玻纤增强尼龙，黑色</td><td>同上</td></tr><tr><td>固定支架</td><td>1</td><td>从门板背面夹紧门锁</td><td>玻纤增强尼龙，黑色</td><td>同上</td></tr><tr><td>自攻螺钉</td><td>来源未给出</td><td>固定背面支架</td><td>未注明</td><td>同上</td></tr><tr><td>钥匙锁</td><td>1</td><td>限制闸板操作，防止未经授权开启</td><td>未注明</td><td>同上</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<blockquote><p>安装步骤依据手册图示及安装说明整理；手册未给出内部弹簧和滑块的分解装配顺序。</p></blockquote>
+<ol><li>按门锁的左侧、右侧或双侧锁定型号，在门板上开 37±0.3 × 84.5±0.3 mm 的孔，并确认门框边缘有容纳锁滑块的开口。</li><li>从门板外侧将门锁组件推入开孔。</li><li>在门板背面装上固定支架，用附带的自攻螺钉固定，最大拧紧扭矩 1.8 N·m。</li><li>关闭时直接推入门板，锁滑块自动扣住门框。</li><li>开启时先用钥匙开锁，再按压并拉起闸板，拉开门板。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：门板受向外的开启力时，锁滑块抵住门框，力经锁套和背面固定支架传到门板（推断）。</li><li><strong>运动关系</strong>：关门是门板垂直于门框的推入运动，锁滑块横向退让后伸出扣住门框（推断，依据「推入关闭」功能）；拉起闸板使滑块横向缩回。DIRAK 同类产品的杠杆打开约 45° 解锁，弹簧使杠杆自动回到齐平位置。</li><li><strong>失效风险</strong>：门板过薄、过厚或开孔偏差会使支架夹紧不足（推断）；螺钉超过 1.8 N·m 可能损伤塑料件（推断）。若门框与锁滑块的重叠不足，门锁可能扣不住（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>最大工作载荷</td><td>500 N</td><td>Southco 中文手册</td></tr><tr><td>门板厚度</td><td>1.2–3.2 mm</td><td>同上</td></tr><tr><td>开孔</td><td>37±0.3 × 84.5±0.3 mm，单孔安装</td><td>同上</td></tr><tr><td>安装扭矩</td><td>最大 1.8 N·m</td><td>同上</td></tr><tr><td>阻燃等级</td><td>UL94-HB</td><td>同上</td></tr><tr><td>锁定形式</td><td>右侧锁定 M1-2F-1-25、双侧锁定 M1-2F-2-25、左侧锁定 M1-2F-3-25</td><td>同上</td></tr><tr><td>DIRAK 同类参数</td><td>开孔 Ø52 mm；门厚最大 15 mm；AISI 316 外壳、手柄和锁舌</td><td>DIRAK 产品页</td></tr><tr><td>关门力与锁滑块行程</td><td>来源未给出</td><td>两份来源</td></tr></tbody></table></div>
+<blockquote><p>来源没有给出的参数一律写「来源未给出」。</p></blockquote>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>表面平整、紧固件隐藏，减少外凸和钩挂。</li><li>关门只需推入，开门时提起闸板即可，闸板同时可作拉手。</li><li>可选左右单侧或双侧锁定，适应不同开门方向。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>需要较大的矩形专用开孔，且适用门板厚度范围有限。</li><li>主要零件为塑料，承载能力受材料限制。</li><li>手册未给出该型号的密封等级，不能默认具备防水能力。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>外观件上的门锁可让解锁操作件兼作拉手，并把它放进凹槽。</li><li>背面夹紧支架能隐藏正面螺钉，但要明确塑料件的拧紧扭矩上限。</li><li>同一锁体提供左右和双侧锁定版本，可覆盖不同开门方向。</li></ul>
+<h2>与库内类似案例的取舍对比</h2>
+<ul><li><a href="../cases/Southco%20M1%20弹出旋钮锁：按压齐平旋钮弹出后再转动开锁.html">Southco M1 弹出旋钮锁：按压齐平旋钮弹出后再转动开锁</a>：已有 M1 案例按压后旋钮弹出，再转动旋钮带动转舌；本案例关门自动扣合，开启时直接提起闸板，锁滑块做横向直线运动。</li><li><a href="../cases/机柜扭簧式平面锁：按压齐平摆臂一端，连杆带动背面锁片转动并翘起把手.html">机柜扭簧式平面锁：按压齐平摆臂一端，连杆带动背面锁片转动并翘起把手</a>：扭簧式平面锁按压齐平摆臂，经连杆转动背面锁片；本案例的关闭动作不需要操作手柄，推门即可锁住。</li><li><a href="../cases/橱柜弹簧碰珠（Hager、Brusso）：弹簧把钢珠顶入锁片凹坑.html">橱柜弹簧碰珠（Hager、Brusso）：弹簧把钢珠顶入锁片凹坑</a>：碰珠只靠弹簧和凹坑保持，拉开时克服弹力即可脱开；本案例锁滑块扣在门框后，必须提起闸板才能收回（推断）。</li></ul>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/柜用凸轮转舌锁：钥匙带动锁舌转过门框挡边（不是板式偏心轮）.html">柜用凸轮转舌锁：钥匙带动锁舌转过门框挡边（不是板式偏心轮）</a></li><li><a href="../cases/飞行箱嵌入式蝴蝶锁：旋转翼板%20180°%20钩住保持器（对照直线拉扣）.html">飞行箱嵌入式蝴蝶锁：旋转翼板 180° 钩住保持器（对照直线拉扣）</a></li><li><a href="../cases/Southco%20M1%20弹出旋钮锁：按压齐平旋钮弹出后再转动开锁.html">Southco M1 弹出旋钮锁：按压齐平旋钮弹出后再转动开锁</a></li><li><a href="../cases/机柜扭簧式平面锁：按压齐平摆臂一端，连杆带动背面锁片转动并翘起把手.html">机柜扭簧式平面锁：按压齐平摆臂一端，连杆带动背面锁片转动并翘起把手</a></li><li><a href="../cases/橱柜弹簧碰珠（Hager、Brusso）：弹簧把钢珠顶入锁片凹坑.html">橱柜弹簧碰珠（Hager、Brusso）：弹簧把钢珠顶入锁片凹坑</a></li><li>分类索引：<a href="../categories/01.html">壳体与外观件</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://media.southco.com/media/static/Literature/m1-2f.zh.pdf" target="_blank" rel="noopener noreferrer">Southco M1 按压式门锁 提升开启·埋入式</a>（发布日期未注明，Southco）<ul><li>核实：2027-01-01 打开原页面，核对了第 242 页的材料、最大工作载荷、门板厚度、开孔尺寸、安装方式和开锁—拉起—推入关闭步骤。</li></ul></li><li>补充来源：<a href="https://products.dirak.com/en/products/latches/282-9601.00-00000-slam-latch/" target="_blank" rel="noopener noreferrer">DIRAK 282-9601.00-00000 Slam Latch</a>（发布日期未注明，DIRAK）<ul><li>核实：2027-01-01 打开原页面，核对了齐平拍合锁的凹入拉手、解锁角度、弹簧回位、材料及开孔要求。</li></ul></li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/01.html">01-壳体与外观件</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>免工具外壳</li><li>隐藏紧固</li><li>外观分缝与装饰槽</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>设备外壳门板</li><li>机柜门</li><li>左右开启的薄门板</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd><ul><li>黑色玻纤增强尼龙（锁定滑块、固定支架）</li><li>黑色 PC/ABS（锁套、闸板）</li></ul></dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>注塑（推断）</li><li>单孔嵌入安装</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2027-01-01</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://media.southco.com/media/static/Literature/m1-2f.zh.pdf" target="_blank" rel="noopener noreferrer">https://media.southco.com/media/static/Literature/m1-2f.zh.pdf</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://products.dirak.com/en/products/latches/282-9601.00-00000-slam-latch/" target="_blank" rel="noopener noreferrer">https://products.dirak.com/en/products/latches/282-9601.00-00000-slam-latch/</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">拍合锁</span><span class="chip">齐平外观</span><span class="chip">推入关闭</span><span class="chip">门锁</span><span class="chip">隐藏紧固</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/柜用凸轮转舌锁：钥匙带动锁舌转过门框挡边（不是板式偏心轮）.html">柜用凸轮转舌锁：钥匙带动锁舌转过门框挡边（不是板式偏心轮）</a></li><li><a href="../cases/飞行箱嵌入式蝴蝶锁：旋转翼板%20180°%20钩住保持器（对照直线拉扣）.html">飞行箱嵌入式蝴蝶锁：旋转翼板 180° 钩住保持器（对照直线拉扣）</a></li><li><a href="../cases/Southco%20M1%20弹出旋钮锁：按压齐平旋钮弹出后再转动开锁.html">Southco M1 弹出旋钮锁：按压齐平旋钮弹出后再转动开锁</a></li><li><a href="../cases/机柜扭簧式平面锁：按压齐平摆臂一端，连杆带动背面锁片转动并翘起把手.html">机柜扭簧式平面锁：按压齐平摆臂一端，连杆带动背面锁片转动并翘起把手</a></li><li><a href="../cases/橱柜弹簧碰珠（Hager、Brusso）：弹簧把钢珠顶入锁片凹坑.html">橱柜弹簧碰珠（Hager、Brusso）：弹簧把钢珠顶入锁片凹坑</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

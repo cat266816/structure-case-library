@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MC4 光伏连接器：插座两侧塑料锁舌插入插头侧孔后向外弹开卡入缺口，须向内压回才能拔开 · 结构设计案例库</title>
+  <meta name="description" content="MC4 插头和插座对插时，插座上的两片塑料锁舌先被向内压，进入插头前端的孔，到达侧面缺口后向外弹开卡住；拔开前要用工具或手指把两侧锁舌向内压回。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>MC4 光伏连接器：插座两侧塑料锁舌插入插头侧孔后向外弹开卡入缺口，须向内压回才能拔开</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>MC4 光伏连接器：插座两侧塑料锁舌插入插头侧孔后向外弹开卡入缺口，须向内压回才能拔开</h1>
+      <p class="lede">MC4 插头和插座对插时，插座上的两片塑料锁舌先被向内压，进入插头前端的孔，到达侧面缺口后向外弹开卡住；拔开前要用工具或手指把两侧锁舌向内压回。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-入门">入门</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/mc4-unlock-tool-side-tabs.jpg" alt="mc4-unlock-tool-side-tabs.jpg"></figure>
+<p><em>图源：莫尔代《如何安全断开MC4连接器》https://www.moreday.com/zh-CN/如何断开MC4连接器/ 。图中展示解锁工具、MC4 连接器，以及把工具插入侧面锁定卡扣并向内按压。</em></p>
+<blockquote><p>图片版权归原作者所有，仅作个人学习收藏；出处见文末「来源与核实记录」。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>从电缆端，经绝缘外壳和锁舌，到对插后的锁止缺口</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1</td><td>电缆及尾部螺帽</td><td>电缆通常为双绝缘，并耐紫外线和较高温度</td><td>电缆直径须与连接器匹配</td><td>通常压接</td><td>Wikipedia</td></tr><tr><td>L2</td><td>插头、插座的塑料绝缘外壳</td><td>塑料，牌号来源未给出</td><td>来源未给出</td><td>对插</td><td>Wikipedia</td></tr><tr><td>L3</td><td>插座上的两片塑料锁舌</td><td>塑料</td><td>来源未给出</td><td>插入插头前端孔后向外弹入侧面缺口</td><td>Wikipedia</td></tr><tr><td>L4</td><td>内部金属触点</td><td>金属，牌号来源未给出</td><td>接触针直径对应名称中的 4 mm</td><td>对插接触</td><td>Wikipedia</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Push[&quot;公母对插&quot;] --&gt; In[&quot;锁舌被向中心压入&quot;]
+  In --&gt; Notch[&quot;锁舌滑到插头侧面缺口&quot;]
+  Notch --&gt; Out[&quot;锁舌向外弹开锁住&quot;]
+  Tool[&quot;解锁工具向内按两侧锁舌&quot;] --&gt; Pull[&quot;锁舌离开缺口后拉开&quot;]
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>插座侧塑料锁舌</td><td>2</td><td>插入后向外弹开，卡入插头侧面缺口</td><td>塑料</td><td>Wikipedia</td></tr><tr><td>插头侧面缺口</td><td>来源未给出数量，对应两侧锁舌</td><td>锁舌弹开后的卡止位置</td><td>塑料外壳</td><td>Wikipedia</td></tr><tr><td>解锁工具</td><td>1</td><td>插入侧面锁定卡扣并向内按压两片锁舌</td><td>塑料钥匙状工具</td><td>莫尔代</td></tr><tr><td>金属触点</td><td>1 对</td><td>电气连接，锁扣本身不承担导电</td><td>金属</td><td>Wikipedia</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>确认系统已断电。莫尔代要求关闭逆变器与直流隔离器，并确认没有电流流动。</li><li>将兼容的插头和插座用手对插。锁舌先向中心探针方向略被压入，沿插头前端的孔滑入。</li><li>锁舌到达插头侧面缺口后向外弹开，两半锁住。</li><li>断开时把 MC4 解锁工具插入侧面锁定卡扣，向内按压两个卡扣，再将连接器拉开。不要过度扭转。</li><li>没有工具时，部分型号可用小一字螺丝刀或手指按压，但莫尔代提醒不要掰断锁扣，也不要损坏防水密封圈。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：电缆被拉时，向外的拉力由已经弹入缺口的锁舌挡住，因此不能只靠拉电缆脱开。</li><li><strong>运动关系</strong>：锁舌在插入过程中先径向向内，到位后向外回弹。解锁是再次向内压锁舌，然后轴向拉开。</li><li><strong>失效风险</strong>：未松开锁扣就拉扯会损坏连接器。带负载断开可能产生电弧，熔化触点。锁舌被掰断后失去防脱能力（推断）。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>锁止方式</td><td>两片塑料锁舌插入插头前端孔，到达侧面缺口后向外弹开</td><td>Wikipedia</td></tr><tr><td>解锁</td><td>工具插入侧面锁定卡扣，向内按压两个卡扣</td><td>莫尔代</td></tr><tr><td>防意外断开</td><td>需要工具才能断开，避免电缆被拉时意外脱开</td><td>Wikipedia</td></tr><tr><td>电压</td><td>最初额定 600 V，较新版本额定 1500 V</td><td>Wikipedia</td></tr><tr><td>禁止带载插拔</td><td>即使 12–48 V 也不要带负载连接或断开</td><td>莫尔代；Wikipedia</td></tr><tr><td>同型对配</td><td>认证和质保通常要求同一制造商、同一类型对配</td><td>Wikipedia</td></tr><tr><td>锁舌尺寸</td><td>来源未给出</td><td>两来源均未给出锁舌厚度和卡入量</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点</strong></p>
+<ul><li>对插即可锁住，拉开前必须先解除锁舌，适合户外线缆被拉扯的场合。</li><li>解锁动作集中在侧面两片锁舌，专用工具可同时压住两侧。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>断开依赖工具或可触及的锁舌，徒手不一定方便。</li><li>锁舌是塑料悬出结构，不当撬动可能折断。</li><li>不同品牌交叉对配存在风险，不能只看外形相似。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>需要防拉脱、又允许维修断开的连接器，可让弹性锁舌在插入后向外弹入对方缺口，而不是靠摩擦。</li><li>把解锁面放在侧面，并用工具同时压两侧，降低误拔。</li><li>写维修说明时把“先解锁、再轴向拉开、禁止带载断开”分开写。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/给水管推入式快接：不锈钢抓环咬管承力、O%20形圈密封，按释放套后可拔管（对照气动快插%20SMC%20KQ2）.html">给水管推入式快接：不锈钢抓环咬管承力、O 形圈密封，按释放套后可拔管（对照气动快插 SMC KQ2）</a></th><th><a href="../cases/汽车连接器的%20TPA%20与%20CPA%20二次锁：TPA%20防止端子回退，CPA%20在对配后锁住主锁（对照壳体一次锁与%20FPC%20翻盖锁）.html">汽车连接器的 TPA 与 CPA 二次锁：TPA 防止端子回退，CPA 在对配后锁住主锁（对照壳体一次锁与 FPC 翻盖锁）</a></th></tr></thead><tbody><tr><td>对象</td><td>MC4 公母外壳之间的侧面锁舌</td><td>管与快接接头</td><td>汽车连接器二次锁</td></tr><tr><td>锁止</td><td>锁舌插入后向外弹入缺口</td><td>抓环咬住管子</td><td>CPA 在对配后锁住主锁</td></tr><tr><td>取舍</td><td>本篇写外壳对插锁舌，不写抓环或端子二次锁</td><td>释放套压缩抓环</td><td>二次锁不是连接器外壳侧面锁舌</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/给水管推入式快接：不锈钢抓环咬管承力、O%20形圈密封，按释放套后可拔管（对照气动快插%20SMC%20KQ2）.html">给水管推入式快接：不锈钢抓环咬管承力、O 形圈密封，按释放套后可拔管（对照气动快插 SMC KQ2）</a></li><li><a href="../cases/气动快插接头（SMC%20KQ2%20一类）：卡爪咬管、密封圈密封，按解锁套后拔出.html">气动快插接头（SMC KQ2 一类）：卡爪咬管、密封圈密封，按解锁套后拔出</a></li><li><a href="../cases/汽车连接器的%20TPA%20与%20CPA%20二次锁：TPA%20防止端子回退，CPA%20在对配后锁住主锁（对照壳体一次锁与%20FPC%20翻盖锁）.html">汽车连接器的 TPA 与 CPA 二次锁：TPA 防止端子回退，CPA 在对配后锁住主锁（对照壳体一次锁与 FPC 翻盖锁）</a></li><li><a href="../cases/RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照%20SODIMM%20双侧释放卡扣）.html">RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣）</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.moreday.com/zh-CN/%E5%A6%82%E4%BD%95%E6%96%AD%E5%BC%80MC4%E8%BF%9E%E6%8E%A5%E5%99%A8/" target="_blank" rel="noopener noreferrer">如何安全断开MC4连接器</a>（莫尔代 / MOREDAY，2026-03-23）。2026-12-25 打开，核对侧面锁定卡扣、解锁工具向内按压两侧卡扣、拉开时不要过度扭转，以及禁止带载断开。配图已打开，展示解锁工具和侧面锁舌。</li><li>第二独立机构：<a href="https://en.wikipedia.org/wiki/MC4_connector" target="_blank" rel="noopener noreferrer">MC4 connector</a>（Wikipedia）。2026-12-25 打开，核对两片塑料锁舌先向内、进入插头前端孔、到达侧面缺口后向外弹开的过程，以及需要工具断开的原因。</li><li>莫尔代页面含厂商联系方式，笔记正文未收录电话、地址或邮箱。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>连接器锁扣</li><li>光伏连接器</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd>MC4 光伏连接器</dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>塑料锁舌（牌号来源未给出）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd>未注明</dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>入门</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.moreday.com/zh-CN/%E5%A6%82%E4%BD%95%E6%96%AD%E5%BC%80MC4%E8%BF%9E%E6%8E%A5%E5%99%A8/" target="_blank" rel="noopener noreferrer">https://www.moreday.com/zh-CN/%E5%A6%82%E4%BD%95%E6%96%AD%E5%BC%80MC4%E8%BF%9E%E6%8E%A5%E5%99%A8/</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="https://en.wikipedia.org/wiki/MC4_connector" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/MC4_connector</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">MC4</span><span class="chip">光伏</span><span class="chip">锁舌</span><span class="chip">解锁工具</span><span class="chip">卡扣</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/给水管推入式快接：不锈钢抓环咬管承力、O%20形圈密封，按释放套后可拔管（对照气动快插%20SMC%20KQ2）.html">给水管推入式快接：不锈钢抓环咬管承力、O 形圈密封，按释放套后可拔管（对照气动快插 SMC KQ2）</a></li><li><a href="../cases/气动快插接头（SMC%20KQ2%20一类）：卡爪咬管、密封圈密封，按解锁套后拔出.html">气动快插接头（SMC KQ2 一类）：卡爪咬管、密封圈密封，按解锁套后拔出</a></li><li><a href="../cases/汽车连接器的%20TPA%20与%20CPA%20二次锁：TPA%20防止端子回退，CPA%20在对配后锁住主锁（对照壳体一次锁与%20FPC%20翻盖锁）.html">汽车连接器的 TPA 与 CPA 二次锁：TPA 防止端子回退，CPA 在对配后锁住主锁（对照壳体一次锁与 FPC 翻盖锁）</a></li><li><a href="../cases/RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照%20SODIMM%20双侧释放卡扣）.html">RJ45（8P8C）水晶头锁扣：插头弹片卡入插座挡边，按下锁扣才能拔出（对照 SODIMM 双侧释放卡扣）</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>平键连接滚键与键槽挤压：侧面间隙让键在槽里撞击，槽口被啃成喇叭口（对照过盈配合） · 结构设计案例库</title>
+  <meta name="description" content="平键靠两侧面挤压传递扭矩。键与键槽宽度配合过松时，启动和换向会让键在槽里来回撞击，键被碾薄或剪断，键槽侧壁被啃宽，两端呈喇叭口。只换一根新键而不消除间隙或冲击，会再次失效。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="2.5" y="4.5" width="14" height="11" rx="1.6"/>
+  <rect x="7.5" y="8.5" width="14" height="11" rx="1.6"/>
+</svg><span>结构设计案例库</span></a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="../index.html">首页</a>
+        <a href="../browse.html">浏览案例</a>
+        <a href="../map.html">案例地图</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../categories/02.html">连接与紧固</a><span class="sep">/</span><span>平键连接滚键与键槽挤压：侧面间隙让键在槽里撞击，槽口被啃成喇叭口（对照过盈配合）</span></nav>
+<div class="case-layout">
+  <article>
+    <header class="case-header">
+      <h1>平键连接滚键与键槽挤压：侧面间隙让键在槽里撞击，槽口被啃成喇叭口（对照过盈配合）</h1>
+      <p class="lede">平键靠两侧面挤压传递扭矩。键与键槽宽度配合过松时，启动和换向会让键在槽里来回撞击，键被碾薄或剪断，键槽侧壁被啃宽，两端呈喇叭口。只换一根新键而不消除间隙或冲击，会再次失效。</p>
+      <div class="meta-row"><span class="chip chip-02">连接与紧固</span>
+<span class="chip chip-diff-进阶">进阶</span>
+<span class="stars">★★★★<span class="off">☆</span></span>
+<span class="chip badge-neg">反面案例</span>
+<span class="chip">2026-12-25</span></div>
+    </header>
+    <div class="article-body">
+      <h2>配图</h2>
+<figure><img src="../images/key-flat-force-inkcad.jpg" alt="key-flat-force-inkcad.jpg"></figure>
+<p><em>图源：机械工程师设计手册网页《键的选择和连接的强度计算》。http://dev.inkcad.com/WebSource/Book/%E6%9C%BA%E6%A2%B0%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%AE%BE%E8%AE%A1%E6%89%8B%E5%86%8C/Gallery/NEW05/new05226.htm 。平键剖面：键宽 b、键高相关尺寸，以及轴与键侧面的受力方向。</em></p>
+<blockquote><p>同目录另有半圆键受力图，不是平键，未收入本篇。图片版权归原作者所有，仅作个人学习收藏。格鲁夫文章未提供可确认的滚键实物图。</p></blockquote>
+<h2>结构原理</h2>
+<blockquote><p>本节所有数字只写来源里给出的；来源没有就写「来源未给出」，不估算、不换算成看似精确的值。</p></blockquote>
+<h3>堆叠方案</h3>
+<p>方向：<strong>沿轴的径向，从轴上键槽经平键到轮毂键槽；扭矩由键的侧面传递</strong></p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>零件</th><th>材料</th><th>厚度/尺寸</th><th>固定方式</th><th>依据</th></tr></thead><tbody><tr><td>L1（内）</td><td>轴及轴上键槽</td><td>钢</td><td>格鲁夫：普通平键轴槽宽常见 N9</td><td>键嵌入轴槽</td><td>格鲁夫第五节</td></tr><tr><td>L2</td><td>平键</td><td>钢</td><td>键高按 h11 量级；宽度配合超差时键在槽里能晃</td><td>侧面与槽壁接触传扭</td><td>格鲁夫</td></tr><tr><td>L3（外）</td><td>轮毂及毂槽</td><td>钢或铸铁</td><td>毂槽宽常见 JS9，较紧配合用 P9</td><td>套在轴上，毂槽卡住键的上半侧面</td><td>格鲁夫；手册表 2</td></tr></tbody></table></div>
+<p>剖面示意：</p>
+<pre class="mermaid">
+flowchart LR
+  Shaft[&quot;轴&quot;] --&gt;|&quot;扭矩&quot;| KeywayS[&quot;轴上键槽侧面&quot;]
+  KeywayS --&gt;|&quot;挤压&quot;| Key[&quot;平键侧面&quot;]
+  Key --&gt;|&quot;挤压&quot;| KeywayH[&quot;轮毂键槽侧面&quot;]
+  KeywayH --&gt; Hub[&quot;轮毂&quot;]
+  Gap[&quot;宽度间隙过大&quot;] --&gt;|&quot;启动和换向时撞击&quot;| KeywayS
+</pre>
+<h3>零件清单</h3>
+<div class="table-wrap"><table><thead><tr><th>零件</th><th>数量</th><th>功能</th><th>材料</th><th>依据</th></tr></thead><tbody><tr><td>轴</td><td>1</td><td>输入或输出扭矩，并开轴槽</td><td>钢</td><td>格鲁夫</td></tr><tr><td>平键</td><td>1；双键时手册按 1.5 个键计算</td><td>靠侧面挤压在轴与毂之间传扭</td><td>钢</td><td>手册</td></tr><tr><td>轮毂</td><td>1</td><td>接受扭矩</td><td>钢或铸铁</td><td>手册表 2</td></tr></tbody></table></div>
+<h3>装配顺序</h3>
+<ol><li>清除槽内毛刺、铁屑和油漆，把键完全落入轴槽。</li><li>装上轮毂。键太厚时轮毂压不到轴肩，键会承受本不该承受的轴向力。</li><li>键过长会顶到槽端形成应力集中，过短则接触面积不足。</li><li>装好后检查轮毂能否晃动。格鲁夫：换上新键后用手能晃动轮毂，就是间隙问题。</li></ol>
+<h3>受力与运动分析</h3>
+<ul><li><strong>受力路径</strong>：扭矩从轴经轴槽侧面压到键的一侧，再经键的另一侧压到轮毂槽侧面。手册写：平键静连接的主要失效常是较弱件工作面被压溃，动连接则是磨损；键也可能被切断。对实际采用的材料和标准尺寸，压溃和磨损常是主要失效形式。</li><li><strong>运动关系</strong>：静连接中轴与毂不应有相对转动。间隙过大时，每次换向和启动，键在槽里来回撞一下。</li><li><strong>失效位置</strong>：键的侧面、键的剪切面，以及键槽侧壁。格鲁夫把滚键分成三种：键被碾薄、侧面磨光；键被剪成两截；键槽侧壁被啃宽、两端呈喇叭口。三者常连续发生。</li><li><strong>失效风险</strong>：持续过载和冲击。格鲁夫写冲击峰值扭矩可达额定值的 2–3 倍。配合间隙超差是反复滚键最常见的原因，槽变宽后间隙更大，形成正反馈。轴头弯曲或轴颈磨损也会让键承受附加弯矩。</li></ul>
+<h2>设计要点与参数</h2>
+<div class="table-wrap"><table><thead><tr><th>要点</th><th>内容</th><th>依据</th></tr></thead><tbody><tr><td>传力面</td><td>平键靠侧面挤压传扭矩</td><td>格鲁夫</td></tr><tr><td>配合</td><td>轴槽宽 N9、毂槽宽 JS9，较紧配合用 P9；键高按 h11 量级</td><td>格鲁夫</td></tr><tr><td>冲击</td><td>峰值扭矩可达额定值的 2–3 倍</td><td>格鲁夫</td></tr><tr><td>键长</td><td>手册：一般采用的键长不宜超过 (1.6~1.8)d</td><td>手册</td></tr><tr><td>双键</td><td>两个平键最好相隔 180°；双键强度按 1.5 个键计算</td><td>手册</td></tr><tr><td>许用挤压应力</td><td>静连接、钢：静载 125~150 MPa，轻微冲击 100~120 MPa，冲击 60~90 MPa。铸铁更低</td><td>手册表 2</td></tr><tr><td>许用切应力</td><td>120、90、60 MPa，对应静载、轻微冲击、冲击</td><td>手册表 2</td></tr><tr><td>修复层级</td><td>L1 只换键并查原因；L2 两侧对称扩槽配阶梯键；L3 堆焊重铣或换件；L4 轴弯或轴颈磨损则换轴</td><td>格鲁夫</td></tr><tr><td>键的硬度</td><td>不宜盲目加硬。格鲁夫：键可先于轴失效，起到保护轴的作用</td><td>格鲁夫</td></tr></tbody></table></div>
+<h2>优缺点</h2>
+<p><strong>优点（就平键本身）</strong></p>
+<ul><li>结构简单，标准化。键先损坏时，轴有可能被保住。格鲁夫称之为连接先断，相对断轴是保护性失效。</li></ul>
+<p><strong>缺点 / 代价</strong></p>
+<ul><li>宽度间隙会把静挤压变成反复撞击，槽口被啃成喇叭口。</li><li>键槽削弱轴的截面并造成应力集中。</li><li>单侧扩槽会破坏对称度，更容易再坏。</li><li>用修补剂填槽只能应急改变尺寸，改变不了配合性质和强度。</li></ul>
+<h2>可借鉴点</h2>
+<ul><li>键断了先查过载、间隙和装配，不要只换键。</li><li>新键装上后轮毂能晃，按间隙超差处理。</li><li>冲击和频繁正反转要先消除，而不是换更硬的键。</li><li>扩槽必须两侧对称。</li></ul>
+<h2>与库内类似案例的取舍</h2>
+<div class="table-wrap"><table><thead><tr><th>对比项</th><th>本案例</th><th><a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a></th><th><a href="../cases/牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭.html">牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭</a></th></tr></thead><tbody><tr><td>连接</td><td>平键侧面挤压传扭</td><td>过盈配合靠摩擦传力</td><td>导键允许一半离合器轴向滑动</td></tr><tr><td>失效</td><td>间隙撞击、挤压和剪切，槽口成喇叭口</td><td>过盈过大涨裂</td><td>正面机构</td></tr><tr><td>取舍</td><td>本篇写键和键槽的滚键失效</td><td>过盈失效机理不同</td><td>不把导键正面说明重写一遍</td></tr></tbody></table></div>
+<h2>相关案例</h2>
+<ul><li><a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a></li><li><a href="../cases/牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭.html">牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭</a></li><li><a href="../cases/Oldham%20十字滑块联轴器：中间盘两侧槽互成%2090°，用滑动补偿平行偏心.html">Oldham 十字滑块联轴器：中间盘两侧槽互成 90°，用滑动补偿平行偏心</a></li><li><a href="../cases/KitchenAid%20厨师机附件轮毂：方轴入方孔、销入轮缘凹口后旋紧附件旋钮.html">KitchenAid 厨师机附件轮毂：方轴入方孔、销入轮缘凹口后旋紧附件旋钮</a></li><li>分类索引：<a href="../categories/02.html">连接与紧固</a></li></ul>
+<h2>来源与核实记录</h2>
+<ul><li>主来源：<a href="https://www.gelufu.com/article_read_2000" target="_blank" rel="noopener noreferrer">格鲁夫《减速机键槽啃成喇叭口：滚键到底怎么来的》</a>，2026-11-13。打开后核对滚键三种损伤、过载冲击、配合间隙、装配不到位、L1–L4 处置和配合公差。</li><li>交叉来源：<a href="http://dev.inkcad.com/WebSource/Book/%E6%9C%BA%E6%A2%B0%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%AE%BE%E8%AE%A1%E6%89%8B%E5%86%8C/Gallery/NEW05/new05226.htm" target="_blank" rel="noopener noreferrer">机械工程师设计手册《键的选择和连接的强度计算》</a>。打开后核对平键失效形式为压溃、磨损和切断，以及许用挤压应力、许用切应力、双键和键长限制。页面公式以表格图片呈现，正文未逐项抄出公式，故本笔记不补写公式。</li><li>独立性：格鲁夫机械与该手册网页为不同来源。</li><li>核实日期：2026-12-25。</li></ul>
+    </div>
+  </article>
+  
+<aside class="case-aside">
+  <div class="panel">
+    <h2>属性</h2>
+    <dl class="prop-list">
+      <div class="prop-item"><dt>一级分类</dt><dd><a href="../categories/02.html">02-连接与紧固</a></dd></div>
+      <div class="prop-item"><dt>二级分类</dt><dd><ul><li>反面案例</li><li>平键</li><li>键槽</li></ul></dd></div>
+      <div class="prop-item"><dt>应用产品</dt><dd><ul><li>减速机</li><li>轴毂连接</li><li>联轴器</li></ul></dd></div>
+      <div class="prop-item"><dt>材料</dt><dd>钢键；轮毂可为钢或铸铁（手册按材料给许用挤压应力）</dd></div>
+      <div class="prop-item"><dt>工艺</dt><dd><ul><li>铣键槽</li><li>键的标准加工（来源未给出具体工艺）</li></ul></dd></div>
+      <div class="prop-item"><dt>难度</dt><dd>进阶</dd></div>
+      <div class="prop-item"><dt>评分</dt><dd><span class="stars">★★★★<span class="off">☆</span></span> 4/5</dd></div>
+      <div class="prop-item"><dt>收录日期</dt><dd>2026-12-25</dd></div>
+      <div class="prop-item"><dt>来源平台</dt><dd>厂商技术文章</dd></div>
+      <div class="prop-item"><dt>来源链接</dt><dd><a class="source-link" href="https://www.gelufu.com/article_read_2000" target="_blank" rel="noopener noreferrer">https://www.gelufu.com/article_read_2000</a></dd></div>
+      <div class="prop-item"><dt>补充来源</dt><dd><ul><li><a class="source-link" href="http://dev.inkcad.com/WebSource/Book/%E6%9C%BA%E6%A2%B0%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%AE%BE%E8%AE%A1%E6%89%8B%E5%86%8C/Gallery/NEW05/new05226.htm" target="_blank" rel="noopener noreferrer">http://dev.inkcad.com/WebSource/Book/%E6%9C%BA%E6%A2%B0%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%AE%BE%E8%AE%A1%E6%89%8B%E5%86%8C/Gallery/NEW05/new05226.htm</a></li></ul></dd></div>
+      <div class="prop-item"><dt>核实状态</dt><dd>已核实</dd></div>
+      <div class="prop-item"><dt>标签</dt><dd><div class="tag-list"><span class="chip">平键</span><span class="chip">滚键</span><span class="chip">键槽</span><span class="chip">挤压</span><span class="chip">反面案例</span></div></dd></div>
+    </dl>
+  </div>
+  <div class="panel"><h2>相关案例</h2><ul class="related-list"><li><a href="../cases/过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂.html">过盈配合过盈量过大导致轮毂孔壁承受环向拉应力而涨裂</a></li><li><a href="../cases/牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭.html">牙嵌离合器：一半固定、一半沿导键滑动，靠端面牙嵌合传扭</a></li><li><a href="../cases/Oldham%20十字滑块联轴器：中间盘两侧槽互成%2090°，用滑动补偿平行偏心.html">Oldham 十字滑块联轴器：中间盘两侧槽互成 90°，用滑动补偿平行偏心</a></li><li><a href="../cases/KitchenAid%20厨师机附件轮毂：方轴入方孔、销入轮缘凹口后旋紧附件旋钮.html">KitchenAid 厨师机附件轮毂：方轴入方孔、销入轮缘凹口后旋紧附件旋钮</a></li></ul></div>
+</aside>
+
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>仅供个人学习，配图版权归原作者。</div>
+      <div>结构设计案例库 · 静态站点，可部署到 GitHub Pages</div>
+    </div>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/mermaid.min.js"></script>
+  <script src="../assets/app.js"></script>
+  
+</body>
+</html>
